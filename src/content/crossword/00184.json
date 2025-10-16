@@ -1,0 +1,159 @@
+{
+  "id": "00184",
+  "copyright": "© 2023",
+  "intro": "Today's theme: Happy Hour",
+  "solution": [
+    ["T", "O", "A", "H", "A", "L", "T", "#", "P", "C", "S", "#", "M", "C", "G"],
+    ["E", "R", "E", "A", "D", "E", "R", "#", "O", "A", "T", "#", "E", "E", "L"],
+    ["M", "A", "R", "T", "I", "N", "I", "#", "P", "R", "O", "P", "A", "N", "E"],
+    ["#", "#", "#", "C", "O", "S", "M", "O", "P", "O", "L", "I", "T", "A", "N"],
+    ["B", "A", "T", "H", "S", "#", "#", "L", "A", "B", "E", "L", "#", "#", "#"],
+    ["E", "L", "I", "#", "#", "A", "I", "G", "#", "#", "#", "S", "L", "A", "B"],
+    ["M", "A", "N", "H", "A", "T", "T", "A", "N", "#", "A", "N", "I", "S", "E"],
+    ["U", "S", "E", "A", "B", "L", "E", "#", "E", "N", "D", "E", "M", "I", "C"],
+    ["S", "K", "A", "T", "E", "#", "M", "A", "R", "G", "A", "R", "I", "T", "A"],
+    ["E", "A", "R", "S", "#", "#", "#", "C", "F", "A", "#", "#", "T", "I", "M"],
+    ["#", "#", "#", "O", "M", "E", "G", "A", "#", "#", "H", "E", "S", "S", "E"],
+    ["O", "L", "D", "F", "A", "S", "H", "I", "O", "N", "E", "D", "#", "#", "#"],
+    ["D", "I", "F", "F", "U", "S", "E", "#", "M", "I", "X", "I", "T", "U", "P"],
+    ["I", "P", "A", "#", "L", "I", "N", "#", "A", "C", "E", "T", "O", "N", "E"],
+    ["N", "A", "T", "#", "S", "E", "T", "#", "R", "E", "D", "S", "P", "O", "T"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, 5, 6, 7, "#", 8, 9, 10, "#", 11, 12, 13],
+    [14, 0, 0, 0, 0, 0, 0, "#", 15, 0, 0, "#", 16, 0, 0],
+    [17, 0, 0, 0, 0, 0, 0, "#", 18, 0, 0, 19, 0, 0, 0],
+    ["#", "#", "#", 20, 0, 0, 0, 21, 0, 0, 0, 0, 0, 0, 0],
+    [22, 23, 24, 0, 0, "#", "#", 25, 0, 0, 0, 0, "#", "#", "#"],
+    [26, 0, 0, "#", "#", 27, 28, 0, "#", "#", "#", 29, 30, 31, 32],
+    [33, 0, 0, 34, 35, 0, 0, 0, 36, "#", 37, 0, 0, 0, 0],
+    [38, 0, 0, 0, 0, 0, 0, "#", 39, 40, 0, 0, 0, 0, 0],
+    [41, 0, 0, 0, 0, "#", 42, 43, 0, 0, 0, 0, 0, 0, 0],
+    [44, 0, 0, 0, "#", "#", "#", 45, 0, 0, "#", "#", 46, 0, 0],
+    ["#", "#", "#", 47, 48, 49, 50, 0, "#", "#", 51, 52, 0, 0, 0],
+    [53, 54, 55, 0, 0, 0, 0, 0, 56, 57, 0, 0, "#", "#", "#"],
+    [58, 0, 0, 0, 0, 0, 0, "#", 59, 0, 0, 0, 60, 61, 62],
+    [63, 0, 0, "#", 64, 0, 0, "#", 65, 0, 0, 0, 0, 0, 0],
+    [66, 0, 0, "#", 67, 0, 0, "#", 68, 0, 0, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Happy Hour",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "President pro ___"],
+      [2, "British singer Rita"],
+      [3, "___ Lingus, Ireland's flag carrier"],
+      [4, "Devise, as a plan"],
+      [5, "Goodbye, in Oaxaca"],
+      [6, "Choice for a photographer"],
+      [7, "Quick haircut"],
+      [8, "\"Big ___\", Notorious B.I.G. hit"],
+      [9, "Chocolate substitute"],
+      [10, "Used a five-finger discount, say"],
+      [
+        11,
+        "\"How can you have any pudding if you don't eat yer ___!\" (Pink Floyd lyric)"
+      ],
+      [12, "Wrestler John who appeared in *Barbie*"],
+      [13, "___ Innes, NSW or Yarra ___, Victoria"],
+      [19, "Lager style that takes its name from a city in the Czech Republic"],
+      [21, "Mount ___, peak in Kata Tjuta"],
+      [22, "Flummox"],
+      [23, "The largest state in the USA"],
+      [24, "Inability to appreciate, as music"],
+      [27, "Abbreviated instructions on a parcel for when no one's home"],
+      [28, "Couple"],
+      [30, "Restrictions"],
+      [31, "\"I've got enough on my plate ___ ___ ___!\" (2,2,2)"],
+      [32, "Turned into"],
+      [34, "\"Mad props...\" (4,3)"],
+      [35, "Shinzo ___, former Japanese Prime Minister"],
+      [36, "Kind of gun"],
+      [37, "Trailblazing computer scientist Lovelace"],
+      [40, "Place in Canberra to see some art: Abbr."],
+      [43, "Berry rich in antioxidants"],
+      [48, "Thrashes"],
+      [
+        49,
+        "Nail varnish brand whose name sounds like two letters of the alphabet"
+      ],
+      [50, "Belgium's third largest city"],
+      [51, "Under a spell"],
+      [52, "Reduces an essay's final word count, say"],
+      [53, "Role for Sir Anthony Hopkins in *Thor: Ragnarok*"],
+      [54, "\"Levitating\" singer Dua"],
+      [55, "Aus org for overseas deals"],
+      [56, "___ Little, rebel of *The Wire*"],
+      [57, "Word seen on an Arnott's family favourite biscuit"],
+      [60, "___ End, Northern Territory region "],
+      [61, "Card game that has a follow-up called Dos"],
+      [62, "Word before peeve or name"]
+    ],
+    "Across": [
+      [1, "No longer move, with \"come\" (2,1,4)"],
+      [8, "Alternatives to Macs"],
+      [11, "Location of the AFL's Big Dance, most of the time"],
+      [14, "Kindle or Kobo, e.g. (1-6)"],
+      [15, "Uncle Toby's grain"],
+      [16, "Paramatta NRL player"],
+      [
+        17,
+        "<i>Gin and dry vermouth. Garnish with an olive or a lemon twist.</i>"
+      ],
+      [18, "Gas for a BBQ"],
+      [
+        20,
+        "<i>Vodka, Cointreau, lime juice and cranberry juice. Garnish with an orange twist.</i>"
+      ],
+      [22, "Hammams"],
+      [25, "Def Jam or Sub Pop"],
+      [26, "Biblical name found in \"religion\""],
+      [27, "American insurance firm bailed out in 2008"],
+      [29, "Carton of beer"],
+      [
+        33,
+        "<i>Rye whiskey, sweet vermouth and bitters. Garnish with a brandied cherry.</i>"
+      ],
+      [37, "Star ___, curry flavourer"],
+      [38, "Fit for purpose, as a website or app"],
+      [39, "Lemurs, to Madagascar"],
+      [41, "Compete in a roller derby, say"],
+      [
+        42,
+        "<i>Tequila, triple sec, lime juice and salt (for the rim of the glass). Garnish with a slice of lime.</i>"
+      ],
+      [
+        44,
+        "Organs that Fred and George Weasley made \"extendable\" in *Harry Potter*"
+      ],
+      [45, "Org for Aussie volunteer flame fighters"],
+      [46, "Socceroo legend Cahill"],
+      [47, "Watch brand that's Swiss, but also Greek?"],
+      [51, "Herman who penned Siddhartha"],
+      [
+        53,
+        "<i>Bourbon, bitters and simple syrup. Garnish with an orange twist.</i> (3,9)"
+      ],
+      [58, "Spread out, as light"],
+      [
+        59,
+        "Introduce some variety - or what to do to the ingredients listed in 17-, 20-, 33-, 42- and 53-Across? (3,2,2)"
+      ],
+      [63, "Hoppy beer style, for short"],
+      [64, "Lee ___ Chin, former SBS newsreading icon"],
+      [65, "Solvent used to remove 49-Down's product"],
+      [66, "Dual AFL Brownlow Medallist Fyfe"],
+      [67, "Complete collection"],
+      [68, "Blemish on Jupiter (3,4)"]
+    ]
+  }
+}

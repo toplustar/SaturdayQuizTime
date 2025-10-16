@@ -1,0 +1,36 @@
+{
+  "id": "00273",
+  "movies": [
+    {
+      "title": "Almost Famous",
+      "year": 2000
+    },
+    {
+      "title": "Nomadland",
+      "year": 2020
+    },
+    {
+      "title": "Clueless",
+      "year": 1995
+    },
+    {
+      "title": "27 Dresses",
+      "year": 2008
+    }
+  ],
+  "tiles": [
+    "Elton John Sing-Along Scene",
+    "Rock Stars",
+    "1970s Setting",
+    "Frances McDormand",
+    "Best Picture Winner",
+    "Van Life",
+    "Female Director",
+    "Released 1990s",
+    "Paul Rudd",
+    "Ends With A Wedding",
+    "Sibling Rivalry",
+    "Number in Title"
+  ],
+  "start_sequence": "a-bc-cd-d-c-da-b-a-ab-d-b-c"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "00260",
+  "start_sequence": [
+    16, 14, 4, 25, 19, 22, 10, 21, 8, 17, 13, 24, 18, 1, 9, 23, 5, 3, 12, 6, 7,
+    11, 15, 2, 20
+  ],
+  "theme": "Rug Up!",
+  "entries": [
+    "puffer jacket",
+    "skivvy",
+    "beanie",
+    "parka",
+    "ear muffs",
+    "trench coat",
+    "gloves",
+    "scarf"
+  ],
+  "tiles": [
+    "pu",
+    "ff",
+    "erj",
+    "ac",
+    "ket",
+    "ski",
+    "vvy",
+    "sc",
+    "arf",
+    "be",
+    "an",
+    "ie",
+    "pa",
+    "rka",
+    "ea",
+    "rm",
+    "uf",
+    "fs",
+    "tr",
+    "en",
+    "chc",
+    "oat",
+    "gl",
+    "ov",
+    "es"
+  ]
+}

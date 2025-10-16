@@ -1,0 +1,16 @@
+---
+import AuthForm from "~/lib/auth/components/auth_form.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { public_route_only } from "~/lib/auth/usecases/public_route_only";
+
+public_route_only(Astro, ["premium", "trial"]);
+const redirect_url = Astro.url.searchParams.get("redirect_url") ?? undefined;
+---
+
+<Layout title="Subscribe">
+  <main class="py-16">
+    <div class="p-2 sm:mx-auto sm:w-full sm:max-w-md sm:p-0">
+      <AuthForm mode="register" {redirect_url} client:load />
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,73 @@
+---
+import { link } from "astro-typed-links/link";
+import { Image } from "astro:assets";
+import { getEntry, render } from "astro:content";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { AU_LOCALE } from "~/lib/core/constants";
+
+const post = await getEntry("posts", Astro.params.slug!);
+
+if (!post) {
+  return new Response(null, { status: 404 });
+}
+
+const { data } = post;
+const { Content } = await render(post);
+---
+
+<Layout title={data.title}>
+  <main>
+    <div class="mx-auto mt-12 max-w-3xl px-4">
+      <Image
+        src={data.image}
+        alt=""
+        class="aspect-video rounded-lg object-cover"
+        loading="eager"
+      />
+    </div>
+    <div class="mx-auto mt-12 max-w-xl px-4">
+      <h2 class="text-center font-subheading text-sm uppercase lg:text-base">
+        {
+          new Intl.DateTimeFormat(AU_LOCALE, {
+            day: "2-digit",
+            month: "long",
+            year: "numeric",
+          }).format(new Date(data.date))
+        }
+      </h2>
+      <h1
+        class="mt-1 text-balance text-center font-heading text-4xl lg:text-6xl"
+      >
+        {data.title}
+      </h1>
+      <div
+        class="prose prose-lg mt-10 text-left dark:prose-invert prose-h2:font-heading prose-h3:font-heading prose-h4:font-subheading prose-h4:uppercase"
+      >
+        <Content />
+      </div>
+    </div>
+    <div class="py-16 text-center">
+      <a href={link("/blog/")} class="button button-primary">
+        &larr; Back to blog
+      </a>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .content :global(h3) {
+    @apply !mt-10 font-subheading text-lg;
+  }
+
+  .content :global(blockquote) {
+    @apply !my-10 border-l-4 border-foreground pl-4 font-heading text-2xl leading-tight text-foreground;
+  }
+
+  .content :global(a) {
+    @apply underline;
+  }
+
+  :global(.blog-clue) {
+    @apply mt-2.5 inline-block rounded-md bg-background-alt p-2 font-subheading;
+  }
+</style>

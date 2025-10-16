@@ -1,0 +1,76 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import YearSelector from "~/lib/statistics/components/year_selector.astro";
+import LastQuiz from "~/lib/leaderboards/components/last_quiz.astro";
+import YearLeaderboard from "~/lib/leaderboards/components/year_leaderboard.astro";
+import InviteFriends from "~/lib/leaderboards/components/invite_friends.astro";
+import ManageFriends from "~/lib/leaderboards/components/manage_friends.astro";
+import { range } from "~/lib/core/lodash";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { create_leaderboard_share_key } from "~/lib/leaderboards/usecases/create_leaderboard_share_key";
+import { LEADERBOARD_SECRET_KEY } from "astro:env/server";
+import { get_user_leaderboard } from "~/lib/leaderboards/usecases/get_user_leaderboard";
+import { link } from "astro-typed-links/link";
+
+const PARAMETER_NAME = "year";
+
+protected_route(Astro);
+
+const all_editions = await load_editions({ sort_by_date: "asc" });
+const min_year = all_editions[0].date.getFullYear();
+const max_year = all_editions.at(-1)!.date.getFullYear();
+const years = range(min_year, max_year + 1);
+const year = Astro.url.searchParams.has(PARAMETER_NAME)
+  ? parseInt(Astro.url.searchParams.get(PARAMETER_NAME)!)
+  : max_year;
+
+if (!years.includes(year)) {
+  return Astro.redirect(link("/statistics/"));
+}
+
+const editions = all_editions.filter(
+  (e) => e.date.getFullYear() === year && e.date < new Date()
+);
+const last_edition_id = editions.at(-1)!.id;
+
+const { latest_quiz_scores, year_quiz_scores, friends } =
+  await get_user_leaderboard(
+    Astro.locals,
+    editions.map((e) => e.id)
+  );
+const share_key = create_leaderboard_share_key(
+  Astro.locals,
+  LEADERBOARD_SECRET_KEY
+);
+---
+
+<Layout title="Leaderboards">
+  <main>
+    <div class="px-4 py-8">
+      <div
+        class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+      >
+        <div class="text-center">
+          <h1 class="font-heading text-4xl">Leaderboards</h1>
+          <p class="mt-2 text-balance text-base">
+            Invite friends to your leaderboard and try to beat them every
+            Saturday.
+          </p>
+        </div>
+        <div class="flex shrink-0 items-center justify-between gap-2">
+          <YearSelector {years} current_year={year} />
+          <a href={link("/statistics/")} class="button button-primary-outline">
+            View Statistics
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+        <LastQuiz id={last_edition_id} scores={latest_quiz_scores} />
+        <YearLeaderboard {year} scores={year_quiz_scores} />
+        <InviteFriends {share_key} />
+        {friends.length > 0 && <ManageFriends {friends} />}
+      </div>
+    </div>
+  </main>
+</Layout>

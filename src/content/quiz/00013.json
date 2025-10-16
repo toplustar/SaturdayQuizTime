@@ -1,0 +1,141 @@
+{
+  "id": "00013",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Thirteen",
+      "description": "Spooky times, at least this quiz doesn't get sent out on a Friday (shh - it never happened). ",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What is the maximum number of Friday the 13ths that can occur during a calendar year?",
+          "answer": "3"
+        },
+        {
+          "question": "Which religious coming-of-age ceremony occurs for boys at age 13?",
+          "answer": "Bar Mitzvah"
+        },
+        {
+          "question": "Which number precedes the number 13 in the Fibonacci sequence?",
+          "answer": "8"
+        },
+        {
+          "question": "In the film Apollo 13, the flight crew was portrayed by Tom Hanks, Kevin Bacon and which other actor?",
+          "answer": "Bill Paxton"
+        },
+        {
+          "question": "Which actress portrays The Thirteenth Doctor, the current incarnation of Doctor Who?",
+          "answer": "Jodie Whittaker"
+        }
+      ]
+    },
+    {
+      "name": "Geography in Film",
+      "description": "We gave you the option to choose between Film or Geography and you couldn’t decide, so we've combined them.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which famous district, perched on top of a large hill in Paris' 18th arrondissement is also the setting for the film Amélie?",
+          "answer": "Montmartre"
+        },
+        {
+          "question": "In which country would you find abandoned film sets that were used in Star Wars for scenes located on the fictional planet of Tatooine?",
+          "answer": "Tunisia"
+        },
+        {
+          "question": "The 72 stone steps leading up to the entrance of the Philadelphia Museum of Art became famous as a result of a scene from what film?",
+          "answer": "Rocky"
+        },
+        {
+          "question": "What real world location was used for The Temple Of The Holy Grail in the film Indiana Jones and the Last Crusade?",
+          "answer": "Petra, Jordan"
+        },
+        {
+          "question": "Ireland's Cliffs of Moher featured in which film as the Cliffs of Insanity?",
+          "answer": "The Princess Bride"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "description": "Last week was a tough quiz. So here's a whole round on 50/50 questions to give you a lift this week.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Who is younger - Mary-Kate Olsen or Ashley Olsen?",
+          "answer": "Mary-Kate (born two minutes after Ashley on 13 June 1986)"
+        },
+        {
+          "question": "Which animal is faster - Kangaroo or Emu?",
+          "answer": "Kangaroo (top speed of 70km/h, Emu top speed is 50km/h)"
+        },
+        {
+          "question": "Which university is older - Oxford or Cambridge?",
+          "answer": "Oxford (founded in 1096, Cambridge was founded in 1209)"
+        },
+        {
+          "question": "Which building is taller - Big Ben or the Statue of Liberty?",
+          "answer": "Big Ben (96 metres, the Statue of Liberty is 93 metres)"
+        },
+        {
+          "question": "Which planet is smaller - Mars or Venus?",
+          "answer": "Mars (3389.5km radius, Venus has a 6051.8km radius)"
+        }
+      ]
+    },
+    {
+      "name": "Ancient History",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The Rosetta Stone was used to translate the hieroglyphs of which ancient civilisation?",
+          "answer": "Egypt"
+        },
+        {
+          "question": "Which was the first imperial Chinese dynasty? Xin, Qin, Han or Song?",
+          "answer": "Qin (221 to 206 BC)"
+        },
+        {
+          "question": "*The Ides of March* commonly refers to which event in ancient history?",
+          "answer": "The assassination of Julius Caesar"
+        },
+        {
+          "question": "Which volcano's eruption in 79 AD led to the destruction of the cities Pompeii and Herculaneum?",
+          "answer": "Mount Vesuvius"
+        },
+        {
+          "question": "Which Greek philosopher famously said “the unexamined life is not worth living” in 399 BC?",
+          "answer": "Socrates"
+        }
+      ],
+      "description": "The good old days. "
+    },
+    {
+      "name": "Next in Sequence",
+      "description": "Quickfire time. Can you name the item or person that is next in the following sequences? ",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Harold Holt, John McEwen, John Gorton, William McMahon",
+          "answer": "Gough Whitlam (Australian Prime Ministers)"
+        },
+        {
+          "question": "Aries, Taurus, Gemini, Cancer",
+          "answer": "Leo (Zodiac signs)"
+        },
+        {
+          "question": "France 1998, Brazil 2002, Italy 2006, Spain 2010",
+          "answer": "Germany 2014 (FIFA World Cup winners)"
+        },
+        {
+          "question": "Two Pair, Three of a Kind, Straight, Flush",
+          "answer": "Full House (Poker hands)"
+        },
+        {
+          "question": "Alfa, Bravo, Charlie, Delta",
+          "answer": "Echo (NATO Phonetic alphabet)"
+        }
+      ]
+    }
+  ]
+}

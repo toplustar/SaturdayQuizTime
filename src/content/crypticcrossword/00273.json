@@ -1,0 +1,370 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, 2, ":", 3, "#", 4, ":", 5, ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [6, ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", ":", "#", "#", "#", ":", "#", ":", "#"],
+    [7, ":", ":", 8, ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", "#", "#", ":", "#"],
+    [9, ":", ":", ":", ":", 10, ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [11, ":", ":", ":", "#", 12, ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 9.11",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "4",
+        "number": 1,
+        "clue": "Like American tech company"
+      },
+      {
+        "enumeration": "4",
+        "number": 4,
+        "clue": "Ring about students"
+      },
+      {
+        "enumeration": "9",
+        "number": 6,
+        "clue": "Developing one cosmic discipline"
+      },
+      {
+        "enumeration": "9",
+        "number": 7,
+        "clue": "Found Billie after release of first #1 feature 'Guess'"
+      },
+      {
+        "enumeration": "5,4",
+        "number": 9,
+        "clue": "Red onion tip: marinate with vinegar at the end"
+      },
+      {
+        "enumeration": "4",
+        "number": 11,
+        "clue": "Diplomat has no love for ugly emotion"
+      },
+      {
+        "enumeration": "4",
+        "number": 12,
+        "clue": "Burn a revolutionary"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "9",
+        "number": 2,
+        "clue": "Session covering case of cocaine withdrawal"
+      },
+      {
+        "enumeration": "3",
+        "number": 3,
+        "clue": "Star made of sulphur, uranium and nitrogen"
+      },
+      {
+        "enumeration": "5",
+        "number": 4,
+        "clue": "Kyle MacLachlan keeps climbing animal"
+      },
+      {
+        "enumeration": "9",
+        "number": 5,
+        "clue": "Professional opener secures legend in commentary?"
+      },
+      {
+        "enumeration": "5",
+        "number": 8,
+        "clue": "Leave during any distress"
+      },
+      {
+        "enumeration": "3",
+        "number": 10,
+        "clue": "New Balance's first pair for competition"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "Chris Black",
+  "solution": [
+    [
+      {
+        "value": "A",
+        "cell": 1
+      },
+      {
+        "value": "S",
+        "cell": 2
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 3
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": 4
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": 5
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 6
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 7
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 8
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "P",
+        "cell": 9
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": 10
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 11
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 12
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00273"
+}

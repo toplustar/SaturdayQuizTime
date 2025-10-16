@@ -1,0 +1,147 @@
+---
+import { link } from "astro-typed-links/link";
+import NotifyForm from "~/lib/account/components/notify_form.vue";
+import TeamNameForm from "~/lib/account/components/team_name_form.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { get_subscription_status } from "~/lib/account/usecases/get_subcription_status";
+
+const { user } = protected_route(Astro, ["premium", "trial"]);
+
+const subscription_status = await get_subscription_status(Astro.locals);
+---
+
+<Layout title="Your account">
+  <main>
+    <div class="px-4 py-8">
+      <div
+        class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+      >
+        <div class="text-center lg:text-left">
+          <h1 class="font-heading text-4xl">Account</h1>
+          <p class="mt-2 text-lg">
+            Manage your profile, settings, and subscription in one place.
+          </p>
+        </div>
+        <div class="flex justify-center">
+          <a href={link("/auth/logout/")} class="button button-primary-outline">
+            <span>Sign out</span>
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div class="rounded-3xl bg-background-alt p-4">
+          <h2 class="text-center font-heading text-2xl">Profile</h2>
+          <p class="mt-2 text-balance text-center">
+            This information will be displayed publicly, so be mindful of what
+            you share.
+          </p>
+          <div class="mt-4">
+            <TeamNameForm
+              team_name={user.role === "premium" ? user.team_name : undefined}
+              client:load
+            />
+          </div>
+          <div class="mt-4">
+            <NotifyForm
+              notify={user.notify}
+              available_methods={{
+                phone: user.role === "premium" && !!user.phone,
+                email: !!user.email,
+              }}
+              client:load
+            />
+            <div
+              class="mt-2 rounded-xl bg-theme-yellow p-2 text-center font-subheading text-sm text-utility-black"
+            >
+              Still not receving a SMS on Saturdays? Text START to 0481608728.
+            </div>
+          </div>
+        </div>
+        <div class="rounded-3xl bg-background-alt p-4">
+          <h2 class="text-center font-heading text-2xl">
+            Personal information
+          </h2>
+          <p class="mt-2 text-balance text-center">
+            If you encounter any issue, get in touch with us at
+            <a href="mailto:hello@saturdayquiztime.com.au" class="underline">
+              hello@saturdayquiztime.com.au
+            </a>.
+          </p>
+          <div class="mt-4">
+            <label for="phone" class="mb-1 block">Phone number</label>
+            <input
+              id="phone"
+              class="input w-full disabled:opacity-50"
+              value={user.phone?.formatted ?? "N/A"}
+              disabled
+            />
+          </div>
+          <a
+            href={link("/account/update-creds/", {
+              searchParams: { type: "phone" },
+            })}
+            class="button button-primary mt-2 w-full"
+          >
+            {user.phone ? "Update" : "Add phone"}
+          </a>
+          <div class="mt-4">
+            <label for="phone" class="mb-1 block">Email</label>
+            <input
+              id="phone"
+              class="input w-full disabled:opacity-50"
+              value={user.email ?? "N/A"}
+              disabled
+            />
+          </div>
+          <a
+            href={link("/account/update-creds/", {
+              searchParams: { type: "email" },
+            })}
+            class="button button-primary mt-2 w-full"
+          >
+            {user.email ? "Update" : "Add email"}
+          </a>
+        </div>
+        <div class="rounded-3xl bg-background-alt p-4">
+          <h2 class="text-center font-heading text-2xl">Subscription</h2>
+          <p class="mt-2 text-balance text-center">
+            Click the button below to change payment details or cancel your
+            subscription.
+          </p>
+          <div class="mt-4 text-center">
+            <p>Last subscription status:</p>
+            <p class="mt-1 text-lg capitalize">
+              <span
+                class="inline-block rounded-full px-1 font-subheading text-utility-black"
+                class:list={{
+                  "bg-theme-green": subscription_status === "active",
+                  "bg-theme-red": subscription_status !== "active",
+                }}
+              >
+                {subscription_status ?? "No subscription"}
+              </span>
+            </p>
+          </div>
+          <a
+            href={subscription_status
+              ? link("/account/manage-subscription/")
+              : link("/premium/")}
+            class="button button-primary mt-4 w-full"
+          >
+            {subscription_status ? "Manage subscription" : "Get Premium"}
+          </a>
+          {
+            subscription_status && user.role === "trial" && (
+              <div class="mt-2 flex justify-center">
+                <a href={link("/premium/")} class="font-bold underline">
+                  Get Premium
+                </a>
+              </div>
+            )
+          }
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>

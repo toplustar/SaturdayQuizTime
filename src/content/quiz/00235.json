@@ -1,0 +1,141 @@
+{
+  "id": "00235",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Party Season",
+      "color": "beige",
+      "description": "‘Tis the season to be jolly.",
+      "questions": [
+        {
+          "question": "Which Australian political party has produced the most prime ministers - Labor or Liberal?",
+          "answer": "The Labor Party (The Liberal Party have had more days in office but Labor have had more prime ministers with 13 to Liberal’s 11. Source: Parliamentary Handbook)"
+        },
+        {
+          "question": "First held in 1994, which American monthly magazine hosts one of the premiere after-parties of the Oscars?",
+          "answer": "Vanity Fair"
+        },
+        {
+          "question": "An Aperol spritz most commonly contains what sparkling wine?",
+          "answer": "Prosecco"
+        },
+        {
+          "question": "According to the lyrics of 50 Cent's _In Da Club_, they're partying like it's whose birthday?",
+          "answer": "Shawty"
+        },
+        {
+          "question": "Name at least five of the eight lollies found in a bag of Allen’s party mix.",
+          "answer": "Five of: Snakes, Frogs Alive, Milk Bottles, Peaches & Cream, Bananas, Black Cats, Strawberries & Cream and Jelly Babies"
+        }
+      ]
+    },
+    {
+      "name": "Festive Food",
+      "color": "olive",
+      "description": "Is there any other kind?",
+      "questions": [
+        {
+          "question": "During the Christmas period, Australians will eat 40% of their yearly intake of what food?",
+          "answer": "Prawns (According to Marine Stewardship Council)"
+        },
+        {
+          "question": "A staple during celebrations like Dia de los Muertos, the Mexican dish tamales typically consist of a masa dough wrapped in what? ",
+          "answer": "Corn husks (or banana leaves)"
+        },
+        {
+          "question": "Addressed by Robert Burns in a 1786 poem, what national dish of Scotland is traditionally eaten during Burns Night celebrations?",
+          "answer": "Haggis"
+        },
+        {
+          "question": "Celebrated in Chinese culture, what “celestial” bakery product is traditionally shared and eaten during the Mid-Autumn Festival?",
+          "answer": "Mooncakes"
+        },
+        {
+          "question": "According to Buddy in the 2003 film _Elf_, elves stick to the four main food groups; candy, candy corn, candy canes and what fourth food group?",
+          "answer": "Syrup"
+        }
+      ]
+    },
+    {
+      "name": "Santa Reimagined",
+      "color": "red",
+      "description": "All answers only contain letters from the word SANTA.\n\nSome of those letters may be used more than once, but only S,A,N and T are used.\n\nE.g. TAN (bronzed) or ASTANA (capital of Kazakhstan)",
+      "questions": [
+        {
+          "question": "Palindromic feminine name you’d find in the impressum of Vogue magazine. ",
+          "answer": "Anna"
+        },
+        {
+          "question": "An acronym for a business model in which customers pay to access and use cloud-based apps.",
+          "answer": "SaaS (Software as a Service)"
+        },
+        {
+          "question": "“Get Behind Me _____”, quote from Jesus in the bible used as the title of the fifth studio album by The White Stripes.",
+          "answer": "Satan"
+        },
+        {
+          "question": "A Sanskrit word often translated as “posture” or “pose”.",
+          "answer": "Asana"
+        },
+        {
+          "question": "“____ What I Reckon”, Australian YouTube channel featuring a straight-talking tattooed cook who hates jar sauce.",
+          "answer": "Nat's"
+        }
+      ]
+    },
+    {
+      "name": "Jingling Bells",
+      "color": "gold",
+      "description": "We’re dashing through this quiz.",
+      "questions": [
+        {
+          "question": "Ernest Hemingway’s 1940 novel *For Whom The Bell Tolls* takes place during which 20th century war? ",
+          "answer": "Spanish Civil War"
+        },
+        {
+          "question": "Bells are the in-game currency in which Nintendo video game series first released in 2001?",
+          "answer": "Animal Crossing"
+        },
+        {
+          "question": "The final scene of which 1991 action film takes place at Bells Beach, Victoria?",
+          "answer": "Point Break"
+        },
+        {
+          "question": "Sharing its name with a local goverment area of Melbourne, what is the name of the fictional California high school attended by the characters of teen sitcom _Saved By The Bell_?",
+          "answer": "Bayside High School "
+        },
+        {
+          "question": "Hells Bells is the first track of what AC/DC album?",
+          "answer": "Back in Black"
+        }
+      ]
+    },
+    {
+      "name": "Christmas Songs",
+      "color": "pink",
+      "description": "Just like Billy Mack in the film Love Actually, we’ve replaced a one-syllable word in a famous song title with “Christmas”.\n\nCan you name the word we’ve replaced?\n\ne.g. for “Christmas Is All Around” the answer would be “Love”.",
+      "questions": [
+        {
+          "question": "Spice Up Your Christmas\n\n(1997)",
+          "answer": "Life (The Spice Girls)"
+        },
+        {
+          "question": "Christmas Wit Me\n\n(2001)",
+          "answer": "Ride (Nelly)"
+        },
+        {
+          "question": "Christmas, So Confusing\n\n(2024)",
+          "answer": "Girl (Charli XCX)"
+        },
+        {
+          "question": "December, 1963 (Oh, What a Christmas)\n\n(1975)",
+          "answer": "Night (Frankie Valli & The Four Seasons)"
+        },
+        {
+          "question": "Sounds Of Christmas (This Is Australia)\n\n(1985)",
+          "answer": "Then (GANGgajang)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+alter table public.anagrama_scores disable row level security;
+alter table public.anonymous_puzzle_reads disable row level security;
+alter table public.anonymous_quiz_reads disable row level security;
+alter table public.anonymous_users disable row level security;
+alter table public.artmuddle_scores disable row level security;
+alter table public.crossword_scores disable row level security;
+alter table public.cryptex_scores disable row level security;
+alter table public.premium_users disable row level security;
+alter table public.quiz_scores disable row level security;
+alter table public.quizmasterflash_scores disable row level security;
+alter table public.users disable row level security;
+alter table public.users_relationships disable row level security;
+alter table public.whoami_scores disable row level security;
+alter table public.wordoku_scores disable row level security;

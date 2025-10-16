@@ -1,0 +1,141 @@
+{
+  "id": "00248",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Two Timers",
+      "color": "beige",
+      "description": "So good they did it again.",
+      "questions": [
+        {
+          "question": "Who is the only US President to be impeached twice?",
+          "answer": "Donald Trump"
+        },
+        {
+          "question": "Name the two countries who have only won the FIFA World Cup twice. ",
+          "answer": "Uruguay (1930, 1950) and France (1998, 2018)"
+        },
+        {
+          "question": "Which two Australian Prime Ministers served two non-consecutive terms in office?",
+          "answer": "Robert Menzies and Kevin Rudd"
+        },
+        {
+          "question": "Margaret Atwood and Hilary Mantel have both won which literary award twice?",
+          "answer": "The Booker Prize for Fiction"
+        },
+        {
+          "question": "Name one of the two Bond films starring Roger Moore in which Swedish actress Maud Adams played two different characters.",
+          "answer": "The Man with the Golden Gun (1974) or Octopussy (1983)"
+        }
+      ]
+    },
+    {
+      "name": "Baggage",
+      "color": "olive",
+      "description": "We’ve all got some.",
+      "questions": [
+        {
+          "question": "True or False: Humans landed on the moon before the world’s first suitcase with wheels was commercially produced.",
+          "answer": "True (First patented in 1970, a year after the moon landing)"
+        },
+        {
+          "question": "Which luxury fashion house launched the iconic Jackie Bag in 1961?",
+          "answer": "Gucci"
+        },
+        {
+          "question": "Widely believe to have originated from an old laundry product used in Australian households since the 1880s, which Australian professional sports team is colloquially known as _The 'Baggers_?",
+          "answer": "Carlton Football Club (The product was Reckitt’s blue-bags, used for whitening laundry)"
+        },
+        {
+          "question": "Which 1964 film features the quote “Never judge things by their appearance, even carpet bags.”?",
+          "answer": "Mary Poppins"
+        },
+        {
+          "question": "The name of which luggage brand was inspired by a Biblical character known for his superhuman strength?",
+          "answer": "Samsonite (from Samson)"
+        }
+      ]
+    },
+    {
+      "name": "Common Ground",
+      "color": "purple",
+      "description": "We'll give you two clues. The last word of the first clue's answer is the first word of the second clue's answer.\n\ne.g. Solid carbon dioxide AND the thing that I, you and we all scream for = “Dry ICE Cream”",
+      "questions": [
+        {
+          "question": "The 2021 Australian of the Year AND an Australian band who have won the ARIA Award for Album of the Year three times.",
+          "answer": "Grace TAME Impala"
+        },
+        {
+          "question": "A two-part Olympic weightlifting movement AND a spicy poultry dish originating in Jamaica.",
+          "answer": "Clean & JERK Chicken"
+        },
+        {
+          "question": "A three-word meteorological idiom for when you’re slightly unwell AND a three-word meteorological idiom for when you endure and overcome a difficult situation.",
+          "answer": "Under the WEATHER the storm"
+        },
+        {
+          "question": "Iconic line exclaimed by Jan Brady on _The Brady Brunch_ AND American-born Australian singer who has been a long-serving judge on _Australian Idol_.",
+          "answer": "Marcia, Marcia, MARCIA Hines"
+        },
+        {
+          "question": "Alliterative classification given to Jupiter and Saturn AND the iconic symbol of the World Wildlife Fund logo.",
+          "answer": "Gas GIANT Panda"
+        }
+      ]
+    },
+    {
+      "name": "Married At First Sight",
+      "color": "pink",
+      "description": "They did put a ring on it.",
+      "questions": [
+        {
+          "question": "Which acclaimed Hollywood superstar recently told _W Magazine_ that she was obsessed with _Married At First Sight Australia_, describing the show as “so hectic. Like, they take it somewhere else”?",
+          "answer": "Saoirse Ronan"
+        },
+        {
+          "question": "In Australia, how far in advance of your wedding date must you lodge a Notice of Intended Marriage (NOIM)?",
+          "answer": "1 (calendar) month / 30 days"
+        },
+        {
+          "question": "Which whirlwind Vegas wedding lasted the longest before it was annulled - Britney Spears & Jason Alexander, Nicolas Cage & Erika Koike or Carmen Electra & Dennis Rodman?",
+          "answer": "Carmen Electra & Dennis Rodman (Nine days, Koike/Cage was four days and Spears/Alexander was 55 hours)"
+        },
+        {
+          "question": "Following a three-week romance on the set of _The Player_, American singer and actor Lyle Lovett eloped and married which actress in 1993?",
+          "answer": "Julia Roberts"
+        },
+        {
+          "question": "Just months after King Henry VIII's first marriage was finally annulled, who did he marry next?",
+          "answer": "Anne Boleyn"
+        }
+      ]
+    },
+    {
+      "name": "Cardinal Capitals",
+      "color": "blue",
+      "description": "Can you name the national capital you’d reach by following the cardinal directions from another capital city?",
+      "questions": [
+        {
+          "question": "2,877km north of Canberra, Australia.",
+          "answer": "Port Moresby, Papua New Guinea"
+        },
+        {
+          "question": "263km northeast of Paris, France.",
+          "answer": "Brussels, Belgium"
+        },
+        {
+          "question": "776km west of Abu Dhabi, United Arab Emirates.",
+          "answer": "Riyadh, Saudi Arabia"
+        },
+        {
+          "question": "1,323km south of Quito, Ecuador.",
+          "answer": "Lima, Peru"
+        },
+        {
+          "question": "1,183km north of Kuala Lumpur, Malaysia.",
+          "answer": "Bangkok, Thailand"
+        }
+      ]
+    }
+  ]
+}

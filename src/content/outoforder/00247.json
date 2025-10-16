@@ -1,0 +1,50 @@
+{
+  "id": "00247",
+  "axis": {
+    "top": "Taller",
+    "bottom": "Shorter"
+  },
+  "startingOrder": [4, 5, 8, 1, 7, 3, 6, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Burj Khalifa, Dubai",
+      "value": "828 m"
+    },
+    {
+      "position": 2,
+      "name": "Petronas Towers, Kuala Lumpur",
+      "value": "452 m"
+    },
+    {
+      "position": 4,
+      "name": "Eiffel Tower, Paris",
+      "value": "312 m"
+    },
+    {
+      "position": 3,
+      "name": "Empire State Building, NYC",
+      "value": "381 m"
+    },
+    {
+      "position": 8,
+      "name": "Sydney Opera House, Sydney",
+      "value": "67 m"
+    },
+    {
+      "position": 7,
+      "name": "Great Pyramid of Giza, Cairo",
+      "value": "147 m"
+    },
+    {
+      "position": 6,
+      "name": "La Sagrada Familia, Barcelona",
+      "value": "172 m"
+    },
+    {
+      "position": 5,
+      "name": "The Gherkin, London",
+      "value": "180 m"
+    }
+  ]
+}

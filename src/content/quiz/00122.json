@@ -1,0 +1,141 @@
+{
+  "id": "00122",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Zombies",
+      "description": "We’ve all been a zombie at least once in our lives.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The song Zombie by The Cranberries is about what conflict?",
+          "answer": "The Troubles (Northern Ireland conflict)"
+        },
+        {
+          "question": "According to the Oxford English Dictionary the word zombie originates from what continent?",
+          "answer": "Africa (West Africa, related to both the Kikongo word zumbi, or \"fetish,\" and the Kimbundu word nzambi, or \"god.”)"
+        },
+        {
+          "question": "What is the main alcoholic ingredient in a zombie cocktail?",
+          "answer": "Rum"
+        },
+        {
+          "question": "What is a zombie computer?",
+          "answer": "A computer connected to the Internet that has been taken over by a computer worm, virus, or other malware."
+        },
+        {
+          "question": "In Haitian folklore, a zombie is a person whose soul has been taken over by someone else using magic, but can be released if they are fed what?",
+          "answer": "Salt"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts",
+      "description": "We’re going to be transparent with you.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Ghost Town is a hit song by what English 2-tone and ska revival band?",
+          "answer": "The Specials"
+        },
+        {
+          "question": "What is the name given to the common ghost enemies in Nintendo's Mario franchise?",
+          "answer": "Boo"
+        },
+        {
+          "question": "In Shakespeare’s Hamlet, the title character sees the ghost of who?",
+          "answer": "His father"
+        },
+        {
+          "question": "Ghostface is the main antagonist in what film series?",
+          "answer": "Scream"
+        },
+        {
+          "question": "The ghosts of Anne Boleyn, Lady Jane Grey and Sir Walter Raleigh are said to haunt what London landmark?",
+          "answer": "The Tower of London "
+        }
+      ]
+    },
+    {
+      "name": "Demons",
+      "description": "Time to face our demons, not yours.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is the religious or spiritual practice of evicting demons from a person believed to be possessed?",
+          "answer": "Exorcism"
+        },
+        {
+          "question": "Which member of the band KIϟϟ is known onstage as The Demon?",
+          "answer": "Gene Simmons"
+        },
+        {
+          "question": "Shax, Belthazor and Zankou are all demons who appeared on what American fantasy drama television series?",
+          "answer": "Charmed"
+        },
+        {
+          "question": "What is the name the dwarves gave to the Balrog that Gandalf battles in the Lord of the Rings?",
+          "answer": "Durin's Bane (The Nameless Terror)"
+        },
+        {
+          "question": "In Dante Alighieri’s epic poem Divine Comedy, demons guard tortured souls in how many circles of hell?",
+          "answer": "9"
+        }
+      ]
+    },
+    {
+      "name": "Vampires",
+      "description": "Coming to you live from Transylvania.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which 1990s alternative-rock band from Chicago has a song with the opening line “The world is a vampire”?",
+          "answer": "The Smashing Pumpkins (Bullet with Butterfly Wings)"
+        },
+        {
+          "question": "Nadja, Laszlo and Nandor are all vampires from what television series?",
+          "answer": "What We Do in the Shadows"
+        },
+        {
+          "question": "According to traditional belief, what vegetable can repel vampires?",
+          "answer": "Garlic"
+        },
+        {
+          "question": "In Sesame Street, why is The Count called The Count?",
+          "answer": "Because he loves to count things."
+        },
+        {
+          "question": "Bats are the only mammals that fly, but vampire bats are also the only mammals that do what?",
+          "answer": "Feed entirely on blood"
+        }
+      ]
+    },
+    {
+      "name": "Witches",
+      "description": "Quickfire time: Can you name the witch-themed film based on the cast members?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Sandra Bullock, Nicole Kidman, Dianne Wiest, Stockard Channing (1998)",
+          "answer": "Practical Magic"
+        },
+        {
+          "question": "Jack Nicholson, Michelle Pfeiffer, Susan Sarandon, Cher (1987)",
+          "answer": "The Witches of Eastwick"
+        },
+        {
+          "question": "Meryl Streep, Emily Blunt, Anna Kendrick, James Corden (2014)",
+          "answer": "Into the Woods"
+        },
+        {
+          "question": "Bette Midler, Sarah Jessica Parker, Kathy Najimy, Thora Birch (1993)",
+          "answer": "Hocus Pocus"
+        },
+        {
+          "question": "Dakota Johnson, Tilda Swinton, Mia Goth, Chloë Grace Moretz (2018)",
+          "answer": "Suspiria"
+        }
+      ]
+    }
+  ]
+}

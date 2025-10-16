@@ -1,0 +1,254 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import PremiumLogin from "~/lib/quiz/components/premium_login.astro";
+import { get_edition_completion } from "~/lib/edition/usecases/get_edition_completion";
+import { AU_LOCALE } from "~/lib/core/constants";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import LinkCard, { type Link } from "~/lib/edition/components/link_card.astro";
+import {
+  PUZZLE_METADATA_SECTIONS,
+  type PuzzleModuleMetadata,
+} from "~/lib/puzzles/modules/helpers";
+import { protected_date_route } from "~/lib/auth/usecases/protected_date_route";
+import { link } from "astro-typed-links/link";
+import { safe_service_call } from "~/lib/core/usecases/safe_service_call";
+import { actions, ACTION_QUERY_PARAMS } from "astro:actions";
+import Confetti from "~/lib/quiz/components/confetti.astro";
+import { QUIZ_DATA } from "~/lib/quiz/data";
+import { SELECT_DATA } from "~/lib/select/data";
+
+const editions = await load_editions();
+
+const edition = editions.find((e) =>
+  [e.id, e.oldQuizId].includes(Astro.params.id)
+);
+
+if (!edition) {
+  return new Response(null, { status: 404 });
+}
+
+protected_date_route(Astro, edition);
+
+// old url, redirect
+if (edition.oldQuizId === Astro.params.id) {
+  return Astro.redirect(
+    link("/editions/[id]/", { params: { id: edition.id } }),
+    301
+  );
+}
+
+const result = Astro.getActionResult(actions.account.update_pinned_game);
+if (result) {
+  Astro.url.searchParams.delete(ACTION_QUERY_PARAMS.actionName);
+  return Astro.redirect(Astro.url.href);
+}
+
+const quiz = await edition.getQuiz();
+const select = await edition.select?.();
+
+const { completion, locked } = await get_edition_completion(
+  Astro.locals,
+  edition.id,
+  select?.id
+);
+
+const formatted_date = new Intl.DateTimeFormat(AU_LOCALE, {
+  weekday: "long",
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+  timeZone: "Australia/Melbourne",
+}).format(quiz.date);
+
+const { auth, supabase } = Astro.locals;
+const pinned: Array<string> =
+  auth.user.role === "trial" || auth.user.role === "premium"
+    ? await safe_service_call(
+        "supabase",
+        supabase
+          .from("users")
+          .select("pinned_games")
+          .eq("id", auth.user.id)
+          .single()
+      ).then((res) => res.pinned_games)
+    : [];
+
+const MAIN_SECTION = "main" as const;
+
+type Section = PuzzleModuleMetadata["section"] | typeof MAIN_SECTION;
+
+const ORDER = [MAIN_SECTION, ...PUZZLE_METADATA_SECTIONS];
+
+type ExtendedLink = Link & { section: Section };
+
+const links: Array<ExtendedLink> = [
+  {
+    ...QUIZ_DATA,
+    href: link("/editions/[id]/quiz/", { params: { id: edition.id } }),
+    completed: completion.quiz,
+    locked: locked.quiz,
+    section: "main",
+  },
+  ...(select
+    ? [
+        {
+          ...SELECT_DATA,
+          title: select.title,
+          href: link("/selects/[handle]-quiz/", {
+            params: { handle: select.id },
+          }),
+          completed: completion.select,
+          locked: false,
+          section: "main",
+        } satisfies ExtendedLink,
+      ]
+    : []),
+  ...puzzles_server_modules
+    .filter(({ client }) => edition[client.name])
+    .map(({ client, metadata: data }) => ({
+      name: client.name,
+      href: link("/editions/[id]/[...slug]/", {
+        params: { id: edition.id, slug: data.handle },
+      }),
+      highlight: data.highlight,
+      icon: data.icon,
+      title: data.title,
+      description: data.description,
+      completed: completion[client.name],
+      locked: locked[client.name],
+      section: data.section,
+    })),
+];
+
+const grouped_links = [
+  {
+    section: "pinned" as const,
+    links: pinned.map((e) => links.find((l) => e === l.name)!),
+  },
+  ...ORDER.map((section) => ({
+    section,
+    links: links.filter((link) => link.section === section),
+  })),
+];
+---
+
+<Layout title={`Edition #${edition.id}`} description={quiz.title}>
+  <main>
+    <div class="bg-background font-body font-medium">
+      {
+        Astro.url.searchParams.has("premium") &&
+          Astro.locals.auth.user.role !== "premium" && <PremiumLogin />
+      }
+
+      {
+        edition.id === "200" && (
+          <div class="p-4">
+            <div class="rounded-md bg-theme-yellow p-4 text-center font-subheading text-utility-black">
+              🎉 Happy 200 quizzes! Thanks for playing along! 🎉
+            </div>
+            <Confetti />
+          </div>
+        )
+      }
+
+      {
+        edition.id === "250" && (
+          <div class="p-4">
+            <div class="rounded-md bg-theme-yellow p-2 text-center font-subheading text-utility-black">
+              🎉 Happy 250 editions!🎉
+              <br />
+              Thanks for playing along!
+              <br />
+            </div>
+            <Confetti />
+          </div>
+        )
+      }
+
+      <div
+        class="-mb-6 mt-5 min-h-screen rounded-t-3xl bg-accent p-4 pb-24 text-utility-black lg:mx-auto lg:mb-12 lg:min-h-min lg:max-w-md lg:rounded-b-3xl lg:py-8"
+        style={{
+          "--accent-color": `var(--color-theme-${quiz.color})`,
+        }}
+      >
+        <div class="text-center">
+          <h2 class="font-heading text-5xl md:text-7xl">
+            Edition #{edition.id}
+          </h2>
+          <h3 class="mt-2 font-subheading">
+            {formatted_date}
+          </h3>
+
+          {
+            grouped_links.map(
+              ({ section, links }) =>
+                links.length > 0 && (
+                  <section class="mt-8 first:mt-0">
+                    {section !== "main" && (
+                      <>
+                        <h3 class="titlecase mb-2.5 text-center font-heading text-lg capitalize">
+                          {section === "normal"
+                            ? "More puzzles & games"
+                            : section}
+                        </h3>
+                        {section === "beta" && (
+                          <div class="mb-5 text-balance text-center text-sm">
+                            Congratulations! You've found our beta puzzles
+                            section. Here you can try out new games we're
+                            developing. To give feedback or report bugs,
+                            <a class="underline" href="/contact">
+                              get in touch
+                            </a>
+                            .
+                          </div>
+                        )}
+                      </>
+                    )}
+                    <ul class="grid grid-cols-2 gap-2">
+                      {links.map((link, index) => {
+                        const feature =
+                          section === "main" ||
+                          // Check if it's the first item in an odd-numbered section
+                          (index === 0 && links.length % 2 !== 0);
+
+                        return <LinkCard {link} size={feature ? "md" : "sm"} />;
+                      })}
+                    </ul>
+                    {section === "crosswords" && (
+                      <div class="mt-4 text-balance text-center text-sm">
+                        New to solving crosswords?
+                        <br />
+                        Check out our
+                        <a
+                          class="underline"
+                          href="/blog/beginners-guide-to-solving-the-saturday-quiz-time-crossword"
+                        >
+                          beginner's guide
+                        </a>
+                        .
+                      </div>
+                    )}
+                  </section>
+                )
+            )
+          }
+        </div>
+
+        {
+          parseInt(edition.id) >= 276 && (
+            <div class="mt-8 text-balance rounded-md text-center text-sm">
+              Looking for the Cryptic Crossword or Cryptex?
+              <br />
+              We're winding it down! You can still play them in the
+              <a class="underline" href="/puzzles/">
+                archives
+              </a>
+              .
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </main>
+</Layout>

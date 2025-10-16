@@ -1,0 +1,141 @@
+{
+  "id": "00089",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Anthropomorphic Animals",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What kind of dog is Snoopy from the Peanuts comic strips?",
+          "answer": "Beagle"
+        },
+        {
+          "question": "Judy Hopps, Nick Wilde, Chief Bogo and Mayor Lionheart are characters in what 2016 Disney film?",
+          "answer": "Zootopia"
+        },
+        {
+          "question": "Tony the Tiger is the mascot for what cereal?",
+          "answer": "Kellogg's Frosted Flakes / Frosties"
+        },
+        {
+          "answer": "Central Park Zoo",
+          "question": "Where do the main characters live before ending up in Madagascar in the 2005 film of the same name?"
+        },
+        {
+          "question": "Which character from the 1967 film The Jungle Book sings 'I Wan'na Be Like You'?",
+          "answer": "King Louie"
+        }
+      ],
+      "description": "Don't we wish our pets could talk sometimes."
+    },
+    {
+      "name": "Spin",
+      "description": "A look into some of the greatest spinners of our time.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The Ball of the Century is a famous cricket delivery bowled by Shane Warne to which English batsman?",
+          "answer": "Mike Gatting"
+        },
+        {
+          "question": "Which English band had the 1985 hit single 'You Spin Me Round (Like a Record)'?",
+          "answer": "Dead or Alive"
+        },
+        {
+          "question": "Who replaced Michael J. Fox on the television show Spin City when he became too ill to work?",
+          "answer": "Charlie Sheen"
+        },
+        {
+          "question": "Starting with the letter W, what is a name given to a wind spinning object that is often used as a kinetic garden ornament?",
+          "answer": "Whirligig"
+        },
+        {
+          "question": "What is the main difference between American and European roulette wheels, which gives American roulette wheels a higher house edge?",
+          "answer": "An American Roulette wheel features two zero pockets (0 & 00) compared to European tables which feature just one zero pocket."
+        }
+      ]
+    },
+    {
+      "name": "Headlines",
+      "description": "Can you name the year these news headlines were printed?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Titanic sinks. Four hours after hitting iceberg. 1500 perish; band plays on until the end.",
+          "answer": "1912"
+        },
+        {
+          "question": "Men walk on moon. Astronauts land on plain; collect rocks, plant flag.",
+          "answer": "1969"
+        },
+        {
+          "question": "Minh surrenders, Vietcong in Saigon; 1,000 Americans and 5,500 Vietnamese evacuated by copter to U.S. carriers.",
+          "answer": "1975"
+        },
+        {
+          "question": "I'll never sing with the Spice Girls again. Shock for Spice Girls fans as Geri Halliwell wannabe alone.",
+          "answer": "1998"
+        },
+        {
+          "question": "We did it! Aussies give Yanks a sailing lesson. America's cup is going 'down under'.",
+          "answer": "1983"
+        }
+      ]
+    },
+    {
+      "name": "Dance",
+      "description": "You put your right foot in.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In ballet, what is a pas de deux?",
+          "answer": "A dance duet"
+        },
+        {
+          "question": "What South American dance was added to UNESCO's List of the Intangible Cultural Heritage of Humanity in 2009?",
+          "answer": "Tango"
+        },
+        {
+          "question": "\"It's the usual case of great dancing, bad acting and even worse dialogue in this very guilty pleasure for fans of the genre.\" is a review for what 2006 dance film?",
+          "answer": "Step Up"
+        },
+        {
+          "question": "The polka is a dance most often associated with what country?",
+          "answer": "Czech Republic"
+        },
+        {
+          "question": "What actress and singer was the winner of Australia's first season of Dancing with the Stars in 2004?",
+          "answer": "Bec Hewitt"
+        }
+      ]
+    },
+    {
+      "name": "Collective nouns",
+      "description": "Quickfire time: given the starting letter can you name one of the collective nouns that refers to the following animals?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Owls (P)",
+          "answer": "Parliament"
+        },
+        {
+          "question": "Wombats (W)",
+          "answer": "Wisdom"
+        },
+        {
+          "question": "Crows (M)",
+          "answer": "Murder"
+        },
+        {
+          "question": "Ants (C)",
+          "answer": "Colony"
+        },
+        {
+          "question": "Ferrets (B)",
+          "answer": "Business"
+        }
+      ]
+    }
+  ]
+}

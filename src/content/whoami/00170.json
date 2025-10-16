@@ -1,0 +1,23 @@
+{
+  "id": "00170",
+  "clues": [
+    "I was born on 10 December 1815 in London, England.",
+    "The only legitimate child of a famous writer, my father left a month after I was born and died abroad when I was eight.",
+    "In an effort to prevent me from following my father into the arts, my mother fostered in me a love of mathematics and logic.",
+    "In 1835, I married a Baron, who would later be made an Earl (making me a Countess).",
+    "It was my relationship with another man that truly changed my life after my friend and tutor Mary Somerville introduced me to the polymath Charles Babbage.",
+    "A self-described Analyst (& Metaphysician), I am chiefly known as a pioneer of computing science for my work on Babbage’s proposed mechanical general-purpose computer, the Analytical engine."
+  ],
+  "misspellings": [
+    "Arda Lovelace",
+    "Adda Lovelace",
+    "Ada Lovelece",
+    "Ada Lovelase",
+    "Ada Loevlace",
+    "Ada Lovelac",
+    "Ada Lovlace",
+    "Adar Lovelace",
+    "Ada Lovellace"
+  ],
+  "solution": "Ada Lovelace"
+}

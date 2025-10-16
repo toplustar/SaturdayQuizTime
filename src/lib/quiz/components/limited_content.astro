@@ -1,0 +1,39 @@
+---
+import { login_path } from "~/lib/auth/usecases/login_path";
+import PaywallEncounter from "./paywall_encounter.vue";
+import { link } from "astro-typed-links/link";
+
+interface Props {
+  edition: string;
+}
+
+const { edition } = Astro.props;
+---
+
+<PaywallEncounter {edition} client:visible>
+  <div class="mx-auto max-w-sm bg-background p-4 pb-16 text-center">
+    <h2 class="mt-5 font-heading text-4xl leading-[0.8]">
+      There's more<br />to this quiz.
+    </h2>
+    <p class="mt-2.5 text-balance text-sm leading-tight lg:text-base">
+      Upgrade to Saturday Quiz premium and enjoy full access to our quizzes and
+      puzzles.
+    </p>
+    <a
+      href={link("/premium/")}
+      class="mt-5 inline-flex items-center justify-center rounded-full bg-foreground px-4 py-2 font-body font-subheading text-background"
+      >Upgrade to premium</a
+    >
+    <span class="mt-10 block text-sm">
+      <p>Already have premium access?</p>
+      <div>
+        <a
+          href={login_path(Astro.url)}
+          class="cursor-pointer border-b border-foreground"
+        >
+          Sign in now
+        </a>
+      </div>
+    </span>
+  </div>
+</PaywallEncounter>

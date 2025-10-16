@@ -1,0 +1,141 @@
+{
+  "id": "00240",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Life’s A Beach",
+      "color": "yellow",
+      "description": "It’s time for a good old Beach Off.",
+      "questions": [
+        {
+          "question": "Arguably the longest beach in the world, Eighty Mile Beach lies on the coast of what Australian state?",
+          "answer": "Western Australia"
+        },
+        {
+          "question": "Due to the surrounding volcanic landscape, Iceland’s Reynisfjara beach is known for what distinctive feature?",
+          "answer": "Black sand"
+        },
+        {
+          "question": "Which 1988 hit song about a fictional beach also references many real Caribbean islands, including Aruba, Jamaica and Bermuda?",
+          "answer": "Kokomo (The Beach Boys)"
+        },
+        {
+          "question": "Which brand with a name starting with C has become a popular fixture on Australia's beaches resulting in nationwide debate in 2024?",
+          "answer": "CoolCabanas"
+        },
+        {
+          "question": "Name two of the five codenamed D-Day beaches where Allied troops landed in 1944.",
+          "answer": "Two of: Utah, Omaha, Gold, Juno and Sword"
+        }
+      ]
+    },
+    {
+      "name": "Nothin’ but Net",
+      "color": "orange",
+      "description": "Tennis is back, but other sports use nets too.",
+      "questions": [
+        {
+          "question": "The height of a tennis net at the centre of a tennis court, as set by the International Tennis Federation (ITF), is at what approximate height - 70cm, 90cm or 110cm?",
+          "answer": "90cm (91.5cm)"
+        },
+        {
+          "question": "The term swish, used in basketball or netball when a ball falls through the rim without touching it, is an example of what literary device?",
+          "answer": "Onomatopoeia"
+        },
+        {
+          "question": "Andy Murray, Lionel Messi and Eva Longoria are just a few of the many celebrities known to play what racket sport of Mexican origin?",
+          "answer": "Padel"
+        },
+        {
+          "question": "Hitting the back of the net 5 times, who is Australia’s most prolific goalscorer in the history of the Men’s FIFA World Cup?",
+          "answer": "Tim Cahill"
+        },
+        {
+          "question": "Name at least seven of the 11 Summer Olympic sports that use some form of a net in their gameplay or scoring setup.",
+          "answer": "Seven of: Badminton, Basketball, Basketball 3x3, Beach Volleyball, Football (soccer), Handball, Hockey, Table Tennis, Tennis, Volleyball, Water Polo"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "color": "olive",
+      "description": "Linguistics and logic, what’s not to like?",
+      "questions": [
+        {
+          "question": "Using Scrabble’s letter scoring system, which two capital cities of Australian states or territories have the highest points value for their names?",
+          "answer": "Melbourne and Sydney (13 points)"
+        },
+        {
+          "question": "What letter when added to the word “fast” results in a word with an opposite meaning?",
+          "answer": "E (Fast → Feast)"
+        },
+        {
+          "question": "What word can precede “port”, “craft” and “brush” to form three new words?",
+          "answer": "Air"
+        },
+        {
+          "question": "“Towering Yanks” is an apt anagram of which US sports team?",
+          "answer": "New York Giants"
+        },
+        {
+          "question": "Name the two single-word countries in the world that contain the letter sequence “nt” in their names.",
+          "answer": "Argentina and Montenegro"
+        }
+      ]
+    },
+    {
+      "name": "All Ears",
+      "color": "beige",
+      "description": "My fellow quizzers, lend me your answ-ears.",
+      "questions": [
+        {
+          "question": "Also known as wrestler’s ear, what vegetable lends its name to an ear that has been deformed due to blunt trauma?",
+          "answer": "Cauliflower"
+        },
+        {
+          "question": "The ‘tympanic membrane’ is another name for which anatomical feature that separates the outer and middle ear?",
+          "answer": "Eardrum"
+        },
+        {
+          "question": "Named after an alleged incident of a British sea captain's ear getting severed in 1731, The War of Jenkins' Ear was a conflict between Britain and which European country?",
+          "answer": "Spain"
+        },
+        {
+          "question": "Which prominent Australian made headlines in 2007 for being filmed eating their own ear wax?",
+          "answer": "Kevin Rudd"
+        },
+        {
+          "question": "Which main character in the Star Trek franchise is known for his pointed ears?",
+          "answer": "Spock"
+        }
+      ]
+    },
+    {
+      "name": "Cook by Cookbook",
+      "color": "red",
+      "description": "Can you name the cook behind the following cookbooks?",
+      "questions": [
+        {
+          "question": "How to Be a Domestic Goddess (1998)",
+          "answer": "Nigella Lawson"
+        },
+        {
+          "question": "Simple (2018)",
+          "answer": "Yotam Ottolenghi"
+        },
+        {
+          "question": "RecipeTin Eats: Dinner (2022)",
+          "answer": "Nagi Maehashi"
+        },
+        {
+          "question": "The Cook’s Companion (1996)",
+          "answer": "Stephanie Alexander"
+        },
+        {
+          "question": "Fish Butchery (2023)",
+          "answer": "Josh Niland"
+        }
+      ]
+    }
+  ]
+}

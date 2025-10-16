@@ -1,0 +1,47 @@
+{
+  "id": "00241",
+  "start_sequence": [
+    6, 9, 8, 7, 24, 5, 17, 21, 23, 18, 20, 13, 25, 3, 2, 11, 15, 4, 12, 1, 22,
+    10, 16, 19, 14
+  ],
+  "theme": "Cold _____",
+  "entries": [
+    "Chisel",
+    "Shoulder",
+    "Sore",
+    "Turkey",
+    "Cuts",
+    "Call",
+    "Front",
+    "Feet",
+    "Blooded",
+    "Case"
+  ],
+  "tiles": [
+    "ch",
+    "is",
+    "el",
+    "sh",
+    "ou",
+    "ld",
+    "er",
+    "so",
+    "re",
+    "tu",
+    "rk",
+    "ey",
+    "cu",
+    "ts",
+    "ca",
+    "ll",
+    "fro",
+    "nt",
+    "fe",
+    "et",
+    "bl",
+    "ded",
+    "oo",
+    "ca",
+    "se"
+  ]
+}

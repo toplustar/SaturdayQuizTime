@@ -1,0 +1,94 @@
+---
+import type { Edition } from "~/lib/core/content";
+import type { AnyPuzzleModuleName } from "~/lib/puzzles/modules/client";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import { link } from "astro-typed-links/link";
+import { SELECT_DATA } from "~/lib/select/data";
+import { resolve_icon, type Icon } from "~/lib/core/ui";
+
+interface Props {
+  edition: Edition;
+  excluded_puzzles?: Array<AnyPuzzleModuleName>;
+  show_select?: boolean;
+}
+
+const { edition, excluded_puzzles = [], show_select = false } = Astro.props;
+
+interface Link {
+  href: string;
+  highlight?: string;
+  icon: Icon;
+  title: string;
+  description: string;
+}
+
+const select = await edition.select?.();
+
+const links: Array<Link> = [
+  ...(show_select && select
+    ? [
+        {
+          href: link("/selects/[handle]-quiz/", {
+            params: { handle: select.id },
+          }),
+          icon: SELECT_DATA.icon,
+          title: select.title,
+          description: SELECT_DATA.description,
+        },
+      ]
+    : []),
+  ...puzzles_server_modules
+    .filter(
+      ({ client }) =>
+        !excluded_puzzles.includes(client.name) && edition[client.name] !== null
+    )
+    .map(({ metadata: data }) => ({
+      href: link("/editions/[id]/[...slug]/", {
+        params: { id: edition.id, slug: data.handle },
+      }),
+      highlight: data.highlight,
+      icon: data.icon,
+      title: data.title,
+      description: data.description,
+    })),
+];
+---
+
+<div
+  class="relative col-span-2 -mt-6 rounded-t-3xl bg-background-alt p-4 pb-12 lg:mt-0 lg:rounded-b-3xl lg:pb-4"
+>
+  <h2 class="col-span-2 m-0 text-center font-heading text-4xl">
+    <span class="lg:hidden">More Puzzles<br />& Games</span>
+    <span class="hidden lg:inline">More Puzzles & Games</span>
+  </h2>
+  <div class="mt-5 grid grid-cols-1 gap-2 md:grid-cols-2">
+    {
+      links.map((link) => (
+        <div class="relative flex items-center justify-between gap-4 rounded-2xl bg-background p-2 text-foreground">
+          {link.highlight && (
+            <span class="leading-0 absolute right-1 top-1 inline-block -translate-y-0.5 transform rounded-full border-4 border-background bg-theme-yellow px-2 py-1 font-subheading text-xs uppercase text-utility-black">
+              {link.highlight}
+            </span>
+          )}
+          <div class="flex-1 text-left text-foreground">
+            <div>
+              <h2 class="font-heading text-xl leading-[0.8]">
+                <a href={link.href}>
+                  {link.title}
+                  <span class="absolute inset-0" />
+                </a>
+              </h2>
+              <p class="mt-2 pr-4 font-body text-base leading-none">
+                {link.description}
+              </p>
+            </div>
+          </div>
+          <div
+            class="size-20 rounded-full dark:bg-background-alt dark:p-2.5"
+            set:html={resolve_icon(link.icon)}
+          />
+        </div>
+      ))
+    }
+  </div>
+</div>

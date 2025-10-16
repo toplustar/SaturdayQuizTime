@@ -1,0 +1,46 @@
+{
+  "id": "00274",
+  "start_sequence": [
+    13, 20, 12, 14, 8, 23, 10, 21, 4, 1, 9, 11, 7, 15, 3, 6, 22, 24, 2, 17, 19,
+    25, 18, 16, 5
+  ],
+  "theme": "Hello World!",
+  "entries": [
+    "hola",
+    "bonjour",
+    "ciao",
+    "salam",
+    "guten tag",
+    "aloha",
+    "kia ora",
+    "gday mate",
+    "konichiwa"
+  ],
+  "tiles": [
+    "ho",
+    "la",
+    "bo",
+    "nj",
+    "our",
+    "ci",
+    "ao",
+    "sa",
+    "lam",
+    "gu",
+    "te",
+    "nt",
+    "ag",
+    "al",
+    "oha",
+    "ki",
+    "ao",
+    "ra",
+    "gd",
+    "aym",
+    "ate",
+    "kon",
+    "ic",
+    "hi",
+    "wa"
+  ]
+}

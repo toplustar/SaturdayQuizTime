@@ -1,0 +1,141 @@
+{
+  "id": "00030",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "20th Century History",
+      "description": "Look at it this way, if we do history first then all the fun questions will be at the end.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Dr Jonas Salk is best known for creating the vaccine for what disease in 1952?",
+          "answer": "Polio"
+        },
+        {
+          "question": "The invasion of what nation by the Iraqi military on August 2, 1990 prompted Operation Desert Storm?",
+          "answer": "Kuwait"
+        },
+        {
+          "question": "Making its debut in 1980, what was the world's first 24-hour television news network?",
+          "answer": "CNN"
+        },
+        {
+          "question": "Idi Amin seized control of what nation in a 1971 military coup?",
+          "answer": "Uganda"
+        },
+        {
+          "question": "The Wall Street Crash of 1929 triggered what worldwide economic event?",
+          "answer": "Great Depression"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which letter starts the most amount of words in the English language?",
+          "answer": "S"
+        },
+        {
+          "question": "Which symbol appears above the number 8 on a US keyboard?",
+          "answer": "Asterisk (*)"
+        },
+        {
+          "question": "Name four countries of the world that are pronounced with one syllable in English",
+          "answer": "Chad, France, Greece, Spain or Laos"
+        },
+        {
+          "question": "Which six-letter word related to music contains no vowels?",
+          "answer": "Rhythm"
+        },
+        {
+          "question": "Which word can follow flash, quarter and paper to form three other words?",
+          "answer": "Back (flashback, quarterback, paperback)"
+        }
+      ],
+      "description": "If you can recite the alphabet backwards you'll probably do well here."
+    },
+    {
+      "name": "50/50",
+      "description": "Everytime we get feedback that a quiz is too hard, we give you a 50/50 round to make up for it.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In Shakespeare's Romeo & Juliet, was Juliet a Capulet or Montague?",
+          "answer": "Capulet"
+        },
+        {
+          "question": "As the crow flies, which city is closer to Melbourne - New York City or London?",
+          "answer": "New York City (16,672km, London is 16,904km)"
+        },
+        {
+          "question": "Is *Caccini* a type of pasta or the name of a composer?",
+          "answer": "Composer (Giulio Caccini)"
+        },
+        {
+          "question": "When standing on a ship looking forward towards the bow, is port on the left or right hand side?",
+          "answer": "Left"
+        },
+        {
+          "question": "In the film The Matrix does Neo take the blue or red pill?",
+          "answer": "Red"
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In the original version of Trivial Pursuit - what colour is assigned to the Art & Literature category?",
+          "answer": "Brown"
+        },
+        {
+          "question": "The modern pentathlon is an Olympic event consisting of swimming, horseriding, running, shooting and which other sport?",
+          "answer": "Fencing"
+        },
+        {
+          "question": "Which German board game is played on 19 randomly placed hexagon shaped tiles?",
+          "answer": "Settlers of Catan"
+        },
+        {
+          "question": "How many periods are there in a game of professional Ice Hockey?",
+          "answer": "3"
+        },
+        {
+          "question": "In Australian Open tennis, who is the most recent *European* player to win the Women’s singles championship and who is the most recent *non-European* player to win the Men's singles championship?",
+          "answer": "Caroline Wozniacki (Denmark, 2018) and Andre Agassi (USA, 2003)"
+        }
+      ],
+      "description": "We're here to play games."
+    },
+    {
+      "name": "Celebrity Couples",
+      "color": "pink",
+      "description": "Quickfire time: Can you name the celebrity that these people are dating or are married to?",
+      "questions": [
+        {
+          "question": "Florence Pugh",
+          "answer": "Zach Braff"
+        },
+        {
+          "question": "John Legend",
+          "answer": "Chrissy Teigen"
+        },
+        {
+          "question": "Alexis Ohanian",
+          "answer": "Serena Williams"
+        },
+        {
+          "question": "Blake Lively",
+          "answer": "Ryan Reynolds"
+        },
+        {
+          "question": "Goldie Hawn",
+          "answer": "Kurt Russell"
+        }
+      ]
+    }
+  ]
+}

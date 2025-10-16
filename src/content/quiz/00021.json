@@ -1,0 +1,141 @@
+{
+  "id": "00021",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "2020 (Tele)Vision",
+      "description": "Have you been paying attention?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Who portrays former British Prime Minister Margaret Thatcher in season 4 of The Crown?",
+          "answer": "Gillian Anderson"
+        },
+        {
+          "question": "In what US State is Joe Exotic AKA the Tiger King's zoo located?",
+          "answer": "Oklahoma"
+        },
+        {
+          "question": "Elle Fanning and Nicholas Hoult star in a comedy-drama show loosely based on the rise of what historical figure?",
+          "answer": "Catherine the Great (The Great)"
+        },
+        {
+          "question": "The plot of the Netflix show The Queens Gambit's revolves around what game?",
+          "answer": "Chess"
+        },
+        {
+          "question": "Cate Blanchett stars as conservative activist Phyllis Schlafly in what miniseries?",
+          "answer": "Mrs. America"
+        }
+      ]
+    },
+    {
+      "name": "Stars",
+      "color": "yellow",
+      "description": "Shoot for the stars and you might land on an average score of 13.",
+      "questions": [
+        {
+          "question": "A crab represents which star sign?",
+          "answer": "Cancer"
+        },
+        {
+          "question": "How many stars make up the Southern Cross?",
+          "answer": "5"
+        },
+        {
+          "question": "S.T.A.R. Labs is a fictional scientific research facility and organisation in comics produced by which comic book publisher?",
+          "answer": "DC Comics"
+        },
+        {
+          "question": "Is Padmé Amidala a character from Star Wars or Star Trek?",
+          "answer": "Star Wars"
+        },
+        {
+          "question": "Name the two countries that have the most 3 Michelin Star restaurants in the world.",
+          "answer": "France and Japan (29 each)"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which husband and wife duo starred together in the horror film The Quiet Place?",
+          "answer": "John Krasinski and Emily Blunt"
+        },
+        {
+          "question": "Which 1929 novel by Erich Maria Remarque describes the German soldiers' extreme physical and mental stress during WW1?",
+          "answer": "All Quiet On The Western Front"
+        },
+        {
+          "question": "Where would you be if you were using the Dewey Decimal system?",
+          "answer": "A library"
+        },
+        {
+          "question": "Which Oscar Best Picture winner from the last 20 years had the least amount of dialogue?",
+          "answer": "The Artist (2011)"
+        },
+        {
+          "question": "In what year did Simon and Garfunkel release the album Sounds of Silence - 1966, 1968 or 1970?",
+          "answer": "1966"
+        }
+      ],
+      "name": "Shush please",
+      "description": "It's getting a bit loud in here, time to quieten down.",
+      "color": "beige"
+    },
+    {
+      "name": "Landmarks",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What landmark is depicted on the Cambodian flag?",
+          "answer": "Angkor Wat"
+        },
+        {
+          "question": "Which Italian landmark is also known as the Flavian Amphitheatre?",
+          "answer": "The Colosseum"
+        },
+        {
+          "question": "The Great Sphinx of Giza has the head of a man and the body of what animal?",
+          "answer": "Lion"
+        },
+        {
+          "question": "What is located on the peak of Corcovado mountain?",
+          "answer": "Christ the Redeemer"
+        },
+        {
+          "question": "In addition to the tower that bears his name, what other famous monument did French civil engineer Gustave Eiffel work on?",
+          "answer": "The Statue of Liberty"
+        }
+      ],
+      "description": "Man-made things, mostly not needed."
+    },
+    {
+      "name": "Native Continents",
+      "description": "Can you name the native continent that these animals are from?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Emperor Penguin",
+          "answer": "Antarctica"
+        },
+        {
+          "question": "Armadillo",
+          "answer": "South America"
+        },
+        {
+          "question": "Ring Tailed Lemur",
+          "answer": "Africa"
+        },
+        {
+          "question": "King Cobra",
+          "answer": "Asia"
+        },
+        {
+          "question": "Red Deer",
+          "answer": "Europe"
+        }
+      ]
+    }
+  ]
+}

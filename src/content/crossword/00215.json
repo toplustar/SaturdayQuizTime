@@ -1,0 +1,48 @@
+{
+  "id": "00215",
+  "copyright": "2024",
+  "solution": [
+    ["K", "A", "T", "H", "#"],
+    ["I", "S", "A", "Y", "#"],
+    ["M", "A", "G", "D", "A"],
+    ["#", "P", "O", "R", "T"],
+    ["#", "#", "N", "A", "M"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#"],
+    [5, 0, 0, 0, "#"],
+    [6, 0, 0, 0, 7],
+    ["#", 8, 0, 0, 0],
+    ["#", "#", 9, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Look at me!",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 5,
+    "height": 5
+  },
+  "clues": {
+    "Down": [
+      [1, "Resident of the fictional Fountain Lakes"],
+      [2, "\"Right now!\""],
+      [3, "Attach (3,2)"],
+      [4, "Terrorist organisation in the Marvel Cinematic Universe"],
+      [7, "What the Brits call a cashpoint"]
+    ],
+    "Across": [
+      [1, "Resident of the fictional Fountain Lakes"],
+      [5, "\"Blimey!\" (1,3)"],
+      [
+        6,
+        "Szubanski who portrayed Sharon on the show featuring 1-Across &amp; 1-Down"
+      ],
+      [8, "Hedland or Douglas"],
+      [9, "Apocalypse Now locale, in brief"]
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "00276",
+  "start_sequence": [
+    16, 10, 24, 13, 7, 5, 18, 2, 20, 14, 8, 4, 19, 22, 12, 15, 6, 25, 11, 21,
+    23, 9, 3, 17, 1
+  ],
+  "theme": "Cleaning Up Our Act",
+  "entries": [
+    "soap",
+    "hand sanitiser",
+    "bleach",
+    "detergent",
+    "sponge",
+    "broom",
+    "vacuum",
+    "brush"
+  ],
+  "tiles": [
+    "so",
+    "ap",
+    "ha",
+    "nds",
+    "an",
+    "it",
+    "is",
+    "er",
+    "bl",
+    "ea",
+    "ch",
+    "de",
+    "te",
+    "rge",
+    "nt",
+    "ge",
+    "bro",
+    "sp",
+    "on",
+    "om",
+    "va",
+    "cu",
+    "um",
+    "br",
+    "ush"
+  ]
+}

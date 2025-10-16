@@ -1,0 +1,128 @@
+---
+import AddToCart from "~/lib/shop/components/add_to_cart.vue";
+import ShopLayout from "../../layout.astro";
+import { login_path } from "~/lib/auth/usecases/login_path";
+import { Image } from "astro:assets";
+import { get_products_with_quantity } from "~/lib/shop/usecases/get_products_with_quantity";
+import { render } from "astro:content";
+import { link } from "astro-typed-links/link";
+
+const products = await get_products_with_quantity();
+const product = products.find((p) => p.data.handle === Astro.params.handle);
+
+if (!product) {
+  return new Response(null, { status: 404 });
+}
+
+const { Content } = await render(product);
+---
+
+<ShopLayout title={`Buy ${product.data.title}`}>
+  <main
+    class="border-box lg:max-w-9xl flex flex-col items-center justify-center font-body font-normal text-foreground"
+  >
+    <div
+      class="flex w-full items-end justify-between p-4 lg:flex-col lg:items-center"
+    >
+      <h1 class="mr-4 font-heading text-xl lg:text-4xl">
+        <a href={link("/shop/")} class="py-1">Shop</a>
+      </h1>
+      <a href={link("/shop/")} class="lg:hidden">&leftarrow; Back to shop</a>
+      <ul
+        class="-mx-2 hidden flex-wrap items-center justify-end text-sm lg:mt-5 lg:flex"
+      >
+        {
+          products.map((p) => (
+            <li class="p-2">
+              <a
+                href={link("/shop/[handle]/", {
+                  params: { handle: p.data.handle },
+                })}
+                class:list={[
+                  p.data.handle === product.data.handle && "underline",
+                  !p.data.available_for_sale &&
+                    "line-through opacity-50 transition-opacity hover:no-underline hover:opacity-100",
+                ]}
+              >
+                {p.data.title}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <div
+      class="my-5 grid grid-cols-1 items-start gap-4 rounded-3xl p-4 lg:mx-auto lg:max-w-6xl lg:grid-cols-6"
+    >
+      <div
+        class="-mx-4 flex snap-x snap-proximity scroll-pl-5 gap-5 overflow-x-auto px-5 lg:col-span-3 lg:mx-auto lg:grid lg:grid-cols-1 lg:gap-4"
+      >
+        {
+          product.data.images.map((url) => (
+            <Image
+              src={url.replace("w=2000", "w=700").replace("h=2000", "h=700")}
+              width={700}
+              height={700}
+              alt=""
+              class="snap-left w-[90%] shrink-0 rounded-2xl sm:w-[70%] lg:w-full"
+              loading="eager"
+            />
+          ))
+        }
+      </div>
+      <div
+        class="top-4 grid grid-cols-1 lg:sticky lg:col-span-3 lg:row-start-auto"
+      >
+        <div class="flex flex-col">
+          <h2
+            class="text-balance text-center font-heading text-4xl lg:text-left lg:text-7xl"
+          >
+            {product.data.title}
+          </h2>
+          {
+            product.data.tags.includes("premium") &&
+            Astro.locals.auth.user.role !== "premium" ? (
+              <div class="mt-4 rounded-[0.5rem] bg-notice p-4 text-notice-text lg:max-w-sm">
+                <p class="m-0 font-body leading-tight lg:mt-0">
+                  This product is currently only available to subscribers with
+                  premium access.
+                </p>
+                <a
+                  href={link("/premium/")}
+                  class="mt-5 flex items-center justify-center rounded-full bg-notice-text px-4 py-2 font-body text-notice"
+                >
+                  Upgrade to premium
+                </a>
+                <span class="mt-5 block text-xs">
+                  Already have premium access?
+                  <a
+                    href={login_path(Astro.url)}
+                    class="cursor-pointer border-b border-notice-text"
+                  >
+                    Sign in now
+                  </a>
+                </span>
+              </div>
+            ) : (
+              <AddToCart
+                product={{
+                  id: product.id,
+                  title: product.data.title,
+                  handle: product.data.handle,
+                  available_for_sale: product.data.available_for_sale,
+                  images: product.data.images,
+                  price: product.data.price,
+                  variant_id: product.data.variant_id,
+                }}
+                client:load
+              />
+            )
+          }
+          <div class="prose prose-lg mt-8 dark:prose-invert">
+            <Content />
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</ShopLayout>

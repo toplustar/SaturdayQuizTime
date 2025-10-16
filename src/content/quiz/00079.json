@@ -1,0 +1,141 @@
+{
+  "id": "00079",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "The Year That Was",
+      "description": "Just one question on coronavirus.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which world leader said “I don’t think, I know\"?",
+          "answer": "Emmanuel Macron"
+        },
+        {
+          "question": "Which three film franchises had films ranked in the top 5 of 2021's highest grossing films?",
+          "answer": "Marvel Cinematic Universe (Spider-Man: No Way Home), James Bond (No Time to Die) and Fast & Furious (F9)"
+        },
+        {
+          "question": "Which reggaeton star was the most streamed artist on Spotify in 2021?",
+          "answer": "Bad Bunny"
+        },
+        {
+          "question": "\"My MJ, have the happiest of birthdays. Gimma a call when your up xxx\" was the caption of an Instagram post featuring which two people?",
+          "answer": "Tom Holland and Zendaya"
+        },
+        {
+          "question": "According to the World Health Organisation what are the five COVID-19 variants of concern?",
+          "answer": "Alpha, Beta, Gamma, Delta & Omicron"
+        }
+      ]
+    },
+    {
+      "name": "That Happened",
+      "description": "Some of the more random events of 2021.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In April 2021 two men were charged with stealing what item valued at $160,000 from an Adelaide circus?",
+          "answer": "Big Bird costume"
+        },
+        {
+          "question": "Which singer released a video statement on Twitter saying they were not involved with the 2021 United States Capitol attack?",
+          "answer": "Jamiroquai (Jay Kay)"
+        },
+        {
+          "question": "Who pumped the air, ripped off their mask and then hip-thrusted a railing after Ariarne Titmus won gold in the 400m freestyle?",
+          "answer": "Dean Boxall"
+        },
+        {
+          "question": "Which two billionaires made headlines when they became involved in a race to see who could rocket into space first?",
+          "answer": "Richard Branson and Jeff Bezos"
+        },
+        {
+          "question": "What was the name of the container ship that was stuck in the Suez Canal for 6 days?",
+          "answer": "Ever Given"
+        }
+      ]
+    },
+    {
+      "name": "Obituaries",
+      "description": "Can you name the person who passed away in 2021 based on their bio?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Husband of Queen Elizabeth II who was the longest-serving royal consort in history.",
+          "answer": "Prince Philip, Duke of Edinburgh"
+        },
+        {
+          "question": "American fashion designer who was artistic director of Louis Vuitton’s menswear collection and founder of Milan-based label Off-White.",
+          "answer": "Virgil Abloh"
+        },
+        {
+          "question": "English stage and film actor who found wider fame in the Harry Potter films and TV's Peaky Blinders.",
+          "answer": "Helen McCrory"
+        },
+        {
+          "question": "Celebrated American novelist and a literary journalist who explored the disintegration of American morals and cultural chaos.",
+          "answer": "Joan Didion"
+        },
+        {
+          "question": "English comedian who was a team captain on the comedy panel show 8 Out of 10 Cats.",
+          "answer": "Sean Lock"
+        }
+      ]
+    },
+    {
+      "name": "Sport",
+      "color": "gold",
+      "description": "Sport uh, finds a way.",
+      "questions": [
+        {
+          "question": "What position did Australia finish on the 2020 Summer Olympics final medal tally?",
+          "answer": "6th"
+        },
+        {
+          "question": "In April 2021 Rachael Blackmore became the first woman ever to win what event?",
+          "answer": "Grand National"
+        },
+        {
+          "question": "Which Australian announced their intention to retire from professional tennis after achieving a Golden Slam in 2021?",
+          "answer": "Dylan Alcott"
+        },
+        {
+          "question": "Who scored a brace in the 2021 Women's FA Cup final and then later in the same week shirtfronted a pitch invader?",
+          "answer": "Sam Kerr"
+        },
+        {
+          "question": "Name both the winner of the 2021 AFL Premiership and the winner of the 2021 NRL Premiership",
+          "answer": "Melbourne Demons and Penrith Panthers"
+        }
+      ]
+    },
+    {
+      "name": "Awards",
+      "description": "Quickfire time. Can you name the recipients of the following 2021 awards?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Australian of the Year",
+          "answer": "Grace Tame"
+        },
+        {
+          "question": "Ballon d'Or",
+          "answer": "Lionel Messi"
+        },
+        {
+          "question": "Grammy Award for Album of the Year",
+          "answer": "Taylor Swift (Folklore)"
+        },
+        {
+          "question": "Booker Prize",
+          "answer": "Damon Galgut (The Promise)"
+        },
+        {
+          "question": "Emmy Award for Outstanding Comedy Series",
+          "answer": "Ted Lasso"
+        }
+      ]
+    }
+  ]
+}

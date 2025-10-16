@@ -1,0 +1,52 @@
+---
+import { Image } from "astro:assets";
+import { format_price } from "~/lib/shop/utils/format_price";
+import { get_products_with_quantity } from "~/lib/shop/usecases/get_products_with_quantity";
+import { link } from "astro-typed-links/link";
+
+const products = await get_products_with_quantity();
+---
+
+<div class="text-center">
+  <h2 class="font-heading text-2xl">Merch</h2>
+  <p class="mt-2 text-balance">
+    Let the streets know Saturday is your favourite day of the week.
+  </p>
+  <div
+    class="mt-5 grid grid-cols-2 gap-5 lg:mx-auto lg:max-w-[16rem] lg:grid-cols-2"
+  >
+    {
+      products.map((product, i) => (
+        <a
+          href={link("/shop/[handle]/", {
+            params: { handle: product.data.handle },
+          })}
+          class:list={[
+            "group",
+            !product.data.available_for_sale &&
+              "line-through opacity-50 transition-opacity hover:opacity-100",
+          ]}
+        >
+          <div class="relative aspect-square w-full overflow-hidden rounded-xl">
+            <Image
+              src={product.data.images[0]
+                .replace("w=2000", "w=500")
+                .replace("h=2000", "h=500")}
+              width={500}
+              height={500}
+              alt=""
+              class="absolute inset-0 h-full w-full transition-transform will-change-transform group-hover:scale-110"
+              loading={i <= 3 ? "eager" : "lazy"}
+            />
+          </div>
+          <div class="mt-2 text-center text-sm">
+            <h3 class="font-subheading uppercase">{product.data.title}</h3>
+            <h4 class="mt-1 font-subheading">
+              {format_price(product.data.price)}
+            </h4>
+          </div>
+        </a>
+      ))
+    }
+  </div>
+</div>

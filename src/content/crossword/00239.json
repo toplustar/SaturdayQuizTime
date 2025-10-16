@@ -1,0 +1,86 @@
+{
+  "id": "00239",
+  "solution": [
+    ["#", "#", "#", "H", "A", "S", "#", "#", "B", "I", "Z"],
+    ["#", "#", "T", "U", "R", "N", "A", "S", "I", "D", "E"],
+    ["#", "P", "E", "N", "T", "A", "T", "H", "L", "O", "N"],
+    ["B", "I", "T", "T", "E", "R", "P", "I", "L", "L", "#"],
+    ["L", "E", "E", "#", "#", "L", "A", "N", "A", "#", "#"],
+    ["T", "R", "A", "M", "P", "#", "R", "E", "B", "A", "R"],
+    ["#", "#", "T", "O", "E", "S", "#", "#", "O", "H", "O"],
+    ["#", "H", "E", "R", "E", "A", "N", "D", "N", "O", "W"],
+    ["N", "U", "T", "A", "L", "L", "E", "R", "G", "Y", "#"],
+    ["O", "M", "E", "L", "E", "T", "T", "E", "S", "#", "#"],
+    ["M", "P", "S", "#", "#", "S", "S", "W", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Will Nediger",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, "#", "#", 4, 5, 6],
+    ["#", "#", 7, 0, 0, 0, 8, 9, 0, 0, 0],
+    ["#", 10, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [11, 0, 0, 0, 0, 0, 0, 0, 0, 0, "#"],
+    [12, 0, 0, "#", "#", 13, 0, 0, 0, "#", "#"],
+    [14, 0, 0, 15, 16, "#", 17, 0, 0, 18, 19],
+    ["#", "#", 20, 0, 0, 21, "#", "#", 22, 0, 0],
+    ["#", 23, 0, 0, 0, 0, 24, 25, 0, 0, 0],
+    [26, 0, 0, 0, 0, 0, 0, 0, 0, 0, "#"],
+    [27, 0, 0, 0, 0, 0, 0, 0, 0, "#", "#"],
+    [28, 0, 0, "#", "#", 29, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "copyright": "2025",
+  "title": "SQ002",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Search for prey"],
+      [2, "Museum contents, in Italian"],
+      [3, "Sound from a guard dog"],
+      [4, "Habitats for water-holding frogs"],
+      [5, "Role model"],
+      [6, "Meditative school of Buddhism"],
+      [7, "One-on-one talks (4-1-5)"],
+      [8, "For face value (2,3)"],
+      [9, "\"Rise and ___!\""],
+      [10, "Place for docking or fishing"],
+      [11, "Crunchy sandwich"],
+      [15, "Fable's lesson"],
+      [16, "*Nope* director Jordan"],
+      [18, "Greeting on the high seas"],
+      [19, "Section of a crossword or a spreadsheet"],
+      [21, "Seasons with crystals"],
+      [23, "___ Day (Wednesday, casually)"],
+      [24, "Pickleball barriers"],
+      [25, "Did some doodling"],
+      [26, "Recognition from AACTA, for short"]
+    ],
+    "Across": [
+      [1, "\"Every dog ___ its day\""],
+      [4, "Industry, informally"],
+      [7, "Look away, perhaps (4,5)"],
+      [10, "Five-part Olympic event"],
+      [11, "Something that's hard to swallow (6,4)"],
+      [
+        12,
+        "Model Abbey who has acted in *The Neon Demon* and *Mad Max: Fury Road*"
+      ],
+      [13, "First name of the singer of \"Summertime Sadness\""],
+      [14, "Charlie Chaplin persona"],
+      [17, "Concrete reinforcer"],
+      [20, "Little piggies"],
+      [22, "\"Well, well, well!\""],
+      [23, "Present time (4,3,3)"],
+      [26, "Reason to avoid cashews and almonds (3,7)"],
+      [27, "Eggy breakfast dishes"],
+      [28, "House politicians, for short"],
+      [29, "Opposite of NNE"]
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "copyright": "© 2025",
+  "solution": [
+    ["S", "C", "U", "F", "F", "S"],
+    ["A", "L", "L", "E", "L", "E"],
+    ["M", "A", "C", "R", "O", "N"],
+    ["O", "M", "E", "G", "A", "S"],
+    ["S", "P", "R", "I", "T", "E"],
+    ["A", "S", "S", "E", "S", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Ava Vu",
+  "puzzle": [
+    [1, 2, 3, 4, 5, 6],
+    [7, 0, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0, 0],
+    [9, 0, 0, 0, 0, 0],
+    [10, 0, 0, 0, 0, 0],
+    [11, 0, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Themeless 6x6",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 6,
+    "height": 6
+  },
+  "clues": {
+    "Down": [
+      [1, "Triangular Indian appetiser"],
+      [2, "Exerts tight control, with \"down\""],
+      [3, "Abdominal pain producers"],
+      [
+        4,
+        "Singer with a hit song that is a portmanteau of her name and \"delicious\""
+      ],
+      [5, "Stays above water"],
+      [6, "Picks up"]
+    ],
+    "Across": [
+      [1, "Leaves a blemish"],
+      [7, "Alternative form of a gene"],
+      [8, "French president since 2017"],
+      [9, "Ω and ω, for example"],
+      [10, "Solo competitor"],
+      [11, "Evaluate"]
+    ]
+  },
+  "id": "00267"
+}

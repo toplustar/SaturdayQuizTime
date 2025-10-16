@@ -1,0 +1,50 @@
+{
+  "id": "00232",
+  "axis": {
+    "top": "Larger area",
+    "bottom": "Smaller area"
+  },
+  "startingOrder": [3, 6, 5, 7, 2, 1, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Canada",
+      "value": "9,984,670 km²"
+    },
+    {
+      "position": 2,
+      "name": "Australia",
+      "value": "7,692,024 km²"
+    },
+    {
+      "position": 3,
+      "name": "India",
+      "value": "3,287,590 km²"
+    },
+    {
+      "position": 4,
+      "name": "Kazakhstan",
+      "value": "2,724,900 km²"
+    },
+    {
+      "position": 5,
+      "name": "Egypt",
+      "value": "1,002,450 km²"
+    },
+    {
+      "position": 6,
+      "name": "Chile",
+      "value": "756,102 km²"
+    },
+    {
+      "position": 7,
+      "name": "Spain",
+      "value": "505,992 km²"
+    },
+    {
+      "position": 8,
+      "name": "Japan",
+      "value": "377,930 km²"
+    }
+  ]
+}

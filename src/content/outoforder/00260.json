@@ -1,0 +1,50 @@
+{
+  "id": "00260",
+  "axis": {
+    "top": "Founded Earlier",
+    "bottom": "Founded Later"
+  },
+  "startingOrder": [7, 5, 8, 2, 1, 4, 3, 5],
+  "items": [
+    {
+      "position": 1,
+      "name": "Hermès",
+      "value": "1837"
+    },
+    {
+      "position": 2,
+      "name": "Coca-Cola",
+      "value": "1892"
+    },
+    {
+      "position": 3,
+      "name": "BMW",
+      "value": "1916"
+    },
+    {
+      "position": 4,
+      "name": "Disney",
+      "value": "1923"
+    },
+    {
+      "position": 5,
+      "name": "McDonald's",
+      "value": "1940"
+    },
+    {
+      "position": 6,
+      "name": "Rip Curl",
+      "value": "1969"
+    },
+    {
+      "position": 7,
+      "name": "Apple",
+      "value": "1976"
+    },
+    {
+      "position": 8,
+      "name": "Amazon",
+      "value": "1994"
+    }
+  ]
+}

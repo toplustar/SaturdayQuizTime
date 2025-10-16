@@ -1,0 +1,141 @@
+{
+  "id": "00260",
+  "color": "red",
+  "categories": [
+    {
+      "name": "One to Five",
+      "description": "Five questions, fifteen answers (sorry not sorry).",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What is the only mammal capable of true flight?",
+          "answer": "Bat"
+        },
+        {
+          "question": "The youngest person to win two Oscars, Billie Eilish won Best Original Song for her work featured in which two films?",
+          "answer": "Barbie (What Was I Made For?) and No Time To Die (No Time To Die)"
+        },
+        {
+          "question": "Before the diamond shape was added in 2000, what were the three original window shapes featured in the Australian version of *Play School*?",
+          "answer": "Square, arch and round/circle"
+        },
+        {
+          "question": "What are the first four letters of the Greek alphabet?",
+          "answer": "Alpha, beta, gamma, delta"
+        },
+        {
+          "question": "Remembered by the mnemonic HOMES, what are the five Great Lakes of North America?",
+          "answer": "Huron, Ontario, Michigan, Erie & Superior"
+        }
+      ]
+    },
+    {
+      "name": "Asker of Puppets",
+      "description": "Put your hand up.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Reportedly created using a bathmat and a toy version of the Muppet character Animal, what belligerent puppet co-hosted *Cartoon Connection* on Australian TV in the 90s?",
+          "answer": "Agro"
+        },
+        {
+          "question": "Wayang, a performance using intricately carved leather or wooden shadow puppets, originated in which Asian country?",
+          "answer": "Indonesia (specifically Java)"
+        },
+        {
+          "question": "Having created *The Muppets* and *Fraggle Rock*, which visionary puppeteer went on to direct the 1986 film *Labyrinth*?",
+          "answer": "Jim Henson"
+        },
+        {
+          "question": "Which Australian TV icon lived on the Moon at 93 Crater Crescent?",
+          "answer": "Mr. Squiggle"
+        },
+        {
+          "question": "Which Broadway show, an adults-only homage to *Sesame Street* with foul-mouthed puppets, won Best Musical at the 2004 Tony Awards?",
+          "answer": "Avenue Q"
+        }
+      ]
+    },
+    {
+      "name": "Star Power",
+      "description": "Twinkle, twinkle.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "How many stars are on the New Zealand flag?",
+          "answer": "4"
+        },
+        {
+          "question": "Complete this line from the song _All Star_ by Smash Mouth: “Only shootin' stars break the…”",
+          "answer": "Mold (Mould)"
+        },
+        {
+          "question": "The logo of what global beer brand founded in 1864 features a red star?",
+          "answer": "Heineken"
+        },
+        {
+          "question": "Which fictional character introduced on screen in 1995 works for the peacekeeping organisation Star Command?",
+          "answer": "Buzz Lightyear"
+        },
+        {
+          "question": "The phrase 'dog days of summer' originates from ancient beliefs connecting which star's pre-dawn rising with high temperatures?",
+          "answer": "Sirius"
+        }
+      ]
+    },
+    {
+      "name": "Sports & All",
+      "description": "A little something for your team's token jock.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "In the Olympics, what event traditionally closes the Summer Games?",
+          "answer": "The Marathon (Men’s or Women’s)"
+        },
+        {
+          "question": "This week, the first AFLW players to be inducted into the Australian Football Hall of Fame were Erin Phillips and who else?",
+          "answer": "Daisy Pearce"
+        },
+        {
+          "question": "In the NBA playoffs, each round consists of teams trying to win the best of how many games?",
+          "answer": "Seven"
+        },
+        {
+          "question": "Australian athlete Kaylee McKeown holds two current world records for which swimming stroke?",
+          "answer": "Backstroke"
+        },
+        {
+          "question": "The Socceroos have qualified for their sixth successive FIFA World Cup. Name five of the other 10 nations that have an active streak of six (or more) consecutive World Cup appearances.",
+          "answer": "Any five of: Brazil, Germany, Argentina, Spain, England, South Korea, Mexico, Japan, France or Portugal."
+        }
+      ]
+    },
+    {
+      "name": "A Classic Q&A",
+      "description": "Every answer starts with Q and ends with A.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "A wholegrain originating from the area surrounding Lake Titicaca.",
+          "answer": "Quinoa"
+        },
+        {
+          "question": "The only British monarch who fits this category.",
+          "answer": "Queen Victoria"
+        },
+        {
+          "question": "A proportion or number set as a goal or minimum.",
+          "answer": "Quota"
+        },
+        {
+          "question": "A bet to predict the first two places in a race, in any order.",
+          "answer": "Quinella"
+        },
+        {
+          "question": "A marsupial endemic to Rottnest and Bald Islands in Western Australia.",
+          "answer": "Quokka"
+        }
+      ]
+    }
+  ]
+}

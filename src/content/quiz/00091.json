@@ -1,0 +1,141 @@
+{
+  "id": "00091",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Ten Thousand",
+      "description": "Celebrating 10,000 subscribers to The Saturday Quiz!",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What US state also goes by the nickname the 'Land of 10,000 Lakes'?",
+          "answer": "Minnesota"
+        },
+        {
+          "question": "In 2003, Arab mathematician and astronomer Alhazen (Ibn al-Haytham) became the new face of what country's 10,000 dinar banknote?",
+          "answer": "Iraq (Replacing Saddam Hussein)"
+        },
+        {
+          "question": "What non-SI metric unit of area is equal to 10,000 square metres?",
+          "answer": "Hectare"
+        },
+        {
+          "question": "What word with Ancient Greek origins is technically the number 10,000 but is often colloquially used to imply a large number?",
+          "answer": "Myriad"
+        },
+        {
+          "question": "Name the three Australian cricketers who have scored over 10,000 runs in test matches.",
+          "answer": "Ricky Ponting, Allan Border and Steve Waugh"
+        }
+      ]
+    },
+    {
+      "name": "Isolation",
+      "description": "Sat Quiz HQ are stuck in isolation, so we're bringing isolation to you.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What city with a population greater than 1 million people is the furthest in the world from the next nearest city with a population of over 1 million?",
+          "answer": "Auckland, New Zealand (2,160km from Sydney, Australia)"
+        },
+        {
+          "question": "Which American comedian shot and performed alone the comedy special 'Inside' over the course of 2020?",
+          "answer": "Bo Burnham"
+        },
+        {
+          "question": "In 2004, which Australian band spent 21 days inside a bubble in Melbourne's Federation Square writing and recording an album?",
+          "answer": "Regurgitator"
+        },
+        {
+          "question": "In the 2015 film The Martian, Astronaut Mark Watney (portrayed by Matt Damon) grows what food when stranded on Mars?",
+          "answer": "Potatoes"
+        },
+        {
+          "question": "Which novel by Daniel Defoe tells the tale of an English sailor marooned on a desert island for nearly three decades?",
+          "answer": "Robinson Crusoe"
+        }
+      ]
+    },
+    {
+      "name": "No English",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What does the French cooking term 'en croute' mean?",
+          "answer": "Food wrapped in pastry and baked"
+        },
+        {
+          "question": "When translated from German to English what does BMW stand for?",
+          "answer": "Bavarian Motor Works (Bayerische Motoren Werk)"
+        },
+        {
+          "question": "Hakuna matata (no worries) is from which language?",
+          "answer": "Swahili"
+        },
+        {
+          "question": "Translate this Latin phrase: In vino veritas",
+          "answer": "There is truth in wine"
+        },
+        {
+          "question": "The name of what Australian city is popularly claimed to mean \"meeting place\" in the local Aboriginal language Ngunnawal?",
+          "answer": "Canberra"
+        }
+      ],
+      "description": "Lets take a look at some other languages."
+    },
+    {
+      "name": "Fictional Geography",
+      "description": "We're taking you to where you'd rather be.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Where do Winnie-the-Pooh, Tigger, Piglet, Eeyore and their friends live?",
+          "answer": "Hundred Acre Wood"
+        },
+        {
+          "question": "Venezuela's Angel Falls inspired Paradise Falls in what animated film?",
+          "answer": "Up"
+        },
+        {
+          "question": "Derry, Castle Rock and Jerusalem's Lot are fictional Maine cities that often appear as the settings in what author's works?",
+          "answer": "Stephen King"
+        },
+        {
+          "question": "In The Lord of the Rings, what is the name of the mountain range under which the Dwarf-realm of Moria is located?",
+          "answer": "Misty Mountains"
+        },
+        {
+          "question": "What is the legendary island featured in the Arthurian legend where the Excalibur sword was forged?",
+          "answer": "Avalon"
+        }
+      ]
+    },
+    {
+      "name": "Alphabetically Last",
+      "description": "Quickfire time: can you name what item in the following groups comes last alphabetically?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Signs of the Zodiac",
+          "answer": "Virgo"
+        },
+        {
+          "question": "US States",
+          "answer": "Wyoming"
+        },
+        {
+          "question": "Feature length films starring Leonardo DiCaprio\n(Ignore common words such as \"the\", \"a\" or \"an)",
+          "answer": "(The) Wolf of Wall Street"
+        },
+        {
+          "question": "Countries of the world",
+          "answer": "Zimbabwe"
+        },
+        {
+          "question": "Capital cities of the world",
+          "answer": "Zagreb, Croatia"
+        }
+      ]
+    }
+  ]
+}

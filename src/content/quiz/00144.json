@@ -1,0 +1,143 @@
+{
+  "id": "00144",
+  "color": "green",
+  "shoutouts": "For more information on Andrew's epic ride. Check out [Manc2Melb](https://www.manc2melb.org/).",
+  "categories": [
+    {
+      "name": "Manchester to Melbourne",
+      "description": "They both start with M and that's about all they have in common.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What region in Greater Manchester gives its name to both the home cricket ground of Lancashire County Cricket Club and the home football stadium of Manchester United?",
+          "answer": "Old Trafford"
+        },
+        {
+          "question": "Which European capital city on the Danube formed when two separate towns on either side of the river unified in 1873?",
+          "answer": "Budapest"
+        },
+        {
+          "question": "What is the name of the strait that connects the Black Sea to the Mediterranean Sea and separates Europe and Asia?",
+          "answer": "The Bosphorus Strait"
+        },
+        {
+          "question": "Due to colonial rule from 1887 - 1954, which country’s cuisine strongly influences Vietnamese cuisine?",
+          "answer": "France (French cuisine)"
+        },
+        {
+          "question": "Designed by Australian artist Leonard French, which Melbourne building hosts the world’s largest stained-glass ceiling?",
+          "answer": "The National Gallery of Victoria"
+        }
+      ],
+      "guest": "Shout out to Andrew, who will complete a 15,000km + charity ride from Manchester to Melbourne on Sunday."
+    },
+    {
+      "name": "Franchises",
+      "description": "From Star Wars to Burger Wars.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Who is the only actress to star in all six Scream films?",
+          "answer": "Courteney Cox (who plays Gale Weathers)"
+        },
+        {
+          "question": "Which fast food franchise has the highest number of locations in Australia?",
+          "answer": "Subway "
+        },
+        {
+          "question": "Where was the first instalment of The Real Housewives reality television series set?",
+          "answer": "Orange County"
+        },
+        {
+          "question": "Which media franchise has grossed the most revenue for The Walt Disney Company - Winnie The Pooh or Mickey Mouse & Friends? ",
+          "answer": "Winnie The Pooh"
+        },
+        {
+          "question": "According to Forbes, which city in the United States can lay claim to having the world's most valuable sports team?",
+          "answer": "Dallas (Dallas Cowboys)"
+        }
+      ]
+    },
+    {
+      "name": "Music",
+      "description": "Life’s greatest accompaniment.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The rock supergroup Audioslave was formed from members of what two bands?",
+          "answer": "Soundgarden and Rage Against the Machine"
+        },
+        {
+          "question": "According to a 2023 US number-one single, who can buy herself flowers? ",
+          "answer": "Miley Cyrus"
+        },
+        {
+          "question": "What 1971 folk rock hit references the plane crash that tragically killed rock and roll icons Buddy Holly, Ritchie Valens, and The Big Bopper?",
+          "answer": "American Pie (Don McClean)"
+        },
+        {
+          "question": "What is the next highest male vocal range in pitch after baritone?",
+          "answer": "Tenor"
+        },
+        {
+          "question": "Which ARIA award-winning artist was born in Zambia and raised in Botswana?",
+          "answer": "Sampa the Great"
+        }
+      ]
+    },
+    {
+      "name": "Trees",
+      "description": "Money can’t grow on them, but a lot of good stuff does.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "A green cedar tree appears on the national flag of what country?",
+          "answer": "Lebanon"
+        },
+        {
+          "question": "What is the Japanese and East Asian art of growing and training miniature trees in containers?",
+          "answer": "Bonsai"
+        },
+        {
+          "question": "In The Lord of The Rings, what are the giant, humanoid tree creatures that live in Fangorn Forest?",
+          "answer": "Ents"
+        },
+        {
+          "question": "Rubber trees are native to what continent?",
+          "answer": "South America"
+        },
+        {
+          "question": "What name is shared by a national park in the United States and a 1987 album by U2?",
+          "answer": "Joshua Tree (Joshua Tree National Park / The Joshua Tree)"
+        }
+      ]
+    },
+    {
+      "name": "Hello",
+      "description": "What is the word for *hello* in the following languages?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Spanish",
+          "answer": "Hola"
+        },
+        {
+          "question": "Japanese",
+          "answer": "Konnichiwa"
+        },
+        {
+          "question": "Italian",
+          "answer": "Ciao"
+        },
+        {
+          "question": "Hindi",
+          "answer": "Namaste"
+        },
+        {
+          "question": "Māori",
+          "answer": "Kia ora"
+        }
+      ]
+    }
+  ]
+}

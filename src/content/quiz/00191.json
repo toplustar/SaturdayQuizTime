@@ -1,0 +1,141 @@
+{
+  "id": "00191",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Magazines",
+      "color": "pink",
+      "description": "Periodical publications, just like this quiz.",
+      "questions": [
+        {
+          "question": "What magazine is known for its iconic yellow border on the cover?",
+          "answer": "National Geographic Magazine"
+        },
+        {
+          "question": "Ita Buttrose, Lisa Wilkinson, and Mia Freedman have all been editors of what magazine?",
+          "answer": "Cleo"
+        },
+        {
+          "question": "With a print readership of over 1.8 million, what was Australia's most widely read paid magazine in 2023?",
+          "answer": "Better Homes and Gardens"
+        },
+        {
+          "question": "Put the following publications in order from when they were first published: The New Yorker, The Economist, Vogue. ",
+          "answer": "The Economist (1843), Vogue (1892), The New Yorker (1925)"
+        },
+        {
+          "question": "George Clooney has twice received what honour from People Magazine? ",
+          "answer": "Sexiest Man Alive"
+        }
+      ]
+    },
+    {
+      "name": "GOATs",
+      "color": "beige",
+      "description": "All about the Greatest (animal) Of All Time, the goat.",
+      "questions": [
+        {
+          "question": "What is a ‘kidding’ goat doing?",
+          "answer": "Giving birth "
+        },
+        {
+          "question": "What is the name of the luxury fibre produced from the hair of the Angora goat?",
+          "answer": "Mohair"
+        },
+        {
+          "question": "Thought to give goats an enhanced field of view, the pupil of a goat’s eye is what shape?",
+          "answer": "Rectangular"
+        },
+        {
+          "question": "In the fairy tale Three Billy Goats Gruff, what creature do the goats outwit? ",
+          "answer": " A troll "
+        },
+        {
+          "question": "The world’s largest domesticated goat breed derives its name from which Afrikaans word for farmer?",
+          "answer": "Boer"
+        }
+      ]
+    },
+    {
+      "name": "One Letter Different",
+      "color": "purple",
+      "description": "Given two clues, can you name the two words that differ by only one letter?",
+      "questions": [
+        {
+          "question": "A combustible black or brownish-black sedimentary rock / Persuade someone gently to do something\n\n(4 letters)",
+          "answer": "Coal / Coax"
+        },
+        {
+          "question": "An army officer of high rank / A municipal government official of high rank\n\n(5 letters)",
+          "answer": "Major / Mayor"
+        },
+        {
+          "question": "An act of travelling from one place to another / To calculate an answer, often with the aid of a machine\n\n(7 letters)",
+          "answer": "Commute / Compute"
+        },
+        {
+          "question": "Governmental departments that deal with a particular area of activity / A television show that tells a story in a limited number of episodes\n\n(10 letters)",
+          "answer": "Ministries / Miniseries"
+        },
+        {
+          "question": "An instruction written by a medical practitioner / The action of forbidding something\n\n(12 letters)",
+          "answer": "Prescription / Proscription"
+        }
+      ]
+    },
+    {
+      "name": "Tech Devices",
+      "color": "blue",
+      "description": "All about our true masters.",
+      "questions": [
+        {
+          "question": "On a calculator, what do the letters AC stand for?",
+          "answer": "All clear"
+        },
+        {
+          "question": "Court reporters type up to 225 words per minute using what device?",
+          "answer": "Stenograph / steno machine"
+        },
+        {
+          "question": "In 2016, an Australian man was investigated by the Civil Aviation and Safety Authority after using a drone to pick up what?",
+          "answer": "A sausage sizzle snack from Bunnings"
+        },
+        {
+          "question": "The bygone Japanese company Minolta were best known for manufacturing what?",
+          "answer": "Cameras"
+        },
+        {
+          "question": "Originally targeted toward the promotion of teaching computer science in schools, what fruit lends its name to a credit-card sized minicomputer - Raspberry, Strawberry or Blueberry?",
+          "answer": "Raspberry (Raspberry Pi)"
+        }
+      ]
+    },
+    {
+      "name": "Most Titles",
+      "color": "orange",
+      "description": "Can you name the team or person that has won the most titles in the following competitions?",
+      "questions": [
+        {
+          "question": "AFL Women’s (Aussie Rules)",
+          "answer": "Adelaide Crows (3 Premierships)"
+        },
+        {
+          "question": "NRL (Rugby League)",
+          "answer": "South Sydney Rabbitohs (21 premierships)"
+        },
+        {
+          "question": "English Premier League/English First Division (soccer)",
+          "answer": "Manchester United (20 titles)"
+        },
+        {
+          "question": "NBA Championships (basketball)",
+          "answer": "LA Lakers or Boston Celtics (Both tied with 17 each. Score a point if you got at least one.)"
+        },
+        {
+          "question": "Women's World Surf League World Champion (surfing)",
+          "answer": "Stephanie Gilmore (8 titles)"
+        }
+      ]
+    }
+  ]
+}

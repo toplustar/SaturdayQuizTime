@@ -1,0 +1,141 @@
+{
+  "id": "00073",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Taylor's Version",
+      "questions": [
+        {
+          "question": "Taylor Swift's song \"All Too Well\" has long been believed to be about her relationship with which actor?",
+          "answer": "Jake Gyllenhaal"
+        },
+        {
+          "question": "What was the nickname of former Australian test cricket captain Mark Taylor?",
+          "answer": "Tubs (Tubby)"
+        },
+        {
+          "question": "Which novel by John le Carré was adapted to a film in 2011 starring Gary Oldman, Benedict Cumberbatch and Colin Firth?",
+          "answer": "Tinker Tailor Soldier Spy"
+        },
+        {
+          "question": "What 90s sitcom focuses on the Taylor family, one of whom is played by a Taylor?",
+          "answer": "Home Improvement (Jonathan Taylor Thomas plays Randy Taylor)"
+        },
+        {
+          "question": "In 1960 Elizabeth Taylor received the Academy Award for Best Actress for the film BUtterfield 8. In 1966 she received the award a second time for what film?",
+          "answer": "Who's Afraid of Virginia Woolf"
+        }
+      ],
+      "color": "red",
+      "description": "Where's the scarf?"
+    },
+    {
+      "name": "Rain",
+      "description": "When it rains it pours.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What 1984 power ballad is ranked at No. 18 on Rolling Stone's list of the 500 Greatest Songs of All Time?",
+          "answer": "Purple Rain"
+        },
+        {
+          "question": "What kind of precipitation is caused when emissions of compounds like sulphur dioxide and nitrogen oxide react with water molecules in the atmosphere?",
+          "answer": "Acid rain"
+        },
+        {
+          "question": "What idiom is used to tell someone that you cannot accept an invitation now, but would like to do so at a later time?",
+          "answer": "Take a rain check"
+        },
+        {
+          "question": "“I’ve seen things you people wouldn’t believe. Attack ships on fire off the shoulder of Orion. I watched C-beams glitter in the dark near the Tannhäuser Gate. All those moments will be lost in time, like… tears in rain.” is a monologue from what 1982 film?",
+          "answer": "Blade Runner"
+        },
+        {
+          "question": "The currency of which southern African nation means rain in one of its national languages?",
+          "answer": "Botswana (Pula)"
+        }
+      ]
+    },
+    {
+      "name": "Tourist Attractions",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Discover London's castle - a secure fortress, royal palace and infamous prison. Get up close to the Crown Jewels and meet the legendary Yeoman Warders.",
+          "answer": "Tower of London (U.K.)"
+        },
+        {
+          "question": "There are plenty of good reasons to visit! So many works of art to discover in this fabulous museum that used to be a palace.",
+          "answer": "The Louvre (France)"
+        },
+        {
+          "question": "Looking for a fun way to \"explore the roar?\" The Maid of the Mist boat tour has been described by generations of visitors as one of the highlights of their trip.",
+          "answer": "Niagara Falls (Canada / USA)"
+        },
+        {
+          "question": "Aṉangu welcome you to a living cultural landscape where earth and memories exist as one. More than just a photo opportunity, our iconic rock formations hide ancient wisdom and diverse plant and animal life.",
+          "answer": "Uluṟu-Kata Tjuṯa National Park (Australia)"
+        },
+        {
+          "question": "Come, walk along the pathway beside the reflecting pool with fountains up to the mausoleum crafted in soft & pure marble and jewelled with semi precious stones, where in the serenity of paradise rests the Queen in peace with her King.",
+          "answer": "The Taj Mahal (India)"
+        }
+      ],
+      "description": "Can you name the tourist attraction based on marketing copy from their website?"
+    },
+    {
+      "name": "1970s",
+      "description": "Different times indeed. Better times? Not for all.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which two Australian Prime Ministers won federal elections during the 1970s?",
+          "answer": "Gough Whitlam and Malcolm Fraser"
+        },
+        {
+          "question": "Launched in 1979, Model TPS-L2 was the first what?",
+          "answer": "Sony Walkman"
+        },
+        {
+          "question": "Who did Mohammad Ali knockout in the 1974 boxing match named \"The Rumble in the Jungle\"?",
+          "answer": "George Foreman"
+        },
+        {
+          "question": "Which 1977 film soundtrack sold 40 million copies worldwide and was the biggest-selling soundtrack of all time until The Bodyguard was released in 1992?",
+          "answer": "Saturday Night Fever"
+        },
+        {
+          "question": "The song \"I'd Like to Teach the World to Sing (In Perfect Harmony)\" was used to advertise what brand?",
+          "answer": "Coca-Cola"
+        }
+      ]
+    },
+    {
+      "name": "Country of Origin: Music",
+      "description": "Quickfire time. Can you name the country that these bands originated from?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "ABBA",
+          "answer": "Sweden"
+        },
+        {
+          "question": "Daft Punk",
+          "answer": "France"
+        },
+        {
+          "question": "Flight of the Conchords",
+          "answer": "New Zealand"
+        },
+        {
+          "question": "Kraftwerk",
+          "answer": "Germany"
+        },
+        {
+          "question": "Sum 41",
+          "answer": "Canada"
+        }
+      ]
+    }
+  ]
+}

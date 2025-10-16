@@ -1,0 +1,141 @@
+{
+  "id": "00252",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Happy Eaters",
+      "color": "olive",
+      "description": "More than just chocolate (but also: chocolate).",
+      "questions": [
+        {
+          "question": "Starting in the 1990s and popular at Easter ever since, chocolatiers such as Haigh's and Darrell Lea have sold chocolate versions of which endangered native marsupial?",
+          "answer": "Bilby"
+        },
+        {
+          "question": "Once the subject of a royal decree from Queen Elizabeth I, hot cross buns are traditionally eaten on which day of the Easter period?",
+          "answer": "Good Friday"
+        },
+        {
+          "question": "Due to declining sales on Fridays and during Lent, McDonald's franchisee Lou Groen developed which menu item that was first sold on Good Friday in 1962?",
+          "answer": "Filet-O-Fish"
+        },
+        {
+          "question": "The recipe for the traditional Greek Easter bread tsoureki calls for the dough to be braided and the embedding of hard-boiled eggs still in their shells which have been dyed what colour?",
+          "answer": "Red"
+        },
+        {
+          "question": "“Lamb” is the word for both the meat and the young sheep itself; what is the name for meat from sheep aged two years and up?",
+          "answer": "Mutton"
+        }
+      ]
+    },
+    {
+      "name": "The Other Kind Of Easter Egg",
+      "color": "pink",
+      "description": "Cheeky bonuses and hidden tributes in pop culture.",
+      "questions": [
+        {
+          "question": "What 1999 cult film has a Starbucks cup somewhere in every shot, according to its director, David Fincher?",
+          "answer": "Fight Club"
+        },
+        {
+          "question": "Used in over 400 movies and counting, an iconic stock sound effect from the 1950s is commonly known as the Wilhelm *what*?",
+          "answer": "Scream"
+        },
+        {
+          "question": "In the Konami Code, the famous video game cheat code, what is the first input in the 10-step sequence?",
+          "answer": "Up"
+        },
+        {
+          "question": "*Endless, Nameless* is the secret track on CD versions of which classic 1991 album?",
+          "answer": "Nevermind (by Nirvana)"
+        },
+        {
+          "question": "An easter egg as part of April Fool's Day in 2015, Google Maps allowed users to play a version of what classic video game on the map of any real location?",
+          "answer": "Pac-Man"
+        }
+      ]
+    },
+    {
+      "name": "Go Long!",
+      "color": "green",
+      "description": "Four day weekend. Five barely related questions.",
+      "questions": [
+        {
+          "question": "In Douglas Adams’ *The Hitchhikers’ Guide To The Galaxy*, the world’s dolphins farewell Earth by saying “So long, and thanks for all the *what*?”",
+          "answer": "Fish"
+        },
+        {
+          "question": "Which is a longer period of time - an era, an eon or an epoch?",
+          "answer": "Eon (half a billion years or more; era = several hundred million years; epoch = tens of million of years)."
+        },
+        {
+          "question": "In _So Long, Farewell_ from *The Sound of Music*, which Von Trapp child is the last to sing a solo before they all head upstairs together?",
+          "answer": "Gretl, the youngest"
+        },
+        {
+          "question": "The standard format audio CD was designed to hold how many minutes of (uncompressed stereo) music?",
+          "answer": "74"
+        },
+        {
+          "question": "To the nearest metre, what is the current men’s world long jump record, unbeaten since 1991?",
+          "answer": "9 metres (8.95m Mike Powell, USA)"
+        }
+      ]
+    },
+    {
+      "name": "Caves ",
+      "color": "orange",
+      "description": "Get in loser, we’re going spelunking.",
+      "questions": [
+        {
+          "question": "Located in the US state of Kentucky, the world's longest known cave system shares its name with which long-extinct member of the Elephantidae animal family?",
+          "answer": "Mammoth"
+        },
+        {
+          "question": "One of two World Heritage Listed Fossil Mammal Sites in the country, the Naracoorte Caves are in which Australian state?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "Due to the discovery of bones of pre-human species on the site, South Africa's Sterkfontein Caves are nicknamed the 'Cradle of *What*'?",
+          "answer": "Humankind"
+        },
+        {
+          "question": "Discovered in Indonesia in 2024, the oldest known example of figurative cave art dates back how many years: 35,000, 50,000 or 65,000?",
+          "answer": "50,000 (51,200)"
+        },
+        {
+          "question": "What five-letter word starting with K is used to describe limestone landscapes which have eroded over time to create caves, underground streams and sinkholes?",
+          "answer": "Karst"
+        }
+      ]
+    },
+    {
+      "name": "Cross Words",
+      "color": "purple",
+      "description": "Cross our hearts: all these answers begin or end with X.",
+      "questions": [
+        {
+          "question": "HBO’s streaming service that launched in Australia this month.",
+          "answer": "Max"
+        },
+        {
+          "question": "A contagious virus most people catch in childhood, also called varicella.",
+          "answer": "Chickenpox"
+        },
+        {
+          "question": "The noble gas with the atomic number 54.",
+          "answer": "Xenon"
+        },
+        {
+          "question": "A brand name synonymous with photocopiers.",
+          "answer": "Xerox"
+        },
+        {
+          "question": "A girl’s name from Greek mythology, meaning golden (or yellow / blonde).",
+          "answer": "Xanthe"
+        }
+      ]
+    }
+  ]
+}

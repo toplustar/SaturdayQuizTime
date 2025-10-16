@@ -1,0 +1,41 @@
+{
+  "id": "00231",
+  "axis": {
+    "top": "More Members",
+    "bottom": "Less Members"
+  },
+  "startingOrder": [2, 4, 5, 6, 3, 1],
+  "items": [
+    {
+      "position": 2,
+      "name": "Travelling Wilburys",
+      "value": "5 members"
+    },
+    {
+      "position": 4,
+      "name": "Haim",
+      "value": "3 members"
+    },
+    {
+      "position": 1,
+      "name": "Village People",
+      "value": "6 members"
+    },
+    {
+      "position": 5,
+      "name": "The White Stripes",
+      "value": "2 members"
+    },
+    {
+      "position": 3,
+      "name": "ABBA",
+      "value": "4 members"
+    },
+    {
+      "position": 6,
+      "name": "Tame Impala",
+      "value": "1 member"
+    }
+  ],
+  "disclaimer": "Based on most well-known/traditional lineup."
+}

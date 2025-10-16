@@ -1,0 +1,141 @@
+{
+  "id": "00107",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Galaxies",
+      "description": "Kicking off this week with some existential dread.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "New images released by NASA's James Webb Space Telescope were previously captured by what other NASA telescope?",
+          "answer": "Hubble Space Telescope"
+        },
+        {
+          "question": "What type of drink inspired the name and taste of the Milky Way chocolate bar?",
+          "answer": "Milkshake (malted milk drink)"
+        },
+        {
+          "question": "\"A long time ago in a galaxy far, far away....\" is the opening crawl of what film series?",
+          "answer": "Star Wars"
+        },
+        {
+          "question": "In what decade was the first Samsung Galaxy phone released?",
+          "answer": "2000s (2009)"
+        },
+        {
+          "question": "Which 1969 science-fiction novel by Ursula K. Le Guin tells the story of a lone human emissary to Winter, an alien world whose inhabitants can choose - and change - their gender?",
+          "answer": "The Left Hand of Darkness"
+        }
+      ]
+    },
+    {
+      "name": "Wine",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What are the world's top five wine producing countries by volume?",
+          "answer": "Italy, Spain, France, USA, Australia"
+        },
+        {
+          "question": "How many millilitres are in a standard bottle of wine?",
+          "answer": "750"
+        },
+        {
+          "question": "In a restaurant, what is the specialist who is in charge of the wine called?",
+          "answer": "Sommeliere / Sommelière"
+        },
+        {
+          "question": "Port, sherry and madeira are all types of what kind of wine?",
+          "answer": "Fortified wine"
+        },
+        {
+          "question": "What is the most commonly used wood for wine barrels?",
+          "answer": "Oak"
+        }
+      ],
+      "description": "In vino veritas."
+    },
+    {
+      "name": "TV Theme Songs",
+      "description": "Based on lyrics from the opening theme song, can you name the television show?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "We've been on the run\nDriving in the sun\nLooking out for number one\nCalifornia here we come\nRight back where we started from",
+          "answer": "The O.C."
+        },
+        {
+          "question": "Whatever happened to predictability?\nThe milkman, the paperboy, evening tv?\nHow did I get to living here?\nSomebody tell me please!\nThis old world's confusing me",
+          "answer": "Full House"
+        },
+        {
+          "question": "There's always a joker in the pack\nThere's always a lonely clown\nAnd there is a jester, just a fool\nAs foolish as he can be",
+          "answer": "Kath & Kim"
+        },
+        {
+          "question": "Here's the story of a lovely lady\nWho was bringing up three very lovely girls.\nAll of them had hair of gold, like their mother,\nThe youngest one in curls",
+          "answer": "The Brady Bunch"
+        },
+        {
+          "question": "The animals, the animals\nTrapped, trapped, trapped 'till the cage is full\nThe cage is full the day is new\nAnd everyone is waiting, waiting on you\nAnd you've got time",
+          "answer": "Orange is the New Black"
+        }
+      ]
+    },
+    {
+      "name": "Architecture",
+      "description": "Will you get these answers Frank Lloyd Wright or Wrong?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which character in the sitcom How I Met Your Mother is an architect?",
+          "answer": "Ted Mosby"
+        },
+        {
+          "question": "Zaha Hadid was the first woman to win which prestigious architecture award in 2004?",
+          "answer": "The Pritzker Architecture Prize"
+        },
+        {
+          "question": "What is a type of tower typically built into or adjacent to a mosque?",
+          "answer": "Minaret"
+        },
+        {
+          "question": "Oscar Niemeyer designed the majority of the civic buildings in the capital of which South American country?",
+          "answer": "Brazil"
+        },
+        {
+          "question": "Place these buildings in order by construction date from earliest to latest - White House, Taj Mahal, Buckingham Palace.  ",
+          "answer": "Taj Mahal, Buckingham Palace, White House"
+        }
+      ]
+    },
+    {
+      "name": "Two Out of Three Ain't Bad",
+      "description": "Quickfire time: can you name at least two of the three items in the following groups?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Members of The Three Tenors",
+          "answer": "Plácido Domingo, José Carreras, Luciano Pavarotti"
+        },
+        {
+          "question": "Countries that contain the word 'man' in their name",
+          "answer": "Germany, Romania, Oman"
+        },
+        {
+          "question": "Names of The Powerpuff Girls",
+          "answer": "Blossom, Bubbles, Buttercup"
+        },
+        {
+          "question": "The three male characters in the original version of Cluedo",
+          "answer": "Reverend Green, Colonel Mustard, Professor Plum"
+        },
+        {
+          "question": "Films directed by Alfred Hitchcock starring Grace Kelly",
+          "answer": "Dial M for Murder, Rear Window, To Catch a Thief"
+        }
+      ]
+    }
+  ]
+}

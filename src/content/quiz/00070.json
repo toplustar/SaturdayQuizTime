@@ -1,0 +1,141 @@
+{
+  "id": "00070",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Horror Films",
+      "description": "Boo!",
+      "questions": [
+        {
+          "question": "Béla Lugosi, Christopher Lee and Gary Oldman have all portrayed what vampire?",
+          "answer": "Dracula"
+        },
+        {
+          "question": "According to the 2002 film The Ring, how long do you have to live if you've watched the cursed videotape?",
+          "answer": "7 days"
+        },
+        {
+          "question": "Who directed the 2017 film Get Out?",
+          "answer": "Jordan Peele"
+        },
+        {
+          "question": "How many films in the Halloween film franchise have been released - 8, 10 or 12?",
+          "answer": "12"
+        },
+        {
+          "question": "What 1996 slasher film features the famous line \"do you like scary movies?\"?",
+          "answer": "Scream"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "name": "Trick or Treat",
+      "description": "Don't worry, we've got both for you.",
+      "questions": [
+        {
+          "question": "In cricket a double hat-trick consists of how many consecutive wickets?",
+          "answer": "4"
+        },
+        {
+          "question": "What is the collective name for the two peace treaties signed in 1648 that ended the Eighty Years' War and the Thirty Years' War?",
+          "answer": "Peace of Westphalia"
+        },
+        {
+          "question": "What activity would you be doing if you performed an \"ollie\" trick?",
+          "answer": "Skateboarding"
+        },
+        {
+          "question": "\"Treat Yo Self\" is a day that characters Donna and Tom celebrate annually on what American comedy series?",
+          "answer": "Parks and Recreation"
+        },
+        {
+          "question": "What three word phrase is given to the manual dexterity used in conjuring magic tricks?",
+          "answer": "Sleight of hand"
+        }
+      ],
+      "color": "gold"
+    },
+    {
+      "name": "Opening Lyrics",
+      "description": "Can you name the artist or title of the following spooky songs based on their opening lyrics?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Darken the city, night is a wire\nSteam in the subway, earth is afire\nDo do do do do do do dodo dododo dodo\nWoman, you want me, give me a sign\nAnd catch my breathing even closer behind\nDo do do do do do do dodo dododo dodo",
+          "answer": "Duran Duran - Hungry Like The Wolf"
+        },
+        {
+          "question": "Another head hangs lowly\nChild is slowly taken\nAnd the violence, caused such silence\nWho are we mistaken?",
+          "answer": "The Cranberries - Zombie"
+        },
+        {
+          "question": "I’m rolling thunder, a pouring rain\nI’m comin’ on like a hurricane\nThere’s lightning’s flashing across the sky\nYou’re only young, but you’re gonna die",
+          "answer": "AC/DC - Hells Bells"
+        },
+        {
+          "question": "Bum-bum-be-dum-bum-bum-be-dum-bum\n(what’s wrong with me?)\nBum-bum-be-dum-bum-bum-be-dum-\n(why do I feel like this?)\nBum-bum-be-dum-bum-bum-be-dum-\n(I’m going crazy now)\nBum-bum-be-dum-bum-bum-be-dum-bum",
+          "answer": "Rihanna - Disturbia"
+        },
+        {
+          "question": "When the days are cold\nAnd the cards all fold\nAnd the saints we see\nAre all made of gold\nWhen your dreams all fail\nAnd the ones we hail\nAre the worst of all\nAnd the blood’s run stale",
+          "answer": "Imagine Dragons - Demons"
+        }
+      ]
+    },
+    {
+      "name": "True Crime ",
+      "description": "Why are people still wasting time writing stories when we have the real stuff.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Charles Manson believed that what band spoke to him through their lyrics, sending subliminal messages?",
+          "answer": "The Beatles"
+        },
+        {
+          "question": "Casefile, The Teacher's Pet and My Favourite Murder are all true crime what?",
+          "answer": "Podcasts"
+        },
+        {
+          "question": "Steven Avery is the subject of what 2015 true crime documentary series on Netflix?",
+          "answer": "Making a Murderer"
+        },
+        {
+          "question": "The Whitechapel Murderer and Leather Apron are other names by which what famous serial killer is also known?",
+          "answer": "Jack the Ripper"
+        },
+        {
+          "question": "The first series of Underbelly was based on what events that occurred between 1988 and 2010?",
+          "answer": "Melbourne's gangland killings"
+        }
+      ]
+    },
+    {
+      "name": "Character by Costume",
+      "description": "Quickfire time: Can you name the character by the parts of their costume?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Dark twin braids wig. Black dress with a large white collar. Black stockings.",
+          "answer": "Wednesday Addams (The Addams Family)"
+        },
+        {
+          "question": "Grey wig. Black and white striped suit. White shirt. Black tie. Black combat boots.",
+          "answer": "Beetlejuice (Beetlejuice)"
+        },
+        {
+          "question": "Pink and blue hair. Bomber jacket. Fishnet stockings. Baseball bat.",
+          "answer": "Harley Quinn (DC Comics)"
+        },
+        {
+          "question": "Red and white striped shirt and bobble hat. Blue jeans. Glasses. Walking stick.",
+          "answer": "Wally (Where's Wally)"
+        },
+        {
+          "question": "Yellow plaid blazer and skirt. Yellow cardigan. White t-shirt. Knee high white socks.",
+          "answer": "Cher (Clueless)"
+        }
+      ]
+    }
+  ]
+}

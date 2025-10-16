@@ -1,0 +1,40 @@
+{
+  "id": "00252",
+  "axis": {
+    "top": "First sold earlier",
+    "bottom": "First sold later"
+  },
+  "startingOrder": [4, 3, 1, 6, 2, 5],
+  "items": [
+    {
+      "position": 1,
+      "name": "Toblerone",
+      "value": "1908"
+    },
+    {
+      "position": 2,
+      "name": "Cherry Ripe",
+      "value": "1924"
+    },
+    {
+      "position": 3,
+      "name": "Freddo Frog",
+      "value": "1930"
+    },
+    {
+      "position": 4,
+      "name": "M&M’s",
+      "value": "1941"
+    },
+    {
+      "position": 5,
+      "name": "Kinder Surprise",
+      "value": "1974"
+    },
+    {
+      "position": 6,
+      "name": "Yowie",
+      "value": "1995"
+    }
+  ]
+}

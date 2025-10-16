@@ -1,0 +1,77 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["A", "H", "A", "H", "#", "F", "I", "C", "A"],
+    ["B", "A", "N", "A", "#", "R", "O", "U", "T"],
+    ["C", "L", "U", "N", "G", "O", "N", "T", "O"],
+    ["#", "#", "#", "D", "A", "M", "I", "I", "M"],
+    ["#", "S", "I", "L", "E", "N", "C", "E", "#"],
+    ["P", "O", "M", "E", "L", "O", "#", "#", "#"],
+    ["L", "A", "M", "B", "S", "W", "O", "O", "L"],
+    ["A", "R", "I", "A", "#", "O", "N", "U", "S"],
+    ["T", "S", "A", "R", "#", "N", "E", "R", "D"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Liam Dempsey",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8],
+    [9, 0, 0, 0, "#", 10, 0, 0, 0],
+    [11, 0, 0, 0, 12, 0, 0, 0, 0],
+    ["#", "#", "#", 13, 0, 0, 0, 0, 0],
+    ["#", 14, 15, 0, 0, 0, 0, 0, "#"],
+    [16, 0, 0, 0, 0, 0, "#", "#", "#"],
+    [17, 0, 0, 0, 0, 0, 18, 19, 20],
+    [21, 0, 0, 0, "#", 22, 0, 0, 0],
+    [23, 0, 0, 0, "#", 24, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "9x9 #1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "*Guy Montgomery's Guy Mont-Spelling Bee* airer"],
+      [2, "*2001* computer?"],
+      [3, "Canberra inst."],
+      [4, "Mitchell Johnson's moustache style, famously"],
+      [5, "Song performed by Hugh Jackman for *The Greatest Showman* (4,3,2)"],
+      [6, "Classical architectural order"],
+      [7, "Compliment that can be written as two letters"],
+      [8, "Particle"],
+      [12, "Irish ancestors"],
+      [14, "Goes flying"],
+      [15, "How actress Farrow might introduce herself (2,3)"],
+      [16, "___ du jour"],
+      [18, "Number of premierships won by St. Kilda in the V/AFL, as of 2024"],
+      [19, "19th and 25th word of \"Advance Australia Fair\""],
+      [20, "Kind of trip"]
+    ],
+    "Across": [
+      [1, "Long sneeze opener (2,2)"],
+      [
+        5,
+        "Global players' body for batters and bowlers who changed their name to WCA in 2024"
+      ],
+      [
+        9,
+        "*The Castle* actor Eric, who supports the club mentioned in 18-Down"
+      ],
+      [10, "Overwhelming defeat"],
+      [11, "Held tightly (5,4)"],
+      [13, "*The X Factor Australia* Season 5 winner (4,2)"],
+      [14, "\"Sound of ___\", Eurovision 2016 entry performed by 13-Across"],
+      [16, "Largest citrus fruit"],
+      [17, "Early shearing product? (5,4)"],
+      [21, "Australian music industry award, for short"],
+      [22, "One's to bear"],
+      [23, "Russian autocrat"],
+      [24, "Real-life Wonka candy"]
+    ]
+  },
+  "id": "00264"
+}

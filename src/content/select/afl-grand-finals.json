@@ -1,0 +1,169 @@
+{
+  "id": "afl-grand-finals",
+  "title": "AFL Grand Finals",
+  "description": "This month we head to the MCG for the first non-Victorian Grand Final since 2006!",
+  "categories": [
+    {
+      "name": "Swans vs Lions",
+      "description": "Lions are the king of the jungle, but swans are the property of the King.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The last time Sydney and Brisbane met in a grand final dates back to 1899, when the competition was known as the VFL and the teams were South Melbourne and Fitzroy. At what venue was this match played at?",
+          "answer": "Junction Oval"
+        },
+        {
+          "question": "Before it was affectionately shortened to the Bloods, Sydney’s nickname was The Blood Stained *what*?",
+          "answer": "Angels"
+        },
+        {
+          "question": "In 2010, the Brisbane Lions jumper adopted a forward-facing lion, which led to outcry from supporters and comparison to what ice cream mascot?",
+          "answer": "Paddle Pop lion (It was reverted back to side-facing in 2024)"
+        },
+        {
+          "question": "The first all interstate grand final since 2006, the 2024 AFL Grand Final will also be the first contested solely by teams situated on the rugby league side of what imaginary line?",
+          "answer": "Barassi line"
+        },
+        {
+          "question": "This year’s grand final features the runners-up from the last two years (Brisbane in 2023 and Sydney in 2022). When was the last grand final where this occurred?",
+          "answer": "1995 (featuring 1994 runners up Geelong and 1993 runners up Carlton)"
+        }
+      ]
+    },
+    {
+      "name": "Modern History",
+      "description": "Footy didn’t exist until 1990.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "After winning the 1990 premiership, Collingwood held a funeral at Victoria Park to bury what?",
+          "answer": "The Colliwobbles"
+        },
+        {
+          "question": "After playing in Adelaide’s 2022 Grand Final win, Hannah Button and Rachelle Martin became the first pair of players in the AFLW to achieve what distinction?",
+          "answer": "First pair of siblings to win a premiership together"
+        },
+        {
+          "question": "Which of the following players won a Brownlow Medal in the same year their team won the premiership - Adam Goodes, Dane Swan or Gary Ablett Jnr?",
+          "answer": "Gary Ablett Jnr (in 2009)"
+        },
+        {
+          "question": "Which team has played in 5 of the 7 AFLW grand finals from 2017-2023?",
+          "answer": "Brisbane Lions"
+        },
+        {
+          "question": "Name 5 of the 8 AFL coaches in 2024 who have won multiple premierships as a player.",
+          "answer": "Five of Adam Simpson, Simon Goodwin, Sam Mitchell, Damien Hardwick, Michael Voss, Chris Scott, Brad Scott and Craig McRae"
+        }
+      ]
+    },
+    {
+      "name": "Complete the Commentary",
+      "description": "Can you fill in the missing word of these grand final commentary moments?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "“Cox throws it onto the left. One last roll of the dice for the Eagles. Leo Barry you ____!”\n\n(2005)",
+          "answer": "Star"
+        },
+        {
+          "question": "“This premiership is ______ premiership, with these tremendous moves he’s made Bob!”\n\n(1984)",
+          "answer": "Sheedy’s"
+        },
+        {
+          "question": "“Riewoldt runs in... touched off the boot! Wonderful chase by Heath Shaw. He came up behind him like a _________.”\n\n(2010)",
+          "answer": "Librarian"
+        },
+        {
+          "question": "“McKay... to the wing position on the members stand side. Ooohhhhhhhh Jesaulenko you ______!.”\n\n(1970)",
+          "answer": "Beauty"
+        },
+        {
+          "question": "“And Melbourne, are AFLW premiers for the first time. It’s a grand ___ flag!”\n\n(2022)",
+          "answer": "New"
+        }
+      ]
+    },
+    {
+      "name": "The Next Line",
+      "description": "All performed in an AFL Grand Final pre-match performance, what is the next line of each of the following song lyrics?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Love is in the air,\nEverywhere I look around\nLove is in the air,\nEvery sight and every sound\n…",
+          "answer": "And I don’t know if I’m being foolish\n\n(John Paul Young - Love Is In The Air)"
+        },
+        {
+          "question": "Comin’ out of my cage and I’ve been doin’ just fine\nGotta, gotta be down because I want it all\nIt started out with a kiss\n…",
+          "answer": "How did it end up like this?\n\n(The Killers - Mr. Brightside)"
+        },
+        {
+          "question": "No matter how hard I try\nYou keep pushing me aside\nAnd I can't break through\n…",
+          "answer": "There's no talking to you\n\n(Cher - Believe, performed by The DMAs)"
+        },
+        {
+          "question": "Tonight, I wanna give it all to you\nIn the darkness, there’s so much I wanna do\nAnd tonight, I wanna lay it at your feet\n…",
+          "answer": "'Cause, girl, I was made for you and, girl, you were made for me\n\n(KISS - I Was Made For Lovin’ You)"
+        },
+        {
+          "question": "They say, oh my God I see the way you shine\nTake your hand, my dear, and place them both in mine\nYou know you stopped me dead while I was passing by\n…",
+          "answer": "And now I beg to see you dance just one more time\n\n(Tones and I - Dance Monkey)"
+        }
+      ]
+    },
+    {
+      "name": "It’s the Norm",
+      "description": "We’ll give you the year and the player’s initials, can you name the Norm Smith Medallist or Best on Ground in the Grand Final (AFLW)?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "1979: WH (VFL)",
+          "answer": "Wayne Harmes (Carlton)"
+        },
+        {
+          "question": "1989: GA (VFL)",
+          "answer": "Gary Ablett Snr (Geelong)"
+        },
+        {
+          "question": "1999: SG (AFL)",
+          "answer": "Shannon Grant (North Melbourne)"
+        },
+        {
+          "question": "2006: AE (AFL)",
+          "answer": "Andrew Embley (West Coast)"
+        },
+        {
+          "question": "2018 MC (AFLW)",
+          "answer": "Monique Conti (Western Bulldogs)"
+        }
+      ]
+    },
+    {
+      "name": "What’s the Connection?",
+      "description": "Can you name the connection between the following people or items?\n\nThere may be more than one way to connect them, but we’re only looking for one answer.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Coaches Leigh Matthews & Mick Malthouse.",
+          "answer": "They have coached AFL premierships at different clubs (Leigh Matthews: Collingwood & Brisbane. Mick Malthouse: West Coast & Collingwood.)"
+        },
+        {
+          "question": "Gold Coast, Fremantle & Greater Western Sydney.",
+          "answer": "They are the only teams currently competing in the AFL that have yet to win a premiership."
+        },
+        {
+          "question": "Grand Finals of 1898, 1947, 1966 & 2006.",
+          "answer": "They were all were decided by a single point."
+        },
+        {
+          "question": "Richmond, Hawthorn, Brisbane & Adelaide since 1990.",
+          "answer": "The only four teams to have won multiple premierships in a row."
+        },
+        {
+          "question": "Norm Smith medallists of 2023, 2015, 2004, 1997, 1993 & 1992.",
+          "answer": "They are all Indigenous Australians (Bobby Hill, Cyril Rioli, Byron Pickett, Andrew McLeod, Michael Long and Peter Matera)."
+        }
+      ]
+    }
+  ]
+}

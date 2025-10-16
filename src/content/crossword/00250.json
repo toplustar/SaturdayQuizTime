@@ -1,0 +1,55 @@
+{
+  "id": "00250",
+  "solution": [
+    ["#", "#", "P", "A", "S", "T", "Y"],
+    ["#", "G", "O", "E", "T", "H", "E"],
+    ["M", "A", "S", "C", "A", "R", "A"],
+    ["A", "L", "S", "#", "N", "O", "T"],
+    ["D", "O", "U", "B", "L", "E", "S"],
+    ["A", "R", "M", "I", "E", "S", "#"],
+    ["M", "E", "S", "S", "Y", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "puzzle": [
+    ["#", "#", 1, 2, 3, 4, 5],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0, 0],
+    [8, 0, 0, "#", 9, 0, 0],
+    [10, 0, 0, 11, 0, 0, 0],
+    [12, 0, 0, 0, 0, 0, "#"],
+    [13, 0, 0, 0, 0, "#", "#"]
+  ],
+  "title": "00250",
+  "copyright": "2025",
+  "author": "Eliesha Rae",
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Marsupials best kept out of roof cavities"],
+      [2, "Govt agency responsible for the management of referendums"],
+      [3, "Place in Tassie that's just Nut(s)"],
+      [4, "Pangs (of passion)"],
+      [5, "Poet William Butler ___"],
+      [6, "Aplenty"],
+      [7, "Palindromic title"],
+      [11, "Twice, in music"]
+    ],
+    "Across": [
+      [1, "Cornish ___"],
+      [6, "*Faust* author"],
+      [7, "Application at MECCA?"],
+      [8, "Gore and Green"],
+      [9, "\"___ Drowning, Waving\""],
+      [10, "Type of tennis played by \"The Woodies\""],
+      [12, "Ground forces"],
+      [13, "Like some breakups"]
+    ]
+  }
+}

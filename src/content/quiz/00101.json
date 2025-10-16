@@ -1,0 +1,141 @@
+{
+  "id": "00101",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "The Mafia",
+      "description": "I’m gonna make him an offer he can’t refuse.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The term \"mafia\" was originally applied only to the mafia from what island? ",
+          "answer": "Sicily"
+        },
+        {
+          "question": "Ray Liotta was famous for playing gangster Henry Hill in what film?",
+          "answer": "Goodfellas"
+        },
+        {
+          "question": "What name is given to members of organised crime syndicates originating in Japan?",
+          "answer": "Yakuza"
+        },
+        {
+          "question": "What position within the leadership structure of the mafia serves as a direct advisor to the boss? ",
+          "answer": "Consigliere"
+        },
+        {
+          "answer": "Mob",
+          "question": "What informal name given to an organised crime group is also a collective noun for a group of kangaroos?"
+        }
+      ]
+    },
+    {
+      "name": "Seas & Lakes",
+      "description": "Big but not that big bodies of water.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What connects the Atlantic Ocean to the Mediterranean Sea?",
+          "answer": "Strait of Gibraltar"
+        },
+        {
+          "question": "The Los Angeles Lakers were originally based in which US city, which was the inspiration behind their team name? ",
+          "answer": "Minneapolis"
+        },
+        {
+          "question": "At 427 metres below sea level – the shoreline of what sea is the lowest point on Earth?",
+          "answer": "The Dead Sea"
+        },
+        {
+          "question": "Kati Thanda–Lake Eyre is located in which Australian state?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "In English which four major seas are named after common colours?",
+          "answer": "The Red Sea, The Yellow Sea, The Black Sea & The White Sea"
+        }
+      ]
+    },
+    {
+      "name": "Wikipedia Intros",
+      "description": "Can you name the famous person based on the first paragraph from their Wikipedia page?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "______________ (born March 3, 1997) is a Cuban-born American singer, songwriter, and actress. She rose to prominence as a member of the girl group Fifth Harmony, which became one of the best-selling girl groups of all time.",
+          "answer": "Camila Cabello"
+        },
+        {
+          "question": "______________ (c. 551 – c. 479 BCE) was a Chinese philosopher and politician of the Spring and Autumn period who is traditionally considered the paragon of Chinese sages. His teachings and philosophy underpin East Asian culture and society, remaining influential across China and East Asia to this day.",
+          "answer": "Confucius"
+        },
+        {
+          "question": "______________ (born February 3, 1984) is an American former biotechnology entrepreneur convicted of criminal fraud. In 2003, she founded Theranos, a now-defunct health technology company that soared in valuation after the company claimed to have revolutionized blood testing.",
+          "answer": "Elizabeth Holmes"
+        },
+        {
+          "question": "______________ (born May 31, 1930) is an American actor, film director and producer. After achieving success in the Western TV series Rawhide, he rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's \"Dollars Trilogy\" of Spaghetti Westerns during the mid-1960s.",
+          "answer": "Clint Eastwood"
+        },
+        {
+          "question": "______________ (2 May 1729 – 17 November 1796) was the last reigning Empress of Russia (from 1762 until 1796) and the country's longest-ruling female leader. She came to power following the overthrow of her husband and second cousin, Peter III.",
+          "answer": "Catherine the Great"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "description": "Put your Wordle experience to good use.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The name of what car brand means “the people's car” in English?",
+          "answer": "Volkswagon"
+        },
+        {
+          "question": "What word can be defined as both a time at which an event occurs and a type of fruit?",
+          "answer": "Date"
+        },
+        {
+          "question": "The word motel is portmanteau of what two words?",
+          "answer": "Motor and Hotel"
+        },
+        {
+          "question": "Which Australian word with Aboriginal origin is a shout to attract attention, find missing people, or indicate one's own location?",
+          "answer": "Cooee"
+        },
+        {
+          "question": "What three country names end in the letters 'al'?",
+          "answer": "Senegal, Nepal and Portugal"
+        }
+      ]
+    },
+    {
+      "name": "Currencies",
+      "description": "Quickfire time: can you name the currency of the following countries?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Mexico",
+          "answer": "Peso"
+        },
+        {
+          "question": "Thailand",
+          "answer": "Baht"
+        },
+        {
+          "question": "Israel",
+          "answer": "Shekel"
+        },
+        {
+          "question": "Poland",
+          "answer": "Zloty"
+        },
+        {
+          "question": "China",
+          "answer": "Yuan (Renminbi)"
+        }
+      ]
+    }
+  ]
+}

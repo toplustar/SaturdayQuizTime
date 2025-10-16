@@ -1,0 +1,169 @@
+{
+  "id": "the-lord-of-the-rings",
+  "title": "The Lord of the Rings",
+  "description": "One quiz to rule them all. Six categories to bind them.",
+  "categories": [
+    {
+      "name": "Facts & Folklore",
+      "description": "Mostly film, some book.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "An early scene in *The Fellowship of the Ring* film is a party where Bilbo is celebrating what birthday?",
+          "answer": "111th (Eleventy-One)"
+        },
+        {
+          "question": "When Aragorn first appears in the both the films and books, he is introduced by what name?",
+          "answer": "Strider"
+        },
+        {
+          "question": "Who does Gollum murder in order to obtain the one ring?",
+          "answer": "Déagol"
+        },
+        {
+          "question": "According to the poem explaining the One Ring's creation, how many rings were made in total?",
+          "answer": "20 (Three given to the Elves, Seven to the Dwarf-Lords, Nine to men and One Ring to rule them all)"
+        },
+        {
+          "question": "Beginning with N, what name was given to the longsword once wielded by King Elendil?",
+          "answer": "Narsil"
+        }
+      ]
+    },
+    {
+      "name": "Behind the Scenes",
+      "description": "For those that watched all the DVD extras, this is your moment.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Viggo Mortensen broke two toes on the set of *The Two Towers* after kicking what object?",
+          "answer": "Helmet"
+        },
+        {
+          "question": "Who was the only cast member to have met J. R. R. Tolkien?",
+          "answer": "Sir Christopher Lee"
+        },
+        {
+          "question": "When Bilbo drops The Ring at Bag End, it lands with a heavy thud because the filmmakers placed *what* under the set’s floor?",
+          "answer": "Magnets"
+        },
+        {
+          "question": "Which *Fellowship* cast member was too scared to fly in a helicopter so instead opted to hike up mountains in his costume?",
+          "answer": "Sean Bean"
+        },
+        {
+          "question": "Aside from portraying Gimli, John Rhys-Davies also provided the voice for which *LOTR* film character believed to have been inspired by Tolkien's real-life frenemy C.S. Lewis?",
+          "answer": "Treebeard"
+        }
+      ]
+    },
+    {
+      "name": "On the Map",
+      "description": "We’ll describe the Middle-Earth locale, you tell us the name.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Also known as Imladris, it's the peaceful haven historians suggest was inspired by Switzerland's Lauterbrunnen Valley.",
+          "answer": "Rivendell"
+        },
+        {
+          "question": "Located east of the Shire, it's the town where men and hobbits get their drink on at The Prancing Pony.",
+          "answer": "Bree"
+        },
+        {
+          "question": "A vast, dark forest located in the region of Rhovanion, it’s where Legolas was born.",
+          "answer": "Mirkwood"
+        },
+        {
+          "question": "Also known as “Moria” and “The Black Pit”, it’s the hyphenated name given to the city-kingdom of the Dwarves.",
+          "answer": "Khazad-dûm"
+        },
+        {
+          "question": "The first capital city of Gondor, it's the abandoned city which went on to gain strategic importance as a crossing point over the Anduin.",
+          "answer": "Osgiliath"
+        }
+      ]
+    },
+    {
+      "name": "Creatures",
+      "description": "All creatures, great and small. ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Often ridden in battle by the southern Haradrim, mûmakil resemble what real-life animal? ",
+          "answer": "Elephant (they are also called oliphaunts)"
+        },
+        {
+          "question": "In the books, it’s specified that wargs are afraid of which element?",
+          "answer": "Fire"
+        },
+        {
+          "question": "Which group of creatures was Tolkien referring to when he wrote: “[They] are a dangerous ‘machine’. I have used them sparingly, and that is the absolute limit of their credibility or usefulness”?",
+          "answer": "Great Eagles"
+        },
+        {
+          "question": "What breed of wild horse is Shadowfax? ",
+          "answer": "Mearas"
+        },
+        {
+          "question": "Shelob is descended from which giant spider who destroyed the Two Trees of Valinor? ",
+          "answer": "Ungoliant"
+        }
+      ]
+    },
+    {
+      "name": "The Women of Middle Earth",
+      "description": "More like Middle Her-th",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Screenwriter and producer Fran Walsh’s vocals provided the base sound for what characters’ screeching?",
+          "answer": "Nazgûl (Ringwraiths)"
+        },
+        {
+          "question": "Arwen, future Queen of the Reunited Kingdom, is the daughter of which elf lord?",
+          "answer": "Elrond"
+        },
+        {
+          "question": "Before she delivers the final blow and kills the Witch King of Angmar, Eowyn of Rohan makes what four-word declaration in the film *The Return of the King*?",
+          "answer": "“I am no man!”"
+        },
+        {
+          "question": "Galadriel is the bearer of which Elven Ring of Power - Narya, Nenya or Vilya?",
+          "answer": "Nenya (the Ring of Water)"
+        },
+        {
+          "question": "At the end of *The Return of the King*, Sam returns to the Shire and marries Rosie Cotton, the barmaid of which Hobbiton pub?",
+          "answer": "The Green Dragon"
+        }
+      ]
+    },
+    {
+      "name": "Fill In The Blankses",
+      "description": "Can you complete these iconic film quotes?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Pippin:\n“What about second ___?”",
+          "answer": "Breakfast"
+        },
+        {
+          "question": "Arwen:\n“If you want him, come and ___ him.”",
+          "answer": "Claim"
+        },
+        {
+          "question": "Legolas:\n“They’re taking the Hobbits to ___.”",
+          "answer": "Isengard"
+        },
+        {
+          "question": "Gandalf:\n“One ring to rule them all, one ring to find them, one ring to bring them all and in the ___ bind them.”",
+          "answer": "Darkness"
+        },
+        {
+          "question": "King Theoden:\n“Where was Gondor when the ___ fell?”",
+          "answer": "Westfold"
+        }
+      ]
+    }
+  ]
+}

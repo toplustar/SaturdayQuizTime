@@ -1,0 +1,141 @@
+{
+  "id": "00098",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Extinct",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The thylacine is more commonly known by what other name?",
+          "answer": "Tasmanian tiger"
+        },
+        {
+          "question": "The dodo is an extinct flightless bird that was endemic to which island nation?",
+          "answer": "Mauritius"
+        },
+        {
+          "question": "The extinction of woolly mammoths has commonly been attributed to humans, but new DNA research suggests what other reason?",
+          "answer": "Precipitation (Climate change)"
+        },
+        {
+          "question": "Derived from Greek and Latin, the name Tyrannosaurus rex translates to what in English?",
+          "answer": "Tyrant lizard king (King of the tyrant lizards)"
+        },
+        {
+          "question": "What extinct species is considered to be the largest shark that ever lived?",
+          "answer": "Megalodon"
+        }
+      ],
+      "description": "Gone but not forgotten."
+    },
+    {
+      "name": "The Colour Green ",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which of the following countries does not have green on their flag - Brazil, Bangladesh or Botswana?",
+          "answer": "Botswana"
+        },
+        {
+          "question": "The Green Fairy is a common nickname for what anise-flavoured spirit? ",
+          "answer": "Absinthe"
+        },
+        {
+          "question": "Which English premier league team do the Green Street Elite hooligans support in the 2005 film Green Street?",
+          "answer": "West Ham United"
+        },
+        {
+          "question": "What is the capital of Greenland?",
+          "answer": "Nuuk"
+        },
+        {
+          "question": "What fabric is most often dyed green when used for gambling, billiards or snooker tables?",
+          "answer": "Baize"
+        }
+      ],
+      "description": "Get all these right and your friends will be green with envy."
+    },
+    {
+      "name": "Superstitions",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Breaking a mirror is often said to bring how many years of bad luck?",
+          "answer": "Seven"
+        },
+        {
+          "question": "In the theatre, the euphemism 'the Scottish play' is used to describe which supposedly cursed play?",
+          "answer": "Macbeth"
+        },
+        {
+          "question": "What is a commonly accepted way to reverse the bad luck of spilling salt?",
+          "answer": "Throw salt over your (left) shoulder"
+        },
+        {
+          "question": "The Curse of the Bambino was a superstitious sports curse blamed for which Major League Baseball team's 86-year championship drought?",
+          "answer": "Boston Red Sox"
+        },
+        {
+          "question": "What bird does the popular rhyme 'One for sorrow, two for joy' refer to? ",
+          "answer": "Magpie"
+        }
+      ],
+      "description": "In honour of Friday the 13th yesterday."
+    },
+    {
+      "name": "Disney",
+      "description": "Also known as the company that own basically everything.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The first Disney park to be built outside the United States was opened in what country in 1983?",
+          "answer": "Japan"
+        },
+        {
+          "question": "In Beauty and the Beast, what household item is Cogsworth? ",
+          "answer": "Clock "
+        },
+        {
+          "question": "Who is the voice of Rapunzul in Tangled?",
+          "answer": "Mandy Moore"
+        },
+        {
+          "question": "What bird does the Queen of Hearts use as a mallet when playing croquet in Alice In Wonderland?",
+          "answer": "Flamingo"
+        },
+        {
+          "question": "Place these animated Disney films in chronological order by release date from earliest to latest: Aladdin, The Little Mermaid, Pocahontas",
+          "answer": "The Little Mermaid (1989), Aladdin (1992), Pocahontas (1995)"
+        }
+      ]
+    },
+    {
+      "name": "Aussie Jingles",
+      "description": "Quickfire time: can you name the brands behind these Australian advertising jingles?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "It puts a rose in every cheek.",
+          "answer": "Vegemite"
+        },
+        {
+          "question": "I still call Australia home.",
+          "answer": "Qantas"
+        },
+        {
+          "question": "Matter of fact, I’ve got it now.",
+          "answer": "Victoria Bitter"
+        },
+        {
+          "question": "Life. Be in it.",
+          "answer": "Australian Government"
+        },
+        {
+          "question": "You ought to be congratulated.",
+          "answer": "Meadow Lea"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "00276",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "All That’s Small",
+      "description": "We’ve just launched Mini crosswords! Let’s celebrate with a regular-sized round.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which element, with just one proton and one electron, is the lightest and simplest atom in the periodic table?",
+          "answer": "Hydrogen"
+        },
+        {
+          "question": "Iconic chase scenes with Mini Coopers feature in which 1969 British heist film and its 2003 remake?",
+          "answer": "The Italian Job"
+        },
+        {
+          "question": "What is the minimum age requirement to run for President of the United States?",
+          "answer": "35 years old"
+        },
+        {
+          "question": "Standing at just 9.14cm tall, Pearl holds the Guinness World Record as the world's shortest dog alive today and is what breed?",
+          "answer": "Chihuahua"
+        },
+        {
+          "question": "Representing the number of island states, how many stars are on the flag of the Federated States of Micronesia?",
+          "answer": "Four (representing Yap, Chuuk, Pohnpei and Kosrae)"
+        }
+      ]
+    },
+    {
+      "name": "Persons Of Interest",
+      "description": "Every answer is the full name of a real-life figure or fictional character. ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which iconic country singer-songwriter is Miley Cyrus’s godmother?",
+          "answer": "Dolly Parton"
+        },
+        {
+          "question": "Which British zoologist and primatologist who died this week aged 91 was considered the world’s foremost expert on chimpanzees?",
+          "answer": "Dr Jane Goodall"
+        },
+        {
+          "question": "Scoring over 4,000 three-point shots, who is currently at the top of the NBA's all-time three-pointer list?",
+          "answer": "Steph Curry"
+        },
+        {
+          "question": "Which animated heroine sings “Call me, beep me, if you want to reach me” in her eponymous show’s theme song?",
+          "answer": "Kim Possible"
+        },
+        {
+          "question": "Which Australian actor has portrayed Bob Hawke twice, first in the 2010 telemovie *Hawke* and again in an episode of *The Crown*?",
+          "answer": "Richard Roxburgh"
+        }
+      ]
+    },
+    {
+      "name": "Three Letter Words",
+      "description": "Regular-length sentences. Itty-bitty little answers. Can you name the three-letter word from the following clues?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "This is typically black in octopi, blue-black in squids, and sepia brown in cuttlefish.",
+          "answer": "Ink"
+        },
+        {
+          "question": "This organ's many parts include the sclera, macula and conjunctiva.",
+          "answer": "Eye"
+        },
+        {
+          "question": "In *The X-Files*, this is Agent Mulder’s unusual given name.",
+          "answer": "Fox (also, coincidentally, the network that aired the show)"
+        },
+        {
+          "question": "There are two Chinese Zodiac signs whose fixed element is water. Name either.",
+          "answer": "Rat or Pig"
+        },
+        {
+          "question": "British visual artist Tracey Emin famously exhibited this item of her own furniture in a 1998 work.",
+          "answer": "Bed"
+        }
+      ]
+    },
+    {
+      "name": "List Songs",
+      "description": "Artists love listing things. Do you love remembering them?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Celebrities including Greta Garbo, Marlon Brando and Marilyn Monroe are all namechecked in which chart-topping 1990 single?",
+          "answer": "“Vogue” (Madonna)"
+        },
+        {
+          "question": "In Dua Lipa’s “New Rules”, what is rule two?",
+          "answer": "“Don’t let him in” (because “you'll have to kick him out again”)"
+        },
+        {
+          "question": "In between all the knocking down and getting up again, how many different beverages are mentioned in Chumbawamba’s “Tubthumping”?",
+          "answer": "Four (whiskey, vodka, lager, cider)"
+        },
+        {
+          "question": "In his song “50 Ways To Leave Your Lover”, what does Paul Simon tell Gus to do?",
+          "answer": "“Hop on the bus”"
+        },
+        {
+          "question": "Name either of the things you can do on a Monday in The Cure’s “Friday I’m In Love”.",
+          "answer": "“Hold your head” or “fall apart”"
+        }
+      ]
+    },
+    {
+      "name": "Same Time Different Place",
+      "description": "Which of the following cities does not sit in the same time zone as the others (not counting Daylight Saving Time shifts)? \n\nE.g.  Sydney, Melbourne, Hobart, Perth (GMT+10:) A: Perth (=GMT+8)",
+      "color": "green",
+      "guest": "PS: don't forget to put your clocks forward an hour tonight!",
+      "questions": [
+        {
+          "question": "Paris, Lisbon, Rome\n\n(GMT+1)",
+          "answer": "Lisbon (GMT)"
+        },
+        {
+          "question": "Nairobi, Karachi, Moscow\n\n(GMT+3)",
+          "answer": "Karachi (GMT+5)"
+        },
+        {
+          "question": "Vladivostok, Suva, Brisbane\n\n(GMT+10)",
+          "answer": "Suva (GMT+12)"
+        },
+        {
+          "question": "Perth, Taipei, Jakarta\n\n(GMT+8)",
+          "answer": "Jakarta (GMT+7)"
+        },
+        {
+          "question": "Mexico City, Toronto, Bogota\n\n(GMT-5)",
+          "answer": "Mexico City (GMT-6)"
+        }
+      ]
+    }
+  ]
+}

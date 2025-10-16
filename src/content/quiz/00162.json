@@ -1,0 +1,141 @@
+{
+  "id": "00162",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "The Arctic",
+      "description": "We’re heading up north, way north.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What Australian drinks brand has a polar bear on its logo?",
+          "answer": "Bundaberg Distilling Company"
+        },
+        {
+          "question": "Is an Arctic skua a bird, fish or mammal?",
+          "answer": "Bird"
+        },
+        {
+          "question": "Lapland is the largest and northernmost region of what country?",
+          "answer": "Finland"
+        },
+        {
+          "question": "What small human-powered watercraft was created by the Inuit people? ",
+          "answer": "Kayak"
+        },
+        {
+          "question": "What is the capital of Greenland?",
+          "answer": "Nuuk"
+        }
+      ]
+    },
+    {
+      "name": "Sugar & Spice",
+      "description": "Sweet or savoury?",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Brown sugar gets its distinctive colour due to the presence of what?",
+          "answer": "Molasses"
+        },
+        {
+          "question": "What is considered the signature spice used in Turkish coffee?",
+          "answer": "Cardamom"
+        },
+        {
+          "question": "What dessert’s ingredients traditionally consist of Ladyfingers, Mascarpone cheese, eggs, sugar, coffee, cocoa and Marsala wine?",
+          "answer": "Tiramisu"
+        },
+        {
+          "question": "Name at least two of the five spices commonly found in Chinese Five Spice.",
+          "answer": "Star anise, fennel seeds, cinnamon, Sichuan pepper and cloves"
+        },
+        {
+          "question": "What type of cake was outlawed in Europe in the early 18th Century for being “sinfully rich”?",
+          "answer": "Fruitcake"
+        }
+      ]
+    },
+    {
+      "name": "Homophones",
+      "description": "Given descriptions, can you name both words that sound the same but have different spellings?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Big ocean mammals or a nation of the United Kingdom.",
+          "answer": "Whales / Wales"
+        },
+        {
+          "question": "A member of the deer family or a foam used to hold hair in place.",
+          "answer": "Moose / Mousse"
+        },
+        {
+          "question": "Relating to weddings or a harness for a horse.",
+          "answer": "Bridal / Bridle"
+        },
+        {
+          "question": "Suppression of information or a device that responds to physical stimuli.",
+          "answer": "Censor / Sensor"
+        },
+        {
+          "question": "Revenue minus expenses or a person delivering a message from god.",
+          "answer": "Profit / Prophet"
+        }
+      ]
+    },
+    {
+      "name": "Clothing",
+      "description": "Nudists may find these questions tough.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What item of stationery lends its name to a type of skirt? ",
+          "answer": "Pencil"
+        },
+        {
+          "question": "In clothing, boat, crew and sweetheart are all types of what? ",
+          "answer": "Necklines"
+        },
+        {
+          "question": "A sporran is part of the traditional dress of what country?",
+          "answer": "Scotland"
+        },
+        {
+          "question": "In Imperial Rome, only the Emperor was allowed to wear what colour toga?",
+          "answer": "Purple (Tyrian purple)"
+        },
+        {
+          "question": "On what part of your clothes would you find the letters YKK?",
+          "answer": "Zippers"
+        }
+      ]
+    },
+    {
+      "name": "Next in Sequence",
+      "description": "Can you name the next item or person in the following sequences?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Short, Tall, Grande, …",
+          "answer": "Venti (Starbucks cup sizes)"
+        },
+        {
+          "question": "2H, H, F, …",
+          "answer": "HB (Pencil grades)"
+        },
+        {
+          "question": "Guillermo Del Toro, Alfonso Cuarón, Bong Joon-Ho, …",
+          "answer": "Chloé Zhao (Academy Award for Best Director)"
+        },
+        {
+          "question": "Kilo, Mega, Giga, …",
+          "answer": "Tera (Metric unit prefixes)"
+        },
+        {
+          "question": "Do, Re, Mi, …",
+          "answer": "Fa (Notes in a major scale in the solfège system)"
+        }
+      ]
+    }
+  ]
+}

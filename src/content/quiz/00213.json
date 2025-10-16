@@ -1,0 +1,141 @@
+{
+  "id": "00213",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "The Five Elements",
+      "color": "green",
+      "description": "Elementary, my dear quizzers.",
+      "questions": [
+        {
+          "question": "Which French spa town shares its name with a global bottled water company?",
+          "answer": "Évian / Évian-les-Bains"
+        },
+        {
+          "question": "According to Nasdaq, what is the most valuable mineral export mined from Australian earth as of May 2024 – coal, liquified natural gas or iron ore?",
+          "answer": "Iron ore"
+        },
+        {
+          "question": "“I’m lying alone with my head on the phone, Thinking of you ‘til it hurts” is the opening lyric of which power ballad by Aussie soft rock duo Air Supply?",
+          "answer": "All Out Of Love"
+        },
+        {
+          "question": "Deriving from the word for “clear sky” in Ancient Greek, what is known as the fifth element or quintessence?",
+          "answer": "Aether/ether (space)"
+        },
+        {
+          "question": "Later adapted into a miniseries starring Reese Witherspoon & Kerry Washington, Little Fires Everywhere was a 2017 bestselling novel by which author with a two-letter surname?",
+          "answer": "Celeste Ng"
+        }
+      ]
+    },
+    {
+      "name": "Fitness Fads",
+      "color": "beige",
+      "description": "Let’s get physical.",
+      "questions": [
+        {
+          "question": "In what type of exercise class would you be in if you were using a “reformer” machine?",
+          "answer": "Pilates"
+        },
+        {
+          "question": "Originating in a Japanese clock company’s advertising campaign ahead of the 1964 Tokyo Olympics is what popular daily fitness goal?",
+          "answer": "10,000 steps a day"
+        },
+        {
+          "question": "Created in the 1990s in Colombia, what fitness program involves cardio and Latin-inspired dance?",
+          "answer": "Zumba"
+        },
+        {
+          "question": "What American exercise equipment and media company takes its name from a cycling term from  the French for “platoon”?",
+          "answer": "Peloton"
+        },
+        {
+          "question": "Popular in high-intensity style workouts, what does the acronym EMOM stand for?",
+          "answer": "Every Minute On (the) Minute"
+        }
+      ]
+    },
+    {
+      "name": "Ten-acious Ds",
+      "color": "olive",
+      "description": "Can you name the ten-letter word beginning with the letter D from the given clues?",
+      "questions": [
+        {
+          "question": "A factory where strong alcoholic drinks like whiskey or rum are produced.",
+          "answer": "Distillery"
+        },
+        {
+          "question": "Extreme indulgence in sex, drugs and alcohol.",
+          "answer": "Debauchery"
+        },
+        {
+          "question": "“This is a work of fiction. Any resemblance to actual persons, living or dead or actual events is purely coincidental” is an example of one.",
+          "answer": "Disclaimer"
+        },
+        {
+          "question": "Type of audio effect that The Kinks discovered by slashing a speaker with a razor blade.",
+          "answer": "Distortion"
+        },
+        {
+          "question": "Capital city of North Rhine-Westphalia, the most populous state of Germany.",
+          "answer": "Düsseldorf"
+        }
+      ]
+    },
+    {
+      "name": "Awesome Sauce",
+      "color": "red",
+      "description": "We’ve given these questions a fair shake.",
+      "questions": [
+        {
+          "question": "What is the Spanish word for sauce?",
+          "answer": "Salsa"
+        },
+        {
+          "question": "An icon of British culture, HP Sauce is named after what landmark? ",
+          "answer": "Houses of Parliament"
+        },
+        {
+          "question": "Tartare sauce’s ingredients typically consist of mayonnaise, shallots and the pickled buds of what bush plant native to the Mediterranean and some parts of Asia?",
+          "answer": "Capers"
+        },
+        {
+          "question": "What sauce, invented in 1868, was part of the US military C-rations during the Vietnam War?",
+          "answer": "Tabasco Sauce"
+        },
+        {
+          "question": "The original McDonald’s Chicken McNuggets were accompanied by four sauces - honey, sweet and sour, barbeque and what other?",
+          "answer": "Mustard (Hot mustard)"
+        }
+      ]
+    },
+    {
+      "name": "Country of Origin",
+      "color": "pink",
+      "description": "Can you name the country in which these musicians were born?",
+      "questions": [
+        {
+          "question": "Ravi Shankar",
+          "answer": "India"
+        },
+        {
+          "question": "Bob Marley ",
+          "answer": "Jamaica"
+        },
+        {
+          "question": "Enya",
+          "answer": "Ireland"
+        },
+        {
+          "question": "Björk",
+          "answer": "Iceland"
+        },
+        {
+          "question": "Fela Kuti",
+          "answer": "Nigeria"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00097",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Liar Liar",
+      "description": "Honesty is the best policy. ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In the 1997 film Liar, Liar what job does Jim Carrey's character have?",
+          "answer": "Lawyer"
+        },
+        {
+          "question": "Most polygraph tests measure blood pressure, heart rate, sweat and what other physiological activity?",
+          "answer": "Respiratory rate"
+        },
+        {
+          "question": "Bernie Madoff and Lil' Kim have both been convicted of what crime?",
+          "answer": "Perjury"
+        },
+        {
+          "question": "What fictional character's nose grows when he tells a lie?",
+          "answer": "Pinocchio"
+        },
+        {
+          "question": "Did Richard Nixon or Bill Clinton say \"I was not lying. I said things that later on seemed to be untrue.\"? ",
+          "answer": "Richard Nixon"
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "description": "Sometimes we get emotional over fonts.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Is Times New Roman a serif or sans-serif typeface?",
+          "answer": "Serif"
+        },
+        {
+          "question": "Which German industrial designer's work with the consumer products company Braun inspired Apple's first-generation iPod?",
+          "answer": "Dieter Rams"
+        },
+        {
+          "question": "What name is given to a color scheme made up of different tones, shades and tints within a specific hue?",
+          "answer": "Monochromatic"
+        },
+        {
+          "question": "In 1971, student Carolyn Davidson received only $35 to design what iconic logo?",
+          "answer": "Nike swoosh"
+        },
+        {
+          "question": "Ray and Charles Eames were two of the most iconic designers of what design movement?",
+          "answer": "Mid-century modern"
+        }
+      ]
+    },
+    {
+      "name": "Films by quote",
+      "description": "Can you name the film based on the following quotes? We'll give you the year to help you out!",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Life moves pretty fast. If you don't stop and look around once in awhile, you could miss it. (1986)",
+          "answer": "Ferris Bueller's Day Off"
+        },
+        {
+          "question": "Someday, and that day may never come, I will call upon you to do a service for me. But until that day, accept this justice as a gift on my daughter's wedding day. (1972)",
+          "answer": "The Godfather"
+        },
+        {
+          "question": "And don't forget... I'm also just a girl, standing in front of a boy, asking him to love her. (1999)",
+          "answer": "Notting Hill "
+        },
+        {
+          "question": "Language is the foundation of civilisation. It is the glue that holds the people together, it is the first weapon drawn in a conflict. (2016)",
+          "answer": "Arrival"
+        },
+        {
+          "question": "I don't know who you are. I don't know what you want. If you are looking for ransom, I can tell you I don't have money. But what I do have are a very particular set of skills. (2008)",
+          "answer": "Taken"
+        }
+      ]
+    },
+    {
+      "name": "Electricity",
+      "description": "It's time to flick the switch.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What machines are used in hospitals to measure the electricity flowing through a patient’s heart, displaying a line that spikes with every heartbeat?",
+          "answer": "Electrocardiogram (ECG) machines"
+        },
+        {
+          "question": "Electric Catfish are native to what continent? ",
+          "answer": "Africa"
+        },
+        {
+          "question": "ARP Odyssey, Moog Minimoog and Korg M1 are all types of what?",
+          "answer": "Synthesizers"
+        },
+        {
+          "question": "What electrical term was commonly used by media and politicians when referring to short lockdowns during the early stages of the COVID-19 pandemic?",
+          "answer": "Circuit breaker"
+        },
+        {
+          "question": "The unit of measurement watt is named after James Watt who is best known for his improvements to what invention?",
+          "answer": "Steam engine"
+        }
+      ]
+    },
+    {
+      "name": "Odd Model Out",
+      "description": "Quickfire time: can you name the car model that is the odd one out in the following groups?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Wrangler, Grand Cherokee, Defender, Compass",
+          "answer": "Defender (Land Rover - all other models are Jeep)"
+        },
+        {
+          "question": "Civic, Camry, Prius, Corolla",
+          "answer": "Civic (Honda - all other models are Toyota)"
+        },
+        {
+          "question": "Polo, Golf, Mirage, Tiguan",
+          "answer": "Mirage (Mitsubishi - all other models are Volkswagon)"
+        },
+        {
+          "question": "Malibu, Corvette, Mustang, Tahoe",
+          "answer": "Mustang (Ford - all other models are Chevrolet)"
+        },
+        {
+          "question": "Model 3, Model X, Model Y, Model Z",
+          "answer": "Model Z (Doesn't exist - all other models are Tesla)"
+        }
+      ]
+    }
+  ]
+}

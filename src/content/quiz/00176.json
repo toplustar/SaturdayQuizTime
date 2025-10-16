@@ -1,0 +1,141 @@
+{
+  "id": "00176",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Sport & Games",
+      "description": "Let’s kick things off.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Matildas star Mary Fowler plays for what English Women’s Super League club?",
+          "answer": "Manchester City"
+        },
+        {
+          "question": "What country won the 2023 Rugby World Cup?",
+          "answer": "South Africa"
+        },
+        {
+          "question": "Wild World, City Folk and New Horizons are all instalments in what video game series?",
+          "answer": "Animal Crossing"
+        },
+        {
+          "question": "Assuming both cards are different suits, what number card paired with a 2 is considered the worst starting hand in a game of Texas Hold ‘Em poker?",
+          "answer": "7"
+        },
+        {
+          "question": "What piece of sporting equipment would you use if you were playing a game of Pickleball?",
+          "answer": "Racket or paddle"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "description": "Warming you up for our new weekly Crossword - available today!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "“Acca Dacca” is an affectionate slang term for what Australian band?",
+          "answer": "AC/DC"
+        },
+        {
+          "question": "What six-letter verb is also the name of a European language when the first letter is capitalised?",
+          "answer": "polish → Polish (Will also accept french → French)"
+        },
+        {
+          "question": "What word can precede break, felt and beat to form three new words?",
+          "answer": "Heart (heartbreak, heartfelt, heartbeat)"
+        },
+        {
+          "question": "The name of what beach-side suburb in Adelaide is a palindrome?",
+          "answer": "Glenelg"
+        },
+        {
+          "question": "What letter of the alphabet occurs the most times as the penultimate letter in country names?",
+          "answer": "I (47 times)"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "description": "It’s a coin toss.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which side of the road do more countries drive on - the left or the right?",
+          "answer": "Right (163 countries to 76 that use the left side)"
+        },
+        {
+          "question": "As the crow flies, which city is closer to Melbourne - Adelaide or Sydney?",
+          "answer": "Adelaide (654km away, Sydney is 712km)"
+        },
+        {
+          "question": "Who spent more time in the position of a world leader - Franklin D. Roosevelt or Sir Robert Menzies?",
+          "answer": "Sir Robert Menzies (18 years to Roosevelt’s 12)"
+        },
+        {
+          "question": "As of October 2023, which social media app has more active users - TikTok or Instagram?",
+          "answer": "Instagram (2 billion to TikTok’s 1.22 billion)"
+        },
+        {
+          "question": "Before 2023, which franchise has released the most live-action feature films - Star Wars or Star Trek?",
+          "answer": "Star Trek (13 to Star Wars’ 11)"
+        }
+      ]
+    },
+    {
+      "name": "Science & Nature",
+      "description": "Some questions about things discovered by people who asked questions.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "“If it’s brown, lay down. If it’s black, fight back. If it’s white, goodnight” is a mnemonic phrase referring to what type of animal?",
+          "answer": "Bears"
+        },
+        {
+          "question": "From the Greek for “twig”, what is the word for a plant or animal made from a portion of another (without sexual reproduction)?",
+          "answer": "Clone"
+        },
+        {
+          "question": "What insects live in a formicary?",
+          "answer": "Ants"
+        },
+        {
+          "question": "Of the three basic rock types, which is formed when pre-existing rocks are weathered and deposited elsewhere?",
+          "answer": "Sedimentary"
+        },
+        {
+          "question": "Number 43 on the Periodic Table, Technetium, was the first element to be what?",
+          "answer": "Synthesised (Artificially produced)"
+        }
+      ]
+    },
+    {
+      "name": "First Episodes",
+      "description": "Can you name the TV show from the title of its first episode?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Skeleton On The Dunny (1990)",
+          "answer": "Round the Twist"
+        },
+        {
+          "question": "The One Where It All Began (1994)",
+          "answer": "Friends"
+        },
+        {
+          "question": "Space Pilot 3000 (1999)",
+          "answer": "Futurama"
+        },
+        {
+          "question": "A Study in Pink (2010)",
+          "answer": "Sherlock"
+        },
+        {
+          "question": "Red Light, Green Light (2021)",
+          "answer": "Squid Game"
+        }
+      ]
+    }
+  ]
+}

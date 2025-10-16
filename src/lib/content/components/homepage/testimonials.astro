@@ -1,0 +1,33 @@
+---
+import { getCollection } from "astro:content";
+
+const testimonials = await getCollection("homepage-testimonials");
+---
+
+<div
+  class="relative z-10 -mb-6 -mt-6 overflow-x-hidden rounded-t-3xl bg-theme-green px-4 py-12 text-utility-black xl:-mb-24 xl:-mt-12 xl:rounded-t-[3rem]"
+>
+  <h2
+    class="text-center font-heading text-4xl dark:text-utility-black lg:text-6xl"
+  >
+    Join the (fan) club
+  </h2>
+  <ul
+    class="-mx-4 mt-10 grid grid-cols-1 gap-4 overflow-x-auto px-4 md:grid-cols-2 xl:grid-cols-4"
+  >
+    {
+      testimonials.map((testimonial) => (
+        <li class="relative flex shrink-0 snap-start flex-col rounded-3xl bg-background p-4 py-8 text-foreground xl:w-auto xl:rounded-b-none xl:pb-24">
+          <div class="flex grow flex-col px-4 text-left">
+            <h3 class="quote leading-1 text-balance indent-[-0.8rem] font-heading text-2xl xl:leading-none">
+              “{testimonial.data.quote}”
+            </h3>
+            <p class="xl:leading-1 mt-auto text-balance pt-5 font-subheading text-base leading-[0.9]">
+              &mdash; {testimonial.data.author}
+            </p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</div>

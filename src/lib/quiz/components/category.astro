@@ -1,0 +1,42 @@
+---
+import type { QuizCategory } from "~/lib/core/content";
+import CategoryMobileHeader from "./category_mobile_header.vue";
+import { md_to_html } from "~/lib/core/markdown";
+
+interface Props {
+  category: QuizCategory;
+}
+
+const { category } = Astro.props;
+const description = md_to_html(category.description);
+---
+
+<div
+  class="-mt-6 pb-10 lg:mt-10 lg:grid lg:grid-flow-dense lg:grid-cols-12 lg:gap-10"
+  style={{ "--accent-color": `var(--color-theme-${category.color})` }}
+>
+  <div
+    class="rounded-t-3xl bg-accent px-12 py-4 pb-32 text-utility-black lg:col-span-4 lg:aspect-[3/4] lg:rounded-b-3xl lg:py-8"
+  >
+    <div class="text-center">
+      <h2 class="mt-0 text-balance break-words font-heading text-4xl">
+        {category.name}
+      </h2>
+      <p
+        class="mt-10 space-y-4 text-balance font-subheading text-lg leading-none"
+        set:html={description}
+      />
+      {
+        category.guest && (
+          <div class="items-top mt-4 flex justify-center font-subheading italic leading-none">
+            <h3 class="inline-block">{category.guest}</h3>
+          </div>
+        )
+      }
+    </div>
+  </div>
+
+  <CategoryMobileHeader name={category.name} client:visible>
+    <slot />
+  </CategoryMobileHeader>
+</div>

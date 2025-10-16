@@ -1,0 +1,142 @@
+{
+  "id": "f7vf27",
+  "color": "green",
+  "title": "Anna Quiz",
+  "categories": [
+    {
+      "name": "General life",
+      "color": "red",
+      "description": "This is the famous general knowledge round, we will have general questions about Annas life just to get us started.",
+      "questions": [
+        {
+          "question": "What was the name of Anna's first hockey team?",
+          "answer": "Orana Renegades"
+        },
+        {
+          "question": "What is the name of the town Anna's Greek family is from?",
+          "answer": "Akrata"
+        },
+        {
+          "question": "Where is Anna's best vein?",
+          "answer": "The ankle vein (if you didn't get this be glad you haven't heard the story)"
+        },
+        {
+          "question": "What degree did Anna study?",
+          "answer": "Double degree in biomedical science and textile arts"
+        },
+        {
+          "question": "What is the best possible compliment you can receive from Anna?",
+          "answer": "You're so smart and handsome"
+        }
+      ]
+    },
+    {
+      "name": "Annas favourites",
+      "color": "yellow",
+      "description": "Life is like a box of chocolates you never know what you will get but we all have some favourites.",
+      "questions": [
+        {
+          "question": "What is Anna's favourite movie?",
+          "answer": "Fifth Element"
+        },
+        {
+          "question": "What is Anna's favourite food?",
+          "answer": "Cake (custard will also be accepted)"
+        },
+        {
+          "question": "What is Anna's favourite colour?",
+          "answer": "Green"
+        },
+        {
+          "question": "Who does Anna like more: Mika or Nick?",
+          "answer": "Mika"
+        },
+        {
+          "question": "Who does Mika like more: Nick or Anna?",
+          "answer": "Unfortunately the answer is Anna :("
+        }
+      ]
+    },
+    {
+      "name": "Music and entertainment round!",
+      "color": "pink",
+      "description": "If this wasn't a text based quiz, the first question would be demonstrating the moves to Zorba the Greek.",
+      "questions": [
+        {
+          "question": "We all have a guilty pleasure, what is Anna's?",
+          "answer": "Dawson's Creek"
+        },
+        {
+          "question": "_Hands, knees, please_. Anna knows the song for these lyrics, do you?",
+          "answer": "Tangerine - Glass Animals (easily learnt on a 7 hour car trip when played on repeat)"
+        },
+        {
+          "question": "What instrument did Anna learn growing up?",
+          "answer": "Violin (She is very good but just doesn't tell anyone)"
+        },
+        {
+          "question": "Name one of the three albums Anna would listen to for the rest of her life",
+          "answer": "Channel Orange, Rumors, Circles"
+        },
+        {
+          "question": "Who is the best character in Mario 3D World?",
+          "answer": "Anna thinks it is Peach but she is wrong and it is actually Rosalina"
+        }
+      ]
+    },
+    {
+      "name": "Is it Anna?",
+      "color": "blue",
+      "description": "It's Anna!! Do you trust yourself? Are all the answers Anna?",
+      "questions": [
+        {
+          "question": "Who has the cutest pudgy face?",
+          "answer": "Anna"
+        },
+        {
+          "question": "Who is in charge of the plant placement in the house?",
+          "answer": "Anna"
+        },
+        {
+          "question": "How do you say Annas name?",
+          "answer": "Anna"
+        },
+        {
+          "question": "Who was it?",
+          "answer": "It wasp me, a bonus point will be awarded if Anna Bee was mentioned while guessing"
+        },
+        {
+          "question": "Who is the biggest baby?",
+          "answer": "Nick"
+        }
+      ]
+    },
+    {
+      "name": "Random trivia",
+      "color": "gold",
+      "description": "Similar to the general knowledge round but is a list of facts that Anna does know, hopefully you know as well!",
+      "questions": [
+        {
+          "question": "What is the capital of Kazakhstan?",
+          "answer": "Astana"
+        },
+        {
+          "question": "Do you know the rules for beer for life?",
+          "answer": "By reciting the rules of beer for life you are now playing beer for life."
+        },
+        {
+          "question": "What is the cure to everything?",
+          "answer": "Apple cider vinegar and lying in the sun"
+        },
+        {
+          "question": "Is it okay for one of you to look at the answer to the Saturday quiz and give the other person a hint and still count it correctly?",
+          "answer": "Yes"
+        },
+        {
+          "question": "Can you give me the translation of this greek phrase? θα με παντρευτείς",
+          "answer": "Will you marry me?"
+        }
+      ]
+    }
+  ]
+}

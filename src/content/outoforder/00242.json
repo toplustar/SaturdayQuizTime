@@ -1,0 +1,41 @@
+{
+  "id": "00242",
+  "axis": {
+    "top": "Faster",
+    "bottom": "Slower"
+  },
+  "startingOrder": [2, 5, 6, 1, 3, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Cheetah",
+      "value": "120 km/h"
+    },
+    {
+      "position": 3,
+      "name": "Lion",
+      "value": "80 km/h"
+    },
+    {
+      "position": 2,
+      "name": "Springbok",
+      "value": "88 km/h"
+    },
+    {
+      "position": 4,
+      "name": "Giraffe",
+      "value": "60 km/h"
+    },
+    {
+      "position": 6,
+      "name": "African Elephant",
+      "value": "40 km/h"
+    },
+    {
+      "position": 5,
+      "name": "Rhinoceros",
+      "value": "50 km/h"
+    }
+  ],
+  "disclaimer": "Based on top sprinting speed"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00080",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "The New Year",
+      "color": "yellow",
+      "description": "New year, same us.",
+      "questions": [
+        {
+          "question": "Which country is the host of the 2022 FIFA World Cup?",
+          "answer": "Qatar"
+        },
+        {
+          "question": "What is the latest month that Australia's federal election can be held in 2022?",
+          "answer": "May"
+        },
+        {
+          "question": "According to Chinese astrology, 2022 will be the year of what zodiac - Rooster, Tiger or Snake?",
+          "answer": "Tiger"
+        },
+        {
+          "question": "On 6 February Queen Elizabeth II will celebrate how many years on the throne?",
+          "answer": "70"
+        },
+        {
+          "question": "What is 2022 in Roman numerals?",
+          "answer": "MMXXII"
+        }
+      ]
+    },
+    {
+      "name": "The Balkans",
+      "description": "We've decided to join Novak on his return flight home.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Novak Djokovic is from which Balkan country?",
+          "answer": "Serbia"
+        },
+        {
+          "question": "Where does the Balkan region get its name - a mountain range, a former empire or a native plant?",
+          "answer": "Mountain range"
+        },
+        {
+          "question": "What is the name given to a grilled dish of finger sized sausages traditionally found in the Balkan countries?",
+          "answer": "Ćevapi (Ćevapčići)"
+        },
+        {
+          "question": "Which Balkan city was the main filming location for King's Landing in the television series Game of Thrones?",
+          "answer": "Dubrovnik (Croatia)"
+        },
+        {
+          "question": "What is the name of the body of water that separates the Italian Peninsula from the Balkans?",
+          "answer": "Adriatic Sea"
+        }
+      ]
+    },
+    {
+      "name": "Rats",
+      "description": "Just like rapid antigen tests these creatures can also be hard to find.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Are rats herbivores, carnivores or omnivores?",
+          "answer": "Omnivores"
+        },
+        {
+          "question": "In the 2007 film Ratatouille what is Remy's first job before he becomes a chef?",
+          "answer": "Food / poison checker"
+        },
+        {
+          "question": "Which television show set around Sydney Harbour starred Colin Friels and Catherine McClements?",
+          "answer": "Water Rats"
+        },
+        {
+          "question": "Rats have long been blamed for spreading the Black Death around Europe in what century?",
+          "answer": "1300s (14th century)"
+        },
+        {
+          "question": "What is the name of the mutant rat that is the adoptive father of the Teenage Mutant Ninja Turtles?",
+          "answer": "Splinter"
+        }
+      ]
+    },
+    {
+      "name": "Bread",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Pumpernickel is traditionally associated with what country?",
+          "answer": "Germany"
+        },
+        {
+          "question": "What kind of bread are you baking if you are using a starter made from a fermented mixture of flour and water?",
+          "answer": "Sourdough"
+        },
+        {
+          "question": "Which Italian bread's name translates to 'slipper'?",
+          "answer": "Ciabatta"
+        },
+        {
+          "question": "The first Baker's Delight was opened in which Australian state in 1980?",
+          "answer": "Victoria"
+        },
+        {
+          "question": "What do matzo, tortilla and roti all have in common?",
+          "answer": "They are all unleavened flatbreads"
+        }
+      ],
+      "description": "Everyone should be an expert on this by now."
+    },
+    {
+      "name": "Frontmen / Frontwomen",
+      "description": "Quickfire time! Can you name the lead singer of the following bands?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The Rolling Stones",
+          "answer": "Mick Jagger"
+        },
+        {
+          "question": "No Doubt",
+          "answer": "Gwen Stefani"
+        },
+        {
+          "question": "Midnight Oil",
+          "answer": "Peter Garrett"
+        },
+        {
+          "question": "The Supremes",
+          "answer": "Diana Ross"
+        },
+        {
+          "question": "The Doors",
+          "answer": "Jim Morrison"
+        }
+      ]
+    }
+  ]
+}

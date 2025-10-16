@@ -1,0 +1,25 @@
+---
+import Cart from "~/lib/shop/components/cart.vue";
+import BasicLayout from "~/lib/core/layouts/basic.astro";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<BasicLayout {title}>
+  {
+    Astro.locals.auth.user.role === "premium" && (
+      <div
+        slot="above-header"
+        class="bg-theme-yellow py-1 text-center text-sm uppercase text-utility-black"
+      >
+        Use code <span class="font-subheading">PREMIUM15</span> for 15% off
+      </div>
+    )
+  }
+  <slot />
+  <Cart client:load />
+</BasicLayout>

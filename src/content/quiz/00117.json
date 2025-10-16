@@ -1,0 +1,142 @@
+{
+  "id": "00117",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Cats & Swans",
+      "description": "Two great teams, but what do we know about the animals?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The theme song \"What's New Pussycat?\" for the 1965 film of the same name was performed by which Welsh singer?",
+          "answer": "Tom Jones"
+        },
+        {
+          "question": "Who composed the ballet Swan Lake?",
+          "answer": "Pyotr Ilyich Tchaikovsky"
+        },
+        {
+          "question": "Bambino, Donskoy and Sphynx are all cat breeds with what distinctive feature?",
+          "answer": "They are hairless"
+        },
+        {
+          "question": "Who wrote the swan-themed fairy tale The Ugly Duckling?",
+          "answer": "Hans Christian Andersen"
+        },
+        {
+          "question": "In what decade was *The Cat in the Hat* by Dr. Seuss first published?",
+          "answer": "1950s (1957)"
+        }
+      ]
+    },
+    {
+      "name": "Before or After",
+      "description": "We've been long overdue a 50/50 round.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Did John Howard become Prime Minister of Australia before or after the first iPod was released?",
+          "answer": "Before (John Howard became Prime Minister on 11 March 1996; the first iPod was released on 23 October 2001)"
+        },
+        {
+          "question": "Was Machu Picchu built before or after teaching began at Oxford University?",
+          "answer": "After (Machu Picchu was built sometime in the 1400s; teaching began at Oxford in the 1000s)"
+        },
+        {
+          "question": "Was Pearl Harbour attacked before or after the first McDonald’s was opened?",
+          "answer": "After (Pearl Harbour was attacked on 7 December 1941; the first McDonald’s was opened on 15 May 1940)"
+        },
+        {
+          "question": "Did Superman first appear in comics before or after Captain America first appeared in comics?",
+          "answer": "Before (Superman first appeared in June 1938; Captain America first appeared in March 1941)"
+        },
+        {
+          "question": "Did the first Coles open before or after the first Woolworths?",
+          "answer": "Before (the first Coles was opened on 9 April 1914; the first Woolworths was opened on 5 December 1924)"
+        }
+      ]
+    },
+    {
+      "name": "First Verse",
+      "color": "beige",
+      "description": "Can you name the song based on the lyrics from the first verse?",
+      "questions": [
+        {
+          "question": "Hello darkness, my old friend\nI've come to talk with you again",
+          "answer": "The Sound of Silence (Simon & Garfunkel)"
+        },
+        {
+          "question": "At first I was afraid, I was petrified\nKept thinking I could never live\nwithout you by my side",
+          "answer": "I Will Survive (Gloria Gaynor)"
+        },
+        {
+          "question": "As I walk through the valley of the shadow of death\nI take a look at my life and realize there's nothin' left",
+          "answer": "Gangsta's Paradise (Coolio)"
+        },
+        {
+          "question": "Just like the white winged dove\nSings a song, sounds like she's singing\nOoh, ooh, ooh",
+          "answer": "Edge of Seventeen (Stevie Nicks)"
+        },
+        {
+          "question": "Nants ingonyama bagithi Baba\nSithi uhm ingonyama\n(Yeah, ingonyama)",
+          "answer": "Circle of Life (Elton John)"
+        }
+      ]
+    },
+    {
+      "name": "Competitions",
+      "questions": [
+        {
+          "question": "Mary Berry, Paul Hollywood and Prue Leith are, or have been, judges on what TV cooking competition?",
+          "answer": "The Great British Bake Off"
+        },
+        {
+          "question": "In *The Hunger Games* books and films, how many districts compete in the annual Hunger Games?",
+          "answer": "12"
+        },
+        {
+          "question": "The 2000 mockumentary comedy film Best in Show is about what kind of competition?",
+          "answer": "Dog show"
+        },
+        {
+          "question": "Current Miss Universe Harnaaz Sandhu is from what country?",
+          "answer": "India"
+        },
+        {
+          "question": "In 2009 after a competition that received 48,000 entries, what name did Kraft reveal for their new Vegemite spead?",
+          "answer": "iSnack 2.0 (After universal criticism it was changed to Cheesybite)"
+        }
+      ],
+      "description": "Second place is just the first loser.",
+      "color": "purple"
+    },
+    {
+      "name": "Celebrities by Exes",
+      "description": "Quickfire time: can you name the celebrity based on their dating history?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Madonna, Robin Wright, Charlize Theron",
+          "answer": "Sean Penn"
+        },
+        {
+          "question": "Jake Gyllenhaal, Harry Styles, Tom Hiddleston",
+          "answer": "Taylor Swift"
+        },
+        {
+          "question": "Joe DiMaggio, Arthur Miller, Marlon Brando",
+          "answer": "Marilyn Monroe"
+        },
+        {
+          "question": "Tate Donovan, Matthew McConaughey, Ryan Gosling",
+          "answer": "Sandra Bullock"
+        },
+        {
+          "question": "Gwyneth Paltrow, Jennifer Aniston, Angelina Jolie",
+          "answer": "Brad Pitt"
+        }
+      ],
+      "guest": "Thanks to Lucia for this category idea!"
+    }
+  ]
+}

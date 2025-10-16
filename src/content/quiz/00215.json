@@ -1,0 +1,141 @@
+{
+  "id": "00215",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "It’s Brat",
+      "color": "green",
+      "description": "It’s a state of mind.",
+      "questions": [
+        {
+          "question": "In July 2024, singer Charli XCX posted on X (Twitter) that who is brat?",
+          "answer": "Kamala (Kamala Harris)"
+        },
+        {
+          "question": "Bratislava is the capital city of which European country?",
+          "answer": "Slovakia"
+        },
+        {
+          "question": "What is a “brattice” - a tool used by geologists to measure soil composition, a piece of equipment used in vineyards to support vine growth or a partition used to control air ventilation in a mine?",
+          "answer": "A partition used to control air ventilation in a mine"
+        },
+        {
+          "question": "With its popularity peaking in the mid-1980s and known as the Brumby in Australia, which Japanese automaker produced the BRAT model?",
+          "answer": "Subaru (BRAT was an acronym for “Bi-drive Recreational All-terrain Transporter”)"
+        },
+        {
+          "question": "Bratwurst sausage is commonly served as a side to what traditional Swiss fried potato dish?",
+          "answer": "Rösti"
+        }
+      ]
+    },
+    {
+      "name": "YouTubers",
+      "color": "red",
+      "description": "Influencers assemble!",
+      "questions": [
+        {
+          "question": "Known for his elaborate giveaways and jaw-dropping challenges, which YouTuber has over 300 million subscribers as of July 2024, the most of any users?",
+          "answer": "Mr. Beast"
+        },
+        {
+          "question": "Outlined in the title of her popular YouTube webseries, English comedian and presenter Amelia Dimoldenberg goes on ‘dates’ with celebrities in what type of eatery?",
+          "answer": "Chicken shop"
+        },
+        {
+          "question": "Known for his ocker commentary on wildlife, sport and the odd TV show or movie, Australian Ethan Marrell is better known under what alias that’s also his YouTube channel name?",
+          "answer": "Ozzy Man Reviews"
+        },
+        {
+          "question": "Famous for her “day-in-the-life” style content, which YouTuber has gone on to be an ambassador for Louis Vuitton and Cartier?",
+          "answer": "Emma Chamberlain"
+        },
+        {
+          "question": "First finding fame on YouTube as RackaRacka, South Australian brothers Danny and Michael Philippou went on to international success as the directors of what 2022 horror film?",
+          "answer": "Talk To Me"
+        }
+      ]
+    },
+    {
+      "name": "Latin Law",
+      "color": "purple",
+      "description": "Can you name the Latin terms common in law from the following clues?",
+      "questions": [
+        {
+          "question": "Legal work provided free of charge, in particular to clients who may be in need.\n(3 + 4 letters)",
+          "answer": "Pro bono"
+        },
+        {
+          "question": "A prefix to indicate that something resembles but is not actually like a certain thing.\n(5 letters)",
+          "answer": "Quasi"
+        },
+        {
+          "question": "An individual’s way of working which represents a discernible pattern.\n(5 + 8 letters)",
+          "answer": "Modus Operandi"
+        },
+        {
+          "question": "To be elsewhere or at another place.\n(5 letters)",
+          "answer": "Alibi"
+        },
+        {
+          "question": "A written statement where the contents are sworn or affirmed to be true.\n(9 letters)",
+          "answer": "Affidavit"
+        }
+      ]
+    },
+    {
+      "name": "The Bronze Age",
+      "color": "olive",
+      "description": "Ah, the good (very) old days.",
+      "questions": [
+        {
+          "question": "Created during the Bronze Age and thought to be first used for pottery is what invention now referenced in a popular idiom?",
+          "answer": "The wheel (Don’t reinvent it!)"
+        },
+        {
+          "question": "In a timeline of prehistory, the Bronze Age period is situated between the Stone and which other Age?",
+          "answer": "Iron (Age)"
+        },
+        {
+          "question": "One of the first Bronze Age societies in the world, what historical region of West Asia now includes parts of present-day Iran, Türkiye and Syria?",
+          "answer": "Mesopotamia"
+        },
+        {
+          "question": "Used to create the Age’s signature weapons and tools, bronze was created by mixing which two metals together?",
+          "answer": "Tin & Copper"
+        },
+        {
+          "question": "Thriving throughout the Bronze Age, which ancient civilisation ruled over the now Greek island of Crete? ",
+          "answer": "Minoan (Civilisation)"
+        }
+      ]
+    },
+    {
+      "name": "Animal Logos",
+      "color": "beige",
+      "description": "We’ll give you the company or organisation, you tell us the animal included in their logo.",
+      "questions": [
+        {
+          "question": "World Wildlife Fund",
+          "answer": "Giant Panda"
+        },
+        {
+          "question": "US Democratic Party",
+          "answer": "Donkey"
+        },
+        {
+          "question": "Slazenger",
+          "answer": "(Black) Panther"
+        },
+        {
+          "question": "Swarovski",
+          "answer": "Swan"
+        },
+        {
+          "question": "Lamborghini",
+          "answer": "Bull"
+        }
+      ]
+    }
+  ]
+}

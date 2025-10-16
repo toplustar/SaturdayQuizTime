@@ -1,0 +1,1 @@
+alter table "public"."users" alter column "supertokens_id" drop not null

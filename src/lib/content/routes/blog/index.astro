@@ -1,0 +1,56 @@
+---
+import { link } from "astro-typed-links/link";
+import { getCollection } from "astro:content";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { AU_LOCALE } from "~/lib/core/constants";
+
+const posts = (await getCollection("posts"))
+  .slice()
+  .sort((a, b) => +b.data.date - +a.data.date);
+---
+
+<Layout title="Blog">
+  <main>
+    <div class="mx-auto mt-12 max-w-xl px-4">
+      <div>
+        <h1
+          class="mt-0 text-balance text-center font-heading text-4xl lg:text-7xl"
+        >
+          Saturday Blog Time
+        </h1>
+        <h2 class="mt-4 text-center lg:mt-8">
+          Infrequent musings about quizzes, puzzles and adjacent topics. Not
+          just on Saturdays.
+        </h2>
+      </div>
+      <ul class="mt-5 lg:mt-10">
+        {
+          posts.map(({ id, data: { date, title, excerpt } }) => (
+            <li class="group relative flex flex-col items-center py-10 first:border-t-0">
+              <h3 class="text-center font-subheading text-sm uppercase lg:text-base">
+                {new Intl.DateTimeFormat(AU_LOCALE, {
+                  day: "2-digit",
+                  month: "long",
+                  year: "numeric",
+                }).format(new Date(date))}
+              </h3>
+              <h2 class="mt-1 text-balance text-center font-heading text-4xl lg:text-6xl">
+                {title}
+              </h2>
+              <div class="mt-5 text-center font-body lg:text-base">
+                {excerpt}
+              </div>
+              <a
+                href={link("/blog/[slug]/", { params: { slug: id } })}
+                class="button button-primary static mt-5 text-lg"
+              >
+                Read more
+                <span class="absolute inset-0" />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </main>
+</Layout>

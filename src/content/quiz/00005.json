@@ -1,0 +1,141 @@
+{
+  "id": "00005",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Music",
+      "description": "How we've gone four issues without Music as a category we don't know but here it is.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which female artist released her 8th studio album titled 'Folklore' this month?",
+          "answer": "Taylor Swift"
+        },
+        {
+          "question": "What song opens with the line “Please allow me to introduce myself, I’m a man of wealth and taste.”?",
+          "answer": "Sympathy for the Devil (The Rolling Stones)"
+        },
+        {
+          "question": "How many band members were in the Fleetwood Mac lineup when they released their hit record Rumours?",
+          "answer": "Five (Mick Fleetwood, John McVie, Christine McVie, Lindsay Buckingham, Stevie Nicks)"
+        },
+        {
+          "question": "Who was the most streamed artist on Spotify for the decade 2010-2019? ",
+          "answer": "Drake"
+        },
+        {
+          "question": "What is the only Triple J Hottest 100 winner where the artist and title both contain just one word?",
+          "answer": "Oasis - Wonderwall (1995)"
+        }
+      ]
+    },
+    {
+      "name": "Second Best",
+      "description": "First is the worst, second is the best. Third is irrelevant.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which golfer holds the record for the second most US Masters wins?",
+          "answer": "Tiger Woods!!! (5, Jack Nicklaus is first with 6)"
+        },
+        {
+          "question": "Neil Armstrong was famously the first person to set foot on the moon. Who was second, 19 minutes later?",
+          "answer": "Buzz Aldrin"
+        },
+        {
+          "question": "In the history of the summer Olympic Games, which country has finished second the most times on the final medal tally?",
+          "answer": "The USA - 8 times (The USA have also finished first the most - 17 times)"
+        },
+        {
+          "question": "What is the second highest mountain in the world, after Mount Everest?",
+          "answer": "K2"
+        },
+        {
+          "question": "Cristiano Ronaldo is the most-followed person on Instagram. Who is second?",
+          "answer": "Ariana Grande (196m, Cristiano Ronaldo has 233m)"
+        }
+      ]
+    },
+    {
+      "name": "Masks",
+      "description": "We could not keep up the masquerade any longer - we've caved and gone with a topical category.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What is the name of a 1986 musical written by Andrew Lloyd Webber that features the character Christine?",
+          "answer": "The Phantom of the Opera"
+        },
+        {
+          "question": "What city in Italy is known for the masks people wear when celebrating Carnival?",
+          "answer": "Venice"
+        },
+        {
+          "question": "In the 1991 film Point Break, the antagonists rob banks wearing rubber masks depicting what?",
+          "answer": "Former US Presidents (Jimmy Carter, Richard Nixon, Ronald Reagan, and Lyndon B. Johnson)"
+        },
+        {
+          "question": "What is the Channel 10 reality TV show hosted by Osher Günsberg whose first season included Lindsay Lohan and Dannii Minogue?",
+          "answer": "The Masked Singer"
+        },
+        {
+          "question": "In the Teenage Mutant Ninja Turtles comics, Casey Jones wears what type of mask to conceal his identity?",
+          "answer": "Hockey mask"
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "description": "Atoms, physics, bunsen burners etc. You know - the stuff people used to believe in.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What is the collective term for substances such as coal, oil and natural gas, which produce carbon dioxide when burned?",
+          "answer": "Fossil fuels"
+        },
+        {
+          "question": "Rose gold gains its colour from adding which metal to the gold?",
+          "answer": "Copper"
+        },
+        {
+          "question": "Which of the following is not an element on the periodic table? Moscovium, Einsteinium or Adamantium?",
+          "answer": "Adamantium"
+        },
+        {
+          "question": "A candela (cd) is a unit of measurement for what?",
+          "answer": "Luminous intensity"
+        },
+        {
+          "question": "What is Allergology the study of?",
+          "answer": "Allergies (and hypersensitivity of the immune system)"
+        }
+      ]
+    },
+    {
+      "name": "Brand Slogans",
+      "description": "Suprise surprise it's quick-fire time. Can you name the brand based on the following slogans?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Zoom Zoom",
+          "answer": "Mazda"
+        },
+        {
+          "question": "Melts in your mouth, not in your hands",
+          "answer": "M&Ms"
+        },
+        {
+          "question": "All the news that's fit to print",
+          "answer": "The New York Times"
+        },
+        {
+          "question": "Belong anywhere",
+          "answer": "Airbnb"
+        },
+        {
+          "question": "Impossible is nothing",
+          "answer": "Adidas"
+        }
+      ]
+    }
+  ]
+}

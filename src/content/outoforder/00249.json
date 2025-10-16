@@ -1,0 +1,51 @@
+{
+  "id": "00249",
+  "axis": {
+    "top": "More units sold in 2024",
+    "bottom": "Fewer units sold in 2024"
+  },
+  "startingOrder": [6, 8, 7, 1, 3, 2, 5, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Ford Ranger",
+      "value": "62,392 units"
+    },
+    {
+      "position": 2,
+      "name": "Toyota HiLux",
+      "value": "53,499 units"
+    },
+    {
+      "position": 3,
+      "name": "Isuzu D-Max",
+      "value": "30,194 units"
+    },
+    {
+      "position": 7,
+      "name": "Tesla Model Y ",
+      "value": "21,253 units"
+    },
+    {
+      "position": 5,
+      "name": "Mazda CX-5",
+      "value": "22,835 units"
+    },
+    {
+      "position": 6,
+      "name": "Kia Sportage",
+      "value": "22,210 units"
+    },
+    {
+      "position": 4,
+      "name": "Mitsubishi Outlander",
+      "value": "27,613 units"
+    },
+    {
+      "position": 8,
+      "name": "Toyota Camry",
+      "value": "15,401 units"
+    }
+  ],
+  "disclaimer": "Based on new car sales in Australia."
+}

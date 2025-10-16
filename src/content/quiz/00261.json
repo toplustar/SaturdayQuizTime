@@ -1,0 +1,141 @@
+{
+  "id": "00261",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Night Mode",
+      "description": "Blessed winter solstice to you, children of the darkness!",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Nyx is the primordial goddess of night in which ancient mythology?",
+          "answer": "Greek"
+        },
+        {
+          "question": "What is the three-letter initialism for the phase of sleep when most dreaming happens?",
+          "answer": "REM (Rapid Eye Movement)"
+        },
+        {
+          "question": "As mentioned in a rhyme that begins “Remember, remember”, Guy Fawkes Night is celebrated in the UK on what date each year?",
+          "answer": "5th of November"
+        },
+        {
+          "question": "M. Night Shyamalan has directed six films with one-word titles – name two of them.",
+          "answer": "Two of: Unbreakable, Signs, Glass, Split, Old, and Trap"
+        },
+        {
+          "question": "Derived from the Latin for evening, which gin-and-vodka cocktail is named after a Bond girl?",
+          "answer": "Vesper (for Vesper Lynd)"
+        }
+      ]
+    },
+    {
+      "name": "Vroom Vroom",
+      "description": "You got a fast car.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "At the petrol bowser, what does the E in E10 stand for?",
+          "answer": "Ethanol (the 10 refers to the maximum percentage of ethanol)"
+        },
+        {
+          "question": "Which Japanese car company's logo features six four-pointed stars?",
+          "answer": "Subaru"
+        },
+        {
+          "question": "Initially operating as a leather and saddlery business, Australian automotive company Holden was founded in which Australian city?",
+          "answer": "Adelaide"
+        },
+        {
+          "question": "Seen on stretches of highways in the Northern Territory, what is the highest legal speed limit on Australian roads?",
+          "answer": "130km/h"
+        },
+        {
+          "question": "Which classic American car brand owned by General Motors will field the 11th team in Formula 1 from 2026?",
+          "answer": "Cadillac"
+        }
+      ]
+    },
+    {
+      "name": "Common Ground",
+      "description": "We'll give you two clues. The last word of the first clue's answer is the first word of the second clue's answer.\n\ne.g. Solid carbon dioxide AND the thing we all scream for = “Dry ICE Cream”",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "A collective of experts AND a sleeveless shirt.",
+          "answer": "Think TANK top"
+        },
+        {
+          "question": "Recently retired ABC election analyst AND someone with a knack for gardening.",
+          "answer": "Antony GREEN thumb"
+        },
+        {
+          "question": "Zombie apocalypse TV show with over 10 seasons AND a 90s film starring Robin Williams and Ethan Hawke.",
+          "answer": "The Walking DEAD Poets Society"
+        },
+        {
+          "question": "A reliable stock investment worth holding on to AND a grudge or feeling of resentment over a perceived slight.",
+          "answer": "Blue CHIP on your shoulder"
+        },
+        {
+          "question": "Coastal town on the easternmost point of mainland Australia AND a 1961 failed military landing operation in Cuba. ",
+          "answer": "Byron BAY of Pigs (Invasion)"
+        }
+      ]
+    },
+    {
+      "name": "Numbers Game",
+      "description": "Count me in.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "How many dots in total are there on a standard six-sided die?",
+          "answer": "21"
+        },
+        {
+          "question": "In the mid-2000s, MySpace allowed users to select and rank up to how many \"top friends\" on their profile page?",
+          "answer": "8"
+        },
+        {
+          "question": "The US flag contains how many horizontal stripes?",
+          "answer": "13 (7 red and 6 white)"
+        },
+        {
+          "question": "The word *score* is also used as a term for what number?",
+          "answer": "20"
+        },
+        {
+          "question": "A ream of paper typically contains how many sheets?",
+          "answer": "500 (formerly 480)"
+        }
+      ]
+    },
+    {
+      "name": "Taste In Music",
+      "description": "Complete the song lyric with the missing foodstuffs.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Men at Work: \n\n“He just smiled and gave me a ___”",
+          "answer": "Vegemite sandwich (“Land Down Under”)"
+        },
+        {
+          "question": "DNCE: \n\n“I keep on hoping we’ll eat ___ by the ocean”",
+          "answer": "Cake (“Cake By The Ocean”)"
+        },
+        {
+          "question": "Katy Perry: \n\n“Sun-kissed skin, so hot we’ll melt your ___”",
+          "answer": "Popsicle (“California Gurls”)"
+        },
+        {
+          "question": "Lil Wayne: \n\n“Real Gs move in silence like ___”",
+          "answer": "Lasagna (“6 Foot 7 Foot”)"
+        },
+        {
+          "question": "Harry Nilsson: \n\n“You put the ___ in the coconut and drink ‘em both up”",
+          "answer": "Lime (“Coconut”)"
+        }
+      ]
+    }
+  ]
+}

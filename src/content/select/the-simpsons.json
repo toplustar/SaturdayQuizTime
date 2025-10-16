@@ -1,0 +1,169 @@
+{
+  "id": "the-simpsons",
+  "title": "The Simpsons",
+  "description": "If you try your best and fail miserably, then the lesson is.. never try!",
+  "categories": [
+    {
+      "name": "Facts & Figures",
+      "description": "Just 5 questions from over 30 seasons and 700 episodes.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Before spinning off into their own prime-time show, The Simpsons first appeared on television as “The Simpsons Shorts” on what sketch comedy show?",
+          "answer": "The Tracey Ullman Show"
+        },
+        {
+          "question": "The Simpsons live on Evergreen Terrace, residing at what number?",
+          "answer": "742"
+        },
+        {
+          "question": "Which Oscar-nominated composer created the iconic theme music for The Simpsons in just two days?",
+          "answer": "Danny Elfman"
+        },
+        {
+          "question": "Which character has more “points” in their standard hairstyle - Lisa or Bart?",
+          "answer": "Bart (9 points, Lisa has 8)"
+        },
+        {
+          "question": "Which recurring character, designed to resemble Homer, was originally intended to be revealed as his alter ego?",
+          "answer": "Krusty the Klown"
+        }
+      ]
+    },
+    {
+      "name": "Complete the Quote",
+      "description": "Fill in the blanks to complete these classic Simpsons quotes.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "“Everything’s coming up ________!”",
+          "answer": "Milhouse"
+        },
+        {
+          "question": "“You don't win friends with _____.”",
+          "answer": "Salad"
+        },
+        {
+          "question": "“Me fail English? That's _________!”",
+          "answer": "Unpossible"
+        },
+        {
+          "question": "”I didn’t think it was physically possible, but this both sucks and _____.”",
+          "answer": "Blows"
+        },
+        {
+          "question": "“Don't Blame Me. I voted for _____.”",
+          "answer": "Kodos"
+        }
+      ]
+    },
+    {
+      "name": "Family Ties",
+      "description": "Well, it’s 1AM. Better go home and spend some quality time with the kids.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The paternal grandfather of Bart, Lisa and Maggie has what biblical first name?",
+          "answer": "Abe / Abraham"
+        },
+        {
+          "question": "Agnes is the strict and bitter mother of which recurring character?",
+          "answer": "Principal Seymour Skinner"
+        },
+        {
+          "question": "Put on trial when he’s falsely accused of assaulting a French waiter, the obnoxious character of Freddy is the nephew to which Springfield public figure?",
+          "answer": "Mayor Quimby"
+        },
+        {
+          "question": "Which sister is older, Patty or Selma?",
+          "answer": "Selma (two minutes older than Patty)"
+        },
+        {
+          "question": "Voiced by Danny DeVito, what is the name of Homer’s half brother who owned a car company in Detroit?",
+          "answer": "Herb Powell"
+        }
+      ]
+    },
+    {
+      "name": "Character by Outfit",
+      "description": "Can you name the character based on their most common outfit?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Spiralling earrings, green jacket, light green undershirt, dark turquoise skirt, and dark green low-heeled shoes.",
+          "answer": "Edna Krabappel (Flanders)"
+        },
+        {
+          "question": "Dark green blazer, white shirt, purple bow tie, blue pants, and black shoes.",
+          "answer": "Waylon Smithers, Jr."
+        },
+        {
+          "question": "Pink v-neck sweater, white shirt, red tie, white slacks, and brown dress shoes.",
+          "answer": "Troy McClure"
+        },
+        {
+          "question": "Orange t-shirt, torn light blue vest, dark blue shorts, and blue Mary Jane loafers.",
+          "answer": "Nelson Muntz"
+        },
+        {
+          "question": "Grey jacket, pink dress with white frills at the neckline, waist apron, and purple boots.",
+          "answer": "Crazy Cat Lady (Dr Eleanor Abernathy)"
+        }
+      ]
+    },
+    {
+      "name": "Springfield Sightseeing",
+      "description": "Goodbye my Coney Island baby and hello our Springfield landmarks",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In the centre of Springfield is a statue of the town founder who has what first name?",
+          "answer": "Jebediah"
+        },
+        {
+          "question": "The Simpsons’ neighbour Ned Flanders runs which fictional store in the Springfield Mall specialising in products for left-handed people?",
+          "answer": "The Leftorium"
+        },
+        {
+          "question": "To promote the Powersauce Bar, Homer agreed to climb which peak, the highest mountain in Springfield?",
+          "answer": "The Murderhorn"
+        },
+        {
+          "question": "Featuring in an episode of Kent Brockman’s “Eye on Springfield” is what landmark that has been burning for over 25 years?",
+          "answer": "Springfield Tire Fire (Springfield Tire Yard)"
+        },
+        {
+          "question": "Recurring character Comic Book Guy works with a store with what full title?",
+          "answer": "The Android’s Dungeon and Baseball Card Shop"
+        }
+      ]
+    },
+    {
+      "name": "Be My Guest",
+      "description": "Can you name the famous person who provided the voice of the following characters?\n\nTo help you out we’ve also given you their initials.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Bart’s nemesis Sideshow Bob (KG)",
+          "answer": "Kelsey Grammer"
+        },
+        {
+          "question": "Lisa’s substitute teacher Mr. Bergstrom (DH)",
+          "answer": "Dustin Hoffman"
+        },
+        {
+          "question": "Homer’s mother Mona Simpson (GC)",
+          "answer": "Glenn Close"
+        },
+        {
+          "question": "Bart’s girlfriend Jessica Lovejoy (MS)",
+          "answer": "Meryl Streep"
+        },
+        {
+          "question": "Homer’s spirit guide aka “The Space Coyote” (JC)",
+          "answer": "Johnny Cash"
+        }
+      ]
+    }
+  ]
+}

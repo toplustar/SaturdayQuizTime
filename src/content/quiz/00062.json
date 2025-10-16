@@ -1,0 +1,142 @@
+{
+  "id": "00062",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Spring",
+      "description": "Celebrating the beginning of nice weather from the comfort of our homes.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "In Spring, do the clocks in Australian daylight saving timezones go backward or forward?",
+          "answer": "Forward"
+        },
+        {
+          "question": "The golden wattle belongs to what genus - Eucalyptus, Acacia or Banksia?",
+          "answer": "Acacia (pycnantha)"
+        },
+        {
+          "question": "\"Florals? For spring? Groundbreaking\" is a quote from what 2006 film?",
+          "answer": "The Devil Wears Prada"
+        },
+        {
+          "question": "What is the only horse to win the Melbourne Cup three times?",
+          "answer": "Makybe Diva (2003, 2004, 2005)"
+        },
+        {
+          "question": "Who is the Roman goddess of flowers and of the season of spring?",
+          "answer": "Flora"
+        }
+      ]
+    },
+    {
+      "name": "Australian Political Parties",
+      "guest": "Guest category from Sean, Seddon",
+      "description": "No party rocks as hard as a political party.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Australia’s first female Prime Minister was a member of which political party?",
+          "answer": "Australian Labor Party"
+        },
+        {
+          "question": "Which current political party can trace its origins to the United Tasmania Group and officially formed in 1992?",
+          "answer": "The Australian Greens"
+        },
+        {
+          "question": "Neville Bonner was the first Indigenous Australian to be elected to the Australian parliament - which party did he represent?",
+          "answer": "Liberal Party of Australia"
+        },
+        {
+          "question": "Which political party has had the most female leaders in Australian parliamentary history?",
+          "answer": "The Australian Democrats (5)"
+        },
+        {
+          "question": "Australia’s first Prime Minister Edmund Barton was a member of which political party during his time in office?",
+          "answer": "Protectionists"
+        }
+      ]
+    },
+    {
+      "name": "Potatoes",
+      "description": "Potatoes should be their own food group.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The potato plant was first domesticated on what continent?",
+          "answer": "South America"
+        },
+        {
+          "question": "Colcannon is a traditional Irish dish of mashed potatoes mixed with what vegetable?",
+          "answer": "Cabbage or kale"
+        },
+        {
+          "question": "What colour hat does Mr Potato Head wear in the Toy Story films?",
+          "answer": "Black"
+        },
+        {
+          "question": "The Potato Eaters is a famous oil painting by what Dutch artist?",
+          "answer": "Vincent van Gogh"
+        },
+        {
+          "question": "\"Once you pop you can't stop\" is a former slogan of what crisp brand?",
+          "answer": "Pringles"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Which of the following did not happen in 2007 - first Kindle released, first hashtag used on Twitter or Spotify was founded?",
+          "answer": "Spotify was founded (2006)"
+        },
+        {
+          "question": "What animal was featured on the original I Can Has Cheezburger meme?",
+          "answer": "Cat"
+        },
+        {
+          "question": "Forks, Washington is the setting for what vampire-themed fantasy romance novel series?",
+          "answer": "Twilight"
+        },
+        {
+          "question": "Bennifer is a portmanteau referring to what celebrity couple?",
+          "answer": "Ben Affleck and Jennifer Lopez"
+        },
+        {
+          "question": "Tsehay Hawkins, Evie Ferris, Kelly Hamilton and John Pearce are the newest members of what musical group?",
+          "answer": "The Wiggles"
+        }
+      ],
+      "name": "Pop Culture",
+      "description": "It's the children who are wrong.",
+      "color": "purple"
+    },
+    {
+      "name": "What Do Americans Call It?",
+      "description": "Quickfire time: can you translate these terms into American English?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Ute",
+          "answer": "Pickup truck"
+        },
+        {
+          "question": "Jug",
+          "answer": "Pitcher"
+        },
+        {
+          "question": "Central Business District (CBD)",
+          "answer": "Downtown"
+        },
+        {
+          "question": "Chemist",
+          "answer": "Drug store"
+        },
+        {
+          "question": "Capsicum",
+          "answer": "Bell pepper"
+        }
+      ]
+    }
+  ]
+}

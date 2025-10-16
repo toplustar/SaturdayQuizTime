@@ -1,0 +1,50 @@
+{
+  "id": "00258",
+  "axis": {
+    "top": "More Emmys Won",
+    "bottom": "Fewer Emmys Won"
+  },
+  "items": [
+    {
+      "position": 8,
+      "name": "Better Call Saul",
+      "value": "0"
+    },
+    {
+      "position": 1,
+      "name": "Saturday Night Live",
+      "value": "90"
+    },
+    {
+      "position": 2,
+      "name": "Game of Thrones",
+      "value": "59"
+    },
+    {
+      "position": 3,
+      "name": "The Simpsons",
+      "value": "37"
+    },
+    {
+      "position": 4,
+      "name": "RuPaul’s Drag Race",
+      "value": "29"
+    },
+    {
+      "position": 5,
+      "name": "Modern Family",
+      "value": "22"
+    },
+    {
+      "position": 6,
+      "name": "Shōgun",
+      "value": "18"
+    },
+    {
+      "position": 7,
+      "name": "Veep",
+      "value": "17"
+    }
+  ],
+  "startingOrder": [3, 4, 1, 7, 6, 8, 5, 2]
+}

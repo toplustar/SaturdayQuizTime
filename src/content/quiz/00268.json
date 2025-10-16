@@ -1,0 +1,141 @@
+{
+  "id": "00268",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Even Stevens",
+      "description": "What are the odds? All these questions have an even number for an answer.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What number links a bestselling 80s home computer, a bestselling 90s game console, and a Beatles song?",
+          "answer": "64 (Commodore 64, Nintendo 64, “When I'm Sixty-Four”)"
+        },
+        {
+          "question": "How many countries have an X in their name (in English)?",
+          "answer": "2 (Mexico & Luxembourg)"
+        },
+        {
+          "question": "Arranging the names of numbers 0-10 in alphabetical order would see zero put last. Which number would come first?",
+          "answer": "Eight"
+        },
+        {
+          "question": "As referenced in the title of a television drama starring Sam Neill, juries in criminal cases for serious offences in Australia generally consist of how many people?",
+          "answer": "12 (The Twelve)"
+        },
+        {
+          "question": "When Twitter launched to the public in 2006, tweets were capped at how many characters?",
+          "answer": "140 (plus 20 characters allowed for the username)"
+        }
+      ]
+    },
+    {
+      "name": "Chartbeat",
+      "description": "What are the pop girlies up to?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which international pop star and podcaster recently announced a book by Australian author Helen Garner as her book club pick for August?",
+          "answer": "Dua Lipa"
+        },
+        {
+          "question": "Doechii’s 2025 single “Anxiety” heavily samples which Aussie hit duet?",
+          "answer": "“Somebody That I Used To Know”, Gotye ft. Kimbra"
+        },
+        {
+          "question": "Four of the top 10 on the August 4 ARIA Singles chart, including the #1 song, are from the soundtrack to which hit animated Netflix movie?",
+          "answer": "*KPop Demon Hunters*"
+        },
+        {
+          "question": "Charli XCX’s newly-minted husband George Daniel is a drummer and core member of which British indie band?",
+          "answer": "The 1975"
+        },
+        {
+          "question": "The albums *Music*, *Mayhem* and *SWAG* have all been released this year by three chart-dominating stars – which one is by Lady Gaga?",
+          "answer": "Mayhem (Music is by Playboi Carti, and SWAG is by Justin Bieber)"
+        }
+      ]
+    },
+    {
+      "name": "Venn Diagram Intersections",
+      "description": "Can you name the only example that represents both categories?\n\n(e.g. States of Australia and names of British monarchs = Victoria.)",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "US states and European countries.",
+          "answer": "Georgia"
+        },
+        {
+          "question": "Roman deities and elements on the periodic table.",
+          "answer": "Mercury"
+        },
+        {
+          "question": "Tony Award-winning Broadway musicals and islands of The Whitsundays.",
+          "answer": "Hamilton"
+        },
+        {
+          "question": "Classic Milton Bradley party games and 90s disaster movies.",
+          "answer": "Twister"
+        },
+        {
+          "question": "Tarot card suits and units of volume.",
+          "answer": "Cups"
+        }
+      ]
+    },
+    {
+      "name": "Noises",
+      "description": "Sound on.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What breakfast cereal has a trio of mascots with onomatopoeic names?",
+          "answer": "Rice Bubbles (aka Rice Krispies – boxes feature the characters Snap, Crackle and Pop)"
+        },
+        {
+          "question": "An urban legend debunked by UK researchers and the show *Mythbusters* in the early 2000s was that which bird’s vocalisations do not echo?",
+          "answer": "A duck"
+        },
+        {
+          "question": "Named for a pioneering sound designer, what is the film industry term for professionals who create and record ambient noises in a scene, like footsteps or splashing?",
+          "answer": "Foley artist (after Jack Foley)"
+        },
+        {
+          "question": "Which iconic two-note TV intro comprises samples of nearly a dozen different sounds, including a hammer hitting an anvil, a cell door slamming, and 100 men shuffling across a wooden floor?",
+          "answer": "The Law & Order “dun dun” (officially known as “The Clang”)"
+        },
+        {
+          "question": "The 1963 diptych *Whaam!* is one of the most famous works by which pop art painter?",
+          "answer": "Roy Lichtenstein"
+        }
+      ]
+    },
+    {
+      "name": "Country By Leader",
+      "description": "We’ll tell you a former head of state or government; you tell us what country they led.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Indira Gandhi",
+          "answer": "India"
+        },
+        {
+          "question": "Juan Perón",
+          "answer": "Argentina"
+        },
+        {
+          "question": "Helen Clark",
+          "answer": "New Zealand"
+        },
+        {
+          "question": "Sanna Marin",
+          "answer": "Finland"
+        },
+        {
+          "question": "Ferdinand Marcos Sr.",
+          "answer": "Philippines"
+        }
+      ]
+    }
+  ]
+}

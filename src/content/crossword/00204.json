@@ -1,0 +1,94 @@
+{
+  "id": "00204",
+  "copyright": "WR",
+  "solution": [
+    ["A", "C", "T", "O", "N", "#", "#", "T", "O", "P", "#"],
+    ["B", "O", "O", "K", "E", "D", "#", "H", "O", "R", "N"],
+    ["N", "A", "R", "I", "T", "A", "#", "A", "L", "O", "O"],
+    ["#", "L", "I", "E", "I", "N", "S", "T", "A", "T", "E"],
+    ["#", "#", "#", "#", "#", "D", "I", "L", "L", "O", "N"],
+    ["S", "W", "I", "T", "Z", "E", "R", "L", "A", "N", "D"],
+    ["T", "I", "T", "I", "A", "N", "#", "#", "#", "#", "#"],
+    ["A", "D", "A", "M", "G", "O", "O", "D", "E", "S", "#"],
+    ["F", "E", "L", "T", "#", "N", "G", "U", "Y", "E", "N"],
+    ["F", "O", "I", "A", "#", "G", "R", "A", "E", "M", "E"],
+    ["#", "F", "A", "M", "#", "#", "E", "L", "S", "I", "E"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "2024",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#", 6, 7, 8, "#"],
+    [9, 0, 0, 0, 0, 10, "#", 11, 0, 0, 12],
+    [13, 0, 0, 0, 0, 0, "#", 14, 0, 0, 0],
+    ["#", 15, 0, 0, 0, 0, 16, 0, 0, 0, 0],
+    ["#", "#", "#", "#", "#", 17, 0, 0, 0, 0, 0],
+    [18, 19, 20, 21, 22, 0, 0, 0, 0, 0, 0],
+    [23, 0, 0, 0, 0, 0, "#", "#", "#", "#", "#"],
+    [24, 0, 0, 0, 0, 0, 25, 26, 27, 28, "#"],
+    [29, 0, 0, 0, "#", 30, 0, 0, 0, 0, 31],
+    [32, 0, 0, 0, "#", 33, 0, 0, 0, 0, 0],
+    ["#", 34, 0, 0, "#", "#", 35, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Visions of Europe",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "11-digit identifier for orgs."],
+      [2, "What Scott Morrison took into Question Time in 2017"],
+      [3, "Singer Amos"],
+      [4, "\"___ dokie!\""],
+      [5, "___ pot (sinus cleansing device)"],
+      [6, "\"___ do\" (\"Enough!\")"],
+      [7, "\"C'est magnifique!\" (2,2,2)"],
+      [8, "Subatomic particle"],
+      [10, "___ Ranges, Victorian mountains home to Puffing Billy"],
+      [12, "Incessantly (2,3)"],
+      [16, "Equivalent of \"Dame\""],
+      [18, "Prop for Gandalf"],
+      [19, "Be ___ the mark (4,2)"],
+      [20, "Home of Firenze and Venezia"],
+      [21, "One of eleven in a packet (3,3)"],
+      [22, "Move after zig"],
+      [25, "Shrek, for one"],
+      [26, "Citizens that cannot sit in Australian Parliament"],
+      [27, "Most of them are brown"],
+      [28, "One of two in a Grand Slam"],
+      [31, "Formerly known as"]
+    ],
+    "Across": [
+      [1, "Deal with"],
+      [6, "Word that can come after big and before dog"],
+      [9, "Reserved"],
+      [11, "Integral section of a soul or funk band"],
+      [13, "Busiest airport in Japan"],
+      [14, "Potato, on an Indian restaurant menu"],
+      [15, "The last thing Queen Elizabeth II did in London? (3,2,5)"],
+      [17, "Actor Matt of *The Outsiders* and *Asteroid City*"],
+      [18, "Winner of Eurovision Song Contest 2024"],
+      [
+        23,
+        "Renaissance painter whose name becomes a profession when appended to the word \"die\""
+      ],
+      [
+        24,
+        "AFL legend who is the subject of the 2019 documentary *The Australian Dream* (4,6)"
+      ],
+      [29, "Spotlight purchase"],
+      [30, "Most common surname in Vietnam"],
+      [32, "Federal right for public access to records: Abbr."],
+      [
+        33,
+        "Author and artist Base known for the books *Animalia* and *The Eleventh Hour*"
+      ],
+      [34, "Clan, in slang"],
+      [35, "___ Hughes, head housekeeper on *Downton Abbey*"]
+    ]
+  }
+}

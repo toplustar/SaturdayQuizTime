@@ -1,0 +1,264 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, "#", 3, ":", 4],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [5, ":", ":", ":", ":", ":", ":"],
+    ["#", "#", ":", "#", ":", "#", "#"],
+    [6, ":", ":", ":", ":", ":", 7],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [8, ":", ":", "#", 9, ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 9.11",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "3",
+        "number": 1,
+        "clue": "Leaves small business first"
+      },
+      {
+        "enumeration": "3",
+        "number": 3,
+        "clue": "Iron Zulu headgear"
+      },
+      {
+        "enumeration": "7",
+        "number": 5,
+        "clue": "Leave a veto with Trump"
+      },
+      {
+        "enumeration": "7",
+        "number": 6,
+        "clue": "Bug stopped by IT service"
+      },
+      {
+        "enumeration": "3",
+        "number": 8,
+        "clue": "Starts backing ambitious equity partner"
+      },
+      {
+        "enumeration": "3",
+        "number": 9,
+        "clue": "Slash almost ready"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "3",
+        "number": 1,
+        "clue": "Group of spies and I breached borders of Canada"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Surprise the French after kick-off"
+      },
+      {
+        "enumeration": "7",
+        "number": 3,
+        "clue": "Brought up ref injecting drug with Russian tennis player"
+      },
+      {
+        "enumeration": "3",
+        "number": 4,
+        "clue": "Peaceful twelve skipped party"
+      },
+      {
+        "enumeration": "3",
+        "number": 6,
+        "clue": "Chuck joins Buffalo Bills"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "'Go on, pay up!'"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "author": "Chris Black",
+  "solution": [
+    [
+      {
+        "value": "C",
+        "cell": 1
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 2
+      },
+      "#",
+      {
+        "value": "F",
+        "cell": 3
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "Z",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 5
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "L",
+        "cell": 6
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "Y",
+        "cell": 7
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "B",
+        "cell": 8
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": 9
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00272"
+}

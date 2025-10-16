@@ -1,0 +1,45 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "C", "A", "M", "#"],
+    ["C", "A", "T", "A", "N"],
+    ["A", "R", "E", "N", "A"],
+    ["B", "E", "A", "L", "E"],
+    ["#", "S", "T", "Y", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, "#"],
+    [4, 0, 0, 0, 5],
+    [6, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0],
+    ["#", 8, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Pilot",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 5,
+    "height": 5
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Who ___?\""],
+      [2, "Really bothered (3,2)"],
+      [3, "Beach-side suburb of northern Sydney"],
+      [4, "It's yellow in New York and black in London"],
+      [5, "No, in Glasgow"]
+    ],
+    "Across": [
+      [1, "Word after dash or web"],
+      [4, "Board game with hex tiles"],
+      [6, "Big concert venue"],
+      [7, "*If ___ Street Could Talk*"],
+      [8, "Pig's pad"]
+    ]
+  },
+  "id": "00275"
+}

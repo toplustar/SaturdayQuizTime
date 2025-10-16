@@ -1,0 +1,141 @@
+{
+  "id": "00066",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Time Zones",
+      "description": "Tomorrow your car clock will be out of time again.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "How many hours ahead of Greenwich Mean Time (GMT) is Australian Eastern Daylight Time (AEDT)?",
+          "answer": "11"
+        },
+        {
+          "question": "The first Timezone arcade amusement centre in Australia was opened in what decade?",
+          "answer": "1970s (1978)"
+        },
+        {
+          "question": "In 2011, why did Samoa skip the entire calendar day of Friday, 30 December?",
+          "answer": "In order to effectively redraw the International Date Line and align with Australia and New Zealand"
+        },
+        {
+          "question": "How many time zones are used in China?",
+          "answer": "1"
+        },
+        {
+          "question": "What is the only town in mainland Australia that doesn't use the same timezone as the state it is in?",
+          "answer": "Broken Hill, NSW"
+        }
+      ]
+    },
+    {
+      "questions": [
+        {
+          "question": "Fictional character Raoul Duke is known for wearing a bucket hat in what 1998 film?",
+          "answer": "Fear and Loathing In Las Vegas"
+        },
+        {
+          "question": "To the nearest $5 how much is a 21 piece bucket of KFC original recipe chicken in metro Melbourne?",
+          "answer": "$35 (34.95)"
+        },
+        {
+          "question": "What is the name of Charlie Bucket's bedridden Grandpa who joins him on the tour of Willy Wonka's Chocolate Factory?",
+          "answer": "Joe Bucket"
+        },
+        {
+          "question": "What two actors starred in the 2007 film The Bucket List?",
+          "answer": "Jack Nicholson and Morgan Freeman"
+        },
+        {
+          "question": "What sport would you be playing if you used the slang term \"walking bucket\"?",
+          "answer": "Basketball"
+        }
+      ],
+      "name": "Buckets",
+      "description": "In honour of our new Saturday bucket hats we decided to really scrape the bottom of the barrel with this category.",
+      "color": "yellow"
+    },
+    {
+      "name": "Drinks",
+      "description": "Do you eat or drink soup?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What is the process of heating a liquid for a period of time at a specified temperature, then immediately cooling to reduce the growth of microorganisms within the liquid?",
+          "answer": "Pasteurisation"
+        },
+        {
+          "question": "What kind of soft drink was traditionally made from the sassafras tree?",
+          "answer": "Root beer"
+        },
+        {
+          "question": "Cigarettes and Chocolate Milk is a 2001 song by what singer-songwriter?",
+          "answer": "Rufus Wainwright"
+        },
+        {
+          "question": "Who is the Greek god of winemaking and wine?",
+          "answer": "Dionysus"
+        },
+        {
+          "question": "What is The Dude's cocktail of choice in the 1998 film The Big Lebowski?",
+          "answer": "White Russian"
+        }
+      ]
+    },
+    {
+      "name": "Fashion ",
+      "description": "Your outfit today is 25/25.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "H&M was founded in which European country?",
+          "answer": "Sweden"
+        },
+        {
+          "question": "The Hermès ‘Kelly bag’ was named after what Hollywood actress?",
+          "answer": "Grace Kelly"
+        },
+        {
+          "question": "In what decade was the first Met Gala held?",
+          "answer": "1940s (1948)"
+        },
+        {
+          "question": "What does the term prêt-à-porter mean?",
+          "answer": "Ready to wear"
+        },
+        {
+          "question": "Icelandic artist Björk wore a dress resembling what animal at the 73rd Academy Awards in 2001?",
+          "answer": "Swan"
+        }
+      ]
+    },
+    {
+      "name": "Alter-egos",
+      "description": "Quickfire time: can you name the alter-ego of the following superheros?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Superman",
+          "answer": "Clark Kent"
+        },
+        {
+          "question": "Captain America",
+          "answer": "Steve Rogers"
+        },
+        {
+          "question": "Catwoman",
+          "answer": "Selina Kyle"
+        },
+        {
+          "question": "Black Widow",
+          "answer": "Natasha Romanoff"
+        },
+        {
+          "question": "The Hulk",
+          "answer": "Bruce Banner"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00007",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Geography",
+      "description": "We're now at the point where we can start to recycle core categories. Geography is back and takes pole position. \t",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "After Canberra, what is the most populous city in Australia that has an Indigenous name?",
+          "answer": "Wollongong"
+        },
+        {
+          "question": "What mountain range runs along the northern border of India?",
+          "answer": "The Himalayas"
+        },
+        {
+          "question": "Which two South American countries does Brazil not share a border with?",
+          "answer": "Chile and Ecuador"
+        },
+        {
+          "question": "In which Asian city is the historic waterfront called *The Bund*?",
+          "answer": "Shanghai"
+        },
+        {
+          "question": "Name the 2 one-word countries that end in the letter M",
+          "answer": "Belgium and Vietnam"
+        }
+      ]
+    },
+    {
+      "name": "The Need for Speed",
+      "description": "Unfortunately there are no questions here on the video game franchise. \t",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What is the exact time for the current men's 100m world record, set by Jamaica's Usain Bolt in 2009?",
+          "answer": "9.58 seconds"
+        },
+        {
+          "question": "In what sporting event would you hear the commentary *It's lights out and away we go*?",
+          "answer": "Formula 1"
+        },
+        {
+          "question": "In the 1994 film Speed, a bus is loaded with a bomb that will arm itself once it reaches how many miles per hour? ",
+          "answer": "50 miles"
+        },
+        {
+          "question": "To the nearest hour, what is the record for the fastest transatlantic civilian flight from New York to London, set by the Concorde in 1996?",
+          "answer": "3 hours (2 hours and 53 minutes)"
+        },
+        {
+          "question": "Which two measurements are necessary for calculating average speed?",
+          "answer": "Distance and time"
+        }
+      ]
+    },
+    {
+      "name": "Famous Siblings",
+      "description": "Taking family rivalry to a whole new level. ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which three sisters from the nineteenth-century Brontë family were famous for writing novels?",
+          "answer": "Charlotte, Emily and Anne"
+        },
+        {
+          "question": "Actress Beanie Feldstein is the younger sister of which two-time Oscar nominated actor?",
+          "answer": "Jonah Hill"
+        },
+        {
+          "question": "Which Jonas brother is married to Game of Thrones star Sophie Turner?",
+          "answer": "Joe"
+        },
+        {
+          "question": "What are the first names of the three Hemsworth brothers?",
+          "answer": "Chris, Liam and Luke"
+        },
+        {
+          "question": "How many times have tennis sisters Serena and Venus Williams faced off in a Wimbledon Grand Slam final?",
+          "answer": "4 (2002, 2003, 2008, 2009 - Serena won all but 2008)"
+        }
+      ]
+    },
+    {
+      "name": "Nature",
+      "description": "As the category states - natural stuff. Nothing man-made here. \t",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What is the biological process used to describe caterpillars turning into butterflies or tadpoles turning into frogs? ",
+          "answer": "Metamorphosis"
+        },
+        {
+          "question": "What is nephology the study of?",
+          "answer": "Clouds"
+        },
+        {
+          "question": "How many cells does an amoeba have?",
+          "answer": "One"
+        },
+        {
+          "question": "What tree's name contains all five vowels?",
+          "answer": "Sequoia "
+        },
+        {
+          "question": "Pineapples are native to which continent?",
+          "answer": "South America"
+        }
+      ]
+    },
+    {
+      "name": "Team Sports",
+      "description": "Quickfire time! Can you name the total number of players per side for the following sports?\t",
+      "questions": [
+        {
+          "question": "Soccer",
+          "answer": "11"
+        },
+        {
+          "question": "Ice hockey",
+          "answer": "6"
+        },
+        {
+          "question": "Netball",
+          "answer": "7"
+        },
+        {
+          "question": "Rugby Union",
+          "answer": "15"
+        },
+        {
+          "question": "Baseball",
+          "answer": "9"
+        }
+      ],
+      "color": "orange"
+    }
+  ]
+}

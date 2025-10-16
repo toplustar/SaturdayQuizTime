@@ -1,0 +1,141 @@
+{
+  "id": "00143",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Submarines",
+      "description": "We spent $368bn on this category.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What is the name of the class of submarines that Australia plans to procure from the United States, which shares its name with a US state?",
+          "answer": "Virginia"
+        },
+        {
+          "question": "Who is the lead vocalist of The Beatles’ song “Yellow Submarine”?",
+          "answer": "Ringo Starr"
+        },
+        {
+          "question": "Tom Clancy’s debut novel The Hunt for Red October marks the first appearance of what popular fictional character?",
+          "answer": "Jack Ryan"
+        },
+        {
+          "question": "During which conflict did a submarine first sink an enemy ship in wartime - The American Civil War, The Napoleonic Wars or the Crimean War?",
+          "answer": "The American Civil War"
+        },
+        {
+          "question": "The 2010 coming-of-age film Submarine was written and directed by which British actor and comedian?",
+          "answer": "Richard Ayoade"
+        }
+      ]
+    },
+    {
+      "name": "Winter Sports",
+      "description": "Taking a look at Australia’s version of winter sport - no curling here!",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Whose record-breaking concerts caused damage to the Melbourne Cricket Ground (MCG) turf, leading to its replacement before the opening match of the 2023 AFL season?",
+          "answer": "Ed Sheeran"
+        },
+        {
+          "question": "What is the aquatic-themed name of the new Queensland-based NRL club that has joined the competition for the 2023 season?",
+          "answer": "Dolphins"
+        },
+        {
+          "question": "The Collingwood Magpies compete in the AFL, AFLW, and what other top-level professional league?",
+          "answer": "Super Netball"
+        },
+        {
+          "question": "How many players are on the field for each team in an official field hockey game?",
+          "answer": "11"
+        },
+        {
+          "question": "Name at least five teams across the AFL and NRL whose club name and nickname start with the same letter.",
+          "answer": "AFL: Hawthorn Hawks, Greater Western Sydney Giants, Port Adelaide Power, St. Kilda Saints and Sydney Swans. NRL: Brisbane Broncos and Penrith Panthers."
+        }
+      ]
+    },
+    {
+      "name": "Adult Cartoons",
+      "description": "Animation is not just for kids.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In what primary school grade are the main characters in South Park in the show’s first episode?",
+          "answer": "3rd Grade"
+        },
+        {
+          "question": "What is the name of the fictional spy organisation in the series Archer?",
+          "answer": "International Secret Intelligence Service (ISIS)"
+        },
+        {
+          "question": "What is the relationship between Rick and Morty in the show of the same name?",
+          "answer": "Grandfather & grandson "
+        },
+        {
+          "question": "Which American coming-of-age sitcom features hormone monsters voiced by Nick Kroll, Maya Rudolph and Thandiwe Newton?",
+          "answer": "Big Mouth"
+        },
+        {
+          "question": "What is Marge Simpson’s natural hair colour?",
+          "answer": "Grey"
+        }
+      ]
+    },
+    {
+      "name": "Video Games",
+      "description": "Player two has entered the game.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which 2023 HBO drama series starring Pedro Pascal and Bella Ramsey is based on an action-adventure video game?",
+          "answer": "The Last Of Us"
+        },
+        {
+          "question": "In Nintendo’s Mario franchise, Mario’s arch-rival Wario wears what colour hat?",
+          "answer": "Yellow"
+        },
+        {
+          "question": "How many differently shaped pieces (tetrominoes) descend from the top of the playing field in Tetris?",
+          "answer": "7 (Each represented by a different letter of the alphabet: I, L, J, T, O, S & Z)"
+        },
+        {
+          "question": "What video game genre is represented by the acronym RTS?",
+          "answer": "Real-time strategy"
+        },
+        {
+          "question": "In what video game might you encounter hostile mobs such as Creepers, Elder Guardians and Skeleton Horsemen?",
+          "answer": "Minecraft"
+        }
+      ]
+    },
+    {
+      "name": "Nepo Babies",
+      "description": "Can you name the famous children of the following famous parents?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Meg Ryan and Dennis Quaid",
+          "answer": "Jack Quaid"
+        },
+        {
+          "question": "Uma Thurman and Ethan Hawke",
+          "answer": "Maya Hawke"
+        },
+        {
+          "question": "Melanie Griffith and Don Johnson",
+          "answer": "Dakota Johnson"
+        },
+        {
+          "question": "Janet Leigh and Tony Curtis",
+          "answer": "Jamie Lee Curtis"
+        },
+        {
+          "question": "Paulette Washington and Denzel Washington",
+          "answer": "John David Washington"
+        }
+      ]
+    }
+  ]
+}

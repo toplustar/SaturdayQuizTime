@@ -1,0 +1,71 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["F", "I", "T", "S", "#", "#", "E", "G", "G"],
+    ["O", "P", "A", "L", "S", "#", "D", "U", "A"],
+    ["R", "A", "R", "E", "T", "R", "E", "A", "T"],
+    ["E", "S", "P", "E", "R", "A", "N", "C", "E"],
+    ["#", "#", "#", "P", "I", "T", "#", "#", "#"],
+    ["C", "A", "M", "O", "P", "A", "N", "T", "S"],
+    ["O", "N", "O", "N", "E", "F", "O", "O", "T"],
+    ["U", "N", "O", "#", "D", "I", "R", "T", "Y"],
+    ["P", "A", "T", "#", "#", "A", "M", "E", "X"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "WR",
+  "puzzle": [
+    [1, 2, 3, 4, "#", "#", 5, 6, 7],
+    [8, 0, 0, 0, 9, "#", 10, 0, 0],
+    [11, 0, 0, 0, 0, 12, 0, 0, 0],
+    [13, 0, 0, 0, 0, 0, 0, 0, 0],
+    ["#", "#", "#", 14, 0, 0, "#", "#", "#"],
+    [15, 16, 17, 0, 0, 0, 18, 19, 20],
+    [21, 0, 0, 0, 0, 0, 0, 0, 0],
+    [22, 0, 0, "#", 23, 0, 0, 0, 0],
+    [24, 0, 0, "#", "#", 25, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Now you see me",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Watch out, this golf ball might hit you!\""],
+      [2, "Beers with Imperial and West Coast varieties"],
+      [3, "Item needed to go undercover?"],
+      [4, "Fail to notice the excellence of something, informally (5,2)"],
+      [5, "\"East of ___\", John Steinbeck novel"],
+      [6, "Avo-based dip"],
+      [7, "One of many at an airport"],
+      [9, "Like Collingwood's guernseys, but not Carlton's"],
+      [12, "French liqueur that tastes like bitter almonds"],
+      [15, "Masterstroke"],
+      [16, "Palindromic *Frozen* princess"],
+      [17, "Type of point"],
+      [18, "Good name for an average bloke?"],
+      [19, "Popular merch item"],
+      [20, "River of the Greek Underworld"]
+    ],
+    "Across": [
+      [1, "\"If the shoe ___...\""],
+      [5, "Key ingredient in tamagoyaki"],
+      [8, "Ballers Cayla George and Georgia Amoore, for two"],
+      [10, "Lipa whose first name means \"love\" in Albanian"],
+      [11, "Uncommon delight (4,5)"],
+      [13, "WA town on the Southern Ocean coastline"],
+      [14, "Word after arm or sand"],
+      [15, "Trousers rarely seen out in the wild? (4,5)"],
+      [21, "Like someone doing tree pose (2,3,4)"],
+      [22, "\"I've got one card left!\""],
+      [23, "Like a martini with olive brine"],
+      [24, "Postman with a cat named Jess"],
+      [25, "Credit card that may feature a Roman Centurion, informally"]
+    ]
+  },
+  "id": "00276"
+}

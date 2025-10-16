@@ -1,0 +1,45 @@
+{
+  "id": "00257",
+  "start_sequence": [
+    13, 11, 25, 8, 17, 21, 3, 23, 15, 9, 5, 14, 10, 4, 6, 2, 20, 16, 22, 12, 18,
+    1, 24, 7, 19
+  ],
+  "theme": "Pasta Shapes",
+  "entries": [
+    "penne",
+    "fusilli",
+    "spaghetti",
+    "macaroni",
+    "rigatoni",
+    "ravioli",
+    "tortellini",
+    "farfalle"
+  ],
+  "tiles": [
+    "pen",
+    "ne",
+    "fu",
+    "si",
+    "lli",
+    "sp",
+    "ag",
+    "het",
+    "ti",
+    "ma",
+    "car",
+    "oni",
+    "rig",
+    "ato",
+    "ni",
+    "ra",
+    "vio",
+    "li",
+    "to",
+    "rt",
+    "ell",
+    "ini",
+    "fa",
+    "rfa",
+    "lle"
+  ]
+}

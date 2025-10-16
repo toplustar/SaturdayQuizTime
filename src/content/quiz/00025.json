@@ -1,0 +1,141 @@
+{
+  "id": "00025",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Christmas etc.",
+      "description": "It's time to get festive.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Santa Claus was popularised in the 1930s due to Christmas advertising from which brand?",
+          "answer": "Coca-Cola"
+        },
+        {
+          "question": "Which of Santa’s reindeer’s names comes last in alphabetical order?",
+          "answer": "Vixen"
+        },
+        {
+          "question": "Which country started the tradition of putting up a Christmas tree?",
+          "answer": "Germany"
+        },
+        {
+          "question": "What were the three gifts the wise men brought to Bethlehem?",
+          "answer": "Gold, frankincense and myrrh"
+        },
+        {
+          "question": "Starting from the International Date Line and heading west - which two cities with a metro population of over 500,000 will Santa visit first and last on Christmas Eve?",
+          "answer": "Auckland, New Zealand and Honolulu, U.S.A."
+        }
+      ]
+    },
+    {
+      "name": "Food & Drink",
+      "description": "Time to fire up the barbie and get those crackers ready.",
+      "questions": [
+        {
+          "question": "What festive drink is made with milk, egg, sugar and alcohol?",
+          "answer": "Eggnog"
+        },
+        {
+          "question": "Every Christmas season, an estimated 3.6 million Japanese families treat themselves to what food?",
+          "answer": "KFC"
+        },
+        {
+          "question": "What is traditionally hidden in a Christmas pudding?",
+          "answer": "A silver coin"
+        },
+        {
+          "question": "What is the name for sausages wrapped in bacon usually eaten at Christmas time?",
+          "answer": "Pigs in blankets"
+        },
+        {
+          "question": "What type of alcohol usually goes into a traditional trifle?",
+          "answer": "Sherry"
+        }
+      ],
+      "color": "red"
+    },
+    {
+      "name": "Merry Music",
+      "description": "If you have been to any retail store in the last few weeks you should nail this.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "According to her hit song released in 1994, what is the only thing Mariah Carey wants for Christmas?",
+          "answer": "You"
+        },
+        {
+          "question": "In the song The Twelve Days Of Christmas, there are eleven what?",
+          "answer": "Pipers piping"
+        },
+        {
+          "question": "In the most famous version of this song, Elvis Presley has what colour Christmas?",
+          "answer": "Blue (Christmas)"
+        },
+        {
+          "question": "Which Christmas Carol contains the lyrics “Joyful, all ye nations, rise, Join the triumph of the skies”?",
+          "answer": "Hark! The Herald Angels Sing"
+        },
+        {
+          "question": "What is the name of the lead single from Justin Bieber’s first Christmas album?",
+          "answer": "Mistletoe"
+        }
+      ]
+    },
+    {
+      "name": "Festive Films",
+      "description": "Unfortunately we couldn't fit Cool Runnings in this time.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In the film Home Alone, what causes the McCallisters to oversleep, making them rush to make their flight?",
+          "answer": "A storm causes a power outage which resets their alarm clocks."
+        },
+        {
+          "question": "Which film takes place on Christmas Eve at the fictional Nakatomi Plaza?",
+          "answer": "Die Hard (1988)"
+        },
+        {
+          "question": "In the film Elf, what is considered the first rule of The Code of Elves?",
+          "answer": "Treat every day like it’s Christmas"
+        },
+        {
+          "question": "What is the name of the fictional town where the 1946 movie, It’s a Wonderful Life, is set?",
+          "answer": "Bedford Falls"
+        },
+        {
+          "question": "Name the three actors from the film Love Actually that have also appeared in the Harry Potter film series",
+          "answer": "Emma Thompson, Alan Rickman and Bill Nighy"
+        }
+      ]
+    },
+    {
+      "name": "Classic Toys",
+      "description": "Quickfire time! Can you name the decade in which these popular toys were released?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Barbie Doll",
+          "answer": "1950s (1959)"
+        },
+        {
+          "question": "Rubik's Cube",
+          "answer": "1980s (1980)"
+        },
+        {
+          "question": "Etch A Sketch",
+          "answer": "1960s (1960)"
+        },
+        {
+          "question": "Crayola Crayons",
+          "answer": "1900s (1903)"
+        },
+        {
+          "question": "Slinky",
+          "answer": "1940s (1945)"
+        }
+      ]
+    }
+  ]
+}

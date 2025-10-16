@@ -1,0 +1,51 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "W", "H", "A", "T", "#", "#"],
+    ["#", "G", "E", "E", "L", "O", "N", "G"],
+    ["R", "E", "N", "T", "F", "R", "E", "E"],
+    ["I", "N", "T", "E", "R", "E", "S", "T"],
+    ["B", "E", "A", "R", "E", "R", "S", "#"],
+    ["#", "#", "T", "O", "D", "O", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, 4, "#", "#"],
+    ["#", 5, 0, 0, 0, 0, 6, 7],
+    [8, 0, 0, 0, 0, 0, 0, 0],
+    [9, 0, 0, 0, 0, 0, 0, 0],
+    [10, 0, 0, 0, 0, 0, 0, "#"],
+    ["#", "#", 11, 0, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "7x7 Sept",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 8,
+    "height": 6
+  },
+  "clues": {
+    "Down": [
+      [1, "Attacked (4,2)"],
+      [2, "Straight"],
+      [3, "Bruce Wayne's butler"],
+      [4, "Bullfighter"],
+      [5, "Apt name for a biologist?"],
+      [6, "Loch with a maximum depth of 230 metres"],
+      [7, "Understand"],
+      [8, "One of 24 in the human body"]
+    ],
+    "Across": [
+      [1, "\"Huh?\""],
+      [5, "Devonport to ___ (Spirit of Tasmania route)"],
+      [8, "How something might live in your head, in slang (4,4)"],
+      [9, "Hobby"],
+      [10, "Bad news messengers"],
+      [11, "Item on a list (2-2)"]
+    ]
+  },
+  "id": "00272"
+}

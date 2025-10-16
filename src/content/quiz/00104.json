@@ -1,0 +1,141 @@
+{
+  "id": "00104",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Winter is here",
+      "description": "We missed the start of winter but we're here for the solstice.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The Winter Palace is a former official imperial residence and now museum located in what city?",
+          "answer": "St. Petersburg, Russia"
+        },
+        {
+          "question": "What winter themed English idiom means to deliberately exclude someone from a group or activity?",
+          "answer": "To leave someone out in the cold"
+        },
+        {
+          "question": "Which character of the Marvel Cinematic Universe has a film with the subtitle \"The Winter Soldier\"?",
+          "answer": "Captain America"
+        },
+        {
+          "question": "\"On such a winter's day\" is a line featuring in the chorus of what 1965 song? ",
+          "answer": "California Dreamin' (The Mamas and the Papas)"
+        },
+        {
+          "question": "The Winds of Winter is the planned sixth novel in what book series? ",
+          "answer": "A Song of Ice and Fire (Game of Thrones)"
+        }
+      ]
+    },
+    {
+      "name": "The Natural World",
+      "color": "olive",
+      "description": "Better enjoy it while we can.",
+      "questions": [
+        {
+          "question": "What is the key difference between a hurricane and a typhoon?",
+          "answer": "Geographical location of where it originated"
+        },
+        {
+          "question": "A creature that communicates using stridulation is doing what? ",
+          "answer": "Rubbing together body parts to produce a sound"
+        },
+        {
+          "question": "The animals on which islands inspired Charles Darwin's ideas in On The Origin of Species?",
+          "answer": "Galapagos Islands"
+        },
+        {
+          "question": "What name starting with the letter T is given to a stream or river that flows into a larger river or lake?",
+          "answer": "Tributary"
+        },
+        {
+          "question": "How long does it take for a sloth to digest a meal - a day, a week or a month?",
+          "answer": "A month"
+        }
+      ]
+    },
+    {
+      "name": "One Letter",
+      "description": "There can't be a shorter answer here.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "2001 film starring Mekhi Phifer, Julia Stiles and Josh Hartnett that is a modern retelling of a Shakespeare play.",
+          "answer": "O"
+        },
+        {
+          "question": "Character played onscreen by Judi Dench and Ralph Fiennes.",
+          "answer": "M"
+        },
+        {
+          "question": "Letter that represents tungsten in the periodic table of the elements.",
+          "answer": "W"
+        },
+        {
+          "question": "Middle initial shared by US Presidents Franklin Roosevelt and Dwight Eisenhower.",
+          "answer": "D"
+        },
+        {
+          "question": "Surname of American actor who portrays B. A. Baracus in The A-Team.",
+          "answer": "T"
+        }
+      ]
+    },
+    {
+      "name": "Soup",
+      "description": "Is there anything better than hot soup on a cold winter's day?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Phở is most commonly made using what meat?",
+          "answer": "Beef"
+        },
+        {
+          "question": "What French word is used to describe the clear soup that results from clarifying stock or broth using egg whites?",
+          "answer": "Consommé"
+        },
+        {
+          "question": "Mulligatawny soup originated in what country?",
+          "answer": "India"
+        },
+        {
+          "question": "Campbell's introduced the first canned ready-to-eat soup in what century?",
+          "answer": "1800s (1895 - the first flavour was Beefsteak Tomato)"
+        },
+        {
+          "question": "In the Season 7 episode of Seinfeld called The Soup Nazi, what soup does Seinfeld order - jambalaya, crab bisque or split pea?",
+          "answer": "Crab bisque"
+        }
+      ]
+    },
+    {
+      "name": "Current Hosts",
+      "description": "Quickfire time: can you name the current host of the following Australian television shows?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Lego Masters",
+          "answer": "Hamish Blake"
+        },
+        {
+          "question": "Big Brother Australia",
+          "answer": "Sonia Kruger"
+        },
+        {
+          "question": "Hard Quiz",
+          "answer": "Tom Gleeson"
+        },
+        {
+          "question": "Love Island Australia",
+          "answer": "Sophie Monk"
+        },
+        {
+          "question": "Australian Survivor",
+          "answer": "Jonathan LaPaglia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00197",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Good Saturday",
+      "color": "beige",
+      "description": "Who says Friday should have all the fun.",
+      "questions": [
+        {
+          "question": "In what country would you find the Cape of Good Hope?",
+          "answer": "South Africa"
+        },
+        {
+          "question": "Twin brothers Benji and Joel Madden are the lead vocalists of what \"good\" band?",
+          "answer": "Good Charlotte"
+        },
+        {
+          "question": "Simon Goodwin is the current coach of which AFL team?",
+          "answer": "Melbourne Demons"
+        },
+        {
+          "question": "The proverb \"Good things come to those who wait\" was used in the 1980s as a successful marketing slogan for what beer?",
+          "answer": "Guinness"
+        },
+        {
+          "question": "Name the two films released in the 1990s that star Jack Nicholson and have the word \"good\" in their title.",
+          "answer": "A Few Good Men (1992) and As Good As It Gets (1997)"
+        }
+      ]
+    },
+    {
+      "name": "Places of Worship",
+      "color": "gold",
+      "description": "In quiz we trust.",
+      "questions": [
+        {
+          "question": "The world’s largest mosque and one of Islam’s holiest places is found in which Middle Eastern city? ",
+          "answer": "Mecca"
+        },
+        {
+          "question": "Which Hindu temple complex is listed by the Guinness World Records as the largest religious structure in the world?",
+          "answer": "Angkor Wat"
+        },
+        {
+          "question": "A sacred pilgrimage destination for Catholics, the French town of Lourdes is in the foothills of which mountain range?",
+          "answer": "Pyrenees"
+        },
+        {
+          "question": "A stupa is a building with a rounded roof sacred to which major world religion?",
+          "answer": "Buddhism"
+        },
+        {
+          "question": "Also known as the Super Power Building, the multi-million-dollar Flag Building is owned by which religion established in the 1950’s?",
+          "answer": "Church of Scientology"
+        }
+      ]
+    },
+    {
+      "name": "East(er)",
+      "color": "yellow",
+      "description": "If you seek answers, look to the “east”.",
+      "questions": [
+        {
+          "question": "Manhattan neighbourhood that became the centre of counterculture in New York and includes the vibrant Alphabet City.",
+          "answer": "East Village"
+        },
+        {
+          "question": "Actor and director known for 1960s spaghetti Westerns and for directing several films including Mystic River and Million Dollar Baby.",
+          "answer": "Clint Eastwood"
+        },
+        {
+          "question": "Medium-sized carnivorous marsupial endemic to Australia but declared extinct on the mainland in 1963 and now only exists in Tasmania.",
+          "answer": "Eastern Quoll"
+        },
+        {
+          "question": "Crime drama miniseries set in a fictionalised town in Philadelphia, starring Kate Winslet as the titular detective.",
+          "answer": "Mare of Easttown"
+        },
+        {
+          "question": "Often called the “Second World”,  the coalition of European communist states aligned with the Soviet Union during the Cold War.",
+          "answer": "Eastern Bloc"
+        }
+      ]
+    },
+    {
+      "name": "Back from the Dead",
+      "color": "olive",
+      "description": "Some literally, some figuratively.",
+      "questions": [
+        {
+          "question": "After falling in a battle with The Balrog, resurrected Lord of the Rings wizard Gandalf rebrands from \"Grey\" to what colour?",
+          "answer": "White"
+        },
+        {
+          "question": "Barely qualifying for the final after a bout of illness, Kieran Perkins swam to gold from lane 8 in the 1500m event at which Olympic Games?",
+          "answer": "Atlanta 1996"
+        },
+        {
+          "question": "What company went from filing for bankruptcy in 1996 to being acquired by Disney in 2009 for approximately $4 billion?",
+          "answer": "Marvel"
+        },
+        {
+          "question": "Saved from extinction by the COVID-19 pandemic, what does the QR in QR Code stand for?",
+          "answer": "Quick Response"
+        },
+        {
+          "question": "Which character in the television series Red Dwarf was brought back to life as a hologram - Lister, Rimmer or Kryten?",
+          "answer": "Rimmer"
+        }
+      ]
+    },
+    {
+      "name": "Chocolate Slogans",
+      "color": "purple",
+      "description": "Can you name the chocolate from its slogan?",
+      "questions": [
+        {
+          "question": "Have a break, have a …",
+          "answer": "Kit Kat"
+        },
+        {
+          "question": "You’re not you when you’re hungry.",
+          "answer": "Snickers"
+        },
+        {
+          "question": "There’s a glass & a half in everyone.",
+          "answer": "Cadbury Dairy Milk"
+        },
+        {
+          "question": "The lighter way to enjoy chocolate.",
+          "answer": "Maltesers"
+        },
+        {
+          "question": "Life is a ball.",
+          "answer": "Lindt"
+        }
+      ]
+    }
+  ]
+}

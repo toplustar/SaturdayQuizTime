@@ -1,0 +1,36 @@
+{
+  "id": "00245",
+  "start_sequence": "da-d-c-a-b-a-b-d-bc-c-ab-cd",
+  "movies": [
+    {
+      "title": "Avatar",
+      "year": 2009
+    },
+    {
+      "title": "Dune",
+      "year": 2021
+    },
+    {
+      "title": "Bridget Jones’s Diary",
+      "year": 2001
+    },
+    {
+      "title": "Center Stage",
+      "year": 2000
+    }
+  ],
+  "tiles": [
+    "Zoe Saldaña",
+    "Released in 3D",
+    "$1bn+ box office",
+    "Fictional world",
+    "Timothee Chalamet",
+    "Zendaya",
+    "Based on a novel",
+    "Renée Zellweger",
+    "Publishing Company",
+    "Love Triangle",
+    "Peter Gallagher",
+    "Ballet"
+  ]
+}

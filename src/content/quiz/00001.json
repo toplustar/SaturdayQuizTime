@@ -1,0 +1,141 @@
+{
+  "id": "00001",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Melbourne",
+      "description": "Victoria: the place to be. Unless you're in metropolitan Melbourne.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Roughly translated, what does Birrarung Marr (for non-Melbournians, this is the park between the CBD and Yarra River) mean?",
+          "answer": "A river of mists"
+        },
+        {
+          "question": "Which of the following was NOT a former name of Melbourne - Batmania, Barebrass, Dutergalla or New Albion?",
+          "answer": "New Albion"
+        },
+        {
+          "question": "How many routes are there on the Melbourne tram system? 16, 24 or 32?",
+          "answer": "24"
+        },
+        {
+          "question": "What iconic piece of real estate sold for a record price of $340,000 in November 2019? ",
+          "answer": "A Brighton Beach Box"
+        },
+        {
+          "question": "The Australian Football League clubs Brisbane and Sydney have former ties to which two Melbourne suburbs?",
+          "answer": "Fitzroy and South Melbourne"
+        }
+      ]
+    },
+    {
+      "name": "Acting Duos",
+      "description": "For each of the following questions can you name all the films that these duos have starred in? ",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Drew Barrymore and Adam Sandler",
+          "answer": "3 - The Wedding Singer (1998), 50 First Dates (2004), Blended (2014)"
+        },
+        {
+          "question": "Cate Blanchett and Brad Pitt",
+          "answer": "2 - Babel (2006), The Curious Case Of Benjamin Button (2008)"
+        },
+        {
+          "question": "Janelle Monáe and Mahershala Ali",
+          "answer": "2 - Hidden Figures (2016), Moonlight (2016)"
+        },
+        {
+          "question": "Sandra Bullock and Keanu Reeves",
+          "answer": "2 - Speed (1992), The Lake House (2006)"
+        },
+        {
+          "question": "Meg Ryan and Tom Hanks",
+          "answer": "4 - Joe Versus the Volcano (1990), Sleepless in Seattle (1993), You’ve Got Mail (1998), Ithaca (2015)"
+        }
+      ]
+    },
+    {
+      "name": "Geography",
+      "description": "Would be rude of us not to pick a category from the Trivial Pursuit board game.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which 5 European capital cities have double letters in their names? (e.g. Ottawa or Canberra)",
+          "answer": "Tallinn, Vienna, Valletta, Brussels, Andorra la Vella"
+        },
+        {
+          "question": "Which city is furthest south - Sydney, Cape Town or Buenos Aires?",
+          "answer": "Buenos Aires"
+        },
+        {
+          "question": "What are the only three countries completely surrounded by one other country?",
+          "answer": "Lesotho, Vatican City, San Marino"
+        },
+        {
+          "question": "What is the only country in the world with a one-word name that includes all 5 vowels?",
+          "answer": "Mozambique"
+        },
+        {
+          "question": "Which African nation has the most pyramids?",
+          "answer": "Sudan"
+        }
+      ]
+    },
+    {
+      "name": "Famous Firsts",
+      "description": "There's a first time for everything. Like getting a quiz sent to you via text on a Saturday morning.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Which country won the first ever Eurovision song contest in 1956?",
+          "answer": "Switzerland"
+        },
+        {
+          "question": "Who was the first US president to be impeached?",
+          "answer": " Andrew Johnson"
+        },
+        {
+          "question": "Who was born first - Vin Diesel or Dwayne ‘The Rock’ Johnson?",
+          "answer": "Vin Diesel"
+        },
+        {
+          "question": "Which English football club won their first Premier League title this year - their first top-flight title in 30 years?",
+          "answer": "Liverpool"
+        },
+        {
+          "question": "In what year was the first SMS message sent?",
+          "answer": "1992"
+        }
+      ]
+    },
+    {
+      "name": "Lead Singers",
+      "description": "Finishing off this week with a quick fire round on lead singers. Can you name the lead singer from the bands listed below? ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Blondie",
+          "answer": "Debbie Harry"
+        },
+        {
+          "question": "Public Enemy",
+          "answer": "Chuck D"
+        },
+        {
+          "question": "30 Seconds to Mars",
+          "answer": "Jared Leto"
+        },
+        {
+          "question": "The Pretenders",
+          "answer": "Chrissie Hynde"
+        },
+        {
+          "question": "Hilltop Hoods",
+          "answer": "Suffa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00275",
+  "movies": [
+    {
+      "title": "Midnight in Paris",
+      "year": 2011
+    },
+    {
+      "title": "Fargo",
+      "year": 1996
+    },
+    {
+      "title": "Tombstone",
+      "year": 1993
+    },
+    {
+      "title": "Back to the Future",
+      "year": 1985
+    }
+  ],
+  "tiles": [
+    "Time travel",
+    "Art history",
+    "Owen Wilson",
+    "City in title",
+    "Minnesota",
+    "Frances McDormand",
+    "Two-syllable title",
+    "Western",
+    "Kurt Russell",
+    "Character named “Doc”",
+    "DeLorean",
+    "Franchise Debut"
+  ],
+  "start_sequence": "a-ab-d-c-da-c-b-d-cd-bc-b-a"
+}

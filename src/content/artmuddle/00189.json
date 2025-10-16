@@ -1,0 +1,10 @@
+{
+  "id": "00189",
+  "title": "The Basket of Apples",
+  "artist": "Paul Cézanne",
+  "sequence": [
+    20, 12, 16, 18, 22, 7, 25, 14, 5, 15, 10, 4, 21, 3, 9, 11, 8, 24, 17, 6, 1,
+    23, 13, 19, 2
+  ],
+  "image": "~/assets/img/content/artmuddle/00189.jpg"
+}

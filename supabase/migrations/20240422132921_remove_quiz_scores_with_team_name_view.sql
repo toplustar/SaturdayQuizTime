@@ -1,0 +1,1 @@
+DROP VIEW IF EXISTS public.quiz_scores_with_team_name;

@@ -1,0 +1,141 @@
+{
+  "id": "00264",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Worth a Shot",
+      "description": "A friendly reminder to get your flu shot.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which artist released the 1980 single “Hit Me with Your Best Shot”?",
+          "answer": "Pat Benatar"
+        },
+        {
+          "question": "Who played Seth Rogen’s love interest, U.S. Secretary of State Charlotte Field, in the 2019 romcom *Long Shot*?",
+          "answer": "Charlize Theron"
+        },
+        {
+          "question": "How many millilitres are in a standard Australian shot of spirits?",
+          "answer": "30"
+        },
+        {
+          "question": "Which powerful 2025 Netflix series featured four episodes that were each filmed in one continuous shot?",
+          "answer": "Adolescence"
+        },
+        {
+          "question": "“The shot heard round the world” is a quote from Ralph Waldo Emerson’s poem about the beginning of which 18th century conflict?",
+          "answer": "The American Revolutionary War"
+        }
+      ]
+    },
+    {
+      "name": "NAIDOC Week 2025",
+      "description": "Strength, Vision, Legacy.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The “I” in NAIDOC stands for: Indigenous, Islanders, or Information?",
+          "answer": "Islanders (National Aborigines and Islanders Day Observance Committee)"
+        },
+        {
+          "question": "*Top End Wedding*, set mainly in the Tiwi Islands, is a 2019 romantic comedy co-written by and starring which Logie-winning Larrakia actress?",
+          "answer": "Miranda Tapsell"
+        },
+        {
+          "question": "In the local Nyoongar language, Boorloo is the traditional name for the place where you’ll now find which state capital?",
+          "answer": "Perth"
+        },
+        {
+          "question": "Which ARIA-winning hip hop artist and dancer with an alliterative alias raps in a mix of English and Yolŋu Matha?",
+          "answer": "Baker Boy"
+        },
+        {
+          "question": "In 2024, Waanyi author Alexis Wright became the first person to win which prestigious literary prize twice?",
+          "answer": "The Stella Prize"
+        }
+      ]
+    },
+    {
+      "name": "Mambo No. 5",
+      "description": "We tell you \"a little bit\" about some ladies; you tell us their names.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "She won the 1990 French Open and is still the youngest person of any gender to do so.",
+          "answer": "Monica Seles"
+        },
+        {
+          "question": "She’s a Kosovo-born, UK-raised pop star whose biggest hits include “Let You Love Me” and “Your Song”.",
+          "answer": "Rita Ora"
+        },
+        {
+          "question": "She was *Saturday Night Live*’s first female head writer and later starred in her own series about a sketch comedy show.",
+          "answer": "Tina Fey"
+        },
+        {
+          "question": "She’s been a news anchor and presenter on Network 10 for nearly 35 years and is the vice-president of Hockey Australia.",
+          "answer": "Sandra Sully"
+        },
+        {
+          "question": "She was played by Julie Andrews in the eponymous 1964 film and Emily Blunt in its 2018 sequel.",
+          "answer": "Mary Poppins"
+        }
+      ]
+    },
+    {
+      "name": "Niche Sports",
+      "description": "Go beyond the ball.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What Spanish city hosts the annual Running of the Bulls?",
+          "answer": "Pamplona"
+        },
+        {
+          "question": "Multiple injuries are often reported at an annual event in England where participants chase what food item down a steep hill: onions, cheese, or bread?",
+          "answer": "Cheese (specifically a Double Gloucester cheese for The Cooper's Hill Cheese-Rolling and Wake)"
+        },
+        {
+          "question": "Which Australian city has held an annual boat race since 1974 where all vessels are constructed from beer cans and other drink containers?",
+          "answer": "Darwin (the Darwin Lions Beer Can Regatta)"
+        },
+        {
+          "question": "In the Scottish sport of caber tossing, what is a caber?",
+          "answer": "A tall wooden pole, log, or tree trunk"
+        },
+        {
+          "question": "What sport with origins in 19th-century Finnish folklore allows techniques including the piggyback, the fireman’s carry, and “Estonian style”?",
+          "answer": "Wife-carrying"
+        }
+      ]
+    },
+    {
+      "name": "Odd One Out",
+      "description": "Name the option that doesn’t belong. ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Not a prime number: 11, 37, 49, 79",
+          "answer": "49"
+        },
+        {
+          "question": "Not a town in Tasmania: Donnybrook, Penguin, Tomahawk, Bagdad",
+          "answer": "Donnybrook"
+        },
+        {
+          "question": "Not an allium: Onion, garlic, fennel, chives",
+          "answer": "Fennel"
+        },
+        {
+          "question": "Not in a Star Wars feature film title: To, The, Of, A",
+          "answer": "To"
+        },
+        {
+          "question": "Not part of the Hindu triple deity Trimurti: Brahma, Skanda, Vishnu, Shiva",
+          "answer": "Skanda"
+        }
+      ]
+    }
+  ]
+}

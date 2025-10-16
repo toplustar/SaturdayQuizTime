@@ -1,0 +1,61 @@
+{
+  "id": "00224",
+  "copyright": "2024",
+  "solution": [
+    ["M", "A", "G", "G", "I", "E", "#"],
+    ["I", "N", "N", "I", "N", "G", "S"],
+    ["S", "T", "A", "T", "H", "A", "M"],
+    ["S", "E", "W", "#", "A", "L", "I"],
+    ["#", "D", "A", "Y", "L", "I", "T"],
+    ["#", "#", "T", "E", "E", "T", "H"],
+    ["#", "#", "#", "P", "R", "E", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, 5, 6, "#"],
+    [7, 0, 0, 0, 0, 0, 8],
+    [9, 0, 0, 0, 0, 0, 0],
+    [10, 0, 0, "#", 11, 0, 0],
+    ["#", 12, 0, 13, 0, 0, 0],
+    ["#", "#", 14, 0, 0, 0, 0],
+    ["#", "#", "#", 15, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "30SEP",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Huge ___ (fail)"],
+      [2, "Chipped in"],
+      [3, "Really bother (4,2)"],
+      [
+        4,
+        "Version control system reported to be used by over 95% of developers"
+      ],
+      [5, "Asthmatic's device"],
+      [6, "\"Liberté, ___, fraternité\" (France's motto)"],
+      [8, "See 1-Across"],
+      [13, "\"Got it\""]
+    ],
+    "Across": [
+      [
+        1,
+        "With 8-Down, Dame who starred in *Harry Potter* and *Downton Abbey*"
+      ],
+      [7, "Cricket segments"],
+      [9, "Actor Jason of *Lock, Stock & Two Smoking Barrels*"],
+      [10, "Prepare children for book week, perhaps"],
+      [11, "\"Prince ___\", Disney musical number"],
+      [12, "Naturally illuminated"],
+      [14, "Chompers"],
+      [15, "Lead-in to school or sale"]
+    ]
+  }
+}

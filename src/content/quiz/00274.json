@@ -1,0 +1,141 @@
+{
+  "id": "00274",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Mixed Bag ",
+      "description": "This round is like a box (or a bag) of chocolates. You don’t know what you’re gonna get.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Which French phrase meaning “already seen” lends its name to a well-known mental phenomenon?",
+          "answer": "Déjà vu"
+        },
+        {
+          "question": "(+)44 is the overseas dialling code for calling phone numbers in which country?",
+          "answer": "United Kingdom"
+        },
+        {
+          "question": "By definition, an organic compound must contain which chemical element?",
+          "answer": "Carbon"
+        },
+        {
+          "question": "Who released the album *Blackstar* just two days before his death in 2016?",
+          "answer": "David Bowie"
+        },
+        {
+          "question": "To the nearest 10cm or the nearest inch, how tall are the two tallest men to have played in the NBA?",
+          "answer": "230cm / 7 ft 7 in (Gheorghe Mureşan and Manute Bol, both 2.31m)"
+        }
+      ]
+    },
+    {
+      "name": "Round Bois",
+      "description": "Some of the animal kingdom’s roundest creatures.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Which rotund Australian marsupial produces cube-shaped poop?",
+          "answer": "Wombat"
+        },
+        {
+          "question": "\"Fat Bear Week\", an annual online event celebrating the animals' massive pre-hibernation weight gain, is run by Katmai National Park in which U.S. state?",
+          "answer": "Alaska"
+        },
+        {
+          "question": "Which is not a species of armadillo: pink fairy, little prairie, or screaming hairy?",
+          "answer": "Little prairie"
+        },
+        {
+          "question": "Desert Rain Frogs, a group of particularly spherical amphibians, are native to which continent?",
+          "answer": "Africa"
+        },
+        {
+          "question": "While Angora goats produce mohair, what kind of fluffy animal produces the wool specifically known as angora?",
+          "answer": "Rabbit (specifically the Angora rabbit)"
+        }
+      ]
+    },
+    {
+      "name": "Who Wore It?",
+      "description": "Can’t lose a “Who Wore It Best?” if you’re the only one to wear it. Which famous figure took to the red carpet in each of these unique fits?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "A halterneck dress in the shape of a swan at the Oscars (2001).",
+          "answer": "Björk"
+        },
+        {
+          "question": "A custom tuxedo by medical scrubs company Figs, at the Emmys where he won Best Lead Actor in a Drama (2025).",
+          "answer": "Noah Wyle"
+        },
+        {
+          "question": "A revealing Versace dress fastened down the side by ornate gold “safety pins”, at the *Four Weddings and a Funeral* premiere (1994).",
+          "answer": "Elizabeth Hurley"
+        },
+        {
+          "question": "A strapless denim patchwork gown (with a date in matching suit and hat) at the American Music Awards (2000).",
+          "answer": "Britney Spears"
+        },
+        {
+          "question": "A chrome and perspex cyborg-inspired bodysuit, at the *Dune Part Two* world premiere (2024).",
+          "answer": "Zendaya"
+        }
+      ]
+    },
+    {
+      "name": "Coffee Break",
+      "description": "If you think about it, a vanilla soy latte is a type of three-bean soup.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Both ending with A, name either of the two most commonly grown species of coffee bean worldwide.",
+          "answer": "One of: Arabica or Robusta"
+        },
+        {
+          "question": "The coffee-loving main characters of which 2000s TV series get their fix from Luke's Diner?",
+          "answer": "Gilmore Girls"
+        },
+        {
+          "question": "Which whipped instant-coffee drink popularised in Korea was a viral sensation in the early days of the COVID-19 pandemic?",
+          "answer": "Dalgona coffee"
+        },
+        {
+          "question": "The Hario V60, Chemex and Kalita Wave are all equipment used for which coffee brewing method?",
+          "answer": "Pourover (filter)"
+        },
+        {
+          "question": "The brown robes of a Catholic order of monks is said to have inspired the name of which milky coffee?",
+          "answer": "Cappuccino (for the Capuchin monks)"
+        }
+      ]
+    },
+    {
+      "name": "How Many?",
+      "description": "Get some numbers on the board – how many of these things are there?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Claps after the first line in the *Friends* theme song.",
+          "answer": "4"
+        },
+        {
+          "question": "Colours on South Africa’s national flag.",
+          "answer": "6 (Green, black, white, gold, red, blue)"
+        },
+        {
+          "question": "Lines in a sonnet.",
+          "answer": "14"
+        },
+        {
+          "question": "Stripes on Pikachu’s back.",
+          "answer": "2"
+        },
+        {
+          "question": "Bones in the typical adult human body.",
+          "answer": "206"
+        }
+      ]
+    }
+  ]
+}

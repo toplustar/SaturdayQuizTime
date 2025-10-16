@@ -1,0 +1,1 @@
+You get six guesses to find Quizmaster Flash on the world map. After each guess, you will know how far away you are - and Flash will give you another clue. Flash is hidden on the map but will reveal himself if you're close enough!

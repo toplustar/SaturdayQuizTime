@@ -1,0 +1,141 @@
+{
+  "id": "00026",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "COVID-19",
+      "description": "We've avoided this category for a while but it had to be done in our 2020 wrap.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Who was the first world leader to publicly announce they had tested positive for coronavirus?",
+          "answer": "Boris Johnson"
+        },
+        {
+          "question": "In what month did Australia report its first recorded case of coronavirus?",
+          "answer": "January"
+        },
+        {
+          "question": "According to WHO data, which western European country currently has the highest total number of coronavirus cases?",
+          "answer": "France"
+        },
+        {
+          "question": "Which music icon helped partially fund Moderna's COVID-19 vaccine?",
+          "answer": "Dolly Parton"
+        },
+        {
+          "question": "What word did both Merriam-Webster and Dictionary.com choose as 2020's Word Of The Year?",
+          "answer": "Pandemic"
+        }
+      ]
+    },
+    {
+      "name": "Everything Else",
+      "description": "Apparently a lot of other things happened in 2020.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What type of event was blamed as the cause of the California Wildfires?",
+          "answer": "Gender-reveal party"
+        },
+        {
+          "question": "In which city was George Floyd killed, sparking worldwide protests against police brutality and racism?",
+          "answer": "Minneapolis"
+        },
+        {
+          "question": "Who spent $676 million of their personal fortune to run for a US President primary campaign?",
+          "answer": "Michael Bloomberg"
+        },
+        {
+          "question": "In January, Prince Harry and Meghan Markle announced that they were stepping down as senior members of the Royal Family on which platform?",
+          "answer": "Instagram"
+        },
+        {
+          "question": "Name the male and female tennis champions of the 2020 US Open",
+          "answer": "Dominic Thiem and Naomi Osaka"
+        }
+      ]
+    },
+    {
+      "name": "Who said it? ",
+      "description": "Can you name the person who these quotes belong to?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "You won’t be able to go to the pub. Because the pub is shut. That doesn’t mean you can get all your mates round to home and get on the beers. That’s not appropriate.",
+          "answer": "Daniel Andrews"
+        },
+        {
+          "question": "We should take comfort that while we may have more still to endure, better days will return, we will be with our friends again, we will be with our families again, we will meet again",
+          "answer": "Queen Elizabeth II"
+        },
+        {
+          "question": "It's a virus. I get it. I respect it. Even if everybody gets it, like yeah, people are going to die, which is terrible... but inevitable?",
+          "answer": "Vanessa Hudgens"
+        },
+        {
+          "question": "To me, leadership is not about necessarily being the loudest in the room, but instead being the bridge, or the thing that is missing in the discussion and trying to build a consensus from there.",
+          "answer": "Jacinda Ardern"
+        },
+        {
+          "question": "After 2 weeks of multiple health screens and asking everyone to quarantine, I surprised my closest inner circle with a trip to a private island where we could pretend things were normal just for a brief moment in time.",
+          "answer": "Kim Kardashian"
+        }
+      ]
+    },
+    {
+      "name": "Memes & Moments",
+      "description": "More of the lighthearted parts of the year.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which singer made history as Vogue's first ever solo male cover star?",
+          "answer": "Harry Styles"
+        },
+        {
+          "question": "TikTok user doggface208 went viral with a video of himself gliding down a highway on his skateboard. Name both the song in the video and what he was drinking.",
+          "answer": "Dreams (Fleetwood Mac) and cranberry juice"
+        },
+        {
+          "question": "In March Gal Gadot and a number of other celebrities received backlash for an online performance of what song?",
+          "answer": "Imagine"
+        },
+        {
+          "question": "What unexpected guest stole the show at the Vice Presidential debate between Kamala Harris and Mike Pence?",
+          "answer": "A fly"
+        },
+        {
+          "question": "What number features in Elon Musk's son's name, which later had to be changed to Roman numerals due to Californian naming laws?",
+          "answer": "12"
+        }
+      ]
+    },
+    {
+      "name": "Awards",
+      "description": "Quickfire time: can you name the recipient or recipients of the following 2020 awards?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Grammy Award for Best New Artist",
+          "answer": "Billie Eilish"
+        },
+        {
+          "question": "The Booker Prize",
+          "answer": "Douglas Stuart (Shuggie Brain)"
+        },
+        {
+          "question": "The Emmy Award for Outstanding Comedy Series",
+          "answer": "Schitt's Creek"
+        },
+        {
+          "question": "Time's Person of the Year",
+          "answer": "Joe Biden and Kamala Harris"
+        },
+        {
+          "question": "The Nobel Peace Prize",
+          "answer": "The World Food Program"
+        }
+      ]
+    }
+  ]
+}

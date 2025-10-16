@@ -1,0 +1,46 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { link } from "astro-typed-links/link";
+import { get_user_name } from "~/lib/auth/usecases/get_user_name";
+
+const { user } = protected_route(Astro, ["trial"]);
+
+const user_name = get_user_name(user);
+---
+
+<Layout title="Thanks for subscribing">
+  <main
+    class="page border-box flex flex-col items-center justify-center p-4 font-body font-normal text-foreground"
+  >
+    <h1 class="mt-0 font-heading text-4xl">Welcome</h1>
+
+    <div
+      class="mx-auto mt-4 inline-block rounded-full bg-theme-yellow px-2 py-1 font-subheading text-lg text-utility-black"
+    >
+      {user_name}
+    </div>
+
+    <p class="mt-2 text-center font-subheading text-sm">
+      We sent you a welcome {user.phone ? "SMS" : "email"}.<br />Number
+      incorrect?
+      <a class="underline" href="mailto:hello@saturdayquiztime.com.au">
+        Get in touch
+      </a>.
+    </p>
+
+    <div class="mt-5 lg:px-8">
+      <a href={link("/quizzes/")} class="button button-primary mx-auto text-lg">
+        Check our quizzes
+      </a>
+    </div>
+
+    <div
+      class="mx-auto mt-10 max-w-sm rounded-2xl bg-theme-yellow p-2 text-center font-subheading text-sm text-utility-black"
+    >
+      Didn't receive a welcome text?<br />Check your {
+        user.phone ? "phone" : "email"
+      }'s spam or junk folder.
+    </div>
+  </main>
+</Layout>

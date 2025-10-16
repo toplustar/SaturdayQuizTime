@@ -1,0 +1,142 @@
+{
+  "id": "00020",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Indigenous History",
+      "description": "Celebrating [NAIDOC](https://www.naidoc.org.au/) week.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What does the O in NAIDOC stand for?",
+          "answer": "Observance (National Aborigines and Islanders Day Observance Committee)"
+        },
+        {
+          "question": "What four colours are found on the Torres Strait Islander Flag?",
+          "answer": "Green, white, black & blue"
+        },
+        {
+          "question": "At Budj Bim National Park, a UNESCO World Heritage Site, the local Gunditjmara people developed a system of aquaculture that trapped what?",
+          "answer": "Eels"
+        },
+        {
+          "question": "Who was the first Indigenous Australian to be named Australian of the year?",
+          "answer": "Lionel Rose"
+        },
+        {
+          "question": "How do Aboriginal and Torres Strait Islander people traditionally navigate on land?",
+          "answer": "Songlines or dreaming track"
+        }
+      ]
+    },
+    {
+      "name": "Infamous People ",
+      "color": "olive",
+      "description": "We've gone a full 180 degrees on the famous people category here.",
+      "questions": [
+        {
+          "question": "John Wilkes Booth is infamous for what act?",
+          "answer": "Assassinating Abraham Lincoln"
+        },
+        {
+          "question": "Who plotted to blow up England's House of Lords in 1605?",
+          "answer": "Guy Fawkes"
+        },
+        {
+          "question": "Charles Manson believed what band was sending subliminal messages through their music?",
+          "answer": "The Beatles"
+        },
+        {
+          "question": "Warren Beatty and Faye Dunaway portrayed which infamous crime couple in a 1967 film?",
+          "answer": "Bonnie & Clyde (Bonnie Parker & Clyde Barrow)"
+        },
+        {
+          "question": "Former Filipino First Lady Imelda Marcos is known for her extravagant spending, especially her large collection of what?",
+          "answer": "Shoes"
+        }
+      ]
+    },
+    {
+      "name": "Soviet Union",
+      "description": "There were no red states and blue states just red states.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "A hero of the Soviet Union, who was the first human to venture into space?",
+          "answer": "Yuri Gagarin"
+        },
+        {
+          "question": "Along with a hammer, which agricultural tool appeared on the Soviet flag?",
+          "answer": "A sickle"
+        },
+        {
+          "question": "Which of these is NOT a car brand of the Soviet Union: Uaz, Gaz, Lada or Erda",
+          "answer": "Erda"
+        },
+        {
+          "question": "Which famous American beverage was the first foreign product sanctioned for sale in the Soviet Union in 1972?",
+          "answer": "Pepsi"
+        },
+        {
+          "question": "Which Soviet Republic was the first to declare independence from the USSR?",
+          "answer": "Lithuania (on 11 March 1990)"
+        }
+      ],
+      "guest": "Guest category from Sam and Andrew"
+    },
+    {
+      "name": "Games",
+      "description": "Only analogue games here.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In the game of risk, the continent Australia is divided into how many territories?",
+          "answer": "4 (Indonesia, New Guinea, Western Australia and Eastern Australia)"
+        },
+        {
+          "question": "What are the two letters in the English version of Scrabble that are worth 8 points?",
+          "answer": "J and X"
+        },
+        {
+          "question": "What number do the opposite sides of a six sided die add up to?",
+          "answer": "7"
+        },
+        {
+          "question": "The original version of Monopoly was based on the streets of which American city?",
+          "answer": "Atlantic City, New Jersey"
+        },
+        {
+          "question": "In Poker, a dead man's hand consists of what two pairs of black cards?",
+          "answer": "Aces and eights"
+        }
+      ]
+    },
+    {
+      "name": "Thank You",
+      "description": "Quickfire time: can you name the word for thank you in the following languages?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Italian",
+          "answer": "Grazie"
+        },
+        {
+          "question": "German",
+          "answer": "Danke"
+        },
+        {
+          "question": "Portuguese",
+          "answer": "Obrigado/a"
+        },
+        {
+          "question": "Japanese",
+          "answer": "Arigatō"
+        },
+        {
+          "question": "Icelandic",
+          "answer": "Takk"
+        }
+      ]
+    }
+  ]
+}

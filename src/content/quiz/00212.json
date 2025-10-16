@@ -1,0 +1,141 @@
+{
+  "id": "00212",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "2024 NAIDOC Week",
+      "color": "red",
+      "description": "Keep the fire burning.",
+      "questions": [
+        {
+          "question": "The theme of 2024’s NAIDOC Week is ‘Keep the fire burning. Blak, Loud and what?’",
+          "answer": "Proud"
+        },
+        {
+          "question": "Alex Winwood was named the 2024 NAIDOC Sportsperson of the Year for his worldwide success in which sport previously known as pugilism?",
+          "answer": "Boxing"
+        },
+        {
+          "question": "The recipient of this year’s Creative Talent Award, Naarah, also won the 2024 Young Australian of the Year Award for which Australian state?",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "NAIDOC’s 2024 Female Elder of the Year, Aunty Millie Ingram, started her career working in a chocolate factory in which Sydney suburb immortalised in a 1992 speech given by then-Prime Minister Paul Keating?",
+          "answer": "Redfern"
+        },
+        {
+          "question": "The 2024 NAIDOC Awards Ceremony held in Adelaide was co-hosted by actor Rob Collins and which comedian and author of The Skin I’m In?",
+          "answer": "Steph Tisdell"
+        }
+      ]
+    },
+    {
+      "name": "Biology ",
+      "color": "green",
+      "description": "All living things.",
+      "questions": [
+        {
+          "question": "Ancient Greeks believed human bodies were composed of four humours or liquids: yellow bile, black bile, blood, and what other fluid starting with the letter P?",
+          "answer": "Phlegm"
+        },
+        {
+          "question": "The 1914 death of Martha in the Cincinnati Zoo is considered the extinction of which specific bird species? ",
+          "answer": "Passenger pigeon/Wild pigeon (Ectopistes migratorius)"
+        },
+        {
+          "question": "Which of the following is NOT considered a major part, or organelle, of a cell - cytoplasm, mitochondria or nucleomere?",
+          "answer": "Nucleomere"
+        },
+        {
+          "question": "What five-letter word is given to a distinct ecological area like a grassland, tundra, coral reef or desert?",
+          "answer": "Biome"
+        },
+        {
+          "question": "Cytosine, guanine, adenine and thymine are molecules that make up what polymer?",
+          "answer": "DNA"
+        }
+      ]
+    },
+    {
+      "name": "Me Time",
+      "color": "beige",
+      "description": "A narcissist’s dream - every answer starts with “me”.",
+      "questions": [
+        {
+          "question": "What the M stands for in MD.",
+          "answer": "Medicine"
+        },
+        {
+          "question": "The only country in the world that fits this category.",
+          "answer": "Mexico"
+        },
+        {
+          "question": "An isolated, flat-topped hill.",
+          "answer": "Mesa"
+        },
+        {
+          "question": "“Work It” rapper Missy Elliot’s real first name.",
+          "answer": "Melissa"
+        },
+        {
+          "question": "Geological era that spanned the Triassic, Jurassic and Cretaceous Periods.",
+          "answer": "Mesozoic"
+        }
+      ]
+    },
+    {
+      "name": "TV Competitions",
+      "color": "pink",
+      "description": "Who needs sport when you have reality TV?",
+      "questions": [
+        {
+          "question": "What iconic phrase is typically uttered by the host of Survivor after a contestant has been voted out, but before their torch has been extinguished?",
+          "answer": "The tribe has spoken"
+        },
+        {
+          "question": "Which reality television show franchise, first broadcast in the Netherlands in 1999, took its name from George Orwell's novel Nineteen Eighty-Four?",
+          "answer": "Big Brother"
+        },
+        {
+          "question": "The Block’s Shaynna Blaze won the celebrity version of what competition in 2021? ",
+          "answer": "The Celebrity Apprentice Australia"
+        },
+        {
+          "question": "In the British show Four Weddings, participants rate each other's weddings out of 10 on the dress, venue, overall experience and what other element?",
+          "answer": "Food/Catering"
+        },
+        {
+          "question": "What model with an alliterative name replaced Heidi Klum as the host of Project Runway in 2019?",
+          "answer": "Karlie Kloss"
+        }
+      ]
+    },
+    {
+      "name": "Social Media Acronyms",
+      "color": "purple",
+      "description": "Call your grandkids, can you name what these social media acronyms stand for?",
+      "questions": [
+        {
+          "question": "FR",
+          "answer": "For real"
+        },
+        {
+          "question": "NGL",
+          "answer": "Not gonna lie"
+        },
+        {
+          "question": "HMU",
+          "answer": "Hit me up"
+        },
+        {
+          "question": "OOTD",
+          "answer": "Outfit of the day"
+        },
+        {
+          "question": "IYKYK",
+          "answer": "If you know you know"
+        }
+      ]
+    }
+  ]
+}

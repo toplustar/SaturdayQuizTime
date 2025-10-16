@@ -1,0 +1,936 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, "#", 5, ":", 6, ":", 7, ":", 8],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [9, ":", ":", ":", ":", "#", 10, ":", ":", ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [11, ":", ":", ":", ":", ":", ":", "#", 12, ":", ":", ":", ":", ":", ":"],
+    [":", "#", "#", "#", ":", "#", ":", "#", "#", "#", ":", "#", ":", "#", "#"],
+    [13, ":", 14, ":", ":", "#", 15, ":", 16, ":", ":", ":", ":", ":", 17],
+    [":", "#", ":", "#", "#", "#", ":", "#", ":", "#", "#", "#", ":", "#", ":"],
+    [18, ":", ":", ":", 19, ":", ":", ":", ":", "#", 20, ":", ":", ":", ":"],
+    ["#", "#", ":", "#", ":", "#", "#", "#", ":", "#", ":", "#", "#", "#", ":"],
+    [21, ":", ":", ":", ":", ":", 22, "#", 23, ":", ":", ":", 24, ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [25, ":", ":", ":", ":", ":", ":", ":", ":", "#", 26, ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [27, ":", ":", ":", ":", ":", ":", "#", 28, ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v1",
+  "origin": "",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "7",
+        "number": 1,
+        "clue": "Ash says, queerly leaves the stage"
+      },
+      {
+        "enumeration": "7",
+        "number": 5,
+        "clue": "Yells at ship holding lotion"
+      },
+      {
+        "enumeration": "5",
+        "number": 9,
+        "clue": "Coloniser's chefs"
+      },
+      {
+        "enumeration": "4,5",
+        "number": 10,
+        "clue": "Toke hash pipes neatly"
+      },
+      {
+        "enumeration": "7",
+        "number": 11,
+        "clue": "Raise building at levee"
+      },
+      {
+        "enumeration": "7",
+        "number": 12,
+        "clue": "Little crier is cleaner"
+      },
+      {
+        "enumeration": "5",
+        "number": 13,
+        "clue": "Lazy one, perhaps, at festival state in the sun"
+      },
+      {
+        "enumeration": "9",
+        "number": 15,
+        "clue": "As Paul and Matthew keep mail in air con with oil around?"
+      },
+      {
+        "enumeration": "9",
+        "number": 18,
+        "clue": "Atheist GP cooks pasta"
+      },
+      {
+        "enumeration": "5",
+        "number": 20,
+        "clue": "Natasha veils secret crop"
+      },
+      {
+        "enumeration": "7",
+        "number": 21,
+        "clue": "Grills dolls"
+      },
+      {
+        "enumeration": "4,3",
+        "number": 23,
+        "clue": "Ad for utensil wraps with non-toxic coating"
+      },
+      {
+        "enumeration": "5,4",
+        "number": 25,
+        "clue": "Collide with acorn, hits badly!"
+      },
+      {
+        "enumeration": "5",
+        "number": 26,
+        "clue": "Investigate expert insect listener"
+      },
+      {
+        "enumeration": "7",
+        "number": 27,
+        "clue": "Satisfies that post-script includes rental contract"
+      },
+      {
+        "enumeration": "7",
+        "number": 28,
+        "clue": "Screams \"I'm captured by Ogres!\""
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "9",
+        "number": 1,
+        "clue": "6 ways to wear trimmed Gucci hits"
+      },
+      {
+        "enumeration": "5",
+        "number": 2,
+        "clue": "Struck and tipped Suzuki motorbike over the edge"
+      },
+      {
+        "enumeration": "7",
+        "number": 3,
+        "clue": "Avoid muscle mark"
+      },
+      {
+        "enumeration": "6,3",
+        "number": 4,
+        "clue": "What you call The Veronicas musical?"
+      },
+      {
+        "enumeration": "5",
+        "number": 5,
+        "clue": "Looks over underwear"
+      },
+      {
+        "enumeration": "7",
+        "number": 6,
+        "clue": "Stories about the most flushed"
+      },
+      {
+        "enumeration": "9",
+        "number": 7,
+        "clue": "ALP palace destroyed without accompaniment"
+      },
+      {
+        "enumeration": "5",
+        "number": 8,
+        "clue": "Transparent swing"
+      },
+      {
+        "enumeration": "9",
+        "number": 14,
+        "clue": "Look at speaker's valise on flight"
+      },
+      {
+        "enumeration": "9",
+        "number": 16,
+        "clue": "Cuts universal donor assignments"
+      },
+      {
+        "enumeration": "9",
+        "number": 17,
+        "clue": "Soap reel scans change"
+      },
+      {
+        "enumeration": "7",
+        "number": 19,
+        "clue": "High school holds number of peaks"
+      },
+      {
+        "enumeration": "7",
+        "number": 20,
+        "clue": "Transformer reps top cap"
+      },
+      {
+        "enumeration": "5",
+        "number": 21,
+        "clue": "DJ muscle"
+      },
+      {
+        "enumeration": "5",
+        "number": 22,
+        "clue": "Goes under on broadcast of what 21-down does"
+      },
+      {
+        "enumeration": "5",
+        "number": 24,
+        "clue": "Shut street"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "author": "CC",
+  "solution": [
+    [
+      {
+        "value": "S",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 2
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 3
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 4
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 5
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 6
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 7
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 8
+      }
+    ],
+    [
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 9
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 10
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 11
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 12
+      },
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 13
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 14
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 15
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 16
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 17
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 18
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": 19
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 20
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "B",
+        "cell": 21
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 22
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 23
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 24
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 25
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 26
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "P",
+        "cell": 27
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 28
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00271"
+}

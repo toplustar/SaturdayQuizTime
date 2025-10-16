@@ -1,0 +1,141 @@
+{
+  "id": "00017",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Rather Grand",
+      "description": "Everything that is grand except the AFL Grand Final - we have a whole other quiz today just for that.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is the name of the circuit that currently hosts the British Grand Prix?",
+          "answer": "Silverstone"
+        },
+        {
+          "question": "In which US state would you find the Grand Staircase–Escalante National Monument?",
+          "answer": "Utah"
+        },
+        {
+          "question": "In the 2014 film Grand Budapest Hotel, what colour do the hotel staff predominantly wear?",
+          "answer": "Purple"
+        },
+        {
+          "question": "Who is the host of the UK lifestyle TV show Grand Designs?",
+          "answer": "Kevin McCloud"
+        },
+        {
+          "question": "In the Grand Theft Auto video games series - what word comes up on screen when your character is arrested by police?",
+          "answer": "Busted"
+        }
+      ]
+    },
+    {
+      "name": "Weather",
+      "description": "The go-to conversation starter.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Water that has condensed close to the ground, producing a cloud of very small droplets that reduce visibility is known as what?",
+          "answer": "Fog"
+        },
+        {
+          "question": "Astraphobia is the fear of which phenomenon?",
+          "answer": "Thunder and lightning"
+        },
+        {
+          "question": "In which state or territory was Australia's lowest ever temperature recorded in 1994?",
+          "answer": "New South Wales (at Charlotte Pass, -23°C)"
+        },
+        {
+          "question": "What is a barometer used to measure?",
+          "answer": "Air pressure"
+        },
+        {
+          "question": "How many categories are there on the Saffir–Simpson hurricane wind scale?",
+          "answer": "5"
+        }
+      ]
+    },
+    {
+      "name": "One Letter",
+      "color": "beige",
+      "description": "Every answer in this category is just a single letter.",
+      "questions": [
+        {
+          "question": "What letter represents potassium on the Periodic Table of Elements?",
+          "answer": "K"
+        },
+        {
+          "question": "What is the Roman numeral for 500?",
+          "answer": "D"
+        },
+        {
+          "question": "Will Smith plays what Agent in the Men in Black films?",
+          "answer": "J"
+        },
+        {
+          "question": "In The Scarlet Letter what letter must Hester Prynne attach to her dress?",
+          "answer": "A"
+        },
+        {
+          "question": "Ben Whishaw currently plays what character in the James Bond films?",
+          "answer": "Q"
+        }
+      ]
+    },
+    {
+      "name": "Inventions ",
+      "questions": [
+        {
+          "question": "The banknote was invented in what country?",
+          "answer": "China"
+        },
+        {
+          "question": "Hans Schwarzkopf is credited with inventing the first synthetic version of what commonly used haircare product?",
+          "answer": "Liquid shampoo (the first natural shampoos were used in India)"
+        },
+        {
+          "question": "Was the first patent for the telephone issued before or after 1900?",
+          "answer": "Before (in 1876 to Alexander Graham Bell, although earlier versions of the phone were invented without patents by others)"
+        },
+        {
+          "question": "Which Austrian American actress and inventor is credited with the early development of technology that lead to Wi-Fi, GPS, and Bluetooth?",
+          "answer": "Hedy Lamarr"
+        },
+        {
+          "question": "The can opener was invented how many years after canned food - 17, 30, or 48?",
+          "answer": "48"
+        }
+      ],
+      "color": "yellow",
+      "description": "There's no reinventing the wheel here."
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Quickfire time. Can you name the country that these actresses were born in?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Charlize Theron",
+          "answer": "South Africa"
+        },
+        {
+          "question": "Mila Kunis",
+          "answer": "Ukraine"
+        },
+        {
+          "question": "Natalie Portman",
+          "answer": "Israel"
+        },
+        {
+          "question": "Rachel McAdams",
+          "answer": "Canada"
+        },
+        {
+          "question": "Lucy Liu",
+          "answer": "U.S.A."
+        }
+      ]
+    }
+  ]
+}

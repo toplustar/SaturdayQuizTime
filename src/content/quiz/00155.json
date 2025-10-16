@@ -1,0 +1,141 @@
+{
+  "id": "00155",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Gods",
+      "description": "It’s just dogs spelt backwards.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Eros is the Greek god of what?",
+          "answer": "Love"
+        },
+        {
+          "question": "The 2002 foreign-language film City of God is set in what city?",
+          "answer": "Rio de Janeiro"
+        },
+        {
+          "question": "Which god of Norse mythology is the supreme ruler of Asgard and is portrayed by Anthony Hopkins in the Marvel Cinematic Universe?",
+          "answer": "Odin"
+        },
+        {
+          "question": "According to the song Hallelujah by Leonard Cohen, who played the secret chord that pleased the Lord?",
+          "answer": "David"
+        },
+        {
+          "question": "In Hinduism, which god is referred to as “the destroyer” - Brahma, Vishnu or Shiva?",
+          "answer": "Shiva"
+        }
+      ]
+    },
+    {
+      "name": "Fuel",
+      "description": "It’s time to hit the gas.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What do the numbers 91 and 95 refer to in relation to petrol?",
+          "answer": "The octane rating/number"
+        },
+        {
+          "question": "What macronutrient is considered the primary fuel for the human body? ",
+          "answer": "Carbohydrate"
+        },
+        {
+          "question": "The most common fissile nuclear fuels are isotopes of uranium and what other element?",
+          "answer": "Plutonium (uranium-235 and plutonium-239)"
+        },
+        {
+          "question": "What country is the only member of OPEC (Organisation of the Petroleum Exporting Countries) located in South America?",
+          "answer": "Venezuela"
+        },
+        {
+          "question": "What hydrocarbon is the primary component of natural gas?",
+          "answer": "Methane"
+        }
+      ]
+    },
+    {
+      "name": "X Marks the Middle",
+      "description": "Given the definition, can you name the word that contains the letter ‘x’ in the middle?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "To live together at the same or in the same place. \n(7 letters)",
+          "answer": "Coexist"
+        },
+        {
+          "question": "Someone or something that is highly unpleasant or offensive.\n(9 letters)",
+          "answer": "Obnoxious"
+        },
+        {
+          "question": "Close to the actual, but not completely accurate or exact. \n(11 letters)",
+          "answer": "Approximate"
+        },
+        {
+          "question": "The result of insufficient light, as of photographic film.\n(13 letters)",
+          "answer": "Underexposure"
+        },
+        {
+          "question": "The relationship between written works, especially literary ones.\n(15 letters)",
+          "answer": "Intertextuality"
+        }
+      ]
+    },
+    {
+      "name": "Marine Biology",
+      "description": "All things marine life.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What marine mammal beginning with the letter D is sometimes called a sea cow? ",
+          "answer": "Dugong"
+        },
+        {
+          "question": "What does a cetologist study? ",
+          "answer": "Whales, dolphins, and porpoises"
+        },
+        {
+          "question": "Nori is made from a species of algae that is what colour? ",
+          "answer": "Red "
+        },
+        {
+          "question": "A narwhal’s tusk is actually an overgrown what? ",
+          "answer": "Tooth (canine)"
+        },
+        {
+          "question": "Paul the Octopus gained worldwide attention as an animal oracle in 2010 for accurately predicting what?",
+          "answer": "Results of the FIFA World Cup"
+        }
+      ]
+    },
+    {
+      "name": "Top Fives",
+      "description": "Can you name the missing item in the following top five lists?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Top countries by GDP:\n1. United States\n2. China\n3. Japan\n4. ....................\n5. United Kingdom",
+          "answer": "Germany"
+        },
+        {
+          "question": "Top five locations in The Simpsons with the most dialogue:\n1. Simpson Home\n2. ....................\n3. Moe’s Tavern\n4. Springfield Nuclear Power Plant\n5. Kwik-E-Mart",
+          "answer": "Springfield Elementary School"
+        },
+        {
+          "question": "Most populous cities in the world beginning with the letter M:\n1. Mumbai\n2. Manila\n3. ....................\n4. Moscow\n5. Madrid",
+          "answer": "Mexico City"
+        },
+        {
+          "question": "Most US number one singles of all time:\n1. The Beatles\n2. Mariah Carey\n3. Elvis Presley\n4. Rihanna\n5. ....................",
+          "answer": "Michael Jackson"
+        },
+        {
+          "question": "Animal related deaths in Australia:\n1. ....................\n2. Cow, bull or bovine\n3. Dog\n4. Kangaroos\n5. Snakes",
+          "answer": "Horses"
+        }
+      ]
+    }
+  ]
+}

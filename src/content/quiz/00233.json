@@ -1,0 +1,141 @@
+{
+  "id": "00233",
+  "color": "red",
+  "categories": [
+    {
+      "name": "A Cyber World",
+      "color": "beige",
+      "description": "The wild wild internet.",
+      "questions": [
+        {
+          "question": "Cyber Monday is a marketing term coined to promote online shopping following what US holiday?",
+          "answer": "Thanksgiving"
+        },
+        {
+          "question": "In 2022, which two large Australian companies made headlines after experiencing major cyber breaches within two months of each other?",
+          "answer": "Optus and Medibank"
+        },
+        {
+          "question": "Designed to mislead computer users, what adjective for malware is derived from the mythological story told in Homer’s _Iliad_?",
+          "answer": "Trojan"
+        },
+        {
+          "question": "Based on a manga of the same name, what 1995 Japanese animated cyberpunk film centres on the hunt for a hacker known as the Puppet Master?",
+          "answer": "Ghost in the Shell"
+        },
+        {
+          "question": "Physical characteristics used for identification, such as fingerprints, DNA and facial recognition, are collectively known by what word starting with ‘B’?",
+          "answer": "Biometrics"
+        }
+      ]
+    },
+    {
+      "name": "Australian Birds",
+      "color": "green",
+      "description": "Birds of prey? Nah mate, these are the birds of g’day! ",
+      "questions": [
+        {
+          "question": "What adjective describes the lyrebird, which is featured on the Australian 10-cent coin?",
+          "answer": "Superb"
+        },
+        {
+          "question": "Which Sydney 2000 Olympics mascot was a kookaburra - Syd, Millie or Olly?",
+          "answer": "Olly (Syd was a platypus and Millie was an echidna)"
+        },
+        {
+          "question": "Which *Home and Away* character is known for his many ocker catchphrases including “flamin' galah!”?",
+          "answer": "Alf Stewart (played by Ray Meagher)"
+        },
+        {
+          "question": "Often confused with the Australian magpie, the piping shrike features on the coat of arms for which Australian state?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "In which decade did the so-called Great Emu War take place in Western Australia?",
+          "answer": "1930s (November-December 1932)"
+        }
+      ]
+    },
+    {
+      "name": "Special Ks",
+      "color": "gold",
+      "description": "For all the K-named people out there. All answers begin with the letter K, K?",
+      "questions": [
+        {
+          "question": "Optical instrument derived from the Ancient Greek word for “beautiful”.",
+          "answer": "Kaleidoscope"
+        },
+        {
+          "question": "A log-throwing lawn game from Sweden also known as 'Viking Chess' that's a rival to the popular Finska.",
+          "answer": "Kubb"
+        },
+        {
+          "question": "Fruit native to tropical Southeast Asia, but is named after its association with an archipelago in Florida, USA.",
+          "answer": "Key lime"
+        },
+        {
+          "question": "Northwest region of the Indian subcontinent claimed by both India and Pakistan.",
+          "answer": "Kashmir"
+        },
+        {
+          "question": "Russian painter generally credited as one of the pioneers of abstract art during the first decades of the 20th century.",
+          "answer": "Kandinsky"
+        }
+      ]
+    },
+    {
+      "name": "Latin American Artists",
+      "color": "purple",
+      "description": "Cinco preguntas, por favor.",
+      "questions": [
+        {
+          "question": "Considered her breakout role, which singer and actress played the singer Selena in the 1997 film of the same name?",
+          "answer": "Jennifer Lopez"
+        },
+        {
+          "question": "Gabriel García Márquez is the Nobel prize-winning author of _Love in the Time of Cholera_ and _One Hundred Years of what_?",
+          "answer": "Solitude"
+        },
+        {
+          "question": "Author Isabel Allende is a cousin once removed of the deposed president of which South American country - Venezuela, Bolivia or Chile?",
+          "answer": "Chile (Salvador Allende)"
+        },
+        {
+          "question": "Who was the first Mexican artist to have a piece exhibited in The Louvre?",
+          "answer": "Frida Kahlo "
+        },
+        {
+          "question": "The “Three Amigos of Cinema” is a nickname used for the prominent Mexican film directors Guillermo del Toro, Alfonso Cuarón and which other Oscar-winning director?",
+          "answer": "Alejandro Iñárritu"
+        }
+      ]
+    },
+    {
+      "name": "Odd One Out",
+      "color": "olive",
+      "description": "Can you find the odd item that doesn't fit the category?",
+      "questions": [
+        {
+          "question": "Federal opposition leaders:\nPeter Dutton, Anthony Albanese, Tony Abbott, Julia Gillard, Mark Latham",
+          "answer": "Julia Gillard (Julia Gillard was only Deputy Opposition Leader to Kevin Rudd)"
+        },
+        {
+          "question": "Major Perth-based sports teams:\nEagles, Fever, Glory, Scorchers, Swifts",
+          "answer": "Swifts (Swifts are a Super Netball club based in Sydney)"
+        },
+        {
+          "question": "Pasta:\nPenne, fusilli, linguine, amaretti, bucatini",
+          "answer": "Amaretti (Amaretti are a type of macaroon)"
+        },
+        {
+          "question": "Cats native to Africa:\nPuma, lion, leopard, cheetah, caracal",
+          "answer": "Puma (Pumas are native to the Americas)"
+        },
+        {
+          "question": "Swedish automotive companies:\nPolestar, Volvo, Škoda, Saab, Scania",
+          "answer": "Škoda (Škoda is Czech)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "00185",
+  "copyright": "2023",
+  "solution": [
+    ["I", "M", "D", "B", "#", "#", "#"],
+    ["P", "A", "R", "I", "S", "#", "#"],
+    ["A", "V", "E", "N", "U", "E", "#"],
+    ["D", "E", "V", "#", "D", "A", "H"],
+    ["#", "N", "I", "C", "O", "L", "E"],
+    ["#", "#", "L", "A", "K", "E", "R"],
+    ["#", "#", "#", "M", "U", "S", "O"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#", "#", "#"],
+    [5, 0, 0, 0, 6, "#", "#"],
+    [7, 0, 0, 0, 0, 8, "#"],
+    [9, 0, 0, "#", 10, 0, 11],
+    ["#", 12, 0, 13, 0, 0, 0],
+    ["#", "#", 14, 0, 0, 0, 0],
+    ["#", "#", "#", 15, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Jeux Olympiques",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Apple product first introduced in 2010"],
+      [2, "Expert"],
+      [3, "Main antagonist in the Austin Powers film series (2,4)"],
+      [4, "Where you might see a \"Do The Right Thing\" sticker"],
+      [6, "Numbers puzzle that relies more on logic than maths"],
+      [8, "Ex-Wallabies captain John"],
+      [
+        11,
+        "\"Holding Out For A ___\", Bonnie Tyler hit from the film *Footloose*"
+      ],
+      [13, "Apt name for a videographer"]
+    ],
+    "Across": [
+      [1, "\"Ah, that actor was also in that other movie\" reference website"],
+      [5, "Host city of the 2024 Summer Olympics"],
+      [7, "5-Across' Champs-Élysées, for one"],
+      [9, "Programmer, for short"],
+      [10, "\"Well, la-di-___!\""],
+      [12, "\"Our ___\", how Aussies refer to actress Kidman"],
+      [14, "LeBron James, since 2018"],
+      [15, "Member of a band, informally"]
+    ]
+  }
+}

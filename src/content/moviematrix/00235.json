@@ -1,0 +1,36 @@
+{
+  "id": "00235",
+  "start_sequence": "a-c-da-cd-a-d-b-c-ab-b-bc-d",
+  "movies": [
+    {
+      "title": "Home Alone",
+      "year": 1990
+    },
+    {
+      "title": "Die Hard",
+      "year": 1989
+    },
+    {
+      "title": "The Holiday",
+      "year": 2006
+    },
+    {
+      "title": "Last Christmas",
+      "year": 2019
+    }
+  ],
+  "tiles": [
+    "Under 2 Hours",
+    "Chicago",
+    "Macaulay Culkin",
+    "Intruders",
+    "Nakatomi Plaza",
+    "Alan Rickman",
+    "Los Angeles",
+    "Kate Winslet",
+    "Cameron Diaz",
+    "London",
+    "Emilia Clarke",
+    "Michelle Yeoh"
+  ]
+}

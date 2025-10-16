@@ -1,0 +1,141 @@
+{
+  "id": "00087",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Puzzles",
+      "description": "Celebrating the launch of our new puzzles section - to access hit the link in today's SMS.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is the surname of the creator of the web-based word game Wordle?",
+          "answer": "Wardle"
+        },
+        {
+          "question": "The first jigsaw puzzle was created by an engraver called John Spilsbury in 1762, using the resulting pieces as an aid to teaching children what subject?",
+          "answer": "Geography (the pieces were of individual countries from a world map)"
+        },
+        {
+          "question": "What is the default size of the New York Times daily crossword puzzle - 11x11, 15x15, 21x21?",
+          "answer": "15x15"
+        },
+        {
+          "question": "In classic Sodoku, the sum of every single row, column and nonet sub grid must equal what number?",
+          "answer": "45"
+        },
+        {
+          "question": "Which puzzle video game first released in 2012 for Facebook has over 270 million active monthly users?",
+          "answer": "Candy Crush Saga"
+        }
+      ]
+    },
+    {
+      "name": "Sex Symbols",
+      "color": "red",
+      "description": "We're all sex symbols to someone.",
+      "questions": [
+        {
+          "question": "British actress Lily James recently portrayed which 90s sex symbol in a biographical drama miniseries?",
+          "answer": "Pamela Anderson"
+        },
+        {
+          "question": "Who was Barnaby Joyce referring to when he said \"It doesn’t matter if he has been awarded sexiest man alive twice, it’s time Boo and Pistol bugger off home\"?",
+          "answer": "Johnny Depp"
+        },
+        {
+          "question": "Which cartoon character is regarded as one of the first and best-known sex symbols on the animated screen?",
+          "answer": "Betty Boop"
+        },
+        {
+          "question": "Which male film star of the 1960s was nicknamed \"The King of Cool\"?",
+          "answer": "Steve McQueen"
+        },
+        {
+          "question": "Which Bollywood actress and former Miss World winner is married to Nick Jonas?",
+          "answer": "Priyanka Chopra"
+        }
+      ]
+    },
+    {
+      "name": "Museums",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Vincenzo Peruggia was working at the Louvre in 1911 when he stole what famous painting, claiming he wanted to return it to its Italian homeland?",
+          "answer": "Mona Lisa"
+        },
+        {
+          "question": "Organised by Vogue, New York's annual Costume Institute Gala is an annual fundraising gala for the benefit of what museum?",
+          "answer": "The Metropolitan Museum of Art"
+        },
+        {
+          "question": "In 2021 Boris Johnson confirmed that what controversial sculptures would not be removed from the British Museum and given back to Greece?",
+          "answer": "Elgin / Parthenon Marbles"
+        },
+        {
+          "question": "What Australian museum is located in the old Ultimo Power Station building near Sydney's Darling Harbour?",
+          "answer": "Powerhouse"
+        },
+        {
+          "question": "Museo Nacional Del Prado, Museo Nacional Thyssen-Bornemisza and Museo Nacional Centro de Arte Reina Sofía are all museums in what European capital city?",
+          "answer": "Madrid"
+        }
+      ],
+      "description": "A good place to look at stolen items."
+    },
+    {
+      "name": "Geography",
+      "description": "Want more geography? Play our new geography themed game in our new puzzles section.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The easternmost point of mainland Australia is located near which coastal town?",
+          "answer": "Byron Bay (Cape Byron)"
+        },
+        {
+          "question": "What river connects the Great Lakes to the north Atlantic Ocean?",
+          "answer": "St. Lawrence River"
+        },
+        {
+          "question": "What is the largest country by area in the African continent?",
+          "answer": "Algeria"
+        },
+        {
+          "question": "How many of New York City's five boroughs are located on islands?",
+          "answer": "4 (The Bronx is the only borough that is part of the US mainland)"
+        },
+        {
+          "question": "Out of the seven European capital cities that end in the letter N, which has the most letters?",
+          "answer": "Copenhagen"
+        }
+      ]
+    },
+    {
+      "name": "Seven Up",
+      "description": "Quickfire time: can you name the missing item in the following groups of seven?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Red, Orange, Yellow, Green, Blue, Violet",
+          "answer": "Indigo (Colours of the rainbow)"
+        },
+        {
+          "question": "The Pyramids of Giza, Hanging Gardens of Babylon, Temple of Artemis, Statue of Zeus, Mausoleum at Halicarnassus, Colossus of Rhodes",
+          "answer": "Lighthouse of Alexandria (Seven Wonders of the Ancient World)"
+        },
+        {
+          "question": "Afghanistan, Kazakhstan, Pakistan, Tajikistan, Turkmenistan, Uzbekistan",
+          "answer": "Kyrgyzstan (Countries ending in -stan)"
+        },
+        {
+          "question": "Bashful, Doc, Happy, Grumpy, Sleepy, Dopey",
+          "answer": "Sneezy (Seven dwarves)"
+        },
+        {
+          "question": "Philosopher's Stone, Chamber of Secrets, Prisoner of Azkaban, Goblet of Fire, Half Blood Prince, Deathly Hallows",
+          "answer": "Order of the Phoenix (Harry Potter book titles)"
+        }
+      ]
+    }
+  ]
+}

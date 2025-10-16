@@ -1,0 +1,43 @@
+{
+  "id": "00239",
+  "start_sequence": [
+    10, 17, 15, 5, 14, 4, 16, 24, 2, 6, 3, 9, 21, 19, 8, 20, 18, 13, 7, 11, 22,
+    1, 12, 25, 23
+  ],
+  "theme": "Fair shake of the sauce bottle!",
+  "entries": [
+    "Sweet and sour",
+    "Hoisin",
+    "Worcestershire",
+    "Tabasco",
+    "Aioli",
+    "Hollandaise"
+  ],
+  "tiles": [
+    "sw",
+    "ee",
+    "tan",
+    "dso",
+    "ur",
+    "ho",
+    "is",
+    "in",
+    "wo",
+    "rc",
+    "es",
+    "te",
+    "rs",
+    "hi",
+    "re",
+    "ta",
+    "ba",
+    "sco",
+    "ai",
+    "oli",
+    "ho",
+    "ll",
+    "an",
+    "da",
+    "ise"
+  ]
+}

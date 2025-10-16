@@ -1,0 +1,141 @@
+{
+  "id": "00083",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Barty Party",
+      "description": "All about parties for Ashleigh Barty.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What did Corey Worthington refuse to take off during an interview with A Current Affair after hosting a large suburban house party that spun out of control?",
+          "answer": "His sunglasses"
+        },
+        {
+          "question": "The meaning of what French word is an elegant evening gathering, usually held at someone's home?",
+          "answer": "Soiree"
+        },
+        {
+          "question": "Which band reached number 1 on the US charts with their 1980 hit single \"Celebration\"?",
+          "answer": "Kool & The Gang"
+        },
+        {
+          "question": "Which author hosted the now iconic 1966 Black & White Ball which attracted over 500 members of New York City's elite including Mia Farrow, Frank Sinatra & Greta Garbo?",
+          "answer": "Truman Capote"
+        },
+        {
+          "question": "A party for a man about to enter marriage is commonly known as a buck's party in Australia, a bachelor party in the United States and what in the United Kingdom?",
+          "answer": "Stag party"
+        }
+      ]
+    },
+    {
+      "name": "Chinese New Year",
+      "description": "The year of the tiger.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which element is associated with the tiger in the Chinese zodiac - wood, fire, earth, metal or water?",
+          "answer": "Wood"
+        },
+        {
+          "question": "During this time money is gifted in what colour envelopes?",
+          "answer": "Red"
+        },
+        {
+          "question": "Chinese New Year is also commonly referred to by what two other names?",
+          "answer": "Spring Festival or the Lunar New Year"
+        },
+        {
+          "question": "What do gifts of shoes, handkerchiefs and watches all have in common?",
+          "answer": "They are all taboo during Chinese New Year"
+        },
+        {
+          "question": "Which fruits are traditionally displayed and gifted because they are believed to bring good luck and fortune?",
+          "answer": "Oranges, tangerines and other citrus"
+        }
+      ]
+    },
+    {
+      "name": "Back to School",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "If you're looking at a Mercator projection inside a school classroom what would you be viewing?",
+          "answer": "A world map"
+        },
+        {
+          "question": "Waldorf Schools are known by what name in Australia?",
+          "answer": "Steiner Schools"
+        },
+        {
+          "question": "In education what does SOSE stand for?",
+          "answer": "Studies of Society and Environment"
+        },
+        {
+          "question": "\"We don't need no education\" are the opening lyrics to what protest song against rigid and abusive schooling?",
+          "answer": "Another Brick in the Wall (Pink Floyd)"
+        },
+        {
+          "question": "What is the highest ranked Australian university according to the QS World University Rankings?",
+          "answer": "The Australian National University, Canberra"
+        }
+      ],
+      "description": "Recess: school's in."
+    },
+    {
+      "name": "From here to there",
+      "description": "There and back again.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What is the name of the major inland highway that connects Melbourne and Sydney?",
+          "answer": "Hume"
+        },
+        {
+          "question": "Known in English as The Way of James, what is the Spanish name given to the large network of ancient pilgrim routes to Galicia in Northwest Spain?",
+          "answer": "Camino de Santiago"
+        },
+        {
+          "question": "What fictional ship made the Kessel Run in less than twelve parsecs?",
+          "answer": "The Millennium Falcon"
+        },
+        {
+          "question": "What type of railway usually used on a mountainside is operated by cable with ascending and descending counterbalanced cars?",
+          "answer": "Funicular"
+        },
+        {
+          "question": "At the end of the children's book Charlie and the Chocolate Factory, Charlie and Willy Wonka fly from the factory to Charlie's house in what?",
+          "answer": "The Great Glass Elevator"
+        }
+      ]
+    },
+    {
+      "name": "The Flip side",
+      "description": "Quickfire time: can you name what is portrayed on the reverse side of these Australian coins?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "20c",
+          "answer": "Platypus"
+        },
+        {
+          "question": "$1",
+          "answer": "Five kangaroos"
+        },
+        {
+          "question": "5c",
+          "answer": "Echidna"
+        },
+        {
+          "question": "10c",
+          "answer": "Superb lyrebird"
+        },
+        {
+          "question": "50c",
+          "answer": "Australian coat of arms"
+        }
+      ]
+    }
+  ]
+}

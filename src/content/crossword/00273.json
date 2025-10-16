@@ -1,0 +1,67 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "#", "D", "R", "E", "S", "S", "#"],
+    ["#", "#", "#", "A", "O", "R", "T", "A", "#"],
+    ["#", "#", "S", "T", "O", "R", "A", "G", "E"],
+    ["#", "D", "U", "A", "#", "#", "R", "E", "D"],
+    ["F", "U", "R", "#", "#", "#", "E", "L", "M"],
+    ["I", "V", "F", "#", "#", "B", "A", "Y", "#"],
+    ["B", "E", "E", "R", "G", "U", "T", "#", "#"],
+    ["#", "T", "I", "N", "T", "S", "#", "#", "#"],
+    ["#", "S", "T", "R", "A", "Y", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Kiera Hart",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4, 5, "#"],
+    ["#", "#", "#", 6, 0, 0, 0, 0, "#"],
+    ["#", "#", 7, 0, 0, 0, 0, 0, 8],
+    ["#", 9, 0, 0, "#", "#", 10, 0, 0],
+    [11, 0, 0, "#", "#", "#", 12, 0, 0],
+    [13, 0, 0, "#", "#", 14, 0, 0, "#"],
+    [15, 0, 0, 16, 17, 0, 0, "#", "#"],
+    ["#", 18, 0, 0, 0, 0, "#", "#", "#"],
+    ["#", 19, 0, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "9x9 #1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Figures on a spreadsheet, perhaps"],
+      [2, "Kanga's child in \"Winnie the Pooh\""],
+      [3, "Fumble or miscalculate"],
+      [4, "Use too much eye contact, perhaps"],
+      [5, "How Yoda or Confucius might speak"],
+      [7, "Way too much, maybe"],
+      [8, "Genre played at raves or nightclubs: Abbr."],
+      [9, "Bedding items known as \"doonas\" to many Aussies"],
+      [11, "Fail to tell the truth"],
+      [14, "Multi-tasking, or otherwise occupied"],
+      [16, "Goal of a long weekend or holiday: Abbr."],
+      [17, "Video game franchise set in Vice City or San Andreas: Abbr."]
+    ],
+    "Across": [
+      [1, "Word before circle, code or rehearsal"],
+      [6, "The human body's largest blood vessel"],
+      [7, "Function of Google Drive or Dropbox"],
+      [9, "Singer who was \"Levitating\" in 2020, ___ Lipa"],
+      [10, "Like shiraz, but not sauvignon blanc"],
+      [11, "An animal's winter coat"],
+      [12, "___ Street, setting for 'nightmarish' horror movie franchise"],
+      [13, "Assisted pregnancy technology: Abbr."],
+      [14, "Summer ___, fictional setting of \"Home and Away\""],
+      [15, "Result of a few too many lagers (4,3)"],
+      [18, "Car window treatments"],
+      [19, "Homeless, as a cat or dog"]
+    ]
+  },
+  "id": "00273"
+}

@@ -1,0 +1,78 @@
+---
+import type { Edition, Quiz } from "~/lib/core/content";
+import { link } from "astro-typed-links/link";
+import { subscribe_path } from "~/lib/auth/usecases/subscribe_path";
+
+interface Props {
+  edition: Edition;
+  quiz: Quiz;
+  is_protected?: boolean;
+  completed: boolean;
+}
+
+const { edition, quiz, is_protected = false, completed } = Astro.props;
+---
+
+<div
+  class="group relative flex overflow-hidden rounded-2xl bg-background-alt p-4 hover:bg-accent hover:text-utility-black md:aspect-[4/5]"
+  style={{
+    "--accent-color": `var(--color-theme-${quiz.color})`,
+  }}
+>
+  <div
+    class="flex flex-col justify-between"
+    class:list={[
+      is_protected && "opacity-40",
+      completed && "opacity-40 hover:opacity-100",
+    ]}
+  >
+    <div class="relative flex items-center justify-center">
+      <h2 class="text-center font-heading text-3xl">#{edition.id}</h2>
+      {
+        completed && (
+          <div class="absolute right-2">
+            <div class="flex items-center rounded-full bg-accent px-1 py-0.5 font-subheading font-semibold leading-[normal] text-accent-contrast group-hover:bg-accent-contrast group-hover:text-accent">
+              Completed
+            </div>
+          </div>
+        )
+      }
+    </div>
+    <div
+      class="r mt-4 text-balance break-words text-center font-heading"
+      class:list={[
+        quiz.title.length <= 110 && "text-4xl lg:text-5xl",
+        quiz.title.length > 110 && "text-3xl lg:text-4xl",
+      ]}
+    >
+      <a
+        href={is_protected
+          ? subscribe_path(Astro.url)
+          : link("/editions/[id]/quiz/", { params: { id: edition.id } })}
+      >
+        {quiz.title}
+        <span class="absolute inset-0 z-10"></span>
+      </a>
+    </div>
+
+    {
+      is_protected ? (
+        <div class="mt-5 text-center">
+          <p class="text-balance text-center font-subheading text-sm md:text-base">
+            To view our most recent quiz, subscribe now and we'll deliver it to
+            you via SMS or email.
+          </p>
+          <span class="button button-primary mx-auto mt-2 inline-block text-lg">
+            Subscribe now
+          </span>
+        </div>
+      ) : (
+        <div class="mt-5 text-center">
+          <span class="button button-primary group-hover:button-accent-contrast inline-block text-lg">
+            Play quiz
+          </span>
+        </div>
+      )
+    }
+  </div>
+</div>

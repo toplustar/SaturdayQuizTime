@@ -1,0 +1,169 @@
+{
+  "id": "australian-politics",
+  "title": "Australian Politics",
+  "description": "Only one more week to go, everyone!",
+  "categories": [
+    {
+      "name": "Prime Time Ministers",
+      "color": "pink",
+      "description": "Actual and fictional PMs in pop culture.",
+      "questions": [
+        {
+          "question": "A 2005 musical featuring the numbers *Redfern* and *I Wanna Do You Slowly* depicts the political career of which former prime minister?",
+          "answer": "Paul Keating (Keating!)"
+        },
+        {
+          "question": "What is the name of the prime minister in *The Simpsons* episode “Bart vs. Australia” - Kevin, Andy, or Billy?",
+          "answer": "Andy"
+        },
+        {
+          "question": "The son of which real-life 1970s Australian prime minister plays a fictional Australian PM in Netflix series *The Residence*?",
+          "answer": "William McMahon (father of actor Julian)"
+        },
+        {
+          "question": "To date, who has been the only Australian prime minister impersonated on *Saturday Night Live*?",
+          "answer": "Malcolm Turnbull"
+        },
+        {
+          "question": "In her role as chair of an education charity after leaving politics, Julia Gillard took a trip to Malawi with which pop megastar?",
+          "answer": "Rihanna"
+        }
+      ]
+    },
+    {
+      "name": "I See Fed People",
+      "color": "olive",
+      "description": "We’ll give you the federal politician; you give us the minor political party with which they were *first* elected to parliament.",
+      "questions": [
+        {
+          "question": "Natasha Stott Despoja",
+          "answer": "Australian Democrats"
+        },
+        {
+          "question": "Jacqui Lambie",
+          "answer": "Palmer United Party"
+        },
+        {
+          "question": "Rebekha Sharkie",
+          "answer": "Nick Xenophon Team"
+        },
+        {
+          "question": "Alfred Deakin",
+          "answer": "Protectionist Party"
+        },
+        {
+          "question": "Ricky Muir",
+          "answer": "Australian Motoring Enthusiast Party"
+        }
+      ]
+    },
+    {
+      "name": "Civics!",
+      "color": "blue",
+      "description": " It’s not all polls and personalities.",
+      "questions": [
+        {
+          "question": "Not including acting prime ministers, how many people have served as Australian prime minister in the 21st century?",
+          "answer": "Seven"
+        },
+        {
+          "question": "Name the current governor of any Australian state (not territory).",
+          "answer": "Margaret Beazley (New South Wales), Barbara Baker (Tasmania), Frances Adamson (South Australia), Jeannette Young (Queensland), Chris Dawson (Western Australia), or Margaret Gardner (Victoria)"
+        },
+        {
+          "question": "There are three official Territories on the Australian mainland: Northern, Australian Capital, and what other?",
+          "answer": "Jervis Bay Territory"
+        },
+        {
+          "question": "Which of these foods does not share its name with an Australian federal electorate: Mayo, Bass, Marinara, or Bean?",
+          "answer": "Marinara (though there is an electorate named Maranoa)"
+        },
+        {
+          "question": "What is the only Australian state not mentioned in the preamble to the Constitution?",
+          "answer": "Western Australia"
+        }
+      ]
+    },
+    {
+      "name": "States by Electorate",
+      "color": "green",
+      "description": "We name three federal divisions; you tell us which state they’re all in.",
+      "questions": [
+        {
+          "question": "Eden-Monaro, Grayndler, Lyne",
+          "answer": "NSW"
+        },
+        {
+          "question": "Leichhardt, Capricornia, Kennedy",
+          "answer": "Queensland"
+        },
+        {
+          "question": "Braddon, Franklin, Bass",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "Corio, Hawke, Indi",
+          "answer": "Victoria"
+        },
+        {
+          "question": "Bullwinkel, Durack, Swan",
+          "answer": "Western Australia"
+        }
+      ]
+    },
+    {
+      "name": "Talking Points",
+      "color": "yellow",
+      "description": "They can talk the talk, but can they walk the walk?",
+      "questions": [
+        {
+          "question": "In 2017, Bob Katter went viral after segueing from a question on same-sex marriage to what other issue?",
+          "answer": "Deaths caused by crocodiles in North Queensland"
+        },
+        {
+          "question": "In what year did Prime Minister Kevin Rudd make a formal apology to Australia's Indigenous peoples?",
+          "answer": "2008"
+        },
+        {
+          "question": "In a 1996 *60 Minutes* interview, Pauline Hanson responded to which three-word question with her now famous quote “Please explain”?",
+          "answer": "“Are you xenophobic?”"
+        },
+        {
+          "question": "Finish this iconic Gough Whitlam quote: “Well may we say 'God save the Queen', because...”",
+          "answer": "“Nothing will save the Governor-General”"
+        },
+        {
+          "question": "Which former NRL star went on radio to launch a run for parliament in 2001 only to quit his campaign less than 30 seconds into the interview?",
+          "answer": "Mal Meninga"
+        }
+      ]
+    },
+    {
+      "name": "Scandal’us",
+      "color": "orange",
+      "description": "Which politician was at the centre of the fiascos below?",
+      "questions": [
+        {
+          "question": "Choppergate\n(2015)",
+          "answer": "Bronwyn Bishop"
+        },
+        {
+          "question": "Nominating Prince Philip for a knighthood\n(2015)",
+          "answer": "Tony Abbott"
+        },
+        {
+          "question": "The Sports Rorts affair\n(2020)",
+          "answer": "Bridget McKenzie"
+        },
+        {
+          "question": "Lost trousers in Memphis\n(1986)",
+          "answer": "Malcolm Fraser"
+        },
+        {
+          "question": "Fishnet stockings photoshoot\n(1996)",
+          "answer": "Alexander Downer"
+        }
+      ]
+    }
+  ]
+}

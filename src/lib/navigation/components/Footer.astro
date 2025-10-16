@@ -1,0 +1,97 @@
+---
+import { link } from "astro-typed-links/link";
+import { get_links, type Link } from "~/lib/navigation/usecases/get_links";
+import InstagramIcon from "~icons/sqt/instagram";
+import LogoWide from "~icons/sqt/logo_wide";
+
+const current_year = new Date().getFullYear();
+const { user } = Astro.locals.auth;
+
+const links: Array<Array<Link>> = [
+  get_links(user.role, Astro.url),
+  [
+    { text: "Shop merch", href: link("/shop/") },
+    { text: "FAQs", href: link("/frequently-asked-questions/") },
+    { text: "Blog", href: link("/blog/") },
+    { text: "About", href: link("/[page]/", { params: { page: "about" } }) },
+    {
+      text: "Careers",
+      href: link("/careers/"),
+    },
+    {
+      text: "Get in touch",
+      href: link("/[page]/", { params: { page: "contact" } }),
+    },
+  ],
+];
+---
+
+<footer
+  class="relative z-10 mt-auto rounded-t-3xl bg-foreground px-4 py-12 text-background dark:bg-background-alt dark:text-foreground"
+>
+  <div class="grid grid-cols-2 gap-4 lg:grid-cols-12 lg:gap-16">
+    <div class="col-span-full lg:col-span-8">
+      <a href={link("/")} class="inline-block">
+        <LogoWide class="h-auto w-full" aria-hidden="true" />
+        <span class="sr-only">Home</span>
+      </a>
+    </div>
+    <div
+      class="col-span-full grid grid-cols-2 gap-4 lg:col-span-4 lg:grid-cols-5 lg:gap-8"
+    >
+      {
+        links.map((list) => (
+          <div class="lg:col-span-2">
+            <ul class="space-y-1 font-subheading">
+              {list.map((link) => (
+                <li>
+                  <a href={link.href}>{link.text}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+      <div class="hidden text-right lg:block">
+        <a
+          class="min-touch-target ml-auto inline-block"
+          href="https://www.instagram.com/satquiztime/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <InstagramIcon class="h-6 w-6" aria-hidden="true" />
+          <span class="sr-only">Instagram</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="items-top mt-10 flex justify-between text-sm lg:mt-16">
+    <div class="lg:flex lg:w-full lg:justify-between">
+      <p>&copy; {current_year} Saturday Quiz Time</p>
+      <ul class="mt-2 lg:mt-0 lg:flex lg:gap-2">
+        <li>
+          <a href={link("/[page]/", { params: { page: "terms-of-use" } })}>
+            <span class="border-b border-transparent">Terms of Use</span>
+          </a>
+        </li>
+        <li>&bull;</li>
+        <li>
+          <a href={link("/[page]/", { params: { page: "privacy-policy" } })}>
+            <span class="border-b border-transparent">Privacy Policy</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="lg:hidden">
+      <a
+        href="https://www.instagram.com/satquiztime/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <InstagramIcon class="h-6 w-6" aria-hidden="true" />
+        <span class="sr-only">Instagram</span>
+      </a>
+    </div>
+  </div>
+</footer>

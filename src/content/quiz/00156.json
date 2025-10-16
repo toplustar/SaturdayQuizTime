@@ -1,0 +1,141 @@
+{
+  "id": "00156",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Rock ‘n’ Roll",
+      "description": "We be rolling, we be rocking.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What type of stage outfit would you associate with AC/DC lead guitarist Angus Young?",
+          "answer": "School uniform"
+        },
+        {
+          "question": "In what US state would you find the former Elvis Presley-owned mansion known as Graceland?",
+          "answer": "Tennessee"
+        },
+        {
+          "question": "The Merseybeat genre, which combines elements of British and American rock and roll and rhythm and blues, originated in what city?",
+          "answer": "Liverpool"
+        },
+        {
+          "question": "The song We Don’t Need Another Hero performed by Tina Turner is the theme of what 1985 film?",
+          "answer": "Mad Max Beyond Thunderdome"
+        },
+        {
+          "question": "The band Van Halen would forfeit an entire show if the concert rider did not accomplish what odd task?",
+          "answer": "Provide M&Ms with brown ones removed (This was a ploy to ensure riders read the entire contract)"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Films",
+      "description": "Big laughs from the big screen.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Eddie Murphy plays Akeem Joffer, the crown prince of the fictional African nation of Zamunda, in what 1988 film?",
+          "answer": "Coming to America"
+        },
+        {
+          "question": "What is the name of Elle Woods’ dog in the Legally Blonde film series? ",
+          "answer": "Bruiser Woods"
+        },
+        {
+          "question": "What city are Harry and Lloyd trying to reach in Dumb & Dumber?",
+          "answer": "Aspen"
+        },
+        {
+          "question": "O Brother, Where Art Thou? is based on what epic Greek poem? ",
+          "answer": "Odyssey"
+        },
+        {
+          "question": "In The Adventures of Priscilla, Queen of the Desert, who or what is Priscilla? ",
+          "answer": "A tour bus"
+        }
+      ]
+    },
+    {
+      "name": "Astronomy ",
+      "description": "Get your telescopes out. ",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What number was the final Apollo mission to send astronauts to the moon? ",
+          "answer": "17 "
+        },
+        {
+          "question": "Would a 75kg human weigh more or less on Mercury?",
+          "answer": "Less"
+        },
+        {
+          "question": "In general, letters from the Greek alphabet are used to rank stars by what?",
+          "answer": "Brightness (within their constellation)"
+        },
+        {
+          "question": "Because of the bright tail of light they create as they pass through the sky, meteors are often colloquially referred to as what?",
+          "answer": "Shooting/falling stars"
+        },
+        {
+          "question": "Galaxies are classified by shape and can be irregular, spiral or what? ",
+          "answer": "Elliptical "
+        }
+      ]
+    },
+    {
+      "name": "World Champions",
+      "description": "They’ve paid their dues.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Who was named player of the match in Australia’s win against India in the 2023 ICC World Test Championship final?",
+          "answer": "Travis Head"
+        },
+        {
+          "question": "Australian Jessica Fox is a world and Olympic champion in what sport? ",
+          "answer": "Canoe slalom"
+        },
+        {
+          "question": "What is the current world record for solving a standard Rubik’s cube - 3 seconds, 6 seconds or 9 seconds?",
+          "answer": "3 seconds (3.13 seconds)"
+        },
+        {
+          "question": "What country is the current world champion in Baseball?",
+          "answer": "Japan"
+        },
+        {
+          "question": "Which mixed martial artist became the UFC’s first female champion in 2012?",
+          "answer": "Ronda Rousey"
+        }
+      ]
+    },
+    {
+      "name": "Country by Capital",
+      "description": "Can you name the country from its capital city?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Minsk",
+          "answer": "Belarus"
+        },
+        {
+          "question": "San José",
+          "answer": "Costa Rica"
+        },
+        {
+          "question": "Tbilisi",
+          "answer": "Georgia"
+        },
+        {
+          "question": "Freetown",
+          "answer": "Sierra Leone"
+        },
+        {
+          "question": "Kathmandu",
+          "answer": "Nepal"
+        }
+      ]
+    }
+  ]
+}

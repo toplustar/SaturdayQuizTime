@@ -1,0 +1,46 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "P", "O", "P", "P", "Y"],
+    ["C", "A", "R", "R", "I", "E"],
+    ["A", "R", "I", "A", "N", "A"],
+    ["S", "T", "O", "N", "E", "R"],
+    ["K", "I", "N", "K", "S", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, 4, 5],
+    [6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0, 0],
+    [9, 0, 0, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Mini #2",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 6,
+    "height": 5
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Henry IV, ___\" (Shakespeare play) (4,1)"],
+      [2, "Outer space belt wearer"],
+      [3, "April 1st gag"],
+      [4, "Yearns"],
+      [5, "It's shorter than a day, if you're on Venus"],
+      [6, "Large liquid holder"]
+    ],
+    "Across": [
+      [1, "Red opium flower"],
+      [6, "Friend of Samantha, Miranda and Charlotte"],
+      [7, "Grande of *Wicked*"],
+      [8, "Snoop Dogg, for one"],
+      [9, "Things that shall not be shamed"]
+    ]
+  },
+  "id": "00277"
+}

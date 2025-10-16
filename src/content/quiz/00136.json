@@ -1,0 +1,141 @@
+{
+  "id": "00136",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "National Parks",
+      "description": "This week’s quiz is brought to you from Wilsons Promontory.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In which Australian state or territory would you find Karijini National Park?",
+          "answer": "Western Australia"
+        },
+        {
+          "question": "California’s Death Valley National Park was used for some scenes in the Star Wars films to represent what planet?",
+          "answer": "Tatooine"
+        },
+        {
+          "question": "What type of sedimentary rock makes up Victoria’s Twelve Apostles?",
+          "answer": "Limestone"
+        },
+        {
+          "question": "What South American park’s name translates to Blue Towers?",
+          "answer": "Torres del Paine (torres is the Spanish word for “towers” and paine is the Tehuelche word for “blue”)"
+        },
+        {
+          "question": "The largest population of lions in Africa is said to be in which Tanzanian national park?",
+          "answer": "Serengeti National Park"
+        }
+      ]
+    },
+    {
+      "name": "Numbers Game",
+      "description": "Balancing the scales after wordplay last week.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What is the sum of all dots on a standard 6-sided die?",
+          "answer": "21"
+        },
+        {
+          "question": "What number is represented by the letter D in Roman numerals?",
+          "answer": "500"
+        },
+        {
+          "question": "On most phones, what number key also features the letter S?",
+          "answer": "7"
+        },
+        {
+          "question": "What number is typically displayed on a web page when attempting to access a broken or dead link?",
+          "answer": "404"
+        },
+        {
+          "question": "In bingo lingo, “two little ducks” represents what number?",
+          "answer": "22"
+        }
+      ]
+    },
+    {
+      "name": "Through the Generations",
+      "description": "Can you name the famous person from each generation based on a short description?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Chairman and largest shareholder of Berkshire Hathaway, famous for his handshake deals and one-page contracts.\n(Silent Generation)",
+          "answer": "Warren Buffett"
+        },
+        {
+          "question": "Australian athlete from Melbourne who won the women's 400m hurdles event at the 1988 Seoul Olympics.\n(Baby-boomer)",
+          "answer": "Debbie Flintoff-King"
+        },
+        {
+          "question": "Rugby player who represented Australia 139 times and captained the side in a record 59 matches, retiring as the Wallaby’s most capped player.\n(Gen-X)",
+          "answer": "George Gregan"
+        },
+        {
+          "question": "American rapper and songwriter from Compton, California. Known for his progressive musical styles and socially conscious songwriting, his jazz-flavoured third studio album To Pimp a Butterfly received widespread critical acclaim.\n(Millenial)",
+          "answer": "Kendrick Lamar"
+        },
+        {
+          "question": "South Korean singer and rapper best known for being a member of the girl group Blackpink. Her iconic fashion image has earned her the nicknames “Human Gucci” and “Human Chanel”.\n(Gen-Z)",
+          "answer": "Jennie (Kim)"
+        }
+      ]
+    },
+    {
+      "name": "Mammals",
+      "description": "It takes one to know one.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What are newborn monotremes called?",
+          "answer": "Puggles"
+        },
+        {
+          "question": "What are the only mammals that are capable of true flight?",
+          "answer": "Bats"
+        },
+        {
+          "question": "What marine mammal has the densest coat of fur in the animal kingdom?",
+          "answer": "Sea otter"
+        },
+        {
+          "question": "Modern mammals are unique among vertebrates for possessing how many bones in their middle ear?",
+          "answer": "Three"
+        },
+        {
+          "question": "Are sloths placental or marsupial mammals?",
+          "answer": "Placental "
+        }
+      ]
+    },
+    {
+      "name": "Hot Aussies",
+      "description": "Quickfire time: can you name the artist from their song that took out the number one spot on the Triple J Hottest 100? Hint: they’re all Australian.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Buy Me A Pony (1996)",
+          "answer": "Spiderbait "
+        },
+        {
+          "question": "One Crowded Hour (2006)",
+          "answer": "Augie March"
+        },
+        {
+          "question": "Big Jet Plane (2010)",
+          "answer": "Angus & Julia Stone"
+        },
+        {
+          "question": "Hoops (2015)",
+          "answer": "The Rubens"
+        },
+        {
+          "question": "Elephant \\[triple j Like A Version] (2021)",
+          "answer": "The Wiggles"
+        }
+      ]
+    }
+  ]
+}

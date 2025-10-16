@@ -1,0 +1,65 @@
+---
+import { login_path } from "~/lib/auth/usecases/login_path";
+import { get_user_name } from "~/lib/auth/usecases/get_user_name";
+import MenuDrawer from "./MenuDrawer.vue";
+import LogoIcon from "~icons/sqt/logo";
+import MenuIcon from "~icons/sqt/menu";
+import { link } from "astro-typed-links/link";
+
+const { user } = Astro.locals.auth;
+const is_premium = user.role === "premium";
+const show_upgrade_link = Astro.url.pathname.includes("/quiz") && !is_premium;
+---
+
+<MenuDrawer
+  role={user.role}
+  name={get_user_name(user)}
+  login_path={login_path(Astro.url)}
+  client:only="vue"
+/>
+
+{/*<MaintenanceBanner />*/}
+<div class="w-full px-4 pt-2 font-subheading font-medium">
+  <div class="relative z-40 font-body">
+    <div class="flex items-center justify-between py-4">
+      <h1 class="flex items-center justify-start">
+        <span class="inline-block text-foreground">
+          <a href={link("/")}>
+            <LogoIcon height={0} class="h-auto w-24" />
+            <span class="sr-only">Home</span>
+          </a>
+        </span>
+      </h1>
+
+      <div class="item-center text flex flex-1 justify-end gap-2">
+        {
+          show_upgrade_link && (
+            <a
+              class="button button-accent [--accent-color:--color-theme-yellow]"
+              href={link("/premium/")}
+            >
+              Upgrade
+            </a>
+          )
+        }
+        <button
+          id="header-menu-trigger"
+          class="button button-primary button-icon p-1.5"
+        >
+          <MenuIcon class="h-6 w-6" />
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { use_menu_drawer } from "~/lib/navigation/composables/use_menu_drawer";
+
+  const button = document.getElementById(
+    "header-menu-trigger"
+  ) as HTMLButtonElement;
+  button.addEventListener("click", () => {
+    use_menu_drawer().open();
+  });
+</script>

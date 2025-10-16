@@ -1,0 +1,141 @@
+{
+  "id": "00272",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Florals",
+      "description": "For spring? Groundbreaking.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Sturt's Desert Pea is the floral emblem of which Australian state?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "With floral notes including violet and jasmine, Daisy is a bestselling fragrance line by which designer?",
+          "answer": "Marc Jacobs"
+        },
+        {
+          "question": "Hyacinth Bucket (pronounced \"Bouquet\" by Hyacinth) is the status-obsessed protagonist of which 90s British sitcom?",
+          "answer": "Keeping Up Appearances"
+        },
+        {
+          "question": "Which flower triggered one of the world's first economic bubbles when it caused a 17th-century 'mania' in the Netherlands?",
+          "answer": "Tulip"
+        },
+        {
+          "question": "Which Oscar-winning actress played lead characters named Rose in 1997, Clementine in 2004, Iris in 2006, and Myrtle in 2015?",
+          "answer": "Kate Winslet"
+        }
+      ]
+    },
+    {
+      "name": "Nerds & Jocks",
+      "description": "They have more in common than you think.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Following a licensing dispute, which blockbuster sports video game franchise has been rebranded as *EA Sports FC*?",
+          "answer": "FIFA "
+        },
+        {
+          "question": "Depicted in a 2011 film about a struggling Californian team, sabermetrics is a term coined by Bill James to describe the analysis of advanced statistics in which sport?",
+          "answer": "Baseball (as portrayed in Moneyball)"
+        },
+        {
+          "question": "Before starring in over 80 action and sports films, which Swedish-born actor received a master's degree in chemical engineering from the University of Sydney in 1982?",
+          "answer": "Dolph Lundgren"
+        },
+        {
+          "question": "From 1912 to 1948, the Summer Olympics also held art competitions in architecture, painting, literature, music and what other art form?",
+          "answer": "Sculpture"
+        },
+        {
+          "question": "In competitive Rubik’s Cube solving (aka speedcubing), what is the current World Cube Association 3x3x3 single-solve record, to the nearest second?",
+          "answer": "3 seconds (3.05 seconds precisely)"
+        }
+      ]
+    },
+    {
+      "name": "Name That Nation",
+      "description": "There’s only one country with a name (in English) that fits each of these clues. ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The only country with a name starting with O.",
+          "answer": "Oman"
+        },
+        {
+          "question": "The only country with a name ending in H.",
+          "answer": "Bangladesh"
+        },
+        {
+          "question": "The only country name containing no Ys and only one vowel appearing once.",
+          "answer": "Chad"
+        },
+        {
+          "question": "The only country name consisting of 11 unique letters.",
+          "answer": "Switzerland"
+        },
+        {
+          "question": "The only country name containing all five vowels, only once each.",
+          "answer": "Mozambique"
+        }
+      ]
+    },
+    {
+      "name": "Get On Board",
+      "description": "Stopping all stations.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "According to Microsoft, what is the most used key on a computer keyboard?",
+          "answer": "Space bar"
+        },
+        {
+          "question": "Which English boarding school is famous for producing the most UK prime ministers?",
+          "answer": "Eton College"
+        },
+        {
+          "question": "When surfing, what must you do on your board to achieve the 'hang ten' maneuver?",
+          "answer": "Hang all your toes over the edge"
+        },
+        {
+          "question": "TV's *Boardwalk Empire* debuted in 2010 with an $18 million pilot episode directed by which Oscar-winning director?",
+          "answer": "Martin Scorsese"
+        },
+        {
+          "question": "According to the food safety organisation HACCP, what are the six standard colours used to colour-code chopping boards?",
+          "answer": "Red (raw meat), yellow (poultry), green (vegetables and fruit), blue (seafood), brown (cooked meat), and white (bakery and dairy)"
+        }
+      ]
+    },
+    {
+      "name": "Album By Singles",
+      "description": "Hey, remember albums? Name these iconic dad rock records from their singles.\n\n(No arguments about what counts as “dad rock”. It’s 2025 – dads contain multitudes.)",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Around The World, Otherside, Scar Tissue",
+          "answer": "Californication (Red Hot Chilli Peppers)"
+        },
+        {
+          "question": "Mr. Brightside, Somebody Told Me, Smile Like You Mean It",
+          "answer": "Hot Fuss (The Killers)"
+        },
+        {
+          "question": "Heart Of Glass, Hanging On The Telephone, One Way Or Another",
+          "answer": "Parallel Lines (Blondie)"
+        },
+        {
+          "question": "Beds Are Burning, Put Down That Weapon, Dreamworld",
+          "answer": "Diesel and Dust (Midnight Oil)"
+        },
+        {
+          "question": "Peg, Deacon Blues, Josie",
+          "answer": "Aja (Steely Dan)"
+        }
+      ]
+    }
+  ]
+}

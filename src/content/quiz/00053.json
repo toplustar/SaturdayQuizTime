@@ -1,0 +1,141 @@
+{
+  "id": "00053",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Science",
+      "color": "green",
+      "questions": [
+        {
+          "question": "By what name is the compound sodium chloride more commonly known?",
+          "answer": "Salt"
+        },
+        {
+          "question": "In education, what does STEM stand for?",
+          "answer": "Science, technology, engineering, and mathematics"
+        },
+        {
+          "question": "What class of animal are frogs, toads, salamanders and newts?",
+          "answer": "Amphibians"
+        },
+        {
+          "question": "Botany is the study of what?",
+          "answer": "Plant life"
+        },
+        {
+          "question": "What is the property of matter by which it continues in its existing state of rest or uniform motion in a straight line, unless that state is changed by an external force?",
+          "answer": "Inertia"
+        }
+      ],
+      "description": "We've tested this category on a sample size of no one."
+    },
+    {
+      "name": "Books",
+      "questions": [
+        {
+          "question": "In Charles Dickens’ Oliver Twist, what food is Oliver being served when he says: “Please, Sir, I want some more”?",
+          "answer": "Gruel"
+        },
+        {
+          "question": "In what US state is Harper Lee's To Kill a Mockingbird set?",
+          "answer": "Alabama"
+        },
+        {
+          "question": "Who is the main character of Hilary Mantel's Wolf Hall trilogy?",
+          "answer": "Thomas Cromwell"
+        },
+        {
+          "question": "The Notebook, A Walk to Remember and Message in a Bottle are all films adapted from novels by what author?",
+          "answer": "Nicholas Sparks"
+        },
+        {
+          "question": "What is an epistolary novel?",
+          "answer": "A novel written as a series of documents such as letters, newspaper clippings or diary entries"
+        }
+      ],
+      "color": "purple",
+      "description": "For the people who chose films over books, where do you think they come from?"
+    },
+    {
+      "name": "Name the Year",
+      "description": "Given three events can you name the year in which they took place?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Princess Diana dies in a car crash in Paris. Harry Potter and The Philosopher's Stone is published. The film Titanic is released.",
+          "answer": "1997"
+        },
+        {
+          "question": "Apple unveils the Macintosh personal computer. Indian Prime Minister Indira Gandhi is assassinated. Britain agrees to return Hong Kong to China.",
+          "answer": "1984"
+        },
+        {
+          "question": "Robert Mugabe resigns as Zimbabwe's president. The #MeToo hashtag movement is born on Twitter. Tesla begins production of the Model 3.",
+          "answer": "2017"
+        },
+        {
+          "question": "Robert Menzies retires as Australian Prime Minister and is succeeded by Harold Holt. England win the FIFA World Cup. The USSR successfully land a vehicle on the Moon.",
+          "answer": "1966"
+        },
+        {
+          "question": "US President Richard Nixon resigns following the Watergate scandal. Swedish group ABBA win the Eurovision song contest. Cyclone Tracy devastates the city of Darwin.",
+          "answer": "1974"
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "description": "Our most polarising category is back.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In darts what is the maximum score you can achieve with three darts?",
+          "answer": "180 (3x triple 20s)"
+        },
+        {
+          "question": "In the Tour de France what colour jersey is given to the rider leading the points classification?",
+          "answer": "Green"
+        },
+        {
+          "question": "According to the official rules of Uno, how many cards is each player dealt at the start of each game?",
+          "answer": "7"
+        },
+        {
+          "question": "Which tennis player has won the most Wimbledon singles championships in the open era?",
+          "answer": "Martina Navratilova (9)"
+        },
+        {
+          "question": "How many teams in the NBA share their nickname with teams from the AFL or the NRL?",
+          "answer": "3 (Phoenix / Gold Coast Suns, Atlanta / Hawthorn Hawks and Golden State / New Zealand Warriors)"
+        }
+      ]
+    },
+    {
+      "name": "Demonyms",
+      "description": "Quickfire time. Can you name the demonym related to these places? (ie, a person from New York is a New Yorker)",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Sydney",
+          "answer": "Sydneysider"
+        },
+        {
+          "question": "Manchester",
+          "answer": "Mancunian"
+        },
+        {
+          "question": "Peru",
+          "answer": "Peruvian"
+        },
+        {
+          "question": "Cyprus",
+          "answer": "Cypriot"
+        },
+        {
+          "question": "Bangladesh",
+          "answer": "Bangladeshi"
+        }
+      ]
+    }
+  ]
+}

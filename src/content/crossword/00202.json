@@ -1,0 +1,56 @@
+{
+  "id": "00202",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "#", "R", "A", "P", "T"],
+    ["#", "#", "S", "A", "L", "L", "Y"],
+    ["#", "S", "U", "I", "T", "O", "R"],
+    ["Z", "E", "N", "D", "A", "Y", "A"],
+    ["O", "R", "D", "E", "R", "S", "#"],
+    ["O", "V", "E", "R", "S", "#", "#"],
+    ["S", "O", "W", "S", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4],
+    ["#", "#", 5, 0, 0, 0, 0],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, 0, 0, "#", "#"],
+    [10, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "May 7x7",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Canberra NRL players"],
+      [2, "Wedding sites"],
+      [3, "Ruses"],
+      [4, "Supermodel Banks"],
+      [5, "Insect-eating plant"],
+      [6, "Place for truckies"],
+      [7, "Taronga and Werribee, for two"]
+    ],
+    "Across": [
+      [1, "Engrossed"],
+      [
+        5,
+        "Pearson who holds the Guinness World Record for the fastest 100m egg and spoon race"
+      ],
+      [6, "Mr Darcy in *Pride and Prejudice*, e.g."],
+      [7, "Lead actress in the 2024 film *Challengers*"],
+      [8, "\"Doctor's ___!\""],
+      [9, "Word that can come after left but not after right"],
+      [10, "Female pigs"]
+    ]
+  }
+}

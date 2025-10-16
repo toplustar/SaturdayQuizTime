@@ -1,0 +1,141 @@
+{
+  "id": "00222",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Septembers of the Past",
+      "color": "olive",
+      "description": "Cause there's one day in September, you want to remember.",
+      "questions": [
+        {
+          "question": "The Second World War began on 1st September 1939 when Hitler’s forces invaded which European country?",
+          "answer": "Poland"
+        },
+        {
+          "question": "A monument to the September 11 attacks, the 9/11 Memorial in New York City features what focal point in the footprints of the former Twin Towers?",
+          "answer": "Reflecting pools"
+        },
+        {
+          "question": "Although he was born Gaius Octavius in September 63BCE, the founder of the Roman Empire has which other month of the year named after him?",
+          "answer": "August (Augustus Caesar was his imperial name)"
+        },
+        {
+          "question": "Which pilot, later featured on Australia’s $20 banknote, completed the first successful trans-Tasman flight in September 1928?",
+          "answer": "Sir Charles Kingsford Smith"
+        },
+        {
+          "question": "Kicking off on the 2nd day of September, the Great Fire of London in 1666 began in what type of establishment - a blacksmith's forge, an apothecary, or a bakery?",
+          "answer": "A bakery"
+        }
+      ]
+    },
+    {
+      "name": "The Number 2",
+      "color": "purple",
+      "description": "It’s Edition #222; we’re not going to get this opportunity again until #2222.",
+      "questions": [
+        {
+          "question": "The base-2 numeral system known as binary uses what two numbers?",
+          "answer": "0 and 1"
+        },
+        {
+          "question": "What two cities provide the setting for the Charles Dickens novel _A Tale of Two Cities_?",
+          "answer": "London and Paris"
+        },
+        {
+          "question": "A security measure in modern tech, what does 2FA stand for?",
+          "answer": "Two-Factor Authentication"
+        },
+        {
+          "question": "With a duration of 2 minutes and 2 seconds, what song was aptly ranked number 2 on Triple J’s Hottest 100 of 1997?",
+          "answer": "Song 2 (Blur)"
+        },
+        {
+          "question": "Grossing over $7 billion since its debut in 2001, what action film franchise used the number “2” twice in the title of a 2003 film?",
+          "answer": "The Fast and the Furious franchise (2 Fast 2 Furious)"
+        }
+      ]
+    },
+    {
+      "name": "Celebrity Name Merger",
+      "color": "orange",
+      "description": "We’ll give you clues about two famous people. The last name of the first person is the first name of the second person.\n\ne.g. “Scott CAM Smith”",
+      "questions": [
+        {
+          "question": "English actor who has portrayed Bond in five instalments and an English singer known for the hits _7 Days_ and _Walking Away_.",
+          "answer": "Daniel CRAIG David"
+        },
+        {
+          "question": "Prime Minister of the UK in 2013 and a film star named the highest-paid actress over 40 in 2013.",
+          "answer": "David CAMERON Diaz"
+        },
+        {
+          "question": "Country singer who can outsmoke Snoop Dogg and an activist who served 27 years in prison.",
+          "answer": "Willie NELSON Mandela"
+        },
+        {
+          "question": "Notorius gang leader from the 1880s and the first winner of American Idol.",
+          "answer": "Ned KELLY Clarkson"
+        },
+        {
+          "question": "Australian boxer who was the first Indigenous Australian to win a world title and an Australian actress whose first major Hollywood role was in the 2004 film _Troy_.",
+          "answer": "Lionel ROSE Byrne"
+        }
+      ]
+    },
+    {
+      "name": "Making the Rounds",
+      "color": "gold",
+      "description": "This category disputes the notion that it’s hip to be square.",
+      "questions": [
+        {
+          "question": "A musical round such as the one found in “Row, Row, Row Your Boat” is an example of which composition technique based on imitation that shares its name with a camera company?",
+          "answer": "Canon"
+        },
+        {
+          "question": "The Knights of the Round Table were characters in the legends about which folk hero?",
+          "answer": "King Arthur"
+        },
+        {
+          "question": "What is the value of Pi rounded to five decimal places?",
+          "answer": "3.14159"
+        },
+        {
+          "question": "In golf, a standard PGA Tour event consists of how many rounds?",
+          "answer": "4 (72 holes)"
+        },
+        {
+          "question": "Australia’s road rules state that when approaching a roundabout, you must give way to what - any vehicle entering the roundabout to your right, any vehicle already in the roundabout, or any other vehicle approaching at a faster speed?",
+          "answer": "Any vehicle already in the roundabout."
+        }
+      ]
+    },
+    {
+      "name": "Lost in Translation",
+      "color": "red",
+      "description": "Can you name the movie from its foreign release title translated back to English?",
+      "questions": [
+        {
+          "question": "2008: Knight of the Night (Spain)",
+          "answer": "The Dark Knight"
+        },
+        {
+          "question": "1998: A Twin Seldom Comes Alone (Germany)",
+          "answer": "The Parent Trap"
+        },
+        {
+          "question": "1999: He’s a Ghost! (China)",
+          "answer": "The Sixth Sense"
+        },
+        {
+          "question": "1978: Vaselina (Mexico)",
+          "answer": "Grease"
+        },
+        {
+          "question": "1962: The Sniper Without a Shadow (Japan)",
+          "answer": "The Manchurian Candidate"
+        }
+      ]
+    }
+  ]
+}

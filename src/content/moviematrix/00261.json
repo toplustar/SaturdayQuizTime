@@ -1,0 +1,36 @@
+{
+  "id": "00261",
+  "movies": [
+    {
+      "title": "Gattaca",
+      "year": 1997
+    },
+    {
+      "title": "Pulp Fiction",
+      "year": 1994
+    },
+    {
+      "title": "Die Hard",
+      "year": 1988
+    },
+    {
+      "title": "Before Sunrise",
+      "year": 1995
+    }
+  ],
+  "tiles": [
+    "Ethan Hawke",
+    "One-Word Title",
+    "Dystopia",
+    "Uma Thurman",
+    "Mysterious Briefcase",
+    "Dance Sequence",
+    "Los Angeles",
+    "Released in 1980s",
+    "Christmas",
+    "Takes Place Over One Night",
+    "First In A Trilogy",
+    "Vienna"
+  ],
+  "start_sequence": "c-a-bc-b-c-a-ab-d-cd-b-da-d"
+}

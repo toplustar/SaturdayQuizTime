@@ -1,0 +1,142 @@
+{
+  "id": "00068",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Out the Gate",
+      "description": "Hitting the ground running this week.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "In 1984 Ronald Reagan made his \"Tear down this wall\" speech in front of what centuries-old landmark?",
+          "answer": "Brandenburg Gate"
+        },
+        {
+          "question": "The suffix \"gate\" used to denote a scandal is derived from what historical event?",
+          "answer": "Watergate"
+        },
+        {
+          "question": "Starring Kurt Russell, what 1994 film's plot centres on an ancient ring-shaped device that enables interstellar teleportation?",
+          "answer": "Stargate"
+        },
+        {
+          "question": "What is the informal name for the entranceway to Heaven according to some Christian denominations?",
+          "answer": "Pearly gates"
+        },
+        {
+          "question": "What shopping centre is frequented by the characters in the television show Kath & Kim?",
+          "answer": "Fountain Gate"
+        }
+      ]
+    },
+    {
+      "name": "Squid Game",
+      "description": "This thriller has us feeling nostalgic for kid's games.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In the game Rummikub the tiles come in the colours red, blue, orange and what other colour?",
+          "answer": "Black"
+        },
+        {
+          "question": "What popular kids game shares its name with a 13th-century Italian trader and explorer?",
+          "answer": "Marco Polo"
+        },
+        {
+          "question": "How many holes are there on a Connect 4 board - 36, 42 or 49?",
+          "answer": "42"
+        },
+        {
+          "question": "Cavity Sam is the main character in what board game?",
+          "answer": "Operation"
+        },
+        {
+          "question": "What is the alliterative name of the children's game in which players must time jumps between two long skipping ropes twirling in opposite directions?",
+          "answer": "Double Dutch"
+        }
+      ],
+      "guest": "guest category from Zara, Malvern"
+    },
+    {
+      "name": "The Office",
+      "description": "We're taking you to the last place you'd want to be.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What does the letter P stand for in the file format PDF?",
+          "answer": "Portable"
+        },
+        {
+          "question": "The UK version of the television series The Office is set in what town?",
+          "answer": "Slough"
+        },
+        {
+          "question": "Microsoft's Office Assistant that came in the form of an animated character was better known by what name?",
+          "answer": "Clippy / Clippit"
+        },
+        {
+          "question": "What common office item is used in expressions referring to the informal conversations that people have in their workplace?",
+          "answer": "Water cooler"
+        },
+        {
+          "question": "The Xero 914 was the first successful commercial plain paper copier, introduced to the public in what decade?",
+          "answer": "1950s (1959)"
+        }
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "description": "2 + 2 = 5",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What is the only even prime number?",
+          "answer": "2"
+        },
+        {
+          "question": "What is an angle called if it's greater than 90 degrees?",
+          "answer": "Obtuse"
+        },
+        {
+          "question": "The word algebra comes from what language?",
+          "answer": "Arabic"
+        },
+        {
+          "question": "What is the most likely total when rolling two dice?",
+          "answer": "7"
+        },
+        {
+          "question": "The decimal number 1.618 is better known as what?",
+          "answer": "The Golden Ratio"
+        }
+      ]
+    },
+    {
+      "name": "Hosts",
+      "description": "Quickfire time. Can you name the host of the following television shows?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Survivor (USA)",
+          "answer": "Jeff Probst"
+        },
+        {
+          "question": "America's Next Top Model",
+          "answer": "Tyra Banks"
+        },
+        {
+          "question": "The Bachelor (Australia)",
+          "answer": "Osher Günsberg"
+        },
+        {
+          "question": "8 Out of 10 Cats",
+          "answer": "Jimmy Carr"
+        },
+        {
+          "question": "SBS World News (1992–2018)",
+          "answer": "Lee Lin Chin"
+        }
+      ]
+    }
+  ]
+}

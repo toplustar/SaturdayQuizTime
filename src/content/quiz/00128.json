@@ -1,0 +1,142 @@
+{
+  "id": "00128",
+  "color": "gold",
+  "shoutouts": "Happy birthday Amy from Andrew!",
+  "categories": [
+    {
+      "name": "Australiana",
+      "description": "Out on the patio we sit.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What “big” thing would you find in Ballina, NSW - a pineapple, a potato or a prawn?",
+          "answer": "Prawn"
+        },
+        {
+          "question": "What species of highly venomous snake is responsible for around 60% of human snake-bite deaths in Australia?",
+          "answer": "Eastern brown snake"
+        },
+        {
+          "question": "What controversial, yet at the time legal move, did cricketer Greg Chappell instruct his brother Trevor to perform against New Zealand in 1981?",
+          "answer": "Bowl an underarm delivery"
+        },
+        {
+          "question": "Which Australian poet penned \"The Moving Image\" and \"Woman to Man\"?",
+          "answer": "Judith Wright"
+        },
+        {
+          "question": "Which Australian city hosts the world’s second-largest country music festival?",
+          "answer": "Tamworth"
+        }
+      ]
+    },
+    {
+      "name": "Musicals",
+      "description": "Musicals round two: back in the habit.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Based on a real-life event, the musical Hamilton features a duel between Alexander Hamilton and what other person?",
+          "answer": "Aaron Burr"
+        },
+        {
+          "question": "Which of Andrew Lloyd Webber’s 21 musicals has the longest title? ",
+          "answer": "Joseph and the Amazing Technicolor Dreamcoat"
+        },
+        {
+          "question": "What kind of gambling operation does Nathan Detroit run in the 1950 musical Guys & Dolls?",
+          "answer": "Craps"
+        },
+        {
+          "question": "The 1965 film The Sound of Music is set in what country? ",
+          "answer": "Austria"
+        },
+        {
+          "question": "Which musical tells the story of two friends named Elphaba and Galinda?",
+          "answer": "Wicked"
+        }
+      ]
+    },
+    {
+      "name": "Tea",
+      "description": "The second-most consumed drink in the world.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Darjeeling, Assam and Ceylon are all varieties of what colour tea?",
+          "answer": "Black"
+        },
+        {
+          "question": "What is a tisane?",
+          "answer": "A herbal tea or herbal infusion"
+        },
+        {
+          "question": "Rooibos tea is made from a plant endemic to what country?",
+          "answer": "South Africa"
+        },
+        {
+          "question": "In India, adding milk and a mixture of spices including ginger, cinnamon or star anise to tea makes what drink?",
+          "answer": "Masala chai "
+        },
+        {
+          "question": "What tea is named after the Prime Minister of the United Kingdom from 1830 to 1834?",
+          "answer": "Earl Grey "
+        }
+      ]
+    },
+    {
+      "name": "Fictional Animals",
+      "description": "The best characters are animal characters.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In the novella Animal Farm, Napoleon the pig is based on what dictator?",
+          "answer": "Joseph Stalin"
+        },
+        {
+          "question": "In the Harry Potter books, a Hippogriff is an animal with the front legs, wings, and head of a giant eagle and the body, hind legs and tail of what other animal?",
+          "answer": "Horse"
+        },
+        {
+          "question": "What is the name of Princess Jasmine’s pet tiger in the Disney film Aladdin?",
+          "answer": "Rajah"
+        },
+        {
+          "question": "What kind of dog is Scooby-Doo?",
+          "answer": "Great Dane"
+        },
+        {
+          "question": "Who lives by himself in a tree under the name Sanders in the Hundred Acre Wood?",
+          "answer": "Winnie the Pooh"
+        }
+      ]
+    },
+    {
+      "name": "Complete the Proverb",
+      "description": "Quickfire time: can you name the last word following proverbs?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Old habits die…",
+          "answer": "hard"
+        },
+        {
+          "question": "Still waters run…",
+          "answer": "deep"
+        },
+        {
+          "question": "A stitch in time saves…",
+          "answer": "nine"
+        },
+        {
+          "question": "Necessity is the mother of…",
+          "answer": "invention"
+        },
+        {
+          "question": "A rolling stone gathers no…",
+          "answer": "moss"
+        }
+      ]
+    }
+  ]
+}

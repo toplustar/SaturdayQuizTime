@@ -1,0 +1,36 @@
+{
+  "id": "00257",
+  "start_sequence": "a-b-cd-c-da-b-d-ab-a-d-c-bc",
+  "movies": [
+    {
+      "title": "The Hateful Eight",
+      "year": 2015
+    },
+    {
+      "title": "Snakes on a Plane",
+      "year": 2006
+    },
+    {
+      "title": "Sully",
+      "year": 2016
+    },
+    {
+      "title": "8 Mile",
+      "year": 2002
+    }
+  ],
+  "tiles": [
+    "Number in Title",
+    "Snow",
+    "Ennio Morricone score",
+    "Samuel L. Jackson",
+    "Four-Word Title",
+    "F.B.I.",
+    "Aircraft",
+    "New York City",
+    "Tom Hanks",
+    "Based on a True Story",
+    "Hip Hop",
+    "Brittany Murphy"
+  ]
+}

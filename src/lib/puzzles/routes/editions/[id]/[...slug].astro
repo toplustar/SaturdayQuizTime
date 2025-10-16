@@ -1,0 +1,177 @@
+---
+import { load_editions } from "~/lib/core/content";
+import { get_puzzle_initial_state } from "~/lib/puzzles/usecases/get_puzzle_initial_state";
+import { get_puzzle_paywall } from "~/lib/puzzles/usecases/get_puzzle_paywall";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import BaseLayout from "~/lib/core/layouts/base.astro";
+import Loading from "~/lib/puzzles/components/loading.astro";
+import type {
+  PuzzleProps,
+  PuzzlePropsModule,
+} from "~/lib/puzzles/components/puzzle";
+import type { AnyPuzzleClientModule } from "~/lib/puzzles/modules/helpers";
+import type { AstroComponentFactory } from "astro/runtime/server/index.js";
+import { protected_date_route } from "~/lib/auth/usecases/protected_date_route";
+import { Font } from "astro:assets";
+import { getEntry } from "astro:content";
+
+if (!Astro.params.slug) {
+  return new Response(null, { status: 404 });
+}
+
+const match = (slug: string) => {
+  for (const module of puzzles_server_modules) {
+    const res = module.match_url({
+      metadata: module.metadata,
+      slug,
+    });
+    if (res.matched) {
+      return {
+        module,
+        extra_data: "data" in res ? res.data : null,
+        metadata: module.metadata,
+        page_type: res.type,
+        component: res.component,
+        head: res.head,
+      };
+    }
+  }
+};
+
+const result = match(Astro.params.slug);
+
+if (!result) {
+  return new Response(null, { status: 404 });
+}
+
+const {
+  module,
+  extra_data,
+  metadata: { help, disclaimer, ...metadata },
+  page_type,
+  component,
+  head,
+} = result;
+
+const editions = await load_editions();
+
+const edition = editions
+  .filter((e) => e[module.client.name])
+  .find((edition) => edition.id === Astro.params.id);
+
+if (!edition) {
+  return new Response(null, { status: 404 });
+}
+
+protected_date_route(Astro, edition);
+
+const [
+  data,
+  paywall,
+  {
+    // eslint-disable-next-line @typescript-eslint/naming-convention
+    Content: HelpContent,
+  },
+  // eslint-disable-next-line @typescript-eslint/naming-convention
+  DisclaimerContent,
+] = await Promise.all([
+  edition[module.client.name]!(),
+  get_puzzle_paywall(Astro.locals, edition.id, module.client.name),
+  help(),
+  disclaimer.show ? disclaimer.content().then((r) => r.Content) : undefined,
+]);
+const initial_state = await get_puzzle_initial_state(Astro.locals, {
+  edition: edition.id,
+  puzzle_id: module.client.name,
+  game: module.client.game,
+  input: data,
+});
+
+// Resolve author references if present
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const data_with_authors = data as any;
+let authors;
+if ("author" in data_with_authors && data_with_authors.author) {
+  // Convert author names to slugs
+  const author_names = Array.isArray(data_with_authors.author)
+    ? data_with_authors.author
+    : [data_with_authors.author];
+
+  const author_slugs = author_names.map((name: string) =>
+    name
+      .toLowerCase()
+      .replace(/\s+/g, "-")
+      .replace(/[^a-z0-9-]/g, "")
+  );
+
+  // Query authors collection for each slug
+  const author_results = await Promise.all(
+    author_slugs.map((slug: string) => getEntry("authors", slug))
+  );
+
+  // Filter out non-existent authors
+  const existing_authors = author_results.filter(
+    (author) => author !== undefined
+  );
+
+  if (existing_authors.length > 0) {
+    authors = existing_authors;
+  }
+}
+
+// eslint-disable-next-line @typescript-eslint/naming-convention
+const Component = await component().then(
+  (m) => m.default as unknown as AstroComponentFactory
+);
+// eslint-disable-next-line @typescript-eslint/naming-convention
+const Head = head
+  ? await head().then((m) => m.default as unknown as AstroComponentFactory)
+  : undefined;
+---
+
+<BaseLayout title={`${metadata.title} #${edition.id}`}>
+  <Fragment slot="head">
+    <Font cssVariable="--saans-font" />
+    {Head && <Head />}
+  </Fragment>
+  <main class="fixed inset-0 flex h-full w-full flex-col">
+    {
+      page_type === "puzzle" ? (
+        <Component
+          {...({
+            edition: edition.id,
+            paywall,
+            initial_state,
+            module: {
+              name: module.client.name,
+              ui: module.client.ui,
+              data,
+              extra_data: {
+                ...extra_data,
+                ...(authors ? { authors } : {}),
+              },
+              metadata: {
+                ...metadata,
+                disclaimer: {
+                  show: disclaimer.show,
+                  version: disclaimer.version,
+                },
+              },
+            },
+          } satisfies PuzzleProps & {
+            module: PuzzlePropsModule<AnyPuzzleClientModule>;
+          })}
+        >
+          <Loading slot="fallback" />
+          <HelpContent slot="help" />
+          {DisclaimerContent && <DisclaimerContent slot="disclaimer" />}
+        </Component>
+      ) : (
+        <Component edition={edition.id} {metadata} />
+      )
+    }
+  </main>
+  <style
+    set:html={`:root{--accent-color: var(--color-theme-${metadata.accent});}`}
+  ></style>
+</BaseLayout>

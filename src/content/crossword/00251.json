@@ -1,0 +1,74 @@
+{
+  "id": "00251",
+  "copyright": "2025",
+  "solution": [
+    ["B", "E", "E", "T", "S", "A", "L", "A", "D"],
+    ["E", "X", "T", "R", "A", "L", "I", "F", "E"],
+    ["S", "P", "R", "I", "N", "T", "E", "R", "S"],
+    ["T", "O", "E", "#", "D", "O", "D", "O", "#"],
+    ["#", "#", "#", "A", "B", "S", "#", "#", "#"],
+    ["#", "H", "I", "R", "O", "#", "D", "U", "B"],
+    ["S", "A", "D", "E", "X", "C", "U", "S", "E"],
+    ["I", "V", "E", "P", "E", "A", "K", "E", "D"],
+    ["R", "E", "M", "A", "S", "T", "E", "R", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Will Nediger",
+  "puzzle": [
+    [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    [10, 0, 0, 0, 0, 0, 0, 0, 0],
+    [11, 0, 0, 0, 0, 0, 0, 0, 0],
+    [12, 0, 0, "#", 13, 0, 0, 0, "#"],
+    ["#", "#", "#", 14, 0, 0, "#", "#", "#"],
+    ["#", 15, 16, 0, 0, "#", 17, 18, 19],
+    [20, 0, 0, 0, 0, 21, 0, 0, 0],
+    [22, 0, 0, 0, 0, 0, 0, 0, 0],
+    [23, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT9x9_2",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Email signoff word"],
+      [2, "Big trade show"],
+      [3, "Raison d'___"],
+      [4, "Bi- plus one"],
+      [5, "Places for kids to build castles"],
+      [6, "Choir section"],
+      [7, "Didn't tell the truth"],
+      [8, "Hairstyle in *Hair*"],
+      [9, "Bouvier ___ Flandres (dog breed)"],
+      [14, "Colombian corn cake"],
+      [15, "\"Girls Just Want to ___ Fun\""],
+      [16, "\"Ditto,\" in footnotes"],
+      [17, "See 20-Down"],
+      [18, "Person inputting a one-time code, perhaps"],
+      [19, "Kings and queens"],
+      [20, "With 17-Down, Stevie Wonder song inspired by a jazz musician"],
+      [21, "Pet entertained by a laser pointer"]
+    ],
+    "Across": [
+      [1, "Summer salad that often has feta and rocket, for short (4,5)"],
+      [10, "1-up, in a video game (5,4)"],
+      [11, "Athletes like Gout Gout"],
+      [12, "Ballet dancer's pivot point"],
+      [
+        13,
+        "Bird who organises a caucus race in *Alice's Adventures in Wonderland*"
+      ],
+      [14, "Core group?"],
+      [15, "Given name that's also the first four letters of a Japanese city"],
+      [17, "Add sound effects to"],
+      [20, "Lousy example (3,6)"],
+      [22, "\"It's all downhill for me from here\" (3,6)"],
+      [23, "New versions of albums"]
+    ]
+  }
+}

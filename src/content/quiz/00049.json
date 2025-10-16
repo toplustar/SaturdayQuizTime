@@ -1,0 +1,141 @@
+{
+  "id": "00049",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Up In The Air",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Ornithology is the study of what?",
+          "answer": "Birds"
+        },
+        {
+          "question": "To the nearest hundred, how many passengers can an Airbus A380 carry at maximum capacity?",
+          "answer": "900 (853)"
+        },
+        {
+          "question": "By volume, what element comprises 78.09% of dry air?",
+          "answer": "Nitrogen"
+        },
+        {
+          "question": "The world's first commercial airline, German company DELAG, operated a fleet of what aircraft?",
+          "answer": "Zeppelins"
+        },
+        {
+          "question": "Australia's tallest building is located in what city?",
+          "answer": "Gold Coast"
+        }
+      ],
+      "description": "Look up every once in a while."
+    },
+    {
+      "name": "Australian Heartthrobs",
+      "description": "Shout out to Monty from the 3pm Pick Up for inspiring this category.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Actor Callan Mulvey portrayed the character Drazic on what Australian television series?",
+          "answer": "Heartbreak High"
+        },
+        {
+          "question": "Which of the following Australian actors have not appeared on Home & Away - Margot Robbie, Guy Pearce or Isla Fisher?",
+          "answer": "Margot Robbie"
+        },
+        {
+          "question": "What song by Olivia Newton-John was her first US number 1 single and won the Grammy award for Record of the Year?",
+          "answer": "I Honestly Love You"
+        },
+        {
+          "question": "Heath Ledger was born in which Australian city?",
+          "answer": "Perth"
+        },
+        {
+          "question": "What two Australian singers who achieved fame on the television show Neighbours performed the duet Especially For You?",
+          "answer": "Kylie Minogue and Jason Donovan"
+        }
+      ]
+    },
+    {
+      "name": "Memory",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Never Eat Soggy Weet-Bix is a mnemonic for remembering what?",
+          "answer": "Cardinal directions"
+        },
+        {
+          "question": "The films Memento (2000), 50 First Dates (2004) and Hancock (2008) all feature characters suffering what?",
+          "answer": "Amnesia"
+        },
+        {
+          "question": "In computing what does RAM stand for?",
+          "answer": "Random Access Memory"
+        },
+        {
+          "question": "What does the phrase *déjà vu* mean in English?",
+          "answer": "Already seen"
+        },
+        {
+          "question": "An eidetic memory is sometimes called what?",
+          "answer": "A photographic memory"
+        }
+      ],
+      "description": "We had a witty description for this but forgot what it was."
+    },
+    {
+      "color": "olive",
+      "name": "Flora & Fauna",
+      "description": "Encompassing pretty much all life on earth.",
+      "questions": [
+        {
+          "question": "What flower is the official floral emblem of Australia?",
+          "answer": "Golden Wattle"
+        },
+        {
+          "question": "What type of animal was Mister Ed in the television show of the same name?",
+          "answer": "Horse"
+        },
+        {
+          "question": "Where in Australia would you find a quokka?",
+          "answer": "Rottnest Island"
+        },
+        {
+          "question": "What type of plant also refers to the circulation of rumours and unofficial information?",
+          "answer": "Grapevine"
+        },
+        {
+          "question": "Name one of the two countries that has a name that is also a type of tree",
+          "answer": "Brazil or Cyprus"
+        }
+      ]
+    },
+    {
+      "name": "First & Last",
+      "description": "Quickfire time: can you name the first and last items in the following categories?",
+      "questions": [
+        {
+          "question": "Colours of a rainbow",
+          "answer": "Red and violet"
+        },
+        {
+          "answer": "Genesis and Revelation",
+          "question": "Books of the Bible"
+        },
+        {
+          "question": "Stages of grief",
+          "answer": "Denial and acceptance"
+        },
+        {
+          "question": "FIFA World Cup winners",
+          "answer": "Uruguay and France"
+        },
+        {
+          "question": "London Monopoly locations",
+          "answer": "Old Kent Road and Mayfair"
+        }
+      ],
+      "color": "orange"
+    }
+  ]
+}

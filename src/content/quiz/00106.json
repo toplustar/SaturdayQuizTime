@@ -1,0 +1,141 @@
+{
+  "id": "00106",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "First Nations",
+      "description": "Celebrating NAIDOC week for 2022. ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What is the 2022 theme for NAIDOC week? ",
+          "answer": "Get Up! Stand Up! Show Up!"
+        },
+        {
+          "question": "In which Australian state or territory would you find the landmark known to the local Indigenous people as kunanyi?",
+          "answer": "Tasmania (Mount Wellington, Hobart)"
+        },
+        {
+          "question": "Indigenous Australian rapper Adam Briggs self-describes by what title?",
+          "answer": "Senator"
+        },
+        {
+          "question": "In which decade did Elder Harold Thomas design the Aboriginal flag?",
+          "answer": "1970s (1971)"
+        },
+        {
+          "question": "The Mabo decision by the High Court of Australia in 1992 recognised Aboriginal and Torres Strait rights to the land and seas, thereby overturning the doctrine known as what?",
+          "answer": "Terra Nullius (Nobody's land)"
+        }
+      ]
+    },
+    {
+      "name": "Two",
+      "description": "Celebrating two years of the Saturday Quiz today!",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Two is the atomic number of which element on the periodic table? ",
+          "answer": "Helium"
+        },
+        {
+          "question": "According to the Bible, what did God create on the second day?",
+          "answer": "The sky"
+        },
+        {
+          "question": "Which planet in our solar system is the only one to have two moons?",
+          "answer": "Mars (Phobos and Deimos)"
+        },
+        {
+          "question": "In a regulation basketball game, what position is also known as 'the two'?",
+          "answer": "Shooting guard"
+        },
+        {
+          "question": "In astrology, what is the second sign of the zodiac? ",
+          "answer": "Taurus"
+        }
+      ]
+    },
+    {
+      "name": "Transcripts",
+      "description": "Can you name the famous person based on a transcript of a speech or interview?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "I begin by acknowledging the traditional owners of the land on which we meet. I pay my respects to their elders past, present and emerging. And on behalf of the Australian Labor Party, I commit to the Uluru Statement from the heart in full.",
+          "answer": "Anthony Albanese"
+        },
+        {
+          "question": "Best selling author of 2018 in two weeks. Did not anticipate any of that so it’s exciting. It’s good to know that the book is resonating with so many different people. I think that was my hope all along, that the story would connect with people of all backgrounds, all over the world, so I’m excited.",
+          "answer": "Michelle Obama"
+        },
+        {
+          "question": "But if we are attacked, if someone attempts to take away our land, our freedom, our lives, the lives of our children, we will defend ourselves. We won’t attack, but defend ourselves. By attacking, you will see our faces, not our backs, but our faces.",
+          "answer": "Volodymyr Zelenskyy"
+        },
+        {
+          "question": "Thank you for acknowledging my ability to continue my career for 34 years in the face of blatant misogyny, sexism, constant bullying and relentless abuse. When I started, there was no internet, so people had to say it to my face. There were very few people I had to clap back at, because life was simpler then.",
+          "answer": "Madonna"
+        },
+        {
+          "question": "There is nothing bigger or older than the universe. The questions I would like to talk about are: one, where did we come from? How did the universe come into being? Are we alone in the universe? Is there alien life out there? What is the future of the human race?",
+          "answer": "Stephen Hawking"
+        }
+      ]
+    },
+    {
+      "name": "Deserts? Desserts!",
+      "description": "The ultimate experience would be to have dessert in the desert.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Do feral camels in Australia have one or two humps? ",
+          "answer": "One"
+        },
+        {
+          "question": "What is a layered pastry made of filo pastry, filled with chopped nuts, and sweetened with syrup or honey called?",
+          "answer": "Baklava"
+        },
+        {
+          "question": "Approximately what percentage of the world's deserts are covered in sand?",
+          "answer": "20%"
+        },
+        {
+          "question": "The word \"dessert\" originated from the French word desservir, meaning what?",
+          "answer": "To clear the table"
+        },
+        {
+          "question": "Name the three countries starting with M that contain parts of the Sahara Desert.",
+          "answer": "Morocco, Mali, Mauritania"
+        }
+      ]
+    },
+    {
+      "name": "Baby Names",
+      "description": "Quickfire time: can you name the parent or parents based on the name of their children?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "X Æ A-Xii",
+          "answer": "Grimes & Elon Musk"
+        },
+        {
+          "question": "Apple and Moses",
+          "answer": "Gwyneth Paltrow & Chris Martin"
+        },
+        {
+          "question": "North, Saint, and Chicago",
+          "answer": "Kim Kardashian & Kanye West"
+        },
+        {
+          "question": "Brooklyn, Romeo, Cruz and Harper",
+          "answer": "Victoria & David Beckham"
+        },
+        {
+          "question": "Poppy Honey, Daisy Boo, Petal Blossom, Buddy Bear, and River Rocket",
+          "answer": "Jamie Oliver (and Juliette Norton)"
+        }
+      ]
+    }
+  ]
+}

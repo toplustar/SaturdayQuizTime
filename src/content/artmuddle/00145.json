@@ -1,0 +1,10 @@
+{
+  "id": "00145",
+  "title": "The Scream",
+  "artist": "Edvard Munch",
+  "sequence": [
+    25, 7, 18, 2, 23, 24, 15, 22, 12, 9, 5, 1, 11, 10, 13, 21, 16, 6, 4, 14, 8,
+    20, 17, 19, 3
+  ],
+  "image": "~/assets/img/content/artmuddle/00145.jpg"
+}

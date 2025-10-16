@@ -1,0 +1,141 @@
+{
+  "id": "00039",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Mixed Bag",
+      "description": "Life is like a box of chocolates.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Which Grammy winning artist is the daughter of famous Indian musician Ravi Shankar?",
+          "answer": "Norah Jones"
+        },
+        {
+          "question": "Used in health as a guide to treating injuries, what does the acronym R.I.C.E. stand for?",
+          "answer": "Rest, ice, compression, elevation"
+        },
+        {
+          "question": "Jack Dorsey is the founder and CEO of which two companies?",
+          "answer": "Twitter and Square"
+        },
+        {
+          "question": "What letters are on the tops of taps in France?",
+          "answer": "F and C (froid - cold and chaud - hot)"
+        },
+        {
+          "question": "Which four AFL teams do not have a team in the AFLW?",
+          "answer": "Port Adelaide, Essendon, Hawthorn and the Sydney Swans"
+        }
+      ]
+    },
+    {
+      "name": "Politics",
+      "description": "It's been a quiet week in parliament so get your politics fix here.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What scandal led to President Richard Nixon's resignation in 1974?",
+          "answer": "Watergate"
+        },
+        {
+          "question": "What is the name given to a political strategy where the introduction of a dramatic, shocking or sensationalist topic is used to divert discourse away from a more damaging topic?",
+          "answer": "Dead cat strategy or deadcatting"
+        },
+        {
+          "question": "What new economic program did China's Mao Zedong announce in 1958?",
+          "answer": "The Great Leap Forward"
+        },
+        {
+          "answer": "It was revealed they held dual citizenship, making them ineligible",
+          "question": "Why did Larissa Waters and Scott Ludlam resign from the Senate in 2017?"
+        },
+        {
+          "question": "What were French Fries renamed to in several US Congressional cafeterias after France refused to support the Iraq War?",
+          "answer": "Freedom Fries"
+        }
+      ]
+    },
+    {
+      "name": "Three's company",
+      "description": "33.33% of the time you get it right every time.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "As the crow flies, which city is closer to Alice Springs - Brisbane, Sydney or Melbourne?",
+          "answer": "Melbourne (1889km)"
+        },
+        {
+          "question": "Is Mintaka a type of cuisine, star or plant?",
+          "answer": "Star"
+        },
+        {
+          "question": "Which of these is not a character from The Lord of the Rings - Padfoot, Finglas or Shagrat?",
+          "answer": "Padfoot"
+        },
+        {
+          "question": "Which television series had the most seasons - The Sopranos, The West Wing or Lost?",
+          "answer": "The West Wing (7 seasons)"
+        },
+        {
+          "question": "Which pencil lead would produce a darker line - 2H, HB or 3B?",
+          "answer": "3B"
+        }
+      ]
+    },
+    {
+      "name": "Action Films",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Linda Hamilton is best known for her portrayal of what character?",
+          "answer": "Sarah Connor (Terminator franchise)"
+        },
+        {
+          "question": "'He was the perfect weapon until he became the target.' was a tagline to what 2002 film?",
+          "answer": "The Bourne Identity"
+        },
+        {
+          "question": "What is the name of the group of assassins led by Bill in the Kill Bill films?",
+          "answer": "Deadly Viper Assassination Squad"
+        },
+        {
+          "question": "What 1997 film tells the fictional story of the first woman to undergo special operations training similar to the U.S. Navy SEALs?",
+          "answer": "GI Jane"
+        },
+        {
+          "question": "What landmark gets destroyed in Mission: Impossible – Ghost Protocol?",
+          "answer": "The Kremlin"
+        }
+      ],
+      "description": "This category brought to you by Michael Bay."
+    },
+    {
+      "name": " It's Official",
+      "description": "Each of these countries has two official languages. Name the other.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Canada - English",
+          "answer": "French"
+        },
+        {
+          "question": "Finland - Finnish",
+          "answer": "Swedish"
+        },
+        {
+          "question": "Kenya - Swahili",
+          "answer": "English"
+        },
+        {
+          "question": "Cyprus - Greek",
+          "answer": "Turkish"
+        },
+        {
+          "question": "Afghanistan - Dari Persian",
+          "answer": "Pashto"
+        }
+      ]
+    }
+  ]
+}

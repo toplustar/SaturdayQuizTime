@@ -1,0 +1,1 @@
+ALTER VIEW user_scores_view RENAME TO users_scores;

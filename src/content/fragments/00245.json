@@ -1,0 +1,45 @@
+{
+  "id": "00245",
+  "start_sequence": [
+    15, 21, 18, 10, 19, 14, 17, 16, 11, 25, 24, 2, 7, 9, 5, 20, 6, 4, 8, 12, 13,
+    23, 3, 22, 1
+  ],
+  "theme": "A different kettle of fish",
+  "entries": [
+    "Tuna",
+    "Barramundi",
+    "Mackerel",
+    "Trout",
+    "Sturgeon",
+    "Piranha",
+    "Salmon",
+    "Puffer"
+  ],
+  "tiles": [
+    "na",
+    "sa",
+    "lm",
+    "on",
+    "ba",
+    "rr",
+    "am",
+    "tu",
+    "un",
+    "di",
+    "tro",
+    "ut",
+    "ma",
+    "ck",
+    "er",
+    "el",
+    "pi",
+    "ran",
+    "ha",
+    "st",
+    "ur",
+    "ge",
+    "on",
+    "puf",
+    "fer"
+  ]
+}

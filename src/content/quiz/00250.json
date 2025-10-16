@@ -1,0 +1,141 @@
+{
+  "id": "00250",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Back to Black",
+      "color": "beige",
+      "description": "Daylight savings is over, darkness is your new best friend.",
+      "questions": [
+        {
+          "question": "Who was the original front man of English rock band Black Sabbath?",
+          "answer": "Ozzy Osbourne"
+        },
+        {
+          "question": "According to the nursery rhyme 'Baa, Baa, Black Sheep', where does the little boy live?",
+          "answer": "Down the lane"
+        },
+        {
+          "question": "Since the 1930s, the Wallabies and the All Blacks have faced off to win which annual rugby union trophy?",
+          "answer": "Bledisloe Cup"
+        },
+        {
+          "question": "Starting in the mid-14th century, the bubonic plague known as the Black Death was caused by the Yersinia pestis bacterium and spread by which insect?",
+          "answer": "Fleas"
+        },
+        {
+          "question": "Excluding Moldova, name four of the six other countries that border the Black Sea.",
+          "answer": "Four of: Bulgaria, Georgia, Romania, Russia, Türkiye & Ukraine"
+        }
+      ]
+    },
+    {
+      "name": "Rescues",
+      "color": "orange",
+      "description": "They lived to tell the tale.",
+      "questions": [
+        {
+          "question": "The 2021 documentary *The Rescue* chronicles what incredible feat?",
+          "answer": "The rescue of a junior soccer team and their coach from a cave in Thailand"
+        },
+        {
+          "question": "In which Australian town were miners Todd Russell and Brant Webb rescued after they spent 14 days trapped inside a collapsed mine?",
+          "answer": "Beaconsfield (Tasmania)"
+        },
+        {
+          "question": "What word describes a strap used to help in the recovery of vehicles bogged in sand or mud - snap, snatch or snag?",
+          "answer": "Snatch"
+        },
+        {
+          "question": "What incident caused the loss of engine power on the plane captained by C.B. 'Sully' Sullenberger who completed an emergency landing on New York City's Hudson River?",
+          "answer": "Flock of birds striking the aircraft"
+        },
+        {
+          "question": "Seen in the popular TV show *Bondi Rescue*, the uniforms worn by the Bondi Beach lifeguards are primarily what colour?",
+          "answer": "Blue"
+        }
+      ]
+    },
+    {
+      "name": "Higher or Lower than 250",
+      "color": "red",
+      "description": "Celebrating our 250th quiz, we’re giving you a 50/50 round.\n\nWe’ll give you a statement, you need to tell us if the answer is higher or lower than 250.",
+      "questions": [
+        {
+          "question": "The number of bones in the human body.",
+          "answer": "Lower (206)"
+        },
+        {
+          "question": "Calories in a McDonald’s cheeseburger.",
+          "answer": "Higher (295)"
+        },
+        {
+          "question": "The average number of dimples on a regulation sized golf ball.",
+          "answer": "Higher (336)"
+        },
+        {
+          "question": "The number of restaurants around the world with three Michelin stars.",
+          "answer": "Lower (146)"
+        },
+        {
+          "question": "The height of the Eiffel Tower in Paris, France (in metres).",
+          "answer": "Higher (330)"
+        }
+      ]
+    },
+    {
+      "name": "Music Collabs",
+      "color": "pink",
+      "description": "The more the merrier.",
+      "questions": [
+        {
+          "question": "Rumoured to be written over a wine and cocaine-fueled 24-hour period is what Queen and David Bowie number?",
+          "answer": "Under Pressure"
+        },
+        {
+          "question": "Nicknamed the 'Father of Disco', Italian composer Giorgio Moroder produced huge hits for which American singer dubbed the 'Queen of Disco'?",
+          "answer": "Donna Summer"
+        },
+        {
+          "question": "Which English singer made a guest appearance on the Dire Straits song _Money for Nothing_, singing the signature falsetto line “I Want My MTV”?",
+          "answer": "Sting"
+        },
+        {
+          "question": "Aerosmith's career was revitalised in 1986 when they collaborated with which rap group on a cover of their 1975 single _Walk This Way_?",
+          "answer": "Run-DMC"
+        },
+        {
+          "question": "A remix of Luis Fonsi's hit song featuring Daddy Yankee, _Despacito_, includes which popstar singing in Spanish for the first time in his career?",
+          "answer": "Justin Bieber"
+        }
+      ]
+    },
+    {
+      "name": "Animal Names",
+      "color": "green",
+      "description": "Can you name the male, female or baby name for the following animals?\n\ne.g. Female chicken = Hen",
+      "questions": [
+        {
+          "question": "Female fox",
+          "answer": "Vixen"
+        },
+        {
+          "question": "Male duck",
+          "answer": "Drake"
+        },
+        {
+          "question": "Baby goat",
+          "answer": "Kid"
+        },
+        {
+          "question": "Female deer",
+          "answer": "Doe (or hind)"
+        },
+        {
+          "question": "Baby echidna",
+          "answer": "Puggle"
+        }
+      ]
+    }
+  ]
+}

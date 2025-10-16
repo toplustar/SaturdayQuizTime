@@ -1,0 +1,141 @@
+{
+  "id": "00047",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Monsters",
+      "questions": [
+        {
+          "question": "What variety of cookie does the Cookie Monster prefer?",
+          "answer": "Chocolate chip"
+        },
+        {
+          "question": "What shapeshifting monster usually takes the form of Pennywise the Dancing Clown?",
+          "answer": "It"
+        },
+        {
+          "question": "A gelatinous cube is a fictional monster from what game?",
+          "answer": "Dungeons and Dragons"
+        },
+        {
+          "question": "Béla Lugosi was a Hungarian-American actor best known for portraying what monster?",
+          "answer": "Count Dracula"
+        },
+        {
+          "question": "What is a Japanese word meaning strange creature that in English has come to mean monster?",
+          "answer": "Kaiju"
+        }
+      ],
+      "color": "purple",
+      "description": "Guest round from Mike and Sully."
+    },
+    {
+      "name": "The Press",
+      "description": "Read all about it in this category.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Who is the host of the current affairs program 7:30?",
+          "answer": "Leigh Sales"
+        },
+        {
+          "question": "In journalism what is the name given to the first sentence of a hard-news story?",
+          "answer": "A lede or lead"
+        },
+        {
+          "question": "Who portrayed Washington Post reporters Woodward and Bernstein in the 1976 film All The President’s Men?",
+          "answer": "Robert Redford and Dustin Hoffman"
+        },
+        {
+          "question": "In the Harry Potter book series, Albus Dumbledore described which journalist as “enchantingly nasty” after she wrote an unfavourable article about him?",
+          "answer": "Rita Skeeter"
+        },
+        {
+          "question": "What journalist was Prime Minister Scott Morrison addressing in a 2020 press conference when saying \"I know, but you don’t run the press conference, OK? So I’m going to go to other questions of members of the group.\"?",
+          "answer": "Andrew Probyn"
+        }
+      ]
+    },
+    {
+      "name": "Let there be light",
+      "questions": [
+        {
+          "question": "According to data from the Bureau of Meteorology, what is Australia's sunniest capital city, based on average daily sunshine?",
+          "answer": "Perth (average of 8.8 hours of sunshine a day)"
+        },
+        {
+          "question": "Rounded to the nearest 100,000, the speed of light is how many kilometres per second?",
+          "answer": "300,000 (299,792km per second)"
+        },
+        {
+          "question": "The northern lights are also known by what scientific name?",
+          "answer": "Aurora borealis"
+        },
+        {
+          "question": "What unit of measurement is used to represent the colour temperature of an LED lightbulb?",
+          "answer": "Kelvin (K)"
+        },
+        {
+          "question": "In Greek mythology who flew too close to the sun?",
+          "answer": "Icarus"
+        }
+      ],
+      "description": "A bright category for bright people.",
+      "color": "green"
+    },
+    {
+      "name": "Royals",
+      "description": "We've never seen a diamond in the flesh.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Amelia Mignonette Thermopolis Renaldi is the fictional heir of what fictional country?",
+          "answer": "Genovia"
+        },
+        {
+          "question": "What colour was the emperor's colour in Imperial China?",
+          "answer": "Yellow"
+        },
+        {
+          "question": "Mary, Crown Princess of Denmark was born and raised in which Australian capital city?",
+          "answer": "Hobart"
+        },
+        {
+          "question": "What Puerto Rican rapper, singer and songwriter is known as the King of Reggaetón?",
+          "answer": "Daddy Yankee"
+        },
+        {
+          "question": "Who is the de facto ruler of the Mushroom Kingdom in Nintendo's Mario video games?",
+          "answer": "Princess Peach"
+        }
+      ]
+    },
+    {
+      "description": "Quickfire time: can you name these films based on the character names?",
+      "name": "Film by Characters",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Neo, Morpheus, Trinity, Cypher, Tank",
+          "answer": "The Matrix (1999)"
+        },
+        {
+          "question": "Joy, Sadness, Fear, Anger, Disgust",
+          "answer": "Inside Out (2015)"
+        },
+        {
+          "answer": "Mean Girls (2004)",
+          "question": "Cady Heron, Regina George, Gretchen Wieners, Karen Smith & Ms. Norbury"
+        },
+        {
+          "question": "Rick Blaine, Ilsa Lund, Victor Laszlo, Captain Louis Renault, Major Heinrich Strasser",
+          "answer": "Casablanca (1940)"
+        },
+        {
+          "question": "Dr. Alan Grant, Dr. Ellie Sattler, Dr. Ian Malcolm, John Hammond, Robert Muldoon",
+          "answer": "Jurassic Park (1993)"
+        }
+      ]
+    }
+  ]
+}

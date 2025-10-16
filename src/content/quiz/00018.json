@@ -1,0 +1,141 @@
+{
+  "id": "00018",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Horror Film & TV",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What is the name given to the creature that is the main antagonist in the first season of Stranger Things?",
+          "answer": "Demogorgon"
+        },
+        {
+          "question": "In the Stanley Kubrick film The Shining, what word does the child Danny draw onto the door?",
+          "answer": "Redrum (Murder)"
+        },
+        {
+          "question": "In which classic horror film was chocolate syrup used to depict blood on screen?",
+          "answer": "Psycho"
+        },
+        {
+          "question": "Which horror-comedy film by Taika Waititi has also been adapted to an American television series?",
+          "answer": "What We Do In The Shadows"
+        },
+        {
+          "question": "Alongside The Silence Of The Lambs, what is the only other Horror film in the 1990s to be nominated for Best Picture?",
+          "answer": "The Sixth Sense (1999)"
+        }
+      ],
+      "description": "Be afraid. Be very afraid."
+    },
+    {
+      "name": "Australian Candy",
+      "description": "Trick or treat: Australia edition.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What are the three colours you can get on the inside of Clinkers?",
+          "answer": "Yellow, green and pink"
+        },
+        {
+          "question": "\"It's the way it shatters that matters\" is the slogan for which Australian chocolate bar?",
+          "answer": "Violet Crumble"
+        },
+        {
+          "question": "Which of these flavours is not found in a Cadbury Snack block of chocolate - strawberry, peppermint or pineapple?",
+          "answer": "Peppermint"
+        },
+        {
+          "question": "Which Australian chocolate's jingle is based on a modified version of the song \"Mellow Yellow\" by Donovan?",
+          "answer": "Caramello Koala"
+        },
+        {
+          "question": "Fantales were first created in which decade?",
+          "answer": "1930s"
+        }
+      ]
+    },
+    {
+      "name": "Spooky Songs",
+      "description": "Can you name the next line of these spooky songs based on the following lyrics?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "If there’s something strange\nIn your neighbourhood\nWho you gonna call?",
+          "answer": "Ghostbusters (Ray Parker Jr. - Ghostbusters)"
+        },
+        {
+          "question": "'Cause this is thriller, thriller night",
+          "answer": "And no one's gonna save you from the beast about to strike (Michael Jackson - Thriller)"
+        },
+        {
+          "question": "When you believe in things \nThat you don't understand\nThen you suffer",
+          "answer": "Superstition ain't the way (Stevie Wonder - Superstition)"
+        },
+        {
+          "question": "Off with your head\nDance 'til you're dead",
+          "answer": "Heads will roll (Yeah Yeah Yeahs - Heads Will Roll)"
+        },
+        {
+          "question": "So you're a tough guy\nLike it really rough guy\nJust can't get enough guy",
+          "answer": "Chest always so puffed guy (Billie Eilish - bad guy)"
+        }
+      ]
+    },
+    {
+      "name": "Halloween History",
+      "description": "Back before pumpkin-spiced lattes were a thing.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which American town was the site of a famous witch hunt in the 1600s?",
+          "answer": "Salem, Massachusetts"
+        },
+        {
+          "question": "Name at least two of the top five most searched Halloween costume ideas in the USA for the year 2020 based on data from Google Trends",
+          "answer": "Witch, Dinosaur, Harley Quinn, Rabbit or Clown"
+        },
+        {
+          "question": "What is the name of the Celtic harvest festival that many people believe Halloween is based on?",
+          "answer": "Samhain"
+        },
+        {
+          "question": "In Ireland, where the practice originated, what was used to make the original jack o’lanterns?",
+          "answer": "Turnips (or other root vegetables like beets)"
+        },
+        {
+          "question": "In what country was the first written account of children using the phrase “trick or treat” on Halloween?",
+          "answer": "Canada (in 1927)"
+        }
+      ]
+    },
+    {
+      "name": "Movie Monsters",
+      "description": "Can you name the film that these famous monsters are from?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Balrog",
+          "answer": "The Fellowship Of The Ring (Lord of the Rings)"
+        },
+        {
+          "question": "The Pale Man",
+          "answer": "Pan's Labyrinth"
+        },
+        {
+          "question": "James P. Sullivan",
+          "answer": "Monsters Inc."
+        },
+        {
+          "question": "Gizmo",
+          "answer": "Gremlins"
+        },
+        {
+          "question": "Xenomorph",
+          "answer": "Alien"
+        }
+      ]
+    }
+  ]
+}

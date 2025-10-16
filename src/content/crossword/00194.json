@@ -1,0 +1,63 @@
+{
+  "id": "00194",
+  "copyright": "2024",
+  "solution": [
+    ["#", "M", "A", "D", "#", "F", "A", "R"],
+    ["P", "A", "R", "E", "#", "I", "M", "O"],
+    ["U", "S", "E", "S", "#", "T", "I", "S"],
+    ["T", "S", "W", "I", "Z", "Z", "L", "E"],
+    ["T", "I", "E", "#", "E", "R", "A", "T"],
+    ["E", "V", "O", "#", "T", "O", "T", "O"],
+    ["R", "E", "N", "#", "A", "Y", "E", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, "#", 4, 5, 6],
+    [7, 0, 0, 0, "#", 8, 0, 0],
+    [9, 0, 0, 0, "#", 10, 0, 0],
+    [11, 0, 0, 0, 12, 0, 0, 0],
+    [13, 0, 0, "#", 14, 0, 0, 0],
+    [15, 0, 0, "#", 16, 0, 0, 0],
+    [17, 0, 0, "#", 18, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Eras",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 8,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Wicked, wicked, junglist ___\" (General Levy lyric)"],
+      [2, "\"We doing this?\" (3,2,2)"],
+      [3, "Member of the South Asian diaspora"],
+      [
+        4,
+        "Melbourne suburb bordered by Carlton to the west and Collingwood to the east"
+      ],
+      [5, "\"Did you start already?\" (2,1,4)"],
+      [6, "Met, as an occasion (4,2)"],
+      [7, "Adam Scott used a long one in the 2013 US Masters"],
+      [12, "Sixth letter of the Greek alphabet, confusingly"]
+    ],
+    "Across": [
+      [1, "\"___ as a cut snake.\""],
+      [4, "Word repeated in blue before the Star Wars opening crawl"],
+      [7, "Trim"],
+      [8, "\"This is what I think\", in a text"],
+      [9, "Functions"],
+      [10, "11-Across' song \"___ the damn Season\""],
+      [11, "Nickname for \"The Eras Tour\" singer (1-7)"],
+      [13, "Ascot, for one"],
+      [14, "The E of the Latin initialism Q.E.D."],
+      [15, "Mitsubishi Lancer sports model, for short"],
+      [16, "Famous dog from Kansas"],
+      [17, "Stimpy's mate"],
+      [18, "Sailor's affirmative"]
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00196",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Sand",
+      "color": "yellow",
+      "description": "It gets everywhere.",
+      "questions": [
+        {
+          "question": "Giant sandworms are fictional extraterrestrial beings featured in which 1965 sci-fi novel?",
+          "answer": "Dune"
+        },
+        {
+          "question": "The first recorded game of beach volleyball took place in what country - USA, Brazil or Spain? ",
+          "answer": "USA (Hawaii)"
+        },
+        {
+          "question": "The saying “like sands through the hourglass” features in the opening sequence of what American soap opera? ",
+          "answer": "Days of Our Lives"
+        },
+        {
+          "question": "“Sandstorm” is an instrumental trance song released by which Finnish DJ and music producer? ",
+          "answer": "Darude"
+        },
+        {
+          "question": "In many parts of the world, the major constituent of sand is what oxide that also begins with the letter S? ",
+          "answer": "Silica (Silicon dioxide)"
+        }
+      ]
+    },
+    {
+      "name": "Applied Sciences",
+      "color": "green",
+      "description": "Apply yourself like these people do in their profession.",
+      "questions": [
+        {
+          "question": "What titular television character works as a forensic blood spatter analyst for the Miami Metro Police Department?",
+          "answer": "Dexter"
+        },
+        {
+          "question": "The longest bridge in the world at the time of its opening in 1883, what was the first suspension bridge to use steel as its cable wire?",
+          "answer": "The Brooklyn Bridge, New York City"
+        },
+        {
+          "question": "What word is given to an expert in the science of soil management and crop production - Agronomist, Cultivationist or Farmologist?",
+          "answer": "Agronomist"
+        },
+        {
+          "question": "Python, Pascal and Prolog are all types of what?",
+          "answer": "Programming languages"
+        },
+        {
+          "question": "What do the large letters “H” and “L” on a weather map refer to?",
+          "answer": "Air pressure (high and low)"
+        }
+      ]
+    },
+    {
+      "name": "Title in Chorus",
+      "color": "pink",
+      "description": "We’ve removed the song title from the chorus in the following songs. Name the song.",
+      "questions": [
+        {
+          "question": "Got a long list of ex-lovers\nThey'll tell you I'm insane\nBut I've got a _____ _____, baby\nAnd I'll write your name\n\n(2014)",
+          "answer": "Blank Space (Taylor Swift)"
+        },
+        {
+          "question": "______ __ ______\nAddress unknown\nNo such number\nNo such zone\n\n(1962)",
+          "answer": "Return to Sender (Elvis Presley)"
+        },
+        {
+          "question": "You don't have to be rich to be my girl\nYou don't have to be cool to rule my world\nAin't no particular sign I'm more compatible with\nI just want your extra time and your ____\n\n(1986)",
+          "answer": "Kiss (Prince)"
+        },
+        {
+          "question": "I'm on tonight\nYou know my ___ ___ ___\nAnd I'm starting to feel it's right\nAll the attraction, the tension\nDon't you see, baby, this is perfection\n\n(2005)",
+          "answer": "Hips Don’t Lie (Shakira)"
+        },
+        {
+          "question": "______, ba duba dop ba\nDu bop, ba duba dop ba\nDu bop, ba duba dop ba du\nYeah, yeah\n\n(1997)",
+          "answer": "Mmmbop (Hanson)"
+        }
+      ]
+    },
+    {
+      "name": "Single Digits",
+      "color": "purple",
+      "description": "All answers are single-digit numbers. You’ve got a 9% chance on every question.",
+      "questions": [
+        {
+          "question": "The number that has been considered the luckiest in Chinese culture since ancient times.",
+          "answer": "8"
+        },
+        {
+          "question": "The number given to the first perfume launched by French fashion designer Gabrielle \"Coco\" Chanel in 1921.",
+          "answer": "5"
+        },
+        {
+          "question": "The number of sides on a heptagon.",
+          "answer": "7"
+        },
+        {
+          "question": "The number of shots under par to score an Albatross in golf.",
+          "answer": "3"
+        },
+        {
+          "question": "The number of feature films directed by Martin Scorsese starring Leonardo DiCaprio.",
+          "answer": "6 (Gangs of New York, The Aviator, The Departed, Shutter Island, The Wolf of Wall Street and Killers of the Flower Moon)"
+        }
+      ]
+    },
+    {
+      "name": "Seas by Borders",
+      "color": "blue",
+      "description": "We’ll give you three countries, you tell us the sea they all border.",
+      "questions": [
+        {
+          "question": "Algeria, France, Italy",
+          "answer": "Mediterranean Sea"
+        },
+        {
+          "question": "Panama, The Bahamas, Jamaica",
+          "answer": "Caribbean Sea"
+        },
+        {
+          "question": "Egypt, Israel, Jordan",
+          "answer": "Red Sea"
+        },
+        {
+          "question": "Norway, Denmark, Netherlands",
+          "answer": "North Sea"
+        },
+        {
+          "question": "Iran, Kazakhstan, Russia",
+          "answer": "Caspian Sea"
+        }
+      ]
+    }
+  ]
+}

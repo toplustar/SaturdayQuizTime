@@ -1,0 +1,50 @@
+{
+  "id": "00246",
+  "axis": {
+    "top": "Founded earlier ",
+    "bottom": "Founded later"
+  },
+  "startingOrder": [5, 7, 4, 1, 6, 2, 8, 3],
+  "items": [
+    {
+      "position": 5,
+      "name": "Facebook",
+      "value": "2004"
+    },
+    {
+      "position": 7,
+      "name": "Twitter (X)",
+      "value": "2006"
+    },
+    {
+      "position": 4,
+      "name": "Wikipedia ",
+      "value": "2001"
+    },
+    {
+      "position": 3,
+      "name": "Google ",
+      "value": "1998"
+    },
+    {
+      "position": 1,
+      "name": "Yahoo ",
+      "value": "1994"
+    },
+    {
+      "position": 2,
+      "name": "Amazon",
+      "value": "1995"
+    },
+    {
+      "position": 6,
+      "name": "YouTube",
+      "value": "2005"
+    },
+    {
+      "position": 8,
+      "name": "Airbnb",
+      "value": "2008"
+    }
+  ]
+}

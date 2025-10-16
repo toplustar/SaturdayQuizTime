@@ -1,0 +1,141 @@
+{
+  "id": "00164",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Writers",
+      "description": "Hollywood may be on strike but we’re not.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What annual awards event has been pushed back to January 2024 due to the ongoing Hollywood strikes?",
+          "answer": "The 2023 Emmy Awards"
+        },
+        {
+          "question": "Teeline Shorthand is a writing system predominantly used in what field?",
+          "answer": "Journalism"
+        },
+        {
+          "question": "What Aboriginal Australian author penned the 2014 book Dark Emu?",
+          "answer": "Bruce Pascoe"
+        },
+        {
+          "question": "F. Scott Fitzgerald, Ernest Hemingway and Gertrude Stein were part of a 1920s literary circle located in what city?",
+          "answer": "Paris"
+        },
+        {
+          "question": "What singer-songwriter was awarded the Nobel Prize for Literature in 2016?",
+          "answer": "Bob Dylan"
+        }
+      ]
+    },
+    {
+      "name": "Australian Animals",
+      "description": "Some friendly, some not so friendly.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Koalas are found in all but which two Australian states?",
+          "answer": "Tasmania and Western Australia"
+        },
+        {
+          "question": "What superlative is commonly used to describe the quokka?",
+          "answer": "Happiest"
+        },
+        {
+          "question": "Explorer Major Sir Thomas Mitchell lends his name to what Australian bird species?",
+          "answer": "Pink Cockatoo"
+        },
+        {
+          "question": "Which is Australia’s most venomous snake - Eastern Brown Snake, Inland Taipan or Tiger Snake?",
+          "answer": "Inland Taipan"
+        },
+        {
+          "question": "What is Australia’s heaviest bird?",
+          "answer": "The Cassowary"
+        }
+      ]
+    },
+    {
+      "name": "The Mandela Effect",
+      "description": "Are you living in the correct timeline?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "True or false: Rich Uncle Pennybags, aka The Monopoly Man, wears a monocle.",
+          "answer": "False"
+        },
+        {
+          "question": "What is the colour of Pikachu’s tail?",
+          "answer": "Yellow"
+        },
+        {
+          "question": "Which spelling is correct - Looney Tunes (T-U-N-E-S) or Looney Toons (T-O-O-N-S)?",
+          "answer": "Looney Tunes"
+        },
+        {
+          "question": "What is the evil queen’s famous line in Snow White as she gazes into the mirror?",
+          "answer": "Magic mirror on the wall"
+        },
+        {
+          "question": "What colour is chartreuse - *magenta-pink* or *yellow-green*?",
+          "answer": "Yellow-green"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "description": "Time to make some moves.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "How many squares does a regulation chessboard have?",
+          "answer": "64"
+        },
+        {
+          "question": "What word initially applied to chess openings is also used to describe moves in politics or business?",
+          "answer": "Gambit"
+        },
+        {
+          "question": "From the musical Chess, what popular song with a capital city in its title topped the Australian charts in 1984? ",
+          "answer": "One Night in Bangkok"
+        },
+        {
+          "question": "What is a situation in chess where the player whose turn it is to move is not in check and has no legal move?",
+          "answer": "A stalemate"
+        },
+        {
+          "question": "What American Chess Grandmaster is name checked in Hilltop Hoods’ song, Cosby Sweater?",
+          "answer": "Bobby Fischer"
+        }
+      ]
+    },
+    {
+      "name": "Official Languages",
+      "description": "Can you name the official language of the following countries?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Brazil",
+          "answer": "Portuguese"
+        },
+        {
+          "question": "Israel",
+          "answer": "Hebrew"
+        },
+        {
+          "question": "Jamaica",
+          "answer": "English"
+        },
+        {
+          "question": "Senegal",
+          "answer": "French"
+        },
+        {
+          "question": "Suriname",
+          "answer": "Dutch"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<Layout title={title}>
+  <main
+    class="page border-box flex flex-col items-center justify-center p-4 font-body font-normal text-foreground"
+  >
+    <div
+      class="mx-auto flex max-w-xl flex-grow items-center justify-center px-4 pb-12 text-center"
+    >
+      <div class="text-left lg:px-8">
+        <h1 class="mt-0 text-center font-heading text-4xl lg:text-7xl">
+          {title}
+        </h1>
+        <div
+          class="prose prose-lg mt-10 text-left dark:prose-invert prose-h2:font-heading prose-h3:font-heading prose-h4:font-subheading prose-h4:uppercase"
+        >
+          <slot />
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>

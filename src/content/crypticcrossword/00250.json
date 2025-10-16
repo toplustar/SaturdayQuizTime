@@ -1,0 +1,257 @@
+{
+  "id": "00250",
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [5, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [6, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [7, ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.38",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "7",
+        "number": 1,
+        "clue": "Country actor drunk contents of vial"
+      },
+      {
+        "enumeration": "7",
+        "number": 5,
+        "clue": "Tale Dre twisted and changed"
+      },
+      {
+        "enumeration": "7",
+        "number": 6,
+        "clue": "Tangible deed written in slate"
+      },
+      {
+        "enumeration": "7",
+        "number": 7,
+        "clue": "Team players from Ireland, perhaps?"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "7",
+        "number": 1,
+        "clue": "Coach it, drunk and crazed!"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Outlined in lilac, it points up on sight"
+      },
+      {
+        "enumeration": "7",
+        "number": 3,
+        "clue": "Ends changed in remit"
+      },
+      {
+        "enumeration": "7",
+        "number": 4,
+        "clue": "Speak formally while in headdresses"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "author": "Sawbones",
+  "solution": [
+    [
+      {
+        "value": "C",
+        "cell": 1
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 2
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 3
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 5
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "T",
+        "cell": 6
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 7
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ]
+  ]
+}

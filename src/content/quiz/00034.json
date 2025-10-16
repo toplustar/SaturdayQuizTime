@@ -1,0 +1,141 @@
+{
+  "id": "00034",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Things That Have Ended",
+      "description": "All good things come to an end.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Which member of One Direction was the first to announce their solo career in 2015, signalling the end of the band?",
+          "answer": "Zayn Malik"
+        },
+        {
+          "question": "The Treaty of Versailles was one of the treaties that brought which war to an end?",
+          "answer": "WWI"
+        },
+        {
+          "question": "What celebrity couple's divorce led to the phrase 'conscious uncoupling'?",
+          "answer": "Gwyneth Paltrow & Chris Martin"
+        },
+        {
+          "question": "The Velvet Revolution lead to the dissolution of what country?",
+          "answer": "Czechoslovakia"
+        },
+        {
+          "question": "In what decade did the last Tasmanian tiger die?",
+          "answer": "1930s (1936 at Hobart Zoo)"
+        }
+      ]
+    },
+    {
+      "name": "Classical Music",
+      "description": "Imagine if Bach was brought back to life and sent to Coachella.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The 1984 film Amadeus focuses on the life, success and troubles of which composer, as told by Antonio Salieri?",
+          "answer": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "question": "Which AFL club's song is based on an aria from the opera Carmen?",
+          "answer": "Geelong (We Are Geelong is based on The Toreador Song)"
+        },
+        {
+          "question": "Igor Stravinsky, Pyotr Tchaikovsky and Dmitri Shostakovich were all born in which country?",
+          "answer": "Russia"
+        },
+        {
+          "question": "Does the musical direction pianissimo mean to play very softly or very loudly?",
+          "answer": "Very softly"
+        },
+        {
+          "question": "What medical condition did Ludwig van Beethoven start experiencing in his 20s?",
+          "answer": "Deafness"
+        }
+      ]
+    },
+    {
+      "name": "Cardinal Directions",
+      "description": "Never eat soggy weetbix. Each answer contains at least one cardinal direction.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Name of Kim and Kanye's first child",
+          "answer": "North West"
+        },
+        {
+          "question": "British soap opera which has been broadcast on BBC since 1985 set in the fictional borough of Walford",
+          "answer": "EastEnders"
+        },
+        {
+          "question": "Film, media and music festival held in Austin, Texas whose name is influenced by an Alfred Hitchcock film",
+          "answer": "South by Southwest"
+        },
+        {
+          "question": "1952 novel by John Steinbeck set in the rich farmland of California’s Salinas Valley",
+          "answer": "East of Eden"
+        },
+        {
+          "question": "Outdoor clothing brand recently popularised by Victorian Premier Dan Andrews",
+          "answer": "The North Face"
+        }
+      ]
+    },
+    {
+      "name": "News vs Big Tech",
+      "description": "Because we haven't heard enough about this already.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What is the name of the fictional newspaper that Clark Kent / Superman works for?",
+          "answer": "The Daily Planet"
+        },
+        {
+          "question": "In the 2010 film The Social Network who played the role of Mark Zuckerberg?",
+          "answer": "Jesse Eisenberg"
+        },
+        {
+          "question": "According to data from Roy Morgan which Australian newspaper had the highest average issue readership in 2020?",
+          "answer": "Herald Sun"
+        },
+        {
+          "question": "What colour is the letter L in the Google logo?",
+          "answer": "Green"
+        },
+        {
+          "question": "Which television drama series follows the lives of the members of the Roy family, who control a big media conglomerate?",
+          "answer": "Succession"
+        }
+      ]
+    },
+    {
+      "name": "Something Borrowed",
+      "description": "Quickfire time: can you name the language English has borrowed these words from?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Entrepreneur",
+          "answer": "French (entreprendre, a verb meaning \"to undertake or do something\")"
+        },
+        {
+          "question": "Alligator",
+          "answer": "Spanish (el lagarto, a noun meaning \"the lizard\")"
+        },
+        {
+          "question": "Cookie",
+          "answer": "Dutch (koekje, a diminutive noun meaning \"little cake\")"
+        },
+        {
+          "question": "Metropolis",
+          "answer": "Greek (mētropolis, a noun meaning \"mother state\")"
+        },
+        {
+          "question": "Safari",
+          "answer": "Arabic (safar, a verb meaning \"to make a journey\")"
+        }
+      ]
+    }
+  ]
+}

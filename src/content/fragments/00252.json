@@ -1,0 +1,46 @@
+{
+  "id": "00252",
+  "start_sequence": [
+    10, 19, 6, 21, 9, 18, 3, 13, 24, 23, 2, 7, 20, 15, 5, 17, 1, 22, 8, 14, 11,
+    25, 4, 12, 16
+  ],
+  "theme": "______ Egg",
+  "entries": [
+    "easter",
+    "nest",
+    "scotch",
+    "hard boiled",
+    "good",
+    "poached",
+    "devilled",
+    "fabergé",
+    "rotten"
+  ],
+  "tiles": [
+    "ea",
+    "st",
+    "er",
+    "ne",
+    "st",
+    "sc",
+    "ot",
+    "ch",
+    "ha",
+    "rdb",
+    "oi",
+    "led",
+    "go",
+    "od",
+    "po",
+    "ac",
+    "hed",
+    "dev",
+    "ill",
+    "ed",
+    "fab",
+    "er",
+    "gé",
+    "rot",
+    "ten"
+  ]
+}

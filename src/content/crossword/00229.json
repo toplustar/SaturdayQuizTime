@@ -1,0 +1,73 @@
+{
+  "id": "00229",
+  "copyright": "2024",
+  "solution": [
+    ["R", "A", "N", "G", "O", "#", "C", "A", "T"],
+    ["S", "C", "R", "U", "B", "#", "O", "D", "E"],
+    ["A", "T", "L", "A", "S", "#", "V", "O", "X"],
+    ["#", "#", "#", "R", "O", "B", "E", "R", "T"],
+    ["L", "A", "N", "D", "L", "I", "N", "E", "S"],
+    ["L", "E", "A", "S", "E", "S", "#", "#", "#"],
+    ["A", "R", "M", "#", "S", "H", "I", "S", "H"],
+    ["M", "O", "E", "#", "C", "O", "O", "E", "E"],
+    ["A", "S", "S", "#", "E", "P", "S", "O", "M"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", 6, 7, 8],
+    [9, 0, 0, 0, 0, "#", 10, 0, 0],
+    [11, 0, 0, 0, 0, "#", 12, 0, 0],
+    ["#", "#", "#", 13, 0, 14, 0, 0, 0],
+    [15, 16, 17, 0, 0, 0, 0, 0, 0],
+    [18, 0, 0, 0, 0, 0, "#", "#", "#"],
+    [19, 0, 0, "#", 20, 0, 21, 22, 23],
+    [24, 0, 0, "#", 25, 0, 0, 0, 0],
+    [26, 0, 0, "#", 27, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "W2NOV2024",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Certification to serve schooners: Abbr."],
+      [2, "Territory of Belconnen and Barton"],
+      [3, "Org. that awards the Clive Churchill Medal"],
+      [4, "Some bearskin-wearers"],
+      [5, "Become antiquated (ironically like the word itself)"],
+      [6, "Group of sorceresses"],
+      [7, "Love"],
+      [8, "Sends a phone message"],
+      [14, "Diagonal mover"],
+      [15, "Woolly animal"],
+      [16, "Bubbly chocolate bars by Nestlé"],
+      [17, "Reveals (who)"],
+      [21, "Mobile software by Apple"],
+      [22, "Digital marketing concern"],
+      [23, "Clothes line?"]
+    ],
+    "Across": [
+      [1, "Film from 2011 starring Johnny Depp as a cartoon chameleon"],
+      [6, "Ragdoll, ragamuffin or wirehair"],
+      [9, "Wipe forcefully"],
+      [10, "Type of poem"],
+      [11, "Book that may feature the word from the street?"],
+      [12, "Latin for voice"],
+      [13, "Bindi's brother"],
+      [15, "Phones with cables"],
+      [18, "Documents for tenants"],
+      [19, "Give guns to"],
+      [20, "Turkish word for skewer"],
+      [24, "One of the Three Stooges"],
+      [25, "Word shouted in the bush"],
+      [26, "Braying animal"],
+      [27, "___ salts"]
+    ]
+  }
+}

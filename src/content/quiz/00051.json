@@ -1,0 +1,141 @@
+{
+  "id": "00051",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Travel",
+      "description": "Oh the places we'll go... like Mildura.",
+      "questions": [
+        {
+          "question": "In the 2010 film Eat, Pray, Love Julia Roberts' character travels to Italy, India and what other country?",
+          "answer": "Indonesia"
+        },
+        {
+          "question": "What do Bill and Ted use as a time machine in the 1989 film Bill & Ted's Excellent Adventure?",
+          "answer": "Phone booth"
+        },
+        {
+          "question": "A passenger seat on Blue Origin's first manned flight into space sold at auction on 12 June 2021 for how much - $17 million USD, $24 million USD or $28 million USD?",
+          "answer": "$28 million USD"
+        },
+        {
+          "question": "Crossing the Danube on the New Europe Bridge will take you from Romania to what country?",
+          "answer": "Bulgaria"
+        },
+        {
+          "question": "As told in Homer's The Odyssey how many years did it take Odysseus to travel home after the Trojan War?",
+          "answer": "10"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "name": "Fictional Detectives",
+      "description": "It's time to get on the case.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which Agatha Christie detective features in The Murder at the Vicarage, 4.50 from Paddington and A Caribbean Mystery?",
+          "answer": "Miss Marple"
+        },
+        {
+          "question": "Who played FBI agent Clarice Starling in the 2001 film Hannibal?",
+          "answer": "Julianne Moore"
+        },
+        {
+          "question": "Neptune, California is the fictional hometown of what TV high school student and private investigator?",
+          "answer": "Veronica Mars"
+        },
+        {
+          "question": "Norwegian detective Harry Hole is the main character in a series of books by what author?",
+          "answer": "Jo Nesbø"
+        },
+        {
+          "question": "What LAPD Detective is known for his catchphrase 'Just one more thing'?",
+          "answer": "Columbo"
+        }
+      ]
+    },
+    {
+      "description": "Oh you probably haven't heard of this.",
+      "name": "Underground",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "The inhabitants of what South Australian town live in underground dugouts to escape the extreme summer temperatures?",
+          "answer": "Coober Pedy"
+        },
+        {
+          "question": "In 1931, Harry Beck redesigned the London Underground tube map, making what major change which resulted in its now iconic design?",
+          "answer": "Stations were spaced equally apart rather than placed according to geographic location"
+        },
+        {
+          "question": "What is the name given to a series of connecting underground passages and holes in which rabbits live?",
+          "answer": "Warren"
+        },
+        {
+          "question": "The music genre Techno has origins in the underground music scene of what US city?",
+          "answer": "Detroit"
+        },
+        {
+          "question": "What layer in the earth's surface sits above the core and below the crust?",
+          "answer": "Mantle"
+        }
+      ]
+    },
+    {
+      "name": "War",
+      "description": "This is a category to end all categories.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which animal is famous for winning a war against Australia?",
+          "answer": "Emu (Great Emu War)"
+        },
+        {
+          "question": "According to the song War by Edwinn Starr - what is war good for?",
+          "answer": "(Absolutely) nothing"
+        },
+        {
+          "question": "Which US government-led initiative introduced by President Richard Nixon in 1971 shares its name with an American indie rock band?",
+          "answer": "The War On Drugs"
+        },
+        {
+          "question": "Put the following wars in chronological order - First Boer War, Napoleonic Wars, American Civil War",
+          "answer": "Napoleonic Wars (1803-1815), American Civil War (1861-1865), First Boer War (1880-1881)"
+        },
+        {
+          "question": "\"I love the smell of napalm in the morning\" is a quote from which war film?",
+          "answer": "Apocalypse Now"
+        }
+      ]
+    },
+    {
+      "description": "Quickfire time. Can you name the currencies of these countries before the introduction of the Euro?",
+      "name": "The Euros",
+      "questions": [
+        {
+          "question": "France",
+          "answer": "Franc"
+        },
+        {
+          "question": "Italy",
+          "answer": "Lira"
+        },
+        {
+          "question": "Spain",
+          "answer": "Peseta"
+        },
+        {
+          "question": "Germany",
+          "answer": "Mark"
+        },
+        {
+          "question": "Greece",
+          "answer": "Drachma"
+        }
+      ],
+      "color": "orange"
+    }
+  ]
+}

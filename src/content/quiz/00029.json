@@ -1,0 +1,141 @@
+{
+  "id": "00029",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Summer",
+      "questions": [
+        {
+          "question": "What Queen of Disco is famous for her hits *Last Dance*, *I Feel Love* and *Love to Love You Baby*?",
+          "answer": "Donna Summer"
+        },
+        {
+          "question": "Where did many hippies go during America's Summer of Love in 1967?",
+          "answer": "San Francisco"
+        },
+        {
+          "question": "In what state or territory was Australia's highest ever temperature recorded in 1960?",
+          "answer": "South Australia (Oodnadatta - 50.7°C on 2 January)"
+        },
+        {
+          "question": "Jennifer Love Hewitt, Sarah Michelle Gellar, Freddie Prinze Jr. and Ryan Philippe are the stars of what 1997 slasher film?",
+          "answer": "I Know What You Did Last Summer"
+        },
+        {
+          "question": "SummerSlam is an annual pay-per-view event in what sport?",
+          "answer": "Wrestling"
+        }
+      ],
+      "description": "You can't deny that summer is one of the four seasons.",
+      "color": "yellow"
+    },
+    {
+      "name": "Time",
+      "questions": [
+        {
+          "question": "Including overseas territories, what country has the most time zones?",
+          "answer": "France (12)"
+        },
+        {
+          "question": "The Gregorian calendar widely replaced what calendar beginning in the 1500s?",
+          "answer": "Julian calendar"
+        },
+        {
+          "question": "*Time Warp* is the signature song from which film?",
+          "answer": "The Rocky Horror Picture Show"
+        },
+        {
+          "question": "What surrealist painter created a famous painting featuring melting clocks and watches?",
+          "answer": "Salvador Dalí (The Persistence of Memory)"
+        },
+        {
+          "question": "How many seconds to midnight is the Doomsday Clock currently set to? 60, 100 or 120?",
+          "answer": "100"
+        }
+      ],
+      "description": "The indefinite continued progress of existence.",
+      "color": "pink"
+    },
+    {
+      "name": "A Tale of Two Cities",
+      "description": "Cities that share something in common. Two cities required for each answer.",
+      "questions": [
+        {
+          "question": "The Ghan railway route runs between which two cities?",
+          "answer": "Adelaide and Darwin"
+        },
+        {
+          "question": "The romantic drama films *Before Sunrise* and *Before Sunset* were set in which two European cities?",
+          "answer": "Vienna and Paris"
+        },
+        {
+          "question": "The Nordic noir crime television series *The Bridge* is set in which two cities?",
+          "answer": "Malmö and Copenhagen"
+        },
+        {
+          "question": "Which border cities form the largest bi-national conurbation shared between the United States and Mexico?",
+          "answer": "San Diego and Tijuana"
+        },
+        {
+          "question": "Name the cities that are home to England's two most successful football clubs, with a combined total of 39 league titles.",
+          "answer": "Liverpool and Manchester"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "name": "Who Am I? ",
+      "description": "Can you name these famous people based on clues given in a *Who Am I* format?",
+      "questions": [
+        {
+          "question": "Born 29th May 1917 in Brookline, Massachusetts. 35th President of the United States. Assassinated in Dallas, Texas in 1963.",
+          "answer": "John F. Kennedy"
+        },
+        {
+          "question": "Born 16th January 1988 in Cheltenham, England. Moved to South London at age 17 to pursue a career as a dancer. Her debut studio album, *LP1*, was released in 2014 to critical acclaim.",
+          "answer": "FKA Twigs"
+        },
+        {
+          "question": "Born 6th December 1994 in Athens, Greece. Selected 15th overall by the Milwaukee Bucks in the 2013 NBA draft. Two time winner of NBA's Most Valuable Player award.",
+          "answer": "Giannis Antetokounmpo"
+        },
+        {
+          "question": "Born 11th December 1931 in Humacao, Puerto Rico. Had supporting roles in the films *The King and I* and *West Side Story*. One of the few artists to win an Emmy, a Grammy, an Oscar and a Tony.",
+          "answer": "Rita Moreno"
+        },
+        {
+          "question": "Born 29th January 1939 in Melbourne, Australia. First woman to be given full membership to the Footlights club in Cambridge, England. Her first book, *The Female Eunuch* (1970), made her a household name.",
+          "answer": "Germaine Greer"
+        }
+      ],
+      "color": "purple"
+    },
+    {
+      "description": "Can you name the sidekick of these characters?",
+      "name": "Sidekicks",
+      "questions": [
+        {
+          "question": "Sherlock Holmes",
+          "answer": "Dr. John Watson"
+        },
+        {
+          "question": "Xena: Warrior Princess",
+          "answer": "Gabrielle"
+        },
+        {
+          "question": "The Lone Ranger",
+          "answer": "Tonto"
+        },
+        {
+          "question": "Pete \"Maverick\" Mitchell",
+          "answer": "Goose"
+        },
+        {
+          "question": "Kick-Ass",
+          "answer": "Hit-Girl"
+        }
+      ],
+      "color": "beige"
+    }
+  ]
+}

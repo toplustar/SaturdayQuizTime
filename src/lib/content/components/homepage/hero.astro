@@ -1,0 +1,97 @@
+---
+import { link } from "astro-typed-links/link";
+---
+
+<div class="-mb-12 text-foreground">
+  <div
+    class="flex flex-grow items-center justify-center overflow-hidden px-4 text-center lg:overflow-visible"
+  >
+    <div class="max-w-screen-xl text-center">
+      <div class="mt-10 lg:mt-20">
+        <h2 class="mt-6 font-heading text-5xl lg:-mr-4 lg:text-9xl">
+          Quiz & Puzzles.<br />Every Saturday.
+        </h2>
+        <h3 class="mt-4 text-balance font-body lg:mt-8 lg:text-lg">
+          You give us your number or email. We send you a link to our weekly
+          quiz and puzzles every Saturday morning. That’s it.
+        </h3>
+      </div>
+
+      <div class="mt-8 flex flex-col items-center gap-y-4">
+        <a
+          href={link("/auth/subscribe/")}
+          class="button button-primary px-5 py-2.5 text-lg font-bold"
+        >
+          Subscribe for free
+        </a>
+        <p>
+          Already have an account? <a
+            href={link("/auth/")}
+            class="font-bold underline"
+          >
+            Sign in now
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-10 px-4 lg:aspect-[unset]">
+    <div
+      class="relative mx-auto aspect-[390/844] h-auto max-w-md rounded-[2.5rem] border-[14px] border-utility-black bg-utility-black shadow-xl dark:border-background-alt dark:bg-background-alt"
+    >
+      <div
+        class="absolute left-1/2 top-0 z-10 h-[18px] w-[148px] -translate-x-1/2 rounded-b-[1rem] bg-utility-black dark:bg-background-alt"
+      >
+      </div>
+      <div
+        class="absolute -start-[17px] top-[124px] h-[46px] w-[3px] rounded-s-lg bg-utility-black dark:bg-background-alt"
+      >
+      </div>
+      <div
+        class="absolute -start-[17px] top-[178px] h-[46px] w-[3px] rounded-s-lg bg-utility-black dark:bg-background-alt"
+      >
+      </div>
+      <div
+        class="absolute -end-[17px] top-[142px] h-[64px] w-[3px] rounded-e-lg bg-utility-black dark:bg-background-alt"
+      >
+      </div>
+      <div
+        class="absolute inset-0 overflow-hidden rounded-[2rem] bg-utility-black dark:bg-background-alt"
+      >
+        <!-- add html5 video autoplay muted -->
+        <video
+          class="absolute inset-0 h-full w-full object-cover dark:hidden"
+          autoplay
+          muted
+          loop
+          poster="/assets/img/poster-light.jpg"
+        >
+          <source src="/assets/video/quiz-light.mp4" type="video/mp4" />
+        </video>
+        <video
+          class="absolute inset-0 hidden h-full w-full object-cover dark:block"
+          autoplay
+          muted
+          loop
+          poster="/assets/img/poster-dark.jpg"
+        >
+          <source src="/assets/video/quiz-dark.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .video-holder-container {
+    position: absolute;
+  }
+
+  .video-holder {
+    height: 0;
+    overflow: hidden;
+    padding-top: calc(1754.12 / 810.55 * 100%);
+    width: 100%;
+  }
+</style>

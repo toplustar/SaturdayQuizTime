@@ -1,0 +1,36 @@
+{
+  "id": "00266",
+  "start_sequence": "b-c-da-cd-a-b-ab-d-d-c-a-bc",
+  "movies": [
+    {
+      "title": "Inglourious Basterds",
+      "year": 2009
+    },
+    {
+      "title": "Django Unchained",
+      "year": 2012
+    },
+    {
+      "title": "Blood Diamond",
+      "year": 2006
+    },
+    {
+      "title": "Casablanca",
+      "year": 1942
+    }
+  ],
+  "tiles": [
+    "World War II",
+    "Glass of milk",
+    "Diane Kruger",
+    "Quentin Tarantino",
+    "German ex-dentist",
+    "Deep South",
+    "Leonardo DiCaprio",
+    "Jennifer Connelly",
+    "American Journalist",
+    "Set in Africa",
+    "Released in 1940s",
+    "Gin joint"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00266",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Mane Characters",
+      "description": "What are we doing this Leo season? Oh, just lion around.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What is the collective noun for a group of lions?",
+          "answer": "Pride"
+        },
+        {
+          "question": "In Greek mythology, the Nemean Lion was killed by which legendary hero?",
+          "answer": "Heracles / Hercules"
+        },
+        {
+          "question": "Which of the following brands does not feature a lion in its official logo: Peugeot, MGM, Burberry, or ING?",
+          "answer": "Burberry (logo features a sheep)"
+        },
+        {
+          "question": "The British & Irish Lions are a multinational Test and touring side in which sport?",
+          "answer": "Rugby (Union)"
+        },
+        {
+          "question": "In the book of the Old Testament named for him, which Biblical figure is thrown into a lion’s den as punishment for his faith in God?",
+          "answer": "Daniel"
+        }
+      ]
+    },
+    {
+      "name": "Potent Potables",
+      "description": "Friendly reminder to donate to that one mate’s Dry July.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What French spirit is sometimes referred to as the “green fairy” due to its vibrant natural colour?",
+          "answer": "Absinthe"
+        },
+        {
+          "question": "A popular challenge for drinkers of draught Guinness is to do what on the first sip from an official Guinness glass?",
+          "answer": "“Split the G” (drink exactly enough that the surface of the beer lines up with the centre bar of the capital G on the glass)"
+        },
+        {
+          "question": "Preceded by a percentage and displayed on wine and spirit labels, ABV stands for what?",
+          "answer": "Alcohol by volume"
+        },
+        {
+          "question": "Which has a typically higher alcohol content: soju or sake?",
+          "answer": "Soju"
+        },
+        {
+          "question": "Derived from Greek, the study of wine and winemaking is known by what term?",
+          "answer": "Oenology / enology (from the Greek for wine ‘oinos’)"
+        }
+      ]
+    },
+    {
+      "name": "Creative Compounds",
+      "description": "We’ll give you two clues for two answers. Connect the first answer to the second answer to create a new compound word!\n\ne.g. Recently reunited Manchester rock band + female siblings = Oasisters",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Athlete who was Australian of the Year in 2022 + iconic Australian cordial brand founded in 1927.",
+          "answer": "Dylan Alcottee’s"
+        },
+        {
+          "question": "The American term for a first-year high school or college student + marine mammal thought to have been mistaken for mermaids by sailors.",
+          "answer": "Freshmanatee"
+        },
+        {
+          "question": "Chile-born *Game of Thrones* breakout star + art form with a name that literally means “beautiful writing”.",
+          "answer": "Pedro Pascalligraphy"
+        },
+        {
+          "question": "European capital city with more canals than Venice + 1997 blink-182 hit about growing up.",
+          "answer": "Amsterdammit"
+        },
+        {
+          "question": "Brand name for ADHD medication methylphenidate named after the creator's wife + type of jam traditionally served with meatballs at IKEA.",
+          "answer": "Ritalingonberry (the wife's name was Rita, not Ritalin!)"
+        }
+      ]
+    },
+    {
+      "name": "Name Dropping",
+      "description": "Proper nouns you might know from years gone by.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In 1954, Australia opened its first Antarctic research base, naming it after which explorer and geologist who also features on the $100 note?",
+          "answer": "Sir Douglas Mawson (Mawson Station)"
+        },
+        {
+          "question": "Referring to the entertainment format launched in 1976, what does VHS stand for?",
+          "answer": "Video Home System"
+        },
+        {
+          "question": "*Dungeons & Dragons* and heavy metal music were accused of promoting devil worship during what 1980s culture war with a catchy rhyming name?",
+          "answer": "The Satanic Panic"
+        },
+        {
+          "question": "Who became Germany's first female chancellor in 2005?",
+          "answer": "Angela Merkel"
+        },
+        {
+          "question": "What atomic particle, first theorised to exist in 1964, was confirmed in 2012 by researchers at CERN?",
+          "answer": "The Higgs boson (aka the Higgs or God particle)"
+        }
+      ]
+    },
+    {
+      "name": "Double Identities",
+      "description": "Which actor played both of these real-life figures on the silver screen?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Beatrix Potter and Judy Garland",
+          "answer": "Renée Zellweger"
+        },
+        {
+          "question": "Queen Elizabeth I and Katharine Hepburn",
+          "answer": "Cate Blanchett"
+        },
+        {
+          "question": "Alan Turing and Julian Assange ",
+          "answer": "Benedict Cumberbatch"
+        },
+        {
+          "question": "Maria Callas and Gia Carangi",
+          "answer": "Angelina Jolie"
+        },
+        {
+          "question": "Jackie Robinson and James Brown",
+          "answer": "Chadwick Boseman"
+        }
+      ]
+    }
+  ]
+}

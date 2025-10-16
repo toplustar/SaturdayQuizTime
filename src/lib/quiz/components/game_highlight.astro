@@ -1,0 +1,55 @@
+---
+import type { HTMLAttributes } from "astro/types";
+import { resolve_icon, type Icon } from "~/lib/core/ui";
+
+interface Props {
+  icon: Icon;
+  title: string;
+  subtitle?: string;
+  description?: string;
+  href: string;
+  style?: HTMLAttributes<"div">["style"];
+  variant: "accent" | "monochrome";
+}
+
+const { icon, title, subtitle, description, href, variant, style } =
+  Astro.props;
+---
+
+<div class="-mt-6 sm:col-span-2 lg:col-span-1 lg:mt-0">
+  <div
+    class:list={[
+      "relative rounded-t-3xl p-4 pb-16 md:sticky md:top-4 lg:flex lg:flex-col lg:rounded-b-3xl lg:pb-4",
+      {
+        accent: "bg-accent text-accent-contrast",
+        monochrome: "bg-foreground text-background",
+      }[variant],
+    ]}
+    {style}
+  >
+    <div
+      class:list={[
+        "mx-auto mb-5 size-28 rounded-full border-4 border-utility-black bg-white p-2 dark:bg-background-alt",
+        variant === "monochrome" && "bg-background-alt p-2.5",
+      ]}
+      set:html={resolve_icon(icon)}
+    />
+    {
+      subtitle && (
+        <h3 class="mb-2 text-center font-subheading uppercase">{subtitle}</h3>
+      )
+    }
+    <h2 class="text-balance text-center font-heading text-4xl">
+      {title}
+    </h2>
+    <div class="mt-4 text-balance px-5 text-center font-subheading">
+      {description}
+    </div>
+    <div class="mt-8 text-center">
+      <a {href} class="button button-accent-contrast text-lg">
+        Play now
+        <span class="absolute inset-0"></span>
+      </a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,141 @@
+{
+  "id": "00165",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Public Holidays",
+      "description": "We can’t give you one but we can ask you questions instead.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In 1983 Prime Minister Bob Hawke famously declared an unofficial public holiday after what event?",
+          "answer": "Australia II winning the America's Cup"
+        },
+        {
+          "question": "Mexican national holiday Día de los Muertos translates to what in English?",
+          "answer": "Day of the Dead"
+        },
+        {
+          "question": "US Thanksgiving is celebrated on what day?",
+          "answer": "The fourth Thursday in November"
+        },
+        {
+          "question": "What date is the most popular public holiday in the world?",
+          "answer": "1st January"
+        },
+        {
+          "question": "What is the name of New Zealand’s national day?",
+          "answer": "Waitangi Day"
+        }
+      ]
+    },
+    {
+      "name": "Music",
+      "description": "The universal language.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What do the songs Careless Whisper by George Michael, Baker Street by Gerry Rafferty and Harden My Heart by Quarterflash all have in common?",
+          "answer": "They all feature saxophone intros/solos"
+        },
+        {
+          "question": "What genre of music, originating from Panama and Puerto Rico, would you associate with artists Daddy Yankee, Ivy Queen and Bad Bunny?",
+          "answer": "Reggaeton"
+        },
+        {
+          "question": "A crotchet is a musical note played for what fraction of a whole note?",
+          "answer": "One quarter"
+        },
+        {
+          "question": "What is the lowest-pitched musical instrument in the brass family?",
+          "answer": "The tuba"
+        },
+        {
+          "question": "In 2012 Adele became the second female artist to win six Grammy awards in one night, equalling whose record?",
+          "answer": "Beyoncé (set in 2010)"
+        }
+      ]
+    },
+    {
+      "name": "What Costs More",
+      "description": "Given a pair of items, can you name which one is more expensive?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "An iPhone 14 (128GB) or a pair of Christian Louboutin Pigalle black leather pumps?",
+          "answer": "iPhone 14 ($1,399 to $1,265 for Christian Louboutin leather pumps)"
+        },
+        {
+          "question": "A large Big Mac meal purchased in the Sydney CBD or a monthly Disney+ subscription?",
+          "answer": "Disney+ Subscription ($13.99 to $13.80 for a Big Mac Meal)"
+        },
+        {
+          "question": "An ounce of gold from ABC Bullion or a Thermomix TM6 kitchen appliance?",
+          "answer": "Ounce of gold ($2,955 to $2,579 for the Thermomix)"
+        },
+        {
+          "question": "An A Reserve ticket to Taylor Swift’s Eras Tour in Australia or a Nintendo Switch from JB Hi-Fi?",
+          "answer": "Nintendo Switch ($469 to $379.90 for a Taylor Swift Era Tour ticket)"
+        },
+        {
+          "question": "A bottle of 2013 Penfolds Grange from Dan Murphy’s or a Lego Eiffel Tower?",
+          "answer": "Lego Eiffel Tower ($999 to $988 for the 2013 Penfolds Grange)"
+        }
+      ]
+    },
+    {
+      "name": "Chefs",
+      "description": "Anyone can cook.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What chef's cookbook titles include Cook, Eat, Repeat and How to Be a Domestic Goddess?",
+          "answer": "Nigella Lawson"
+        },
+        {
+          "question": "Who were the two original judges on Australia's My Kitchen Rules?",
+          "answer": "Pete Evans & Manu Feildel"
+        },
+        {
+          "question": "What is the name of the fictional restaurant in the film Ratatouille where Remy pursues his dream of becoming a chef?",
+          "answer": "Gusteau's"
+        },
+        {
+          "question": "What Australian chef and one-time Bake Off judge was appointed a Member of the Order of Australia in 2012 and promoted to Officer of the Order of Australia in 2022?",
+          "answer": "Maggie Beer"
+        },
+        {
+          "question": "Who stated in their memoir that “Misuse of garlic is a crime. Old garlic, burnt garlic, garlic cut too long ago, garlic that has been smashed through one of those abominations, the garlic press, are all disgusting”?",
+          "answer": "Anthony Bourdain"
+        }
+      ]
+    },
+    {
+      "name": "Sports Jargon",
+      "description": "Given a list of terms, can you name the associated sport?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Let, Love, Deuce",
+          "answer": "Tennis"
+        },
+        {
+          "question": "Split, Spare, Turkey",
+          "answer": "10 Pin Bowling"
+        },
+        {
+          "question": "Paddock, Backmarker, 107% rule",
+          "answer": "Formula 1"
+        },
+        {
+          "question": "Allez, Parry, Riposte",
+          "answer": "Fencing"
+        },
+        {
+          "question": "Back Alley, Birdie, Wood Shot",
+          "answer": "Badminton"
+        }
+      ]
+    }
+  ]
+}

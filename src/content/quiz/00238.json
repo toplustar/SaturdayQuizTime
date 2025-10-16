@@ -1,0 +1,141 @@
+{
+  "id": "00238",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Into The Valley",
+      "color": "beige",
+      "description": "We can’t stoop any lower.",
+      "questions": [
+        {
+          "question": "Claimed by historians as Tolkein's inspiration for Rivendell, Lauterbrunnen is a valley found in which European country?",
+          "answer": "Switzerland"
+        },
+        {
+          "question": "South Australia’s Clare Valley is home to a popular bike trail named after which white wine variety - sauvignon blanc, chardonnay, or riesling?",
+          "answer": "Riesling"
+        },
+        {
+          "question": "Known for their fresh fruit and juice products, Goulburn Valley is owned by which company with a three-letter name?",
+          "answer": "SPC"
+        },
+        {
+          "question": "Which actor, later portrayed by Margot Robbie in a Tarantino film, starred in 1967’s *Valley of the Dolls*?",
+          "answer": "Sharon Tate"
+        },
+        {
+          "question": "Complete this opening line from the song _Gangsta’s Paradise_ by Coolio: “As I walk through the valley of the…”",
+          "answer": "Shadow of death"
+        }
+      ]
+    },
+    {
+      "name": "Cacti",
+      "color": "green",
+      "description": "Magic Spike XXL",
+      "questions": [
+        {
+          "question": "Home to over 1,600 species, which country boasts the most native species of cacti?",
+          "answer": "Mexico"
+        },
+        {
+          "question": "Cacti are a subset of a larger group of plants that also include aloe vera and agave, known under what broad term starting with the letter S?",
+          "answer": "Succulents"
+        },
+        {
+          "question": "Which of these is NOT a cactus species - Rat Tail, Vulture Claw or Fish Hook?",
+          "answer": "Vulture Claw (but there is a Crab’s Claw)"
+        },
+        {
+          "question": "Opuntia is the scientific name given to a fruit-bearing cactus commonly known by which alliterative name?",
+          "answer": "Prickly Pear"
+        },
+        {
+          "question": "Featuring distinctive “AirBump” panels on the car's sides, the C4 Cactus is a compact SUV produced by which French automaker?",
+          "answer": "Citroën"
+        }
+      ]
+    },
+    {
+      "name": "Alliterative Names",
+      "color": "pink",
+      "description": "Can you name these people with alliterative names?\n\n(Both names start with the same letter, ie. Amy Adams)",
+      "questions": [
+        {
+          "question": "American supermodel who’s the mother of model and actress Kaia Gerber.",
+          "answer": "Cindy Crawford"
+        },
+        {
+          "question": "The 31st President of the United States who has a dam named after him.",
+          "answer": "Herbert Hoover"
+        },
+        {
+          "question": "Member of the band The Runaways who later had a hit with _Bad Reputation_.",
+          "answer": "Joan Jett"
+        },
+        {
+          "question": "Australian BMX cyclist who won gold at the 2024 Summer Olympics in Paris.",
+          "answer": "Saya Sakakibara"
+        },
+        {
+          "question": "Roman official who presided over the trial of Jesus and ultimately ordered his crucifixion.",
+          "answer": "Pontius Pilate"
+        }
+      ]
+    },
+    {
+      "name": "Coming Soon",
+      "color": "red",
+      "description": "We’re so ahead of the times we’re doing questions on films & tv shows that aren't even out yet.",
+      "questions": [
+        {
+          "question": "Set to be released in 2025 is the final season of what television show created by the Duffer brothers?",
+          "answer": "Stranger Things"
+        },
+        {
+          "question": "Which actor is poised to star as Patrick Bateman in a fresh take of the 2000 film _American Psycho_ - Timothée Chalamet, Austin Butler or Jacob Elordi?",
+          "answer": "Austin Butler"
+        },
+        {
+          "question": "Which country in South East Asia will be the setting for the third season of _The White Lotus_?",
+          "answer": "Thailand"
+        },
+        {
+          "question": "Coming to Australia in late January, which 2024 film took out Best Drama at the 2025 Golden Globes?",
+          "answer": "The Brutalist"
+        },
+        {
+          "question": "“Brave New World” is the subtitle of an upcoming Marvel film, intended to be the fourth instalment focusing on which titular character?",
+          "answer": "Captain America"
+        }
+      ]
+    },
+    {
+      "name": "Memoirs & Autobios",
+      "color": "purple",
+      "description": "We’ll give you the initials, can you name the author of these memoirs and autobiographies?",
+      "questions": [
+        {
+          "question": "Born a Crime (TN)",
+          "answer": "Trevor Noah"
+        },
+        {
+          "question": "The Woman in Me (BS)",
+          "answer": "Britney Spears"
+        },
+        {
+          "question": "Able (DA)",
+          "answer": "Dylan Alcott"
+        },
+        {
+          "question": "I'm Glad My Mom Died (JM)",
+          "answer": "Jennette McCurdy"
+        },
+        {
+          "question": "Kiss and Make-Up (GS)",
+          "answer": "Gene Simmons"
+        }
+      ]
+    }
+  ]
+}

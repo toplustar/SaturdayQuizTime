@@ -1,0 +1,90 @@
+{
+  "id": "00256",
+  "copyright": "2025",
+  "solution": [
+    ["M", "O", "B", "#", "#", "P", "O", "R", "T", "A", "L"],
+    ["A", "P", "U", "#", "D", "A", "N", "I", "E", "L", "A"],
+    ["M", "A", "R", "#", "E", "Y", "E", "B", "R", "O", "W"],
+    ["A", "L", "L", "S", "E", "T", "#", "#", "M", "E", "N"],
+    ["#", "S", "A", "P", "P", "H", "I", "C", "#", "#", "#"],
+    ["#", "#", "P", "O", "L", "E", "C", "A", "T", "#", "#"],
+    ["#", "#", "#", "T", "Y", "P", "E", "S", "I", "N", "#"],
+    ["I", "B", "M", "#", "#", "I", "M", "E", "A", "S", "Y"],
+    ["D", "U", "A", "L", "I", "P", "A", "#", "R", "Y", "E"],
+    ["E", "N", "L", "I", "V", "E", "N", "#", "A", "N", "T"],
+    ["S", "K", "A", "T", "E", "R", "#", "#", "S", "C", "I"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Will Nediger",
+  "puzzle": [
+    [1, 2, 3, "#", "#", 4, 5, 6, 7, 8, 9],
+    [10, 0, 0, "#", 11, 0, 0, 0, 0, 0, 0],
+    [12, 0, 0, "#", 13, 0, 0, 0, 0, 0, 0],
+    [14, 0, 0, 15, 0, 0, "#", "#", 16, 0, 0],
+    ["#", 17, 0, 0, 0, 0, 18, 19, "#", "#", "#"],
+    ["#", "#", 20, 0, 0, 0, 0, 0, 21, "#", "#"],
+    ["#", "#", "#", 22, 0, 0, 0, 0, 0, 23, "#"],
+    [24, 25, 26, "#", "#", 27, 0, 0, 0, 0, 28],
+    [29, 0, 0, 30, 31, 0, 0, "#", 32, 0, 0],
+    [33, 0, 0, 0, 0, 0, 0, "#", 34, 0, 0],
+    [35, 0, 0, 0, 0, 0, "#", "#", 36, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT11x11_2",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Addressee in \"Bohemian Rhapsody\""],
+      [2, "Coober Pedy gems"],
+      [3, "Sack material"],
+      [4, "Deal with inevitable negative consequences (3,3,5)"],
+      [5, "Meaning of a raised index finger"],
+      [6, "Component of a cage"],
+      [7, "Part of a glossary"],
+      [8, "Succulent in some drinks"],
+      [9, "Place to play croquet"],
+      [11, "From the bottom of your heart"],
+      [15, "Assist at the gym"],
+      [18, "Call sign of Val Kilmer's character in *Top Gun*"],
+      [19, "Check out before a heist"],
+      [21, "Glittery accessories"],
+      [23, "\"Bye Bye Bye\" band"],
+      [24, "Middle-of-the-month day"],
+      [25, "Top or bottom place to sleep"],
+      [26, "Numbing Sichuan seasoning"],
+      [28, "Abominable Snowman"],
+      [30, "Like a fun party"],
+      [31, "\"___ been looking all over\""]
+    ],
+    "Across": [
+      [1, "Group of kangaroos"],
+      [4, "Video game in which \"the cake is a lie\""],
+      [10, "Protagonist of a Satyajit Ray trilogy"],
+      [11, "Tennis player Hantuchová"],
+      [12, "Damage"],
+      [13, "Something that might be raised in surprise"],
+      [14, "\"Ready!\" (3,3)"],
+      [16, "\"Nay, we are but ___!\", lyric from Tenacious D's \"Tribute\""],
+      [
+        17,
+        "From Ancient Greek, umbrella term for women who are attracted to women"
+      ],
+      [20, "Relative of badgers and weasels"],
+      [22, "Enters using keys (5,2)"],
+      [24, "Company whose Watson computer system competed on *Jeopardy!*"],
+      [27, "\"Either way works for me\" (2,4)"],
+      [29, "\"Levitating\" singer (3,4)"],
+      [32, "Pastrami surface"],
+      [33, "Add some spice to"],
+      [34, "Six-legged colonist"],
+      [35, "One who works with figures?"],
+      [36, "___-fi"]
+    ]
+  }
+}

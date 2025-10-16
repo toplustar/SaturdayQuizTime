@@ -1,0 +1,94 @@
+{
+  "id": "00235",
+  "copyright": "© 2024",
+  "solution": [
+    ["M", "O", "R", "E", "O", "R", "L", "E", "S", "S", "#"],
+    ["O", "R", "A", "L", "H", "E", "A", "L", "T", "H", "#"],
+    ["B", "E", "Y", "O", "N", "D", "B", "L", "U", "E", "#"],
+    ["#", "#", "#", "P", "O", "O", "R", "#", "B", "L", "M"],
+    ["P", "I", "S", "E", "#", "#", "A", "M", "B", "L", "E"],
+    ["U", "S", "U", "R", "Y", "#", "T", "A", "L", "E", "S"],
+    ["Z", "O", "R", "S", "E", "#", "#", "K", "E", "Y", "S"],
+    ["O", "B", "E", "#", "L", "E", "D", "E", "#", "#", "#"],
+    ["#", "A", "B", "E", "L", "T", "A", "S", "M", "A", "N"],
+    ["#", "R", "E", "P", "A", "T", "R", "I", "A", "T", "E"],
+    ["#", "S", "T", "A", "T", "U", "E", "T", "T", "E", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, "#"],
+    [11, 0, 0, 0, 0, 0, 0, 0, 0, 0, "#"],
+    [12, 0, 0, 0, 0, 0, 0, 0, 0, 0, "#"],
+    ["#", "#", "#", 13, 0, 0, 0, "#", 14, 0, 15],
+    [16, 17, 18, 0, "#", "#", 19, 20, 0, 0, 0],
+    [21, 0, 0, 0, 22, "#", 23, 0, 0, 0, 0],
+    [24, 0, 0, 0, 0, "#", "#", 25, 0, 0, 0],
+    [26, 0, 0, "#", 27, 28, 29, 0, "#", "#", "#"],
+    ["#", 30, 0, 31, 0, 0, 0, 0, 32, 33, 34],
+    ["#", 35, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    ["#", 36, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT_11x11_005",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Group of emus"],
+      [2, "Mineral-bearing rock"],
+      [3, "He plays Alf on *Home and Away*, ___ Meagher"],
+      [4, "Runaway newlyweds"],
+      [5, "Expression of dismay (2-2)"],
+      [6, "Start over"],
+      [7, "Cousin of a guinea pig, in a way (3,3)"],
+      [8, "One way to write our twelfth letter"],
+      [9, "Five o'clock shadow"],
+      [10, "*Frankenstein* author"],
+      [15, "Disorderly state"],
+      [16, "*The Godfather* author"],
+      [17, "Weather map lines"],
+      [18, "Risk-free gamble (4,3)"],
+      [20, "Succeeds (5,2)"],
+      [22, "Give a spray to (4,2)"],
+      [
+        28,
+        "\"___, Brute?\", Caesar's last words, according to Shakespear (2,2)"
+      ],
+      [
+        29,
+        "\"___ to Beat the Bear\", club song of former AFL team Brisbane Bears"
+      ],
+      [31, "Environmental watchdog org."],
+      [32, "Yoga accessory"],
+      [33, "Had food"],
+      [34, "8-bit game console that launched *Super Mario Bros*"]
+    ],
+    "Across": [
+      [1, "Roughly speaking (4,2,4)"],
+      [11, "Mouth-related well-being (4,6)"],
+      [12, "Australian mental health organisation (6,4)"],
+      [13, "*___ Things*, 2023 film starring Emma Stone"],
+      [14, "Civil rights group founded in 2013, for short"],
+      [16, "Rammed earth building material (Old French for \"pounded\")"],
+      [19, "Stroll"],
+      [21, "Loan shark's crime"],
+      [23, "Old wives' ___"],
+      [24, "Zebra-horse hybrid"],
+      [25, "Black and white piano parts"],
+      [26, "Honour bestowed to notable Brits (acronym)"],
+      [27, "American journo lingo for intro"],
+      [
+        30,
+        "Dutch explorer who visited Australia and dubbed it New Holland (4,6)"
+      ],
+      [35, "Return to one's home country"],
+      [36, "Figurines, such as Oscar awards"]
+    ]
+  }
+}

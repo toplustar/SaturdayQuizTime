@@ -1,0 +1,363 @@
+{
+  "id": "00260",
+  "showenumerations": true,
+  "notes": "Created on crosshare.org",
+  "puzzle": [
+    [1, 2, ":", 3, ":", 4, ":", 5, ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [6, ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [7, ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [8, ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [9, ":", ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "Copyright Largish, all rights reserved",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "",
+  "title": "9x9 SQT1",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "9",
+        "number": 1,
+        "clue": "Spanish media oversupply the strong drinks"
+      },
+      {
+        "enumeration": "3,6",
+        "number": 6,
+        "clue": "Swimmer to train with hope renewed"
+      },
+      {
+        "enumeration": "9",
+        "number": 7,
+        "clue": "Aggressive music had a strange recording"
+      },
+      {
+        "enumeration": "7,2",
+        "number": 8,
+        "clue": "Took heart when revolutionary energy joined Soviet standing "
+      },
+      {
+        "enumeration": "9",
+        "number": 9,
+        "clue": "Erroneous nail nudge was off kilter"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "3,6",
+        "number": 2,
+        "clue": "Enrich us with a complex food"
+      },
+      {
+        "enumeration": "3,2,4",
+        "number": 3,
+        "clue": "Throne I'll overthrow for an expression of anger"
+      },
+      {
+        "enumeration": "6,3",
+        "number": 4,
+        "clue": "Score zero for a picnic"
+      },
+      {
+        "enumeration": "9",
+        "number": 5,
+        "clue": "Well-timed laptop port unexploited in part"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "Largish",
+  "solution": [
+    [
+      {
+        "value": "E",
+        "cell": 1
+      },
+      {
+        "value": "S",
+        "cell": 2
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 3
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 4
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 5
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "I",
+        "cell": 6
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "G",
+        "cell": 7
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 8
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "U",
+        "cell": 9
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00077",
+  "color": "red",
+  "categories": [
+    {
+      "name": "How Bizarre",
+      "description": "Stranger than fiction.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What was the profession of one of the inventors of the fairy floss machine?",
+          "answer": "Dentist"
+        },
+        {
+          "question": "What do the words orange, silver, purple and month have in common?",
+          "answer": "They don't rhyme with any other words"
+        },
+        {
+          "question": "How many US presidents have been only children?",
+          "answer": "Zero"
+        },
+        {
+          "question": "Casu martzu is a traditional Sardinian sheep milk cheese that contains live what?",
+          "answer": "Maggots"
+        },
+        {
+          "question": "What language must all astronauts going to the International Space Station learn as part of their training?",
+          "answer": "Russian"
+        }
+      ]
+    },
+    {
+      "name": "Controversies",
+      "description": "Everyone loves a bit of controversy from time to time.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Fyre Festival was a failed music event co-founded by con artist Billy McFarland and what rapper?",
+          "answer": "Ja Rule"
+        },
+        {
+          "question": "Who caused controversy in an Australian season of The Bachelor by choosing no one in the finale?",
+          "answer": "Nick 'Honey Badger' Cummins"
+        },
+        {
+          "question": "Jade Egg, Bio-frequency Stickers and Psychic Vampire Repellent are all controversial products by which wellness and lifestyle brand?",
+          "answer": "Goop"
+        },
+        {
+          "question": "Which two Formula 1 drivers went head-to-head on the last lap of the Abu Dhabi Grand Prix under controversial circumstances to decide the 2021 Championship?",
+          "answer": "Max Verstappen and Lewis Hamilton"
+        },
+        {
+          "question": "Which controversial scheme introduced in July 2016 was scrapped in May 2020 by the Morrison Government?",
+          "answer": "Robodebt"
+        }
+      ]
+    },
+    {
+      "name": "Empires",
+      "description": "Can you name the historical empire based on the given description?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Early in the 20th century, this empire comprised nearly a quarter of the planet and an equal percentage of its population. Many of the territories it colonised have since gained independence.",
+          "answer": "British Empire"
+        },
+        {
+          "answer": "Mongol Empire",
+          "question": "This was the largest contiguous land empire in history. Originating in East Asia, this empire at its height during the late 13th century spanned from the Pacific Ocean in the east to the Persian Gulf in the west."
+        },
+        {
+          "answer": "Portuguese Empire",
+          "question": "This empire was the first global maritime and commercial empire, established under the leadership of Henry the Navigator in the 15th century. They led overseas exploration known as The Age of Discovery."
+        },
+        {
+          "answer": "Persian Empire",
+          "question": "Also known as the Achaemenian Empire, this kingdom was founded by Cyrus the Great in 550 B.C. This Iron Age dynasty was a global hub of culture, religion, science, art and technology for more than 200 years before it fell to the invading armies of Alexander the Great."
+        },
+        {
+          "answer": "The Galactic Empire",
+          "question": "Commonly referred to as simply the Empire or New Order, this fictional empire was a fascist dictatorship that ruled thousands of star systems across the galaxy. This empire seemed unstoppable until it was significantly weakened by the Rebel Alliance in the Battle of Endor."
+        }
+      ]
+    },
+    {
+      "name": "Romantic Comedies",
+      "color": "pink",
+      "description": "They always hate each other at the start.",
+      "questions": [
+        {
+          "question": "Based on an analysis of 50 romantic comedy films what profession was the most common for both female and male lead characters?",
+          "answer": "Journalist"
+        },
+        {
+          "question": "What 2018 romantic comedy film is based on a novel of the same name by Kevin Kwan?",
+          "answer": "Crazy Rich Asians"
+        },
+        {
+          "question": "\"What do you mean he don't eat no meat?\" is a quote from what 2002 film?",
+          "answer": "My Big Fat Greek Wedding"
+        },
+        {
+          "question": "What 1999 film is loosely based on William Shakespeare's The Taming of the Shrew?",
+          "answer": "10 Things I Hate About You"
+        },
+        {
+          "question": "Name the three different female actors who star alongside Matthew McConaughey in the films The Wedding Planner (2001), How To Lose A Guy In 10 Days (2003) and Failure to Launch (2006)",
+          "answer": "Jennifer Lopez, Kate Hudson and Sarah Jessica-Parker"
+        }
+      ]
+    },
+    {
+      "name": "Composers",
+      "description": "Quickfire time. Can you name the given name(s) of the following composers?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Mozart",
+          "answer": "Wolfgang Amadeus"
+        },
+        {
+          "question": "Brahms",
+          "answer": "Johannes"
+        },
+        {
+          "question": "Chopin",
+          "answer": "Frédéric"
+        },
+        {
+          "question": "Debussy",
+          "answer": "Claude"
+        },
+        {
+          "question": "Wagner",
+          "answer": "Richard"
+        }
+      ]
+    }
+  ]
+}

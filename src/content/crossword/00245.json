@@ -1,0 +1,55 @@
+{
+  "id": "00245",
+  "copyright": "2024",
+  "solution": [
+    ["#", "L", "E", "A", "P", "T", "#"],
+    ["S", "U", "N", "N", "I", "E", "S"],
+    ["I", "N", "D", "I", "A", "N", "A"],
+    ["N", "G", "O", "#", "N", "A", "G"],
+    ["A", "I", "R", "L", "I", "N", "E"],
+    ["I", "N", "S", "I", "S", "T", "S"],
+    ["#", "G", "E", "N", "T", "S", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    ["#", 1, 2, 3, 4, 5, "#"],
+    [6, 0, 0, 0, 0, 0, 7],
+    [8, 0, 0, 0, 0, 0, 0],
+    [9, 0, 0, "#", 10, 0, 0],
+    [11, 0, 0, 12, 0, 0, 0],
+    [13, 0, 0, 0, 0, 0, 0],
+    ["#", 14, 0, 0, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "7-Up",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Putting one foot forward, in a way"],
+      [2, "Back"],
+      [3, "Singer DiFranco"],
+      [4, "Missy Higgins or Nick Cave, often"],
+      [5, "Renters"],
+      [6, "Biblical Mount"],
+      [7, "Wise ones"],
+      [12, "He originated the role of Alexander, in *Hamilton*"]
+    ],
+    "Across": [
+      [1, "Acted impulsively, perhaps"],
+      [6, "Speed dealers, et al"],
+      [8, "US state whose name contains the name of a country"],
+      [9, "Oxfam or UNICEF, for short"],
+      [10, "Hassle"],
+      [11, "Rex or Bonza"],
+      [13, "Won't take no for an answer"],
+      [14, "Loo sign"]
+    ]
+  }
+}

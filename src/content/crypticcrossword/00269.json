@@ -1,0 +1,581 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, ":", "#", "#", "#"],
+    [":", "#", ":", "#", ":", "#", ":", "#", 5, "#", 6],
+    [7, ":", ":", 8, ":", "#", 9, ":", ":", ":", ":"],
+    [":", "#", 10, ":", ":", 11, ":", "#", ":", "#", ":"],
+    [12, ":", ":", ":", ":", ":", "#", 13, ":", ":", ":"],
+    ["#", "#", "#", "#", 14, ":", 15, "#", "#", "#", "#"],
+    [16, ":", 17, ":", "#", 18, ":", 19, 20, ":", 21],
+    [":", "#", ":", "#", 22, ":", ":", ":", ":", "#", ":"],
+    [23, ":", ":", ":", ":", "#", 24, ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    ["#", "#", "#", 25, ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.39",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "4,4",
+        "number": 1,
+        "clue": "Old charge presented in court with trepidation"
+      },
+      {
+        "enumeration": "5",
+        "number": 7,
+        "clue": "Staff got pruned fruit tree"
+      },
+      {
+        "enumeration": "5",
+        "number": 9,
+        "clue": "Catch opener from Guyana with no score"
+      },
+      {
+        "enumeration": "5",
+        "number": 10,
+        "clue": "Colour of cricket ball returned by bowler"
+      },
+      {
+        "enumeration": "6",
+        "number": 12,
+        "clue": "Large flower - one that keeps well"
+      },
+      {
+        "enumeration": "4",
+        "number": 13,
+        "clue": "Young lady returned outfit and left"
+      },
+      {
+        "enumeration": "3",
+        "number": 14,
+        "clue": "Old piece of clothing lost by tragic jerk"
+      },
+      {
+        "enumeration": "4",
+        "number": 16,
+        "clue": "Measure a link removed from unravelled chain"
+      },
+      {
+        "enumeration": "6",
+        "number": 18,
+        "clue": "Expression of grief acknowledged by king and a US state"
+      },
+      {
+        "enumeration": "5",
+        "number": 22,
+        "clue": "Follow dog crossing river"
+      },
+      {
+        "enumeration": "5",
+        "number": 23,
+        "clue": "A time of significance to a Greek goddess"
+      },
+      {
+        "enumeration": "5",
+        "number": 24,
+        "clue": "Burden of heir is hopelessly like Bono"
+      },
+      {
+        "enumeration": "8",
+        "number": 25,
+        "clue": "Army food supplier over the hill sent signals"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "5",
+        "number": 1,
+        "clue": "Outback dweller arrived and left"
+      },
+      {
+        "enumeration": "5",
+        "number": 2,
+        "clue": "Large and small estates"
+      },
+      {
+        "enumeration": "6",
+        "number": 3,
+        "clue": "Small flower, one picked from cultivated trefoil"
+      },
+      {
+        "enumeration": "4",
+        "number": 4,
+        "clue": "Gutted guy, chasing journalist, is keyed up?"
+      },
+      {
+        "enumeration": "4",
+        "number": 5,
+        "clue": "Item of clothing worn with one type of hat"
+      },
+      {
+        "enumeration": "4",
+        "number": 6,
+        "clue": "Beautiful woman cut off ring"
+      },
+      {
+        "enumeration": "3",
+        "number": 8,
+        "clue": "Procure items from garbage truck"
+      },
+      {
+        "enumeration": "5",
+        "number": 11,
+        "clue": "Air flowed back inside middle of airbrush pipe"
+      },
+      {
+        "enumeration": "6",
+        "number": 15,
+        "clue": "Collects seafood contaminated with iodine"
+      },
+      {
+        "enumeration": "4",
+        "number": 16,
+        "clue": "Identify centre of streamed image"
+      },
+      {
+        "enumeration": "4",
+        "number": 17,
+        "clue": "Cold youngster is dressed"
+      },
+      {
+        "enumeration": "3",
+        "number": 19,
+        "clue": "Trade show lacking fine exhibit"
+      },
+      {
+        "enumeration": "5",
+        "number": 20,
+        "clue": "Throw out a sweet mixed drink"
+      },
+      {
+        "enumeration": "5",
+        "number": 21,
+        "clue": "A cold he had caused some suffering"
+      },
+      {
+        "enumeration": "4",
+        "number": 22,
+        "clue": "Tense individual's attitude"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "author": "Styx",
+  "solution": [
+    [
+      {
+        "value": "C",
+        "cell": 1
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": 2
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": 3
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 4
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": 5
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": 6
+      }
+    ],
+    [
+      {
+        "value": "M",
+        "cell": 7
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": 8
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": 9
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": 10
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": 11
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "L",
+        "cell": 12
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": 13
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "#",
+      {
+        "value": "T",
+        "cell": 14
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 15
+      },
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "I",
+        "cell": 16
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 17
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 18
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 19
+      },
+      {
+        "value": "S",
+        "cell": 20
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 21
+      }
+    ],
+    [
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": 22
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 23
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": 24
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      {
+        "value": "M",
+        "cell": 25
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00269"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00277",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Back to the Past",
+      "color": "yellow",
+      "description": "Jump into the DeLorean, we’re going back in time.",
+      "questions": [
+        {
+          "question": "In which Australian state or territory was Australian Prime Minister Harold Holt last seen?",
+          "answer": "Victoria (Cheviot Beach in Point Nepean)"
+        },
+        {
+          "question": "Named after the first chancellor of the historic German Empire, what battleship was sunk by the British Royal Navy in 1941?",
+          "answer": "Bismarck (named after Otto von Bismarck)"
+        },
+        {
+          "question": "What Latin term is typically used to refer to the common citizens of Ancient Rome?",
+          "answer": "Plebeians (also now known by the shortened form 'plebs’)"
+        },
+        {
+          "question": "After exactly 40 attempts to get the formula right, American manufacturer Rocket Chemical Company released which multi-use household product in 1953?",
+          "answer": "WD-40"
+        },
+        {
+          "question": "What milestone was reached by Earth in 1804, China in 1982, and Facebook in 2012?",
+          "answer": "1 billion people/users"
+        }
+      ]
+    },
+    {
+      "name": "Name That Nation",
+      "color": "beige",
+      "description": "Name a country. Any country.",
+      "questions": [
+        {
+          "question": "Which country has the top-level internet domain code “.cn”?",
+          "answer": "China"
+        },
+        {
+          "question": "Arguably the literary capital of the world, which country has the record for the most Booker Prize nominees per capita?",
+          "answer": "Ireland"
+        },
+        {
+          "question": "Fashion brands Acne Studios and H&M were founded in which European country?",
+          "answer": "Sweden"
+        },
+        {
+          "question": "Although the Malbec grape was first cultivated in France, nearly 70% of the variety's vineyards throughout the world are in which country?",
+          "answer": "Argentina"
+        },
+        {
+          "question": "From which African country did Madonna adopt her son David in 2006?",
+          "answer": "Malawi"
+        }
+      ]
+    },
+    {
+      "name": "Name the Other",
+      "color": "red",
+      "description": "There are only two possible answers here, and we’ll give you one of them.",
+      "questions": [
+        {
+          "question": "Bones found in the forearm:\n\nUlna and ___",
+          "answer": "Radius"
+        },
+        {
+          "question": "US states with official Disney theme parks:\n\nCalifornia and ___",
+          "answer": "Florida"
+        },
+        {
+          "question": "Previous Best Actor Oscar winners starring in the 2025 film *One Battle After Another*:\n\nLeonardo DiCaprio and ___",
+          "answer": "Sean Penn (Benicio del Toro has won Best Supporting Actor)"
+        },
+        {
+          "question": "As of October 2025, Taylor Swift songs on Spotify with over 2 billion streams:\n\nCruel Summer and ___",
+          "answer": "Blank Space"
+        },
+        {
+          "question": "Colours used in just one letter of the standard Google logo:\n\nYellow and ___",
+          "answer": "Green"
+        }
+      ]
+    },
+    {
+      "name": "Analog Games",
+      "color": "orange",
+      "description": "Batteries not required!",
+      "questions": [
+        {
+          "question": "Which popular casino game features a “shooter” and a “stickperson”?",
+          "answer": "Craps"
+        },
+        {
+          "question": "Released in 1993, what is widely considered the first modern trading card game?",
+          "answer": "Magic: The Gathering"
+        },
+        {
+          "question": "In a game of classic Jenga, the starting tower consists of how many levels: 12, 18 or 24?",
+          "answer": "18 (54 pieces total)"
+        },
+        {
+          "question": "Which party board game first released in 2015 has several variations including “Pictures”, “Duet” and “XXL”?",
+          "answer": "Codenames"
+        },
+        {
+          "question": "In the game of darts, what is the “oche” (rhymes with hockey)?",
+          "answer": "Throw line / toe line"
+        }
+      ]
+    },
+    {
+      "name": "What Does It Stand For?",
+      "color": "purple",
+      "description": "We’re looking for just one word in an acronym or abbreviation. Can you name it?",
+      "questions": [
+        {
+          "question": "The Q in Qantas",
+          "answer": "Queensland (Queensland and Northern Territory Aerial Services)"
+        },
+        {
+          "question": "The U in SUV",
+          "answer": "Utility (Sport(s) Utility Vehicle)"
+        },
+        {
+          "question": "The B in USB",
+          "answer": "Bus (Universal Serial Bus)"
+        },
+        {
+          "question": "The first A in NASA",
+          "answer": "Aeronautics (National Aeronautics and Space Administration)"
+        },
+        {
+          "question": "The V in IVF",
+          "answer": "Vitro (In Vitro Fertilisation)"
+        }
+      ]
+    }
+  ]
+}

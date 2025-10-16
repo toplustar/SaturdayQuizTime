@@ -1,0 +1,142 @@
+{
+  "id": "00210",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Whistleblowers",
+      "color": "beige",
+      "description": "Loose lips sink ships.",
+      "questions": [
+        {
+          "question": "In June 2024, after spending five years in a London prison, Julian Assange flew to which remote Pacific island to plead guilty to espionage?",
+          "answer": "Saipan"
+        },
+        {
+          "question": "FBI agent Mark Felt was better known by what pseudonym during the Watergate scandal? ",
+          "answer": "Deep Throat"
+        },
+        {
+          "question": "Daniel Ellsberg’s release of the Pentagon Papers was a response to the U.S. government's actions in what war?",
+          "answer": "Vietnam War"
+        },
+        {
+          "question": "What military branch was Chelsea Manning serving in when she released the largest set of classified documents in U.S. history?",
+          "answer": "Army"
+        },
+        {
+          "question": "The anonymous whistleblower in the 2004 Australia–East Timor spying scandal was known by what letter of the alphabet - C, K or X?",
+          "answer": "K (Witness K)"
+        }
+      ]
+    },
+    {
+      "name": "Oh Canada",
+      "color": "red",
+      "description": "Celebrating Canada Day on Monday, let’s take a look at the “Australia of the North”.",
+      "guest": "Guest category from House Hunsen!",
+      "questions": [
+        {
+          "question": "What large, semi-aquatic rodent is the national animal of Canada?",
+          "answer": "Beaver"
+        },
+        {
+          "question": "Singing in English and French, who is the best-selling Canadian singer of all time in worldwide sales?",
+          "answer": "Celine Dion"
+        },
+        {
+          "question": "In 2022 approximately what percentage of the world’s maple syrup was from Canada - 25%, 50%, 75%?",
+          "answer": "75% (78% of maple syrup in the world is produced in Canada )"
+        },
+        {
+          "question": "Originating with the Ojibwa First Nations and documented as far back as the 12th century, what is Canada’s first national sport?",
+          "answer": "Lacrosse "
+        },
+        {
+          "question": "Which is the only one of the Great Lakes that is entirely within the United States and thus does not share a water boundary with Canada?",
+          "answer": "Lake Michigan"
+        }
+      ]
+    },
+    {
+      "name": "Precision Sports",
+      "color": "orange",
+      "description": "Require precision answers.",
+      "questions": [
+        {
+          "question": "How many balls are used in a game of English Billiards?",
+          "answer": "3 (Two cue balls: white and yellow, and one red object ball)"
+        },
+        {
+          "question": "How many points is the bulls-eye worth in archery - 10, 25 or 50?",
+          "answer": "10"
+        },
+        {
+          "question": "Portrayed by John Turturro, “Jesus Quintana” is a ten-pin bowling anti-villain in what 1998 Coen brothers film?",
+          "answer": "The Big Lebowski"
+        },
+        {
+          "question": "Trap, skeet, and sporting are the main disciplines of which sport?",
+          "answer": "Shooting"
+        },
+        {
+          "question": "Complete this old rhyming golf adage:\n“Drive for show, putt for…”",
+          "answer": "Dough"
+        }
+      ]
+    },
+    {
+      "name": "Taxing Times",
+      "color": "yellow",
+      "description": "We've been withholding these questions.",
+      "questions": [
+        {
+          "question": "Announced in this year’s Federal Budget, the July 2024 Australian tax cuts will include reducing the 19 per cent tax rate to what?",
+          "answer": "16 per cent"
+        },
+        {
+          "question": "Often outputted in simple computer programs to illustrate a program language's basic syntax is what two-word phrase - “Hello, Human!”, “Hello, World!” or “Hello, Computer!”?",
+          "answer": "Hello, World!"
+        },
+        {
+          "question": "Displayed in a Scottish museum are the taxidermied remains of the first mammal ever cloned from an adult cell. What is this sheep's name?",
+          "answer": "Dolly"
+        },
+        {
+          "question": "In taxonomy, the short-beaked species of which Australian animal belongs to the genus Tachyglossus, meaning “quick tongue”?",
+          "answer": "Echidna"
+        },
+        {
+          "question": "A famous quote from Martin Scorsese’s 1976 film Taxi Driver is what four-word question asked by Robert De Niro as Travis Bickle?",
+          "answer": "“You talkin’ to me?”"
+        }
+      ]
+    },
+    {
+      "name": "International Produce Aisle",
+      "color": "green",
+      "description": "We’ll give you the names other English-speaking countries give these foods, you tell us their common Aussie names.",
+      "questions": [
+        {
+          "question": "Winter squash (USA)",
+          "answer": "Pumpkin"
+        },
+        {
+          "question": "Aubergine (UK)",
+          "answer": "Eggplant"
+        },
+        {
+          "question": "All-dressed pizza (Canada)",
+          "answer": "Supreme pizza"
+        },
+        {
+          "question": "Kumara (New Zealand)",
+          "answer": "Sweet Potato"
+        },
+        {
+          "question": "Biltong (South Africa)",
+          "answer": "Jerky"
+        }
+      ]
+    }
+  ]
+}

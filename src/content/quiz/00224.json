@@ -1,0 +1,141 @@
+{
+  "id": "00224",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Octomania",
+      "color": "yellow",
+      "description": "All about the number 8 for the 10th month.",
+      "questions": [
+        {
+          "question": "What symbol found on a standard keyboard is also known as an octothorpe?",
+          "answer": "\\# (Hash sign or pound sign)"
+        },
+        {
+          "question": "Octavia Spencer has been nominated for the Academy Award for Best Supporting Actress three times, winning for her performance in which film - The Help, Hidden Figures or The Shape of Water?",
+          "answer": "The Help"
+        },
+        {
+          "question": "Founded in 1924, what British automotive manufacturer has a logo in the shape of an octagon?",
+          "answer": "MG (Morris Garages)"
+        },
+        {
+          "question": "Which word derived from the Greek for ‘head foot’ can be applied to a number of molluscs including the octopus, squid, cuttlefish and nautilus?",
+          "answer": "Cephalopod"
+        },
+        {
+          "question": "Worn in parallel to the lederhosen during Oktoberfest, what is the name of the dress traditionally worn in German-speaking parts of the Alps?",
+          "answer": "Dirndl (Tracht)"
+        }
+      ]
+    },
+    {
+      "name": "Old School Technology",
+      "color": "gold",
+      "description": "Sweet, obsolete dreams.",
+      "questions": [
+        {
+          "question": "Which obsolete storage medium lives on as an icon in Microsoft Word for the save function?",
+          "answer": "The floppy disk"
+        },
+        {
+          "question": "First developed by Philips in the 1960s, what analogue recording format has a name that means ‘little box’ in French?",
+          "answer": "Cassette"
+        },
+        {
+          "question": "True or false: the fax machine was invented before the telephone.",
+          "answer": "True (Fax machine was invented 11 years before the telephone)"
+        },
+        {
+          "question": "First released in 2000, which discontinued Nokia model has gained cult status due to its reputation for durability - the 3310, the 5110 or the 8210?",
+          "answer": "3310"
+        },
+        {
+          "question": "Before LCD, there were CRT TVs. What does the letter C in CRT stand for?",
+          "answer": "Cathode (Cathode Ray Tube)"
+        }
+      ]
+    },
+    {
+      "name": "Four-Vowel Words",
+      "color": "purple",
+      "description": "Each answer contains four different vowels (not repeated). Batteries and, more importantly, the letter Y is not included.",
+      "questions": [
+        {
+          "question": "You really should know from watching horror films not to mess with these boards used to supposedly communicate with the dead.",
+          "answer": "Ouija"
+        },
+        {
+          "question": "The person wearing the polka dot jersey at the end of the Tour De France will be the king or queen of this.",
+          "answer": "Mountain(s)"
+        },
+        {
+          "question": "This parting phrase is one of the most popular starting words on the New York Times game _Wordle_.",
+          "answer": "Adieu"
+        },
+        {
+          "question": "This word, also featuring a double consonant, is paired with the word “love” in a 1976 Joan Armatrading hit.",
+          "answer": "Affection"
+        },
+        {
+          "question": "Fill in the blank in this quote attributed to Aristotle: “_______ is the first of human qualities because it is the quality which guarantees the others.”",
+          "answer": "Courage"
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "color": "orange",
+      "description": "You can’t lose if you don’t play.",
+      "questions": [
+        {
+          "question": "The Penrith Panthers and Melbourne Storm will face off in the 2024 NRL Grand Final but which was the last club other than those two teams to win the NRL premiership?",
+          "answer": "Sydney Roosters (in 2019)"
+        },
+        {
+          "question": "In which classic card game can you score “one for his nob” and “two for his heels”?",
+          "answer": "Cribbage"
+        },
+        {
+          "question": "Before being appointed manager of Tottenham Hotspur, Ange Postecoglou last won a top league trophy with which football club?",
+          "answer": "Celtic (Scottish Premiership)"
+        },
+        {
+          "question": "Which of these characters is not a playable fighter in Super Smash Bros. Ultimate - Sonic the Hedgehog, Solid Snake or Crash Bandicoot?",
+          "answer": "Crash Bandicoot"
+        },
+        {
+          "question": "Australian basketballer Josh Giddey will line up for what team in the 2024-2025 NBA season?",
+          "answer": "Chicago Bulls"
+        }
+      ]
+    },
+    {
+      "name": "Collective Nouns",
+      "color": "green",
+      "description": "Given the starting letter, can you name one of the common collective nouns that refer to the following animals?",
+      "questions": [
+        {
+          "question": "Kangaroos (M)",
+          "answer": "Mob"
+        },
+        {
+          "question": "Geese (G)",
+          "answer": "Gaggle"
+        },
+        {
+          "question": "Lizards (L)",
+          "answer": "Lounge"
+        },
+        {
+          "question": "Rhinoceroses (C)",
+          "answer": "Crash"
+        },
+        {
+          "question": "Pandas (E)",
+          "answer": "Embarrassment"
+        }
+      ]
+    }
+  ]
+}

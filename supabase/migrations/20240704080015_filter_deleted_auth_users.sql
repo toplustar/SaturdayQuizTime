@@ -1,0 +1,11 @@
+DROP VIEW IF EXISTS public.auth_users;
+
+CREATE VIEW public.auth_users AS
+SELECT
+  users.id,
+  users.phone,
+  users.created_at
+FROM
+  auth.users
+WHERE
+  users.deleted_at IS NULL;

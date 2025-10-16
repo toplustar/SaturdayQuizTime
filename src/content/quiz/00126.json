@@ -1,0 +1,142 @@
+{
+  "id": "00126",
+  "color": "gold",
+  "shoutouts": "Happy 30th Birthday Jesse, to many more years of the quiz and scores higher than 12",
+  "categories": [
+    {
+      "name": "The World Cup ",
+      "description": "The World Cup that nobody wanted.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Who is the captain of the Socceroos’ 2022 World Cup squad?",
+          "answer": "Mathew Ryan"
+        },
+        {
+          "question": "Before their opening 2022 World Cup match against Japan, what gesture did Germany’s players make in their team photo?",
+          "answer": "Cover their mouths"
+        },
+        {
+          "question": "Ricky Martin’s 1998 World Cup anthem, ‘The Cup of Life’, is more commonly known by what Spanish title?",
+          "answer": "La Copa de la Vida"
+        },
+        {
+          "question": "What two countries will co-host the 2023 FIFA Women’s World Cup?",
+          "answer": "Australia & New Zealand"
+        },
+        {
+          "question": "What sports brand has supplied every official World Cup ball since 1970?",
+          "answer": "Adidas"
+        }
+      ]
+    },
+    {
+      "name": "The Internet",
+      "description": "The network that brings us all together.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What does the U in URL stand for? ",
+          "answer": "Uniform (Uniform Resource Locator)"
+        },
+        {
+          "question": "What trend from the early 2010s involved lying down with your arms to your sides in a public space and sharing a photo online? ",
+          "answer": "Planking"
+        },
+        {
+          "question": "What now defunct dark web marketplace was named after an ancient network of Eurasian trade routes linking Rome and China?",
+          "answer": "Silk Road"
+        },
+        {
+          "question": "What metal band was one of the first to successfully sue the file-sharing app Napster for copyright infringement?",
+          "answer": "Metallica"
+        },
+        {
+          "question": "What colour is the G in the current version of the Google logo when spelt out in full?",
+          "answer": "Blue"
+        }
+      ]
+    },
+    {
+      "name": "Books",
+      "description": "Why read if you can wait for the movie?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "\"*Reader, I married him*\" is a famous line from what 19th-century novel?",
+          "answer": "Jane Eyre"
+        },
+        {
+          "question": "White Teeth was the 2000 debut novel of what British author?",
+          "answer": "Zadie Smith"
+        },
+        {
+          "question": "Which of the following books of the Bible appear in the New Testament: Ruth, Jude or Amos?",
+          "answer": "Jude"
+        },
+        {
+          "question": "Cardinal Richelieu is the main antagonist in what historical adventure novel?",
+          "answer": "The Three Musketeers"
+        },
+        {
+          "question": "The Swedish translation of what F. Scott Fitzgerald novel was titled A Man Without Scruples?",
+          "answer": "The Great Gatsby"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "description": "Always look back, but never look ahead.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In 1974, Cyclone Tracy hit Darwin on what day of the year?",
+          "answer": "Christmas Day"
+        },
+        {
+          "question": "The first Industrial Revolution began in the mid-to-late 1700s in what country? ",
+          "answer": "Great Britain"
+        },
+        {
+          "question": "In the late 11th to 13th centuries, European kings and warriors waged what series of wars aimed at recovering Jerusalem and its surrounding area from Islamic rule?",
+          "answer": "Crusades"
+        },
+        {
+          "question": "Johannes Gutenberg was a German inventor best known for designing and building the first mechanised what?",
+          "answer": "Printing press"
+        },
+        {
+          "question": "Name one of the two people featured on the Australian $100 banknote.",
+          "answer": "Sir John Monash or Dame Nellie Melba"
+        }
+      ]
+    },
+    {
+      "name": "Most Streamed",
+      "description": "Quickfire time: can you name the artist based on their most streamed songs? ",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Watermelon Sugar, As It Was, Adore You",
+          "answer": "Harry Styles"
+        },
+        {
+          "question": "Believe, If I Could Turn Back Time, The Shoop Shoop Song (It’s in His Kiss)",
+          "answer": "Cher"
+        },
+        {
+          "question": "All The Small Things, I Miss You, What’s My Age Again?",
+          "answer": "blink-182"
+        },
+        {
+          "question": "Dream a Little Dream Of Me, Cheek to Cheek, Sleigh Ride",
+          "answer": "Ella Fitzgerald"
+        },
+        {
+          "question": "Sultans of Swing, Walk of Life, Money for Nothing",
+          "answer": "Dire Straits"
+        }
+      ]
+    }
+  ]
+}

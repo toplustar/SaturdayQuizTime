@@ -1,0 +1,18 @@
+---
+import { link } from "astro-typed-links/link";
+---
+
+<div
+  class="order-1 -mt-4 grid-cols-2 rounded-t-3xl bg-theme-red p-4 pb-12 text-center text-utility-black lg:order-none lg:mt-0 lg:rounded-b-3xl lg:pb-4"
+>
+  <h2 class="mb-4 font-heading text-4xl">Get Premium</h2>
+  <p class="mb-8 text-balance font-subheading lg:mb-4">
+    Upgrade to Saturday Quiz Premium and enjoy full access to our quizzes and
+    games.
+  </p>
+  <div class="mt-5">
+    <a href={link("/premium/")} class="button button-accent-contrast text-lg">
+      Upgrade to premium
+    </a>
+  </div>
+</div>

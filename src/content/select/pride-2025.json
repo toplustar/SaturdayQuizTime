@@ -1,0 +1,169 @@
+{
+  "id": "pride-2025",
+  "title": "Pride 2025",
+  "description": "Make some rainbow connections.",
+  "categories": [
+    {
+      "name": "LGBTQIA+ History",
+      "description": "Firsts, fights, and facts.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Going on to last almost a week, riots broke out on June 28 1969, in response to repeated police raids of which now-famous New York City gay bar?",
+          "answer": "The Stonewall Inn (or simply Stonewall)"
+        },
+        {
+          "question": "The largest community art project in the world memorialises victims of the AIDS pandemic in the form of what kind of crafted product?",
+          "answer": "A quilt (The NAMES Project AIDS Memorial Quilt)"
+        },
+        {
+          "question": "In what decade did the first Sydney Gay and Lesbian Mardi Gras parade take place?",
+          "answer": "1970s (on June 24th, 1978)"
+        },
+        {
+          "question": "At a time when homosexuality was still criminalised in his own state, who became the first openly gay federal politician when he was elected in 1996?",
+          "answer": "Bob Brown (representing Tasmania, where homosexuality was only decriminalised in 1997)"
+        },
+        {
+          "question": "Which Aussie movie monster was embraced as “queer-coded” in 2016 after their eponymous film was accidentally tagged as LGBT on Netflix?",
+          "answer": "The Babadook"
+        }
+      ]
+    },
+    {
+      "name": "Movies By Cast",
+      "description": "We list the iconic cast; you tell us the iconic film.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Robin Williams, Nathan Lane, Hank Azaria\n(1996)",
+          "answer": "The Birdcage"
+        },
+        {
+          "question": "Cate Blanchett, Rooney Mara, Sarah Paulson\n(2015)",
+          "answer": "Carol"
+        },
+        {
+          "question": "Brendan Fraser, Rachel Weisz, John Hannah\n(1999)",
+          "answer": "The Mummy"
+        },
+        {
+          "question": "Natasha Lyonne, RuPaul, Melanie Lynskey\n(1999)",
+          "answer": "But I’m A Cheerleader!"
+        },
+        {
+          "question": "Ayo Edebiri, Rachel Sennott, Kaia Gerber\n(2023)",
+          "answer": "Bottoms"
+        }
+      ]
+    },
+    {
+      "name": "Vocab",
+      "description": "Do you know your LGBTQIA+ lingo?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "A large carnivorous mammal that lends its name to a slang term for hairy, sturdily-built gay men.",
+          "answer": "Bear"
+        },
+        {
+          "question": "A common term for women attracted to other women, taken from the name of an ancient Greek poet from the island of Lesbos.",
+          "answer": "Sapphic (after Sappho)"
+        },
+        {
+          "question": "Colloquially, gay men are said to be a \"friend of\" this role played by Judy Garland.",
+          "answer": "Dorothy"
+        },
+        {
+          "question": "A common shortening of, and umbrella term for, asexuality.",
+          "answer": "Ace"
+        },
+        {
+          "question": "The European language in which 'iel' is a gender-neutral pronoun designed to replace 'elle' (she) and 'il' (he).",
+          "answer": "French"
+        }
+      ]
+    },
+    {
+      "name": "Celebrity Weds",
+      "description": "We’ll give you some names and dates, you tell us the famous figure they married in that year.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Chrishell Stause\n(2023)",
+          "answer": "G Flip"
+        },
+        {
+          "question": "David Furnish\n(2014)",
+          "answer": "Elton John"
+        },
+        {
+          "question": "Dylan Meyer\n(2025)",
+          "answer": "Kristen Stewart"
+        },
+        {
+          "question": "Ramona Agruma\n(2024)",
+          "answer": "Rebel Wilson"
+        },
+        {
+          "question": "Daniëlle van de Donk\n(2025)",
+          "answer": "Ellie Carpenter"
+        }
+      ]
+    },
+    {
+      "name": "Drag Me To Trivia",
+      "description": "Trivia? I hardly know ‘er!",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "After appearing in *Priscilla, Queen of the Desert*, which outback city hosts an annual drag event called the Broken Heel Festival?",
+          "answer": "Broken Hill"
+        },
+        {
+          "question": "Which two drag queens and frequent collaborators appear on podcasts and shows including *The Bald & The Beautiful*, *I Like To Watch* and *UNHhhh*?",
+          "answer": "Trixie (Mattel) and Katya (Zamolodchikova)"
+        },
+        {
+          "question": "What familial title is typically given to the leader of a drag \"house\" who mentors emerging drag performers?",
+          "answer": "Mother"
+        },
+        {
+          "question": "Which Australian comedian is the only person to have appeared as a judge on all four seasons of *Drag Race Down Under*?",
+          "answer": "Rhys Nicholson"
+        },
+        {
+          "question": "The character design for Ursula in Disney's *The Little Mermaid* was inspired by which notorious drag queen, singer and film star?",
+          "answer": "Divine"
+        }
+      ]
+    },
+    {
+      "name": "Anthem By First Line",
+      "description": "Quick, finish your drinks and tell us the song on your way to the dancefloor.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "“It doesn't matter if you love him, or capital H-I-M”\n(2011)",
+          "answer": "“Born This Way” (Lady Gaga)"
+        },
+        {
+          "question": "“It’s fine, it’s cool”\n(2024)",
+          "answer": "“Good Luck Babe!” (Chappell Roan)"
+        },
+        {
+          "question": "“I won't let you down, I will not give you up”\n(1990)",
+          "answer": "Freedom! '90” (George Michael)"
+        },
+        {
+          "question": "“Baby, don’t make me spell it out for you”\n(2018)",
+          "answer": "“Make Me Feel” (Janelle Monáe)"
+        },
+        {
+          "question": "“There were nights where the wind was so cold”\n(1996)",
+          "answer": "“It’s All Coming Back To Me Now” (Celine Dion)"
+        }
+      ]
+    }
+  ]
+}

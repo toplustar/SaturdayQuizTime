@@ -1,0 +1,52 @@
+---
+import { link } from "astro-typed-links/link";
+import { AU_LOCALE } from "~/lib/core/constants";
+import type { Select } from "~/lib/core/content";
+
+interface Props {
+  select: Select;
+  date: Date;
+}
+
+const { select, date } = Astro.props;
+---
+
+<div
+  class="group relative overflow-hidden rounded-2xl bg-transparent p-1 hover:bg-accent hover:text-accent-contrast lg:p-4"
+  style={{
+    "--accent-color": `var(--color-theme-select)`,
+  }}
+>
+  <div class="text-center">
+    {
+      new Intl.DateTimeFormat(AU_LOCALE, {
+        year: "numeric",
+        month: "long",
+        timeZone: "Australia/Melbourne",
+      }).format(date)
+    }
+  </div>
+  <div
+    class="r mt-4 text-balance break-words text-center font-heading text-4xl lg:text-5xl"
+  >
+    <a
+      href={link("/selects/[handle]-quiz/", { params: { handle: select.id } })}
+    >
+      {select.title}
+      <span class="absolute inset-0 z-10"></span>
+    </a>
+  </div>
+
+  <div class="mt-5 text-center">
+    <p class="text-center text-lg">
+      {select.description}
+    </p>
+    <div class="mt-5 text-center">
+      <span
+        class="button button-primary group-hover:button-accent-contrast inline-block text-lg"
+      >
+        Play quiz
+      </span>
+    </div>
+  </div>
+</div>

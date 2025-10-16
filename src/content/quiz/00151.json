@@ -1,0 +1,141 @@
+{
+  "id": "00151",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Divas",
+      "description": "If you can’t become one, worship one.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The word ‘diva’ entered the English language in the late 19th century from the Latin word for what?",
+          "answer": "Goddess"
+        },
+        {
+          "question": "As of May 2023 who is the most streamed female artist of all time on Spotify?",
+          "answer": "Taylor Swift"
+        },
+        {
+          "question": "Which Australian rock band racked up over 10 million views on YouTube for their cover of Cher’s “Believe”?",
+          "answer": "The DMAs"
+        },
+        {
+          "question": "What singer famous for her five-octave vocal range is referred to as the Songbird Supreme by the Guinness World Records due to her ability to sing in the whistle register?",
+          "answer": "Mariah Carey"
+        },
+        {
+          "question": "Who made history as the first female to win an Academy Award for musical composition after already winning an Academy Award for acting?",
+          "answer": "Barbra Streisand"
+        }
+      ]
+    },
+    {
+      "name": "Secrets",
+      "description": "Keep it secret, keep it safe!",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What secret was kept between George Lucas, Mark Hamill and Irvin Kershner while filming The Empire Strikes Back?",
+          "answer": "That Darth Vader was Luke’s father. (It was dubbed in post production)"
+        },
+        {
+          "question": "Best known for ensuring the president’s safety, The United States Secret Service was founded in 1865 to combat what crime?",
+          "answer": "Counterfeit currency "
+        },
+        {
+          "question": "What idiom cautioning against unguarded talk or gossip originated as a propaganda slogan during WWII? ",
+          "answer": "Loose lips sink ships"
+        },
+        {
+          "question": "What Prime Minister was responsible for setting up the Australian Secret Intelligence Service?",
+          "answer": "Robert Menzies"
+        },
+        {
+          "question": "The Secret Garden is a 1911 novel by what author?",
+          "answer": "Frances Hodgson Burnett"
+        }
+      ]
+    },
+    {
+      "name": "Genetics",
+      "description": "Blood is thicker than water.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In molecular biology what kind of structure is formed by DNA strands?",
+          "answer": "Double helix"
+        },
+        {
+          "question": "Gregor Mendel established many rules of heredity by conducting experiments on what kind of plants?",
+          "answer": "Pea plants"
+        },
+        {
+          "question": "The dinosaurs in Jurassic Park have been recreated using ancient DNA preserved in what substance?",
+          "answer": "Amber"
+        },
+        {
+          "question": "How many pairs of chromosomes do human cells typically contain?",
+          "answer": "23"
+        },
+        {
+          "question": "What is the most common eye colour? ",
+          "answer": "Brown "
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "description": "It’s just a quiz!",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Which NBA team’s name is derived from the signing of the United States Declaration of Independence?",
+          "answer": "Philadelphia 76ers"
+        },
+        {
+          "question": "In March 2023, what actor made a surprise appearance at a UFC event to film scenes for an upcoming film?",
+          "answer": "Jake Gyllenhaal"
+        },
+        {
+          "question": "What animal-inspired term describes a series of three consecutive strikes in a game of ten-pin bowling?",
+          "answer": "Turkey"
+        },
+        {
+          "question": "On the Ultimate Edition of the football video game FIFA 23, who shares the cover with French star Kylian Mbappe?",
+          "answer": "Sam Kerr"
+        },
+        {
+          "question": "How many tiles are needed for a winning hand in Mahjong - 7, 14, or 21?",
+          "answer": "14"
+        }
+      ]
+    },
+    {
+      "name": "Artist by Painting",
+      "description": "Can you name the artist from the name of one of their paintings?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The Creation of Adam (1508–1512)",
+          "answer": "Michelangelo"
+        },
+        {
+          "question": "Girl With a Pearl Earring (1665)",
+          "answer": "Johannes Vermeer"
+        },
+        {
+          "question": "The Starry Night (1889)",
+          "answer": "Vincent Van Gogh"
+        },
+        {
+          "question": "The Pioneer (1904)",
+          "answer": "Frederick McCubbin"
+        },
+        {
+          "question": "Self-Portrait with Thorn Necklace and Hummingbird (1940)",
+          "answer": "Frida Kahlo"
+        }
+      ]
+    }
+  ]
+}

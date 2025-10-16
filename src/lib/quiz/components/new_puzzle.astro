@@ -1,0 +1,33 @@
+---
+import type { Edition } from "~/lib/core/content";
+import type { AnyPuzzleServerModule } from "~/lib/puzzles/modules/helpers";
+import type { AnyPuzzleModuleName } from "~/lib/puzzles/modules/client";
+import { link } from "astro-typed-links/link";
+import GameHighlight from "./game_highlight.astro";
+
+interface Props {
+  edition: Edition;
+  latest_module: Omit<AnyPuzzleServerModule, "client"> & {
+    client: { name: AnyPuzzleModuleName };
+    edition_id: string;
+  };
+}
+
+const { edition, latest_module } = Astro.props;
+
+const has_game = edition[latest_module.client.name];
+---
+
+<GameHighlight
+  {...latest_module.metadata}
+  href={link("/editions/[id]/[...slug]/", {
+    params: {
+      id: has_game ? edition.id : latest_module.edition_id,
+      slug: latest_module.metadata.handle,
+    },
+  })}
+  variant="accent"
+  style={{
+    "--accent-color": `var(--color-theme-${latest_module.metadata.accent})`,
+  }}
+/>

@@ -1,0 +1,141 @@
+{
+  "id": "00067",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Around the World",
+      "description": "Five continents in five questions.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In which Australian state or territory would you find Foul Bay?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "What savoury pancake dish is mainly associated with the cities of Hiroshima and Osaka in Japan?",
+          "answer": "Okonomiyaki"
+        },
+        {
+          "question": "The westernmost point of mainland Africa is located in what country?",
+          "answer": "Senegal"
+        },
+        {
+          "question": "The capital of which Central American country shares its name with a city in California, USA?",
+          "answer": "San José (Costa Rica)"
+        },
+        {
+          "question": "Name the four countries in continental Europe that contain the word \"land\" in their English name",
+          "answer": "Switzerland, Finland, Poland and The Netherlands"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Abominations",
+      "description": "Sporting abominations for an abomination of a quiz.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Which NRL club was stripped of their 2007 and 2009 premierships due to paying players outside of the salary cap?",
+          "answer": "Melbourne Storm"
+        },
+        {
+          "question": "In 2019, which Australian rules football player became the target of internet trolling after a photo of them kicking for goal was posted on social media?",
+          "answer": "Tayla Harris"
+        },
+        {
+          "question": "Which three Australian cricket players were the subject of the 2018 ball-tampering scandal?",
+          "answer": "Steve Smith, David Warner and Cameron Bancroft"
+        },
+        {
+          "question": "In 1994, Tonya Harding's ex-husband Jeff Gillooly infamously hired an assailant to attack which American figure skater?",
+          "answer": "Nancy Kerrigan"
+        },
+        {
+          "question": "Which Italian footballer scored an extra-time winner to knock out Australia during the 2006 FIFA World Cup?",
+          "answer": "Francesco Totti"
+        }
+      ]
+    },
+    {
+      "name": "Pub Singalongs",
+      "description": "Can you name the title of these classic pub songs based on the opening lyrics?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "We have the chance to turn the pages over\nWe can write what we want to write\nWe gotta make ends meet, before we get much older",
+          "answer": "You're the voice (John Farnham)"
+        },
+        {
+          "question": "I saw him dancin' there by the record machine\nI knew he must a been about seventeen\nThe beat was goin' strong\nPlayin' my favorite song",
+          "answer": "I Love Rock 'N Roll (Joan Jett & The Blackhearts)"
+        },
+        {
+          "question": "It's nine o'clock on a Saturday\nRegular crowd shuffles in\nThere's an old man sittin' next to me\nMakin' love to his tonic and gin",
+          "answer": "Piano Man (Billy Joel)"
+        },
+        {
+          "question": "I love myself\nI want you to love me\nWhen I feel down\nI want you above me\nI search myself\nI want you to find me\nI forget myself\nI want you to remind me",
+          "answer": "I Touch Myself (Divinyls)"
+        },
+        {
+          "question": "Born down in a dead man's town\nAnd the first kick I took was when I hit the ground\nYou end up like a dog that's been beat too much\n'Til you spend half your life just to cover up",
+          "answer": "Born in the U.S.A. (Bruce Springsteen)"
+        }
+      ]
+    },
+    {
+      "name": "Fantasy",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Henry Cavill plays Geralt of Rivia in what Netflix series?",
+          "answer": "The Witcher"
+        },
+        {
+          "question": "In fiction what is the difference between low fantasy and high fantasy stories?",
+          "answer": "Low fantasy is set in the 'real world' with fantastical elements while high fantasy takes place in fictional worlds that have their own sets of rules and physical laws"
+        },
+        {
+          "question": "Complete the inscription written on the One Ring in the Lord of the Rings - One Ring to rule them all, One ring to find them; One ring to bring them all and...",
+          "answer": "in the darkness bind them."
+        },
+        {
+          "question": "In Harry Potter, which character was also known by the nickname Padfoot?",
+          "answer": "Sirius Black"
+        },
+        {
+          "question": "Who is the only character to appear in all seven books in The Chronicles of Narnia series?",
+          "answer": "Aslan"
+        }
+      ],
+      "description": "Things that aren't real. Like scoring 25/25."
+    },
+    {
+      "name": "Missing letter",
+      "description": "These misspelt words are missing a letter. What letter is it?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Rythm",
+          "answer": "H"
+        },
+        {
+          "question": "Hankerchief",
+          "answer": "D"
+        },
+        {
+          "question": "Acommodate",
+          "answer": "C"
+        },
+        {
+          "question": "Paraphenalia",
+          "answer": "R"
+        },
+        {
+          "question": "Ingenius",
+          "answer": "O"
+        }
+      ]
+    }
+  ]
+}

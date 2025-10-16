@@ -1,0 +1,36 @@
+{
+  "id": "00274",
+  "start_sequence": "a-ab-d-b-c-cd-d-da-b-a-c-bc",
+  "movies": [
+    {
+      "title": "Tropic Thunder",
+      "year": 2008
+    },
+    {
+      "title": "Lion",
+      "year": 2016
+    },
+    {
+      "title": "Despicable Me",
+      "year": 2010
+    },
+    {
+      "title": "School Of Rock",
+      "year": 2003
+    }
+  ],
+  "tiles": [
+    "Jack Black",
+    "Movie Within A Movie",
+    "Vietnam",
+    "Non-Australian Playing Australian",
+    "Released in 2016",
+    "Nicole Kidman",
+    "Adoptive Family",
+    "Animated",
+    "Supervillain",
+    "Miranda Cosgrove",
+    "Battle Of The Bands",
+    "Substitute Teacher"
+  ]
+}

@@ -1,0 +1,35 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import Faq from "~/lib/content/components/faq.vue";
+import { getCollection } from "astro:content";
+
+const faq = (await getCollection("faq")).map((e) => e.data);
+
+const half_index = Math.floor(faq.length / 2);
+const faq0 = faq.slice(0, half_index);
+const faq1 = faq.slice(half_index, faq.length);
+---
+
+<Layout title="FAQ">
+  <main>
+    <div
+      class="page border-box flex flex-col items-center justify-center p-4 font-body font-normal text-foreground"
+    >
+      <div
+        class="mx-auto flex max-w-3xl flex-grow items-center justify-center pb-12 text-center"
+      >
+        <div class="text-left lg:px-8">
+          <div class="mt-10">
+            <h1 class="mt-0 text-center font-heading text-4xl capitalize">
+              Frequently asked questions
+            </h1>
+          </div>
+          <div class="mt-10 grid grid-cols-1 items-start gap-5 lg:grid-cols-2">
+            <Faq faqs={faq0} client:load />
+            <Faq faqs={faq1} client:load />
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>

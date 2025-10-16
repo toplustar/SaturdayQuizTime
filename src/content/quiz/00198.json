@@ -1,0 +1,141 @@
+{
+  "id": "00198",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Got Milk?",
+      "color": "beige",
+      "description": "Starting this week off with a healthy dose of lactose.",
+      "questions": [
+        {
+          "question": "In India, what drink is created by blending yoghurt, water, spices and sometimes fruit? ",
+          "answer": "Lassi"
+        },
+        {
+          "question": "Around 80% of the protein found in cow’s milk belong to which family of proteins?",
+          "answer": "Casein"
+        },
+        {
+          "question": "What name is given to an Italian coffee-based dessert where a scoop of vanilla gelato or ice cream is “drowned” with hot espresso?",
+          "answer": "Affogato"
+        },
+        {
+          "question": "Do hard, aged cheeses like Swiss or parmesan contain more or less lactose than soft, creamy ones like ricotta or cream cheese?",
+          "answer": "Less"
+        },
+        {
+          "question": "According to a hit song by Kelis, what dairy beverage “brings all the boys to the yard”? ",
+          "answer": "Milkshake"
+        }
+      ]
+    },
+    {
+      "name": "All In The Family",
+      "color": "olive",
+      "description": "Blood is thicker than water.",
+      "questions": [
+        {
+          "question": "What director is the godfather of Gwyneth Paltrow and Drew Barrymore, both of whom had early roles in his films?",
+          "answer": "Steven Spielberg"
+        },
+        {
+          "question": "How many sets of US presidents were father and son? ",
+          "answer": "Two (John Adams & John Quincy Adams and  George HW Bush & George W Bush)"
+        },
+        {
+          "question": "Which notable AFL family from the Tiwi Islands in the Northern Territory had three of its members play in AFL premierships during the 2010s?",
+          "answer": "The Rioli Family (Cyril Rioli with Hawthorn 2013-14-15, Daniel Rioli with Richmond 2017, 2019 and Willie Rioli with West Coast in 2018)"
+        },
+        {
+          "question": "Scientist Marie Skłodowska-Curie and her daughter Irène Joliot-Curie both won a Nobel prize in what discipline? ",
+          "answer": "Chemistry (1911 and 1935)"
+        },
+        {
+          "question": "Name one of the three European monarchies whose current sovereigns are not descended from Queen Victoria.",
+          "answer": "The Netherlands, Liechtenstein or Monaco "
+        }
+      ]
+    },
+    {
+      "name": "Grand Slams",
+      "color": "orange",
+      "description": "Gotta catch ‘em all.",
+      "questions": [
+        {
+          "question": "Which of the tennis Grand Slam Tournaments is the oldest? ",
+          "answer": "Wimbledon (1877)"
+        },
+        {
+          "question": "In baseball, a grand slam is achieved by hitting a home run in what specific scenario?",
+          "answer": "All three bases are occupied (scoring 4 runs total)"
+        },
+        {
+          "question": "To achieve a Grand Slam during a Formula 1 race a driver must win from pole position, lead every lap and what else?",
+          "answer": "Set the fastest lap "
+        },
+        {
+          "question": "In 1930 Bobby Jones was the first person to complete a Grand Slam in what sport?",
+          "answer": "Golf"
+        },
+        {
+          "question": "In 2023, what country completed a Six Nations Grand Slam in rugby union by winning all matches against the other countries?",
+          "answer": "Ireland"
+        }
+      ]
+    },
+    {
+      "name": "Documenting History",
+      "color": "yellow",
+      "description": "Some of the paper records of the past. ",
+      "questions": [
+        {
+          "question": "The name of which signatory to the US Declaration of Independence is now used to refer to anyone’s signature?",
+          "answer": "John Hancock"
+        },
+        {
+          "question": "Which treaty, which shares its name with a French palace, was signed in a railway carriage at the end of the First World War?",
+          "answer": "Treaty of Versailles"
+        },
+        {
+          "question": "The original version of Ned Kelly’s Jerilderie Letter is held in the collection of which Australian public institution? ",
+          "answer": "State Library of Victoria \n"
+        },
+        {
+          "question": "The Magna Carta, the first document to expressly state that the English king was not above the law, was issued in which century?",
+          "answer": "1200s (13th century)"
+        },
+        {
+          "question": "What material was used in ancient times as a writing surface and is also the inspiration behind a typeface that has gained infamy for its omnipresence in graphic design?",
+          "answer": "Papyrus"
+        }
+      ]
+    },
+    {
+      "name": "You Are What You Eat",
+      "color": "green",
+      "description": "We’ll give you an animal. You tell us if it’s a herbivore, carnivore or omnivore.",
+      "questions": [
+        {
+          "question": "Tasmanian devil",
+          "answer": "Carnivore"
+        },
+        {
+          "question": "Dugong",
+          "answer": "Herbivore"
+        },
+        {
+          "question": "Flamingo",
+          "answer": "Omnivore"
+        },
+        {
+          "question": "Grizzly Bear",
+          "answer": "Omnivore"
+        },
+        {
+          "question": "Pygmy hippopotamus",
+          "answer": "Herbivore"
+        }
+      ]
+    }
+  ]
+}

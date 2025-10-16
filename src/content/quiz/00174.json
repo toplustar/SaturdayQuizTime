@@ -1,0 +1,141 @@
+{
+  "id": "00174",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Water Sports",
+      "description": "Starting this quiz off with a splash.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Does the swimming portion occur first, second or third in a triathlon?",
+          "answer": "First "
+        },
+        {
+          "question": "How many players are on a water polo team?",
+          "answer": "7"
+        },
+        {
+          "question": "The word yacht comes from what language? ",
+          "answer": "Dutch (jacht, to hunt)"
+        },
+        {
+          "question": "What country will the surfing events at the 2024 Paris Olympics take place in?",
+          "answer": "French Polynesia"
+        },
+        {
+          "question": "In rowing, what is the name given to the crew member who does not row but is responsible for steering and coordinating the power and rhythm of the rowers?",
+          "answer": "Coxswain"
+        }
+      ]
+    },
+    {
+      "name": "Poetry",
+      "description": "These questions abound,\npoetry is the matter,\ncan you answer just?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What type of poem shares a name with a city in Ireland?",
+          "answer": "Limerick"
+        },
+        {
+          "question": "What famous poem about Australia, by Dorothea Mackeller, was first published under the title “Core of My Heart”?",
+          "answer": "My Country"
+        },
+        {
+          "question": "Pablo Neruda is considered one of the national poets of what country?",
+          "answer": "Chile"
+        },
+        {
+          "question": "The Sufi poet Rumi mostly wrote in what language?",
+          "answer": "Persian (Farsi)"
+        },
+        {
+          "question": "One of Edgar Allan Poe’s most well-known works is a narrative poem about what kind of talking bird?",
+          "answer": "Raven"
+        }
+      ]
+    },
+    {
+      "name": "90s Films",
+      "description": "Feel the rhythm! Feel the rhyme! Get on up, it's bobsled time!",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What 1992 film has the best-selling soundtrack of all time?",
+          "answer": "The Bodyguard"
+        },
+        {
+          "question": "Punxsutawney Phil is a central figure in what 1993 film?",
+          "answer": "Groundhog Day"
+        },
+        {
+          "question": "In the 90s films Batman Forever and Batman & Robin, the Batsuit costume gained infamy for including what body part?",
+          "answer": "Nipples"
+        },
+        {
+          "question": "What was the first animated feature film nominated for a Best Picture Academy Award?",
+          "answer": "Beauty & the Beast"
+        },
+        {
+          "question": "Macauley Culkin's character in the 1991 film My Girl dies after an anaphylactic reaction to what?",
+          "answer": "Bee sting"
+        }
+      ]
+    },
+    {
+      "name": "Physics",
+      "description": "You might deny physics, but you can’t deny these questions.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What force present in a black hole is so strong that it keeps light from escaping?",
+          "answer": "Gravity "
+        },
+        {
+          "question": "How do two particles with the same charge interact? ",
+          "answer": "They repel each other"
+        },
+        {
+          "question": "Believed to have been discovered at CERN in 2012, what elementary particle is sometimes called the God particle?",
+          "answer": "Higgs boson"
+        },
+        {
+          "question": "What physicist’s name does Walter White use as his primary alias in the TV series Breaking Bad? ",
+          "answer": "Werner Heisenberg"
+        },
+        {
+          "question": "What is the only country to have independently created nuclear bombs and then voluntarily dismantled them?",
+          "answer": "South Africa"
+        }
+      ]
+    },
+    {
+      "name": "Mascots",
+      "description": "Can you name the brand or event these mascots represent?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Louie the Fly",
+          "answer": "Mortein"
+        },
+        {
+          "question": "Ruby the Roo",
+          "answer": "Tourism Australia"
+        },
+        {
+          "question": "Rich Uncle Pennybags",
+          "answer": "Monopoly"
+        },
+        {
+          "question": "Toucan Sam",
+          "answer": "Froot Loops"
+        },
+        {
+          "question": "Geoffrey the Giraffe",
+          "answer": "Toys R Us"
+        }
+      ]
+    }
+  ]
+}

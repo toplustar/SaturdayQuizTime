@@ -1,0 +1,12 @@
+---
+import type { ComponentProps } from "astro/types";
+import AnagramaVue from "./anagrama.vue";
+
+type Props = ComponentProps<typeof AnagramaVue>;
+---
+
+<AnagramaVue {...Astro.props} client:only="vue">
+  <slot name="fallback" slot="fallback" />
+  <slot name="help" slot="help" />
+  <slot name="disclaimer" slot="disclaimer" />
+</AnagramaVue>

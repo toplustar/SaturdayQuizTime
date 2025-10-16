@@ -1,0 +1,141 @@
+{
+  "id": "00010",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Spring",
+      "questions": [
+        {
+          "question": "The Spring Racing Carnival is associated with what sport?",
+          "answer": "Horse racing"
+        },
+        {
+          "question": "In which Australian state is the Queen's Birthday public holiday celebrated in Spring?",
+          "answer": "Western Australia"
+        },
+        {
+          "question": "The 1918 WW1 German attacks collectively called the Kaiser's Battle were also known as what?",
+          "answer": "The Spring Offensive"
+        },
+        {
+          "question": "In Vivaldi's *Four Seasons* where does Spring occur when played in the correct order?",
+          "answer": "First"
+        },
+        {
+          "question": "What was the series of anti-government protests, uprisings, and armed rebellions that spread across North Africa and the Middle East in the early 2010s?",
+          "answer": "The Arab Spring"
+        }
+      ],
+      "color": "green",
+      "description": "Spring is in the air. Nothing beats trying to avoid being blown over whilst ducking under a magpie."
+    },
+    {
+      "name": "Planes, Trains & Automobiles",
+      "description": "Seeing as we can't go anywhere, let's just pretend we can escape Australia via these modes of transport. \t",
+      "questions": [
+        {
+          "question": "The Ectomobile is driven by the characters in which 1980s film?",
+          "answer": "Ghostbusters"
+        },
+        {
+          "question": "One of Agatha Christie's most well known mystery novels takes place almost entirely on a train. What is it?",
+          "answer": "Murder on the Orient Express"
+        },
+        {
+          "question": "What is the oldest airline currently in operation?",
+          "answer": "KLM"
+        },
+        {
+          "question": "If you were to board the Trans-Siberian Railway in Moscow and take it all the way to the end of the line, where would you be arriving?",
+          "answer": "Vladivostok"
+        },
+        {
+          "question": "Joni Mitchell famously sang about a big yellow what?",
+          "answer": "Taxi"
+        }
+      ],
+      "color": "blue"
+    },
+    {
+      "name": "Coffee & Cocktails",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Which cocktail is made with vodka and coffee liqueur?",
+          "answer": "Black Russian"
+        },
+        {
+          "question": "Which country produces the most coffee in the world?",
+          "answer": "Brazil"
+        },
+        {
+          "question": "In the first scene in the first episode of the TV show Mad Men, Don Draper orders what cocktail?",
+          "answer": "Old Fashioned"
+        },
+        {
+          "question": "Which Nordic country consumes the most coffee per capita in the world?",
+          "answer": "Finland"
+        },
+        {
+          "question": "“This drink, I like it! Another!” Is a quote from which film?",
+          "answer": "Thor"
+        }
+      ],
+      "description": "In honour of our prize round this week, here's a category on the two types of beverages that inspire 90% of the questions."
+    },
+    {
+      "name": "Television",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The first three series in the CSI Franchise were set in what cities?",
+          "answer": "Las Vegas, Miami & New York City"
+        },
+        {
+          "question": "In January 2020, Imelda Staunton was announced as next to portray which person?",
+          "answer": "Queen Elizabeth II"
+        },
+        {
+          "question": "What does the TV channel HBO's name stand for?",
+          "answer": "Home Box Office"
+        },
+        {
+          "question": "Who is the current holder of the Gold Logie - awarded to the most popular personality on Australian television?",
+          "answer": "Tom Gleeson"
+        },
+        {
+          "question": "Idris Elba, Wood Harris and Michael K. Williams all portray characters in which show?",
+          "answer": "The Wire"
+        }
+      ],
+      "description": "Fun fact: Australia's longest running TV show is now Dan Andrews' daily press conference."
+    },
+    {
+      "name": "What's missing?\t",
+      "description": "Quickfire time. Can you name the item or person that is missing in each set? \t",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Fred, Velma, Shaggy, Scooby-Doo",
+          "answer": "Daphne (Scooby-Doo, Where Are You! characters)"
+        },
+        {
+          "question": "Bishop, Queen, Knight, Pawn, King",
+          "answer": "Rook (Chess Pieces)"
+        },
+        {
+          "question": "Mark, Luke, John",
+          "answer": "Matthew (New Testament gospels)"
+        },
+        {
+          "question": "Huron, Michigan, Ontario, Superior",
+          "answer": "Erie (Great Lakes)"
+        },
+        {
+          "question": "Biker, Soldier, Cowboy, Policeman, Native American",
+          "answer": "Construction Worker (original Village People lineup)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00159",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "It’s Just Not Cricket",
+      "description": "Don’t be stumped on these questions.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What piece of cricket equipment is believed to have been burned and placed in a small terracotta urn now known as The Ashes trophy?",
+          "answer": "A bail"
+        },
+        {
+          "question": "Do crickets chirp more or less the hotter the temperature gets? ",
+          "answer": "More"
+        },
+        {
+          "question": "What iconic Disney song does Jiminy Cricket sing in the Disney film Pinocchio?",
+          "answer": "When You Wish Upon a Star"
+        },
+        {
+          "question": "What 1950s rock and roll singer-songwriter’s band was called The Crickets?",
+          "answer": "Buddy Holly"
+        },
+        {
+          "question": "\"Cricket\" is a widely played variation of what traditional pub game?",
+          "answer": "Darts"
+        }
+      ]
+    },
+    {
+      "name": "NAIDOC",
+      "description": "Celebrating 2023 National NAIDOC Week.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What does the C in NAIDOC stand for?",
+          "answer": "Committee (National Aborigines and Islanders Day Observance Committee)"
+        },
+        {
+          "question": "According to the 2021 census, what percentage of the Australian population identify as Aboriginal or Torres Strait Islander - 1.6%, 3.2% or 6.3%?",
+          "answer": "3.2%"
+        },
+        {
+          "question": "What preacher, inventor and author is sometimes referred to as the Australian Leonardo da Vinci? ",
+          "answer": "David Unaipon"
+        },
+        {
+          "question": "The Yankunytjatjara and Pitjantjatjara people are the traditional owners of what national park? ",
+          "answer": "Uluru-Kata Tjuta National Park"
+        },
+        {
+          "question": "Which of these places' names is not derived from Aboriginal language - Canberra, Geelong, Dubbo or Bendigo? ",
+          "answer": "Bendigo"
+        }
+      ]
+    },
+    {
+      "name": "Measurements",
+      "description": "Ask twice, answer once.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "To the nearest whole number, how many kilograms is a stone?",
+          "answer": "6 (6.35kg)"
+        },
+        {
+          "question": "Is a marine chronometer used to measure latitude or longitude?",
+          "answer": "Longitude"
+        },
+        {
+          "question": "A radian is an SI unit used to measure what?",
+          "answer": "Angles"
+        },
+        {
+          "question": "The term horsepower was introduced in the 18th century when comparing the power of draft horses to what new machine?",
+          "answer": "Steam engine"
+        },
+        {
+          "question": "A decimal numeral system is based on ten numbers; how many is a vigesimal system based on?",
+          "answer": "20"
+        }
+      ]
+    },
+    {
+      "name": "Furniture",
+      "description": "Things we sit on, things we eat off.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What piece of furniture takes its name from the empire that controlled much of Southeast Europe, Western Asia and Northern Africa between the 14th and early 20th centuries?",
+          "answer": "Ottoman"
+        },
+        {
+          "question": "Mary and Grant Featherstone are known for their furniture design in what style?",
+          "answer": "Mid-century modern"
+        },
+        {
+          "question": "What piece of furniture did Clint Eastwood bizarrely address his speech to at the 2012 Republican National Convention?",
+          "answer": "A chair"
+        },
+        {
+          "question": "Which of the following is not a product at IKEA - Kleppstad, Grimsby or Stjärna?",
+          "answer": "Stjärna (it means star)"
+        },
+        {
+          "question": "What is the defining feature of a Murphy bed?",
+          "answer": "It is hinged at one end to store vertically against the wall or inside a closet or cabinet."
+        }
+      ]
+    },
+    {
+      "name": "Not the Main Character",
+      "description": "Given a list of supporting characters, can you name the main character?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Xander Harris, Willow Rosenburg, Cordelia Chase, Rupert Giles",
+          "answer": "Buffy (Buffy and the Vampire Slayer)"
+        },
+        {
+          "question": "Kim Wexler, Mike Ehrmantraut, Howard Hamlin, Nacho Varga",
+          "answer": "Jimmy McGill / Saul Goodman (Better Call Saul)"
+        },
+        {
+          "question": "Samantha Jones, Miranda Hobbes, Charlotte York, Mr. Big",
+          "answer": "Carrie Bradshaw (Sex and the City)"
+        },
+        {
+          "question": "Peggy Olson, Pete Campbell, Joan Harris, Roger Sterling",
+          "answer": "Don Draper (Mad Men)"
+        },
+        {
+          "question": "Jack Donaghy, Tracy Jordan, Kenneth Parcell, Jenna Maroney",
+          "answer": "Liz Lemon (30 Rock)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00265",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Winter Warmers",
+      "description": "It’s getting cold in herre! (so cold!)\nSo put on all your clothes.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Scotch whiskies are traditionally aged in barrels made of what kind of wood?",
+          "answer": "Oak"
+        },
+        {
+          "question": "Which apparel brand known for its puffer jackets is named after the “coldest, most unforgiving side of a mountain”?",
+          "answer": "The North Face"
+        },
+        {
+          "question": "Which of these countries consumes the most tea per person globally: the United Kingdom, Türkiye or Morocco?",
+          "answer": "Türkiye (On average, each person drinks 3.16kg of tea annually)"
+        },
+        {
+          "question": "What are the three key ingredients of the American camping snack s’mores?",
+          "answer": "Chocolate, toasted marshmallows, and plain biscuits (traditionally graham crackers)"
+        },
+        {
+          "question": "More than 80% of the world’s superfine wool is produced in Australia, mainly by which breed of sheep?",
+          "answer": "Merino"
+        }
+      ]
+    },
+    {
+      "name": "Talk Talk",
+      "description": "We’ve got some Chatty Cathys over here.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which Aussie comedian ended his 2000s talk/variety show with the signature sign-off \"Say hi to your Mum for me\"?",
+          "answer": "Rove McManus"
+        },
+        {
+          "question": "Launched in 1998, which line of fuzzy robotic toys spoke gibberish at first but supposedly “learned” your language the more you interacted with it?",
+          "answer": "Furby"
+        },
+        {
+          "question": "Which British actor and former sitcom star began her 2019 Oscar acceptance speech by saying \"It's genuinely quite stressful, this is hilarious! I've got an Oscar!\"?",
+          "answer": "Olivia Colman"
+        },
+        {
+          "question": "What word beginning with F refers to a deliberately prolonged debate or series of speeches in a legislative body, usually to delay or prevent a vote?",
+          "answer": "Filibuster"
+        },
+        {
+          "question": "Languages and dialects are labelled rhotic or non-rhotic based on how speakers pronounce which letter?",
+          "answer": "R"
+        }
+      ]
+    },
+    {
+      "name": "Dance Class",
+      "description": "We drop some instructional lyrics; you name the associated dance craze. (Following the steps is optional, but it might help jog your memory…)",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "You put your right foot in, you put your right foot out \n(~1826)",
+          "answer": "The Hokey Pokey (also called the Hokey Cokey)"
+        },
+        {
+          "question": "It’s just a jump to the left, and then a step to the right \n(1973)",
+          "answer": "The Time Warp (from Rocky Horror Picture Show)"
+        },
+        {
+          "question": "You gotta swing your hips now, come on, baby, jump up, jump back\n(1962/1988)",
+          "answer": "The Loco-Motion (by Little Eva and then Kylie Minogue, who re-recorded her 1987 debut single ‘Locomotion’)"
+        },
+        {
+          "question": "Right foot let’s stomp, left foot let’s stomp, cha cha real smooth \n(1998)",
+          "answer": "The Cha Cha Slide (by DJ Casper aka Mr C The Slide Man)"
+        },
+        {
+          "question": "You gotta punch, then crank back three times from left to right \n(2007)",
+          "answer": "The Soulja Boy (from Soulja Boy’s “Crank That (Soulja Boy)”)"
+        }
+      ]
+    },
+    {
+      "name": "School Book Fair",
+      "description": "100 years of childhood faves.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which iconic detective was created in 1930 by *Hardy Boys* publisher Edward Stratemeyer to appeal to girls?",
+          "answer": "Nancy Drew"
+        },
+        {
+          "question": "Which of the four Pevensie children is the first to visit Narnia in *The Lion, The Witch & The Wardrobe*: Edmund, Lucy, Susan, or Peter?",
+          "answer": "Lucy"
+        },
+        {
+          "question": "Paul Jennings turned many of his short stories into classic episodes of which live-action TV series?",
+          "answer": "Round The Twist"
+        },
+        {
+          "question": "Rick Riordan’s literary hero Perseus “Percy” Jackson is the demigod son of which Greek deity?",
+          "answer": "Poseidon"
+        },
+        {
+          "question": "In *Possum Magic*, what cures little Hush’s invisibility?",
+          "answer": "Eating Australian foods (Vegemite sandwich, lamingtons, pavlova)"
+        }
+      ]
+    },
+    {
+      "name": "City by Building",
+      "description": "We give you a famous building. You tell us the city it’s in. (We'll give you the city's first letter as a clue.)",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Flinders Street Station (M)",
+          "answer": "Melbourne (Australia)"
+        },
+        {
+          "question": "Marina Bay Sands (S)",
+          "answer": "Singapore (Singapore)"
+        },
+        {
+          "question": "Taj Mahal (A)",
+          "answer": "Agra (India)"
+        },
+        {
+          "question": "Space Needle (S)",
+          "answer": "Seattle (United States)"
+        },
+        {
+          "question": "The Alhambra (G)",
+          "answer": "Granada (Spain)"
+        }
+      ]
+    }
+  ]
+}

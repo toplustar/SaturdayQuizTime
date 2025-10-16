@@ -1,0 +1,144 @@
+{
+  "id": "00230",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Go Fish",
+      "color": "blue",
+      "description": "It’s time to scale up.",
+      "questions": [
+        {
+          "question": "What “fishy” term was popularised in 1807 when English polemicist William Cobbett told a story of having used a strong-smelling smoked fish to divert and distract hounds from chasing a rabbit?",
+          "answer": "Red herring"
+        },
+        {
+          "question": "Which Australian sporting legend is also known as “The (Great White) Shark”?",
+          "answer": "Greg Norman"
+        },
+        {
+          "question": "Tiger, Dusky and Southern Sand are all types of what fish species?",
+          "answer": "Flathead"
+        },
+        {
+          "question": "In Ernest Hemingway's novel *The Old Man and the Sea*, the ageing fisherman Santiago struggles to catch a giant fish of what species - marlin, swordfish or halibut?",
+          "answer": "Marlin"
+        },
+        {
+          "question": "Some fish, like the Atlantic salmon, are anadromous, which means what?",
+          "answer": "They have a migratory life cycle including time in both fresh and saltwater."
+        }
+      ]
+    },
+    {
+      "name": "Moustaches",
+      "color": "pink",
+      "description": "The hairiest season of the year.",
+      "guest": "Guest category from the Movember team. Raise funds, save lives.",
+      "questions": [
+        {
+          "question": "A small primate native to South America and known for their distinctive moustache, is the Emperor what?",
+          "answer": "Tamarin"
+        },
+        {
+          "question": "In a deck of cards, who is the only non-moustached king?",
+          "answer": "King of Hearts"
+        },
+        {
+          "question": "Famous for his moustache, Tom Selleck is best known for portraying a private investigator in which 1980s television series?",
+          "answer": "Magnum P.I."
+        },
+        {
+          "question": "Set in 2010, the current world record for the longest moustache belongs to India’s Ram Singh Chauhan. Roughly how long is it - 2 metres, 4 metres or 6 metres?",
+          "answer": "4 metres (4.29m)"
+        },
+        {
+          "question": "Match these four moustache styles (*pencil*, *walrus*, *horseshoe*, *chevron*) to the following famous people: Hulk Hogan, Clark Gable, Freddie Mercury and David Boon.",
+          "answer": "Pencil:\nClark Cable\n\nWalrus:\nDavid Boon\n\nHorseshoe:\nHulk Hogan\n\nChevron:\nFreddie Mercury"
+        }
+      ]
+    },
+    {
+      "name": "Out Of Order",
+      "color": "green",
+      "description": "Put the following in the correct order as specified.",
+      "guest": "Want more sorting action? Play our new game Out of Order, available in this week’s edition.",
+      "questions": [
+        {
+          "question": "Taxonomic ranks (most to least specific): Family, Order, Genus",
+          "answer": "Genus, Family, Order"
+        },
+        {
+          "question": "Geological periods (oldest to most recent): Cretaceous, Triassic, Jurassic ",
+          "answer": "Triassic, Jurassic, Cretaceous"
+        },
+        {
+          "question": "Rocks on the Mohs Scale (softest to hardest): Topaz, Talc, Quartz",
+          "answer": "Talc, Quartz, Topaz"
+        },
+        {
+          "question": "Wind conditions on the Beaufort Scale (lowest to highest wind speed): Storm, Gale, Hurricane",
+          "answer": "Gale, Storm, Hurricane"
+        },
+        {
+          "question": "Acids based on pH (least to most acidic): Gastric acid, Black coffee, Orange juice",
+          "answer": "Black coffee, Orange juice, Gastric acid"
+        }
+      ]
+    },
+    {
+      "name": "Famous Phone Calls",
+      "color": "yellow",
+      "description": "No, YOU hang up!",
+      "questions": [
+        {
+          "question": "A phone call to the police by American security guard Frank Wills on June 17, 1972 at 1:47am regarding a break-in at his place of work kicked off what political scandal?",
+          "answer": "Watergate"
+        },
+        {
+          "question": "UK paper The Sunday Mirror caused a scandal in 1993 when they published the transcript of a saucy six-minute telephone call made between which two high-profile individuals when they were both married to other people?",
+          "answer": "Prince Charles & Camilla Parker-Bowles"
+        },
+        {
+          "question": "What is the next line in the iconic phone speech Liam Neeson gives in the 2009 film *Taken*: “I don't know who you are. I don't know what you want. If you are looking for ransom, I can tell you I don't have money.”?",
+          "answer": "But what I do have are a very particular set of skills."
+        },
+        {
+          "question": "In 2007, Rod Baber reached the summit of Mount Everest and broke the record for the highest mobile phone call ever made using a phone manufactured by which tech company? ",
+          "answer": "Motorola"
+        },
+        {
+          "question": "Established in 1963, the Moscow–Washington hotline is often depicted in popular culture as what colour telephone?",
+          "answer": "Red"
+        }
+      ]
+    },
+    {
+      "name": "Abbreviations",
+      "color": "beige",
+      "description": "Can you guess what the letter in each of these abbreviations stand for?",
+      "questions": [
+        {
+          "question": "M in IMF",
+          "answer": "Monetary (International Monetary Fund)"
+        },
+        {
+          "question": "S in NASCAR",
+          "answer": "Stock (National Association for Stock Car Racing)"
+        },
+        {
+          "question": "E in OPEC",
+          "answer": "Exporting (Organisation of Petroleum-Exporting Countries)"
+        },
+        {
+          "question": "C in UNESCO",
+          "answer": "Cultural (United Nations Educational, Scientific and Cultural Organisation)"
+        },
+        {
+          "question": "I in CSIRO",
+          "answer": "Industrial (Commonwealth Scientific and Industrial Research Organisation)"
+        }
+      ]
+    }
+  ],
+  "shoutouts": "Thanks to Movember for their guest category on all things moustaches today. [Raise funds, save lives. movember.com/donate](https://au.movember.com/donate)."
+}

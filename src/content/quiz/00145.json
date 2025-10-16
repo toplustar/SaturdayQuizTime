@@ -1,0 +1,142 @@
+{
+  "id": "00145",
+  "color": "gold",
+  "shoutouts": "Shoutout to Ibba and Jen getting married today!",
+  "categories": [
+    {
+      "name": "Fools",
+      "description": "If you don’t know a fool you could be the fool.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What proverb beginning with the word “fools” refers to inexperienced people jumping into situations that wiser, more experienced people avoid?",
+          "answer": "Fools rush in where angels fear to tread"
+        },
+        {
+          "question": "Nick Bottom is one of the fools in what Shakespeare play?",
+          "answer": "A Midsummer Night's Dream"
+        },
+        {
+          "question": "What iron sulfide mineral beginning with the letter P is also known as fool’s gold?",
+          "answer": "Pyrite"
+        },
+        {
+          "question": "On 1st April 2004, what product launch from a major tech company was considered by many people to be a hoax?",
+          "answer": "Gmail from Google (people thought the storage capabilities couldn’t be true)"
+        },
+        {
+          "question": "“Fly, you fools!” is a famous film quote from what fictional character?",
+          "answer": "Gandalf"
+        }
+      ]
+    },
+    {
+      "name": "Restaurants",
+      "description": "Cooking at home is overrated.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Wahlburgers is a burger chain owned by what actor and his brothers?",
+          "answer": "Mark Wahlberg"
+        },
+        {
+          "question": "How many Australian restaurants have Michelin stars?",
+          "answer": "0"
+        },
+        {
+          "question": "What is the name of the diner the Seinfeld gang most often frequents in the tv show?",
+          "answer": "Monk's Café"
+        },
+        {
+          "question": "In what Italian city would you find the restaurant Osteria Francescana?",
+          "answer": "Modena"
+        },
+        {
+          "question": "What is the practice of ordering individual dishes from a menu, rather than receiving a set menu, called?",
+          "answer": "À la carte"
+        }
+      ]
+    },
+    {
+      "name": "Organisations",
+      "description": "Who needs family when you have organisations.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What number article of NATO’s North Atlantic Treaty states that *an attack against one Ally is considered as an attack against all Allies?*",
+          "answer": "Article 5"
+        },
+        {
+          "question": "Which Australian organisation created a six-tiered cake for the wedding of Princess Elizabeth and Philip Mountbatten in 1947?",
+          "answer": "CWA (Country Women’s Association)"
+        },
+        {
+          "question": "Pepper Potts is the CEO of what fictional organisation?",
+          "answer": "Stark Industries"
+        },
+        {
+          "question": "The organisation UEFA functions in what area - food, finance or football?",
+          "answer": "Football (UEFA stands for the Union of European Football Associations and governs football/soccer in Europe)"
+        },
+        {
+          "question": "Which international organisation’s logo features the Rod of Asclepius from Greek mythology? ",
+          "answer": "WHO"
+        }
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "description": "The robots are taking over.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What is the name of the computer with a human personality in 2001: A Space Odyssey?",
+          "answer": "HAL (Hal 9000)"
+        },
+        {
+          "question": "What is the name of the chatbot language model launched by OpenAI in November 2022?",
+          "answer": "ChatGPT"
+        },
+        {
+          "question": "In 1997, an IBM program named Deep Blue was the first computer to do what?",
+          "answer": "Win a game of chess against a reigning world champion"
+        },
+        {
+          "question": "In 1950, which English mathematician published a paper asking, “Can machines think?”?",
+          "answer": "Alan Turing"
+        },
+        {
+          "question": "Skynet is a fictional artificial intelligence system that is the antagonistic force of what film franchise?",
+          "answer": "Terminator"
+        }
+      ]
+    },
+    {
+      "name": "Spin-Offs",
+      "description": "Can you name the original television show from the subsequent spin-offs?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Frasier",
+          "answer": "Cheers"
+        },
+        {
+          "question": "Better Call Saul",
+          "answer": "Breaking Bad"
+        },
+        {
+          "question": "Angel",
+          "answer": "Buffy the Vampire Slayer"
+        },
+        {
+          "question": "Torchwood",
+          "answer": "Doctor Who"
+        },
+        {
+          "question": "Daria",
+          "answer": "Beavis and Butt-head"
+        }
+      ]
+    }
+  ]
+}

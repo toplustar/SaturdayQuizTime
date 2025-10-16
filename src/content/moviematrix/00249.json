@@ -1,0 +1,36 @@
+{
+  "id": "00249",
+  "start_sequence": "d-bc-da-b-c-a-b-d-cd-c-a-ab",
+  "movies": [
+    {
+      "title": "Crazy Rich Asians",
+      "year": 2018
+    },
+    {
+      "title": "Gone Girl",
+      "year": 2014
+    },
+    {
+      "title": "Pride & Prejudice",
+      "year": 2005
+    },
+    {
+      "title": "Persuasion",
+      "year": 2022
+    }
+  ],
+  "tiles": [
+    "Henry Golding",
+    "Singapore",
+    "Constance Wu",
+    "Based on a 2010s Novel",
+    "Ben Affleck",
+    "Disappearance",
+    "Rosamund Pike",
+    "Keira Knightley",
+    "Carey Mulligan",
+    "Jane Austen novel",
+    "Dakota Johnson",
+    "Released in 2020s"
+  ]
+}

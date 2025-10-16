@@ -1,0 +1,45 @@
+{
+  "id": "00238",
+  "start_sequence": [
+    17, 23, 10, 7, 4, 25, 16, 13, 15, 22, 18, 2, 19, 11, 24, 21, 14, 20, 1, 5,
+    9, 6, 8, 3, 12
+  ],
+  "theme": "You've Got a Bone to Pick",
+  "entries": [
+    "Sternum",
+    "Humerus",
+    "Tibia",
+    "Ulna",
+    "Metatarsals",
+    "Patella",
+    "Mandible",
+    "Coccyx"
+  ],
+  "tiles": [
+    "st",
+    "ern",
+    "um",
+    "hu",
+    "mer",
+    "us",
+    "tib",
+    "ia",
+    "ul",
+    "na",
+    "me",
+    "ta",
+    "ta",
+    "rs",
+    "als",
+    "pat",
+    "el",
+    "la",
+    "ma",
+    "nd",
+    "ib",
+    "le",
+    "co",
+    "cc",
+    "yx"
+  ]
+}

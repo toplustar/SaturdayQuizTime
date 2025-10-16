@@ -1,0 +1,12 @@
+---
+import type { ComponentProps } from "astro/types";
+import CryptexVue from "./cryptex.vue";
+
+type Props = ComponentProps<typeof CryptexVue>;
+---
+
+<CryptexVue {...Astro.props} client:only="vue">
+  <slot name="fallback" slot="fallback" />
+  <slot name="help" slot="help" />
+  <slot name="disclaimer" slot="disclaimer" />
+</CryptexVue>

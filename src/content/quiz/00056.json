@@ -1,0 +1,141 @@
+{
+  "id": "00056",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Cheese",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What cheese is traditionally used in a caprese salad?",
+          "answer": "Mozzarella"
+        },
+        {
+          "question": "In Wallace & Gromit, what type of cheese is Wallace's favourite?",
+          "answer": "Wensleydale"
+        },
+        {
+          "question": "Manchego cheese is made from the milk of what animal?",
+          "answer": "Sheep"
+        },
+        {
+          "answer": "The Netherlands",
+          "question": "Edam cheese originated in what country?"
+        },
+        {
+          "question": "Cultures of the mold Penicillium are used to make what variety of cheeses?",
+          "answer": "Blue cheese"
+        }
+      ],
+      "description": "We came up with a clever description but removed it as it was too cheesy."
+    },
+    {
+      "name": "Conspiracy Theories",
+      "description": "There's a microchip in this quiz somewhere.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Founded in Bavaria, Germany in 1776, what group is believed by many to secretly rule the world?",
+          "answer": "Illuminati"
+        },
+        {
+          "question": "Comet Ping Pong is a Washington D.C. restaurant that was at the centre of what 2016 conspiracy theory?",
+          "answer": "Pizzagate"
+        },
+        {
+          "question": "Halley's Comet was named after Edmond Halley, an English astronomer, geophysicist, mathematician, meteorologist, and physicist who also believed the Earth was what?",
+          "answer": "Hollow"
+        },
+        {
+          "question": "Some conspiracy theorists believe AIDS was created by what American organisation?",
+          "answer": "CIA"
+        },
+        {
+          "question": "What famous film director allegedly staged and directed the moon landing?",
+          "answer": "Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "2000s hits",
+      "color": "pink",
+      "description": "Can you name the artist or title from the opening lyrics of these 2000s hits?",
+      "questions": [
+        {
+          "question": "One, two, three!\nMy baby don’t mess around\nBecause she loves me so\nThis I know fo sho!",
+          "answer": "Outkast - Hey Ya!"
+        },
+        {
+          "question": "I didn’t mean it when I said I didn’t love you so\nI shoulda held on tight, I never shoulda let you go\nI didn’t know nothing, I was stupid, I was foolish\nI was lying to myself",
+          "answer": "Mariah Carey - We Belong Together"
+        },
+        {
+          "question": "Never made it as a wise man\nI couldn’t cut it as a poor man stealing\nTired of living like a blind man\nI’m sick of sight without a sense of feeling",
+          "answer": "Nickelback - How You Remind Me"
+        },
+        {
+          "question": "I remember when\nI remember, I remember when I lost my mind\nThere was something so pleasant about that place\nEven your emotions have an echo in so much space",
+          "answer": "Gnarls Barkley - Crazy"
+        },
+        {
+          "question": "Wake up in the mornin' feelin' like P Diddy\nGrab my glasses, I'm out the door, I'm gonna hit this city\nBefore I leave, brush my teeth with a bottle of Jack\n'Cause when I leave for the night, I ain't comin' back",
+          "answer": "Kesha - Tik Tok"
+        }
+      ]
+    },
+    {
+      "name": "Months",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "How many months are named after Roman rulers?",
+          "answer": "2 (July & August)"
+        },
+        {
+          "question": "What is the only month that is also a word in the NATO phonetic alphabet?",
+          "answer": "November"
+        },
+        {
+          "question": "In the TV series The Handmaid's Tale what is Offred's real name?",
+          "answer": "June"
+        },
+        {
+          "question": "Muharram, Ramadān and Rajab are all months in what calendar?",
+          "answer": "Islamic calendar"
+        },
+        {
+          "question": "In the 1984 novel The Hunt for Red October, what is Red October?",
+          "answer": "A nuclear submarine"
+        }
+      ],
+      "description": "Tell us again why October is not the 8th month of the year."
+    },
+    {
+      "name": "Star Signs",
+      "description": "Quickfire time: can you name the star sign based on its zodiac symbol?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Scales",
+          "answer": "Libra"
+        },
+        {
+          "question": "Ram",
+          "answer": "Aries"
+        },
+        {
+          "question": "Archer",
+          "answer": "Sagittarius"
+        },
+        {
+          "question": "Maiden",
+          "answer": "Virgo"
+        },
+        {
+          "question": "Twins",
+          "answer": "Gemini"
+        }
+      ]
+    }
+  ]
+}

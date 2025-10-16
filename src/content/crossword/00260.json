@@ -1,0 +1,112 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["T", "H", "A", "W", "S", "#", "J", "P", "G"],
+    ["R", "A", "T", "I", "O", "N", "A", "L", "E"],
+    ["I", "V", "A", "N", "A", "#", "Y", "E", "T"],
+    ["P", "E", "T", "E", "R", "#", "J", "A", "W"],
+    ["L", "O", "R", "D", "E", "#", "A", "S", "I"],
+    ["E", "N", "O", "#", "D", "#", "Y", "E", "S"],
+    ["J", "E", "T", "#", "#", "#", "S", "S", "E"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Ava Vu",
+  "author_id": "@ava-vu",
+  "puzzle": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 6
+      },
+      7,
+      8
+    ],
+    [9, 0, 0, 0, 0, 0, 0, 0, 0],
+    [10, 0, 0, 0, 0, "#", 11, 0, 0],
+    [
+      12,
+      0,
+      0,
+      0,
+      0,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 13
+      },
+      0,
+      0
+    ],
+    [14, 0, 0, 0, 0, "#", 15, 0, 0],
+    [16, 0, 0, "#", 0, "#", 17, 0, 0],
+    [
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 18
+      },
+      0,
+      0,
+      "#",
+      "#",
+      "#",
+      19,
+      0,
+      0
+    ]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "JJJ",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [
+        1,
+        "Nationwide radio station ... or an appropriate name for this puzzle given the circled letters (6,1)"
+      ],
+      [2, "\"Here, I've got too many anyway\" (4,3)"],
+      [3, "Briskly, to equestrians (2,1,4)"],
+      [4, "___ and dined"],
+      [5, "Flew high"],
+      [6, "Appropriately named subsidiary of Just Jeans (3,4)"],
+      [7, "Tickles pink"],
+      [8, "Smarten up (3,4)"]
+    ],
+    "Across": [
+      [1, "Takes the chicken out of the freezer, for example"],
+      [6, "Alternative to .png"],
+      [9, "Underlying reason"],
+      [10, "The first of many Mrs. Trumps"],
+      [11, "\"Are we there ___?\""],
+      [
+        12,
+        "___ Dutton, the first federal opposition leader to lose their seat"
+      ],
+      [13, "Skull part"],
+      [14, "Kiwi singer-songwriter of \"Ribs\" and \"Royals\""],
+      [15, "\"Do ___ say, not ___ do\" (2,1)"],
+      [16, "*Ambient 1: Music for Airports* composer Brian"],
+      [17, "\"Correctamundo!\""],
+      [18, "Shade of black"],
+      [19, "Opposite of NNW"]
+    ]
+  },
+  "id": "00260"
+}

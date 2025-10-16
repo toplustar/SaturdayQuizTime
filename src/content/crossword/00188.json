@@ -1,0 +1,299 @@
+{
+  "id": "00188",
+  "copyright": "2023",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "origin": "CrossFire encoder v1",
+  "title": "Cold as Ice",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "solution": [
+    ["C", "A", "F", "#", "S", "K", "E", "W", "#", "O", "B", "V", "S", "#", "#"],
+    ["B", "R", "U", "C", "E", "L", "E", "E", "#", "C", "O", "O", "E", "E", "#"],
+    ["R", "O", "L", "L", "C", "A", "L", "L", "#", "T", "O", "L", "E", "D", "O"],
+    ["#", "#", "M", "A", "R", "Y", "#", "C", "O", "O", "K", "#", "T", "E", "A"],
+    ["A", "F", "I", "R", "E", "#", "S", "H", "O", "P", "F", "R", "O", "N", "T"],
+    ["N", "A", "N", "E", "T", "T", "E", "#", "P", "I", "A", "F", "#", "#", "#"],
+    ["D", "R", "A", "T", "#", "H", "E", "N", "#", "#", "I", "K", "N", "O", "W"],
+    ["E", "S", "T", "#", "M", "A", "N", "O", "W", "A", "R", "#", "E", "R", "A"],
+    ["S", "I", "E", "V", "E", "#", "#", "W", "A", "P", "#", "S", "W", "A", "G"],
+    ["#", "#", "#", "W", "E", "S", "T", "#", "R", "U", "S", "H", "I", "N", "G"],
+    ["W", "O", "R", "S", "T", "C", "A", "S", "E", "#", "T", "O", "N", "G", "A"],
+    ["E", "P", "I", "#", "C", "A", "R", "T", "#", "D", "O", "N", "T", "#", "#"],
+    ["B", "U", "S", "T", "U", "P", "#", "A", "C", "O", "L", "D", "O", "N", "E"],
+    ["#", "S", "K", "A", "T", "E", "#", "R", "O", "D", "E", "A", "W", "A", "Y"],
+    ["#", "#", "S", "U", "E", "S", "#", "C", "M", "O", "N", "#", "N", "Y", "E"]
+  ],
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, 7, "#", 8, 9, 10, 11, "#", "#"],
+    [12, 0, 0, 13, 0, 0, 0, 0, "#", 14, 0, 0, 0, 15, "#"],
+    [
+      16,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      "#",
+      17,
+      0,
+      0,
+      0,
+      0,
+      18
+    ],
+    ["#", "#", 19, 0, 0, 0, "#", 20, 21, 0, 0, "#", 22, 0, 0],
+    [
+      23,
+      24,
+      0,
+      0,
+      0,
+      "#",
+      25,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 26
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      }
+    ],
+    [27, 0, 0, 0, 0, 28, 0, "#", 29, 0, 0, 0, "#", "#", "#"],
+    [30, 0, 0, 0, "#", 31, 0, 32, "#", "#", 33, 0, 34, 35, 36],
+    [
+      37,
+      0,
+      0,
+      "#",
+      38,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 39
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 40
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      "#",
+      41,
+      0,
+      0
+    ],
+    [42, 0, 0, 43, 0, "#", "#", 44, 0, 0, "#", 45, 0, 0, 0],
+    ["#", "#", "#", 46, 0, 47, 48, "#", 49, 0, 50, 0, 0, 0, 0],
+    [
+      51,
+      52,
+      53,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 54
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      "#",
+      55,
+      0,
+      0,
+      0,
+      0
+    ],
+    [56, 0, 0, "#", 57, 0, 0, 0, "#", 58, 0, 0, 0, "#", "#"],
+    [59, 0, 0, 60, 0, 0, "#", 61, 62, 0, 0, 0, 0, 63, 64],
+    ["#", 65, 0, 0, 0, 0, "#", 66, 0, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 67, 0, 0, 0, "#", 68, 0, 0, 0, "#", 69, 0, 0]
+  ],
+  "intro": "Today's theme: Time to chill.",
+  "block": "#",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "Airport code for Australian MPs"],
+      [2, "*Twilight* character portrayed by Michael Sheen"],
+      [3, "Mercury ___ (explosive)"],
+      [
+        4,
+        "Answer to the riddle \"What is too much fun for one, enough for two, and means nothing to three?\""
+      ],
+      [5, "NBA star Thompson"],
+      [6, "Budj Bim ___ Traps, world heritage site located in Victoria"],
+      [7, "Actress Raquel of *Fantastic Voyage* and *One Million Years B.C.*"],
+      [8, "Tentacled sea creatures"],
+      [9, "Event frequently held by Scholastic (4,4)"],
+      [10, "Magazine cover abbr"],
+      [11, "Deal with (3,2)"],
+      [13, "Shade of red"],
+      [15, "Biblical garden"],
+      [18, "Nutri-Grain ingredient"],
+      [21, "Alley ___"],
+      [23, "World's longest mountain range"],
+      [24, "Modern Persian language"],
+      [25, "Word displayed underneath a Facebook message, back in the day"],
+      [26, "1960s U.S. attorney general who served under his brother: Abbr."],
+      [28, "Lil Wayne's *___ Carter III*"],
+      [32, "The second best time to plant a tree, according to a proverb"],
+      [
+        34,
+        "Like many a main character in \"fish out of water\" stories (3,2,4)"
+      ],
+      [35, "Borneo resident, informally"],
+      [36, "When doubled, a city in the Riverina region of New South Wales"],
+      [38, "Charming first encounter in a romantic comedy (4,4)"],
+      [39, "Singer Jessica or author Ruth"],
+      [40, "Simpson's character whose last name is Nahasapeemapetilon"],
+      [43, "Combis and Beetles, for short"],
+      [
+        45,
+        "Producer Rhimes, creative force behind *Grey's Anatomy* and *Scandal*"
+      ],
+      [47, "Scenic views, for short"],
+      [
+        48,
+        "Lydia ___, fictional composer and conductor portrayed by Cate Blanchett"
+      ],
+      [50, "Like many items in the British Museum"],
+      [51, "Surf spot?"],
+      [52, "A real piece of work?"],
+      [53, "Something you might be willing to take"],
+      [54, "Aussie fast bowler Mitchell"],
+      [
+        58,
+        "Extinct flightless bird that was endemic to the island of Mauritius"
+      ],
+      [60, "Letter after Sigma"],
+      [62, "Common URL ender"],
+      [63, "\"No\" vote"],
+      [64, "Some footy fans only have one"]
+    ],
+    "Across": [
+      [1, "Half-___ (coffee order)"],
+      [4, "Distort"],
+      [8, "\"Well, yeah!\", in a text"],
+      [12, "Actor who popularised the one-inch punch (5,3)"],
+      [14, "Outback cry"],
+      [16, "Ritual that may feature a lot of presents? (4,4)"],
+      [17, "Spanish ancient city"],
+      [19, "Tasmania's Danish Queen"],
+      [20, "Compete on MasterChef, say"],
+      [22, "What might be \"spilled\" when revealing 4-Down"],
+      [23, "Lit"],
+      [25, "Place for a window display"],
+      [27, "Award-winning Hannah Gadsby live comedy performance"],
+      [29, "\"La Vie en Rose\" singer Édith"],
+      [30, "\"Darn!\""],
+      [31, "Buck's partner"],
+      [33, "\"You're preaching to the choir!\" (1,4)"],
+      [37, "Abbreviation often seen on logos"],
+      [
+        38,
+        "Portuguese ___ ___ ___, jellyfish named for its resemblance to a sailling warship (3-2-3)"
+      ],
+      [41, "The Open ___, current period in professional tennis"],
+      [42, "Strainer"],
+      [44, "2020 hit for Cardi B and Megan Thee Stallion"],
+      [45, "Portable sleeping unit"],
+      [46, "___ End, London's theatre district"],
+      [49, "Getting a move on"],
+      [51, "Like some scenarios (5,4)"],
+      [55, "Country in the Pacific Ocean consisting around 170 islands"],
+      [56, "Prefix with centre or pen"],
+      [57, "What Americans call a trolley"],
+      [58, "Simple Minds' \"___ You (Forget About Me)\""],
+      [59, "Serious stoush (4-2)"],
+      [
+        61,
+        "Something you can crack open, or what this puzzle's circled words can be? (1,4,3)"
+      ],
+      [65, "Move like Aussie Olympic gold medallist Keegan Palmer, perhaps"],
+      [66, "Departed, like Gandalf on Shadowfax (4,4)"],
+      [67, "Takes legal action"],
+      [68, "___ Aussie ___!"],
+      [69, "EOY date"]
+    ]
+  }
+}

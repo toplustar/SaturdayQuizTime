@@ -1,0 +1,30 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import CheckoutComplete from "~/lib/gift/components/checkout_complete.vue";
+import { link } from "astro-typed-links/link";
+
+const session_id = Astro.url.searchParams.get("session_id");
+if (!session_id) {
+  return Astro.redirect(link("/"), 302);
+}
+---
+
+<Layout title="Thanks for purchasing a gift subscription">
+  <main>
+    <div
+      class="page border-box flex flex-col items-center justify-center p-4 font-body font-normal text-foreground"
+    >
+      <div class="mx-auto pb-12 text-center">
+        <div class="lg:px-8">
+          <h1 class="m-0 mt-4 text-center font-heading text-4xl lg:text-7xl">
+            Thanks for purchasing a<br />gift subscription.
+          </h1>
+          <h2 class="mt-5">
+            Share or copy the link below to send the gift to your recipient.
+          </h2>
+        </div>
+        <CheckoutComplete {session_id} client:load />
+      </div>
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,20 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import Hero from "~/lib/content/components/homepage/hero.astro";
+import Features from "~/lib/content/components/homepage/features.astro";
+import Included from "~/lib/content/components/homepage/included.astro";
+import Testimonials from "~/lib/content/components/homepage/testimonials.astro";
+---
+
+<Layout
+  title="Saturday Quiz Time - The best way to start the weekend"
+  title_template={false}
+  description="A weekly 25 question quiz delivered to you via SMS every Saturday."
+>
+  <main>
+    <Hero />
+    <Features />
+    <Included />
+    <Testimonials />
+  </main>
+</Layout>

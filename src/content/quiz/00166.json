@@ -1,0 +1,141 @@
+{
+  "id": "00166",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Geography",
+      "description": "Earth, it’s the place to be.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What is the only continent to span all four hemispheres?",
+          "answer": "Africa"
+        },
+        {
+          "question": "Approximately what percentage of the world's population lives in the southern hemisphere: 13%, 27% or 45%?",
+          "answer": "13%"
+        },
+        {
+          "question": "What city, founded on the banks of the Barada River, is one of the oldest continuously inhabited cities in the world?",
+          "answer": "Damascus"
+        },
+        {
+          "question": "Mount Augustus (Burringurrah) is widely claimed to be the world's largest *what*?",
+          "answer": "Rock"
+        },
+        {
+          "question": "The Sargasso Sea is the only sea that doesn't have any what?",
+          "answer": "Coastline (land borders)"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "description": "A man, a plan, a canal: Panama!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The name of what type of tree contains the letter Q and all five vowels?",
+          "answer": "Sequoia"
+        },
+        {
+          "question": "The names of what two US states contain three sets of double letters?",
+          "answer": "Mississippi and Tennessee"
+        },
+        {
+          "question": "What three-letter suffix ends the most elements on the periodic table?",
+          "answer": "-ium "
+        },
+        {
+          "question": "What word can precede the words top, spoon and cloth to form three new words?",
+          "answer": "Table (Tabletop, tablespoon and tablecloth)"
+        },
+        {
+          "question": "What country has the longest name consisting of alternating vowels and consonants?",
+          "answer": "United Arab Emirates"
+        }
+      ]
+    },
+    {
+      "name": "National Names",
+      "description": "Based on a description can you guess the item with a nationality in its name?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "A multi-purpose tool initially used to open canned food and to maintain a service rifle.",
+          "answer": "Swiss Army Knife"
+        },
+        {
+          "question": "Decreasing-sized wooden figures that share a name with a Netflix series starring Natasha Lyonne.",
+          "answer": "Russian Dolls"
+        },
+        {
+          "question": "A board game for two to six players who attempt to move marbles from one corner to the other on a star-shaped board.",
+          "answer": "Chinese Checkers"
+        },
+        {
+          "question": "The art of tucking in a shirt at the front while leaving the back loose and untucked at the sides, popularised by Queer Eye’s Tan France. ",
+          "answer": "French Tuck"
+        },
+        {
+          "question": "A service that is more than a “full bikini” and less than a “Hollywood”.",
+          "answer": "Brazilian Wax"
+        }
+      ]
+    },
+    {
+      "name": "Girl Groups",
+      "description": "Yeah the girls!",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Released in 1996, what was the Spice Girls’ debut single?",
+          "answer": "Wannabe"
+        },
+        {
+          "question": "Blink is the portmanteau name of what girl group’s official fan club?",
+          "answer": "Blackpink"
+        },
+        {
+          "question": "Little Mix are the first and, to date, the only girl group to win what British reality TV music competition?",
+          "answer": "The X Factor"
+        },
+        {
+          "question": "What group began their musical career performing under the name Girl's Tyme?",
+          "answer": "Destiny's Child"
+        },
+        {
+          "question": "How many members were in the original lineup of the Pussycat Dolls?",
+          "answer": "6"
+        }
+      ]
+    },
+    {
+      "name": "90s Film Quotes",
+      "description": "Can you name the 90s films based on the following famous quotes?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "That wasn't flying. That was falling with style.",
+          "answer": "Toy Story (1995)"
+        },
+        {
+          "question": "Fear is the path to the dark side.",
+          "answer": "Star Wars - Episode I: The Phantom Menace (1999)"
+        },
+        {
+          "question": "Hasta La Vista, Baby.",
+          "answer": "Terminator 2 (1991)"
+        },
+        {
+          "question": "Your scientists were so preoccupied with whether or not they could that they didn't stop to think if they should.",
+          "answer": "Jurassic Park (1993)"
+        },
+        {
+          "question": "Mr. Hall, I was surfing the crimson wave. I had to haul ass to the ladies.",
+          "answer": "Clueless (1995)"
+        }
+      ]
+    }
+  ]
+}

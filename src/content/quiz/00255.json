@@ -1,0 +1,141 @@
+{
+  "id": "00255",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Mum’s The Word",
+      "color": "pink",
+      "description": "Ma culture > pop culture.",
+      "questions": [
+        {
+          "question": "On *Bluey*, what is the title character's mum's name?",
+          "answer": "Chilli"
+        },
+        {
+          "question": "Mother and daughter Donna and Sophie Sheridan are the central characters in which musical and film series?",
+          "answer": "*Mamma Mia*"
+        },
+        {
+          "question": "In Greek mythology, Jocasta was the mother *and* wife of which tragic figure and king of Thebes?",
+          "answer": "Oedipus"
+        },
+        {
+          "question": "Gaining notoriety for her record-setting pregnancy in 2009, Nadya Suleman was given what nickname by the media?",
+          "answer": "Octomom"
+        },
+        {
+          "question": "According to a 2016 song by Sunshine Coast band The Chats, what did their mum steal: their darts, thongs or stubbies?",
+          "answer": "Darts"
+        }
+      ]
+    },
+    {
+      "name": "Click Here",
+      "color": "purple",
+      "description": "Make it snappy.",
+      "questions": [
+        {
+          "question": "In military slang, what distance is a “klick”?",
+          "answer": "1km"
+        },
+        {
+          "question": "Finger-clicks feature prominently in the Vic Mizzy-composed theme for which iconic 1960s TV series?",
+          "answer": "The Addams Family"
+        },
+        {
+          "question": "In the 2006 movie *Click*, what device gives Adam Sandler’s character the ability to control time and reality?",
+          "answer": "A TV/universal remote"
+        },
+        {
+          "question": "Languages that use ‘click consonants’ are spoken primarily on which continent?",
+          "answer": "Africa"
+        },
+        {
+          "question": "Clickhole, a website that parodies clickbait news and viral content, was launched by which satirical newspaper in 2014?",
+          "answer": "The Onion"
+        }
+      ]
+    },
+    {
+      "name": "Salty Language",
+      "color": "blue",
+      "description": "From the description and the answer's initials, can you name the terms with nautical origins?",
+      "questions": [
+        {
+          "question": "Part of a naval leader's nickname and originally describing watered-down rum rations, this is now a general term for alcoholic drinks. \n(G)",
+          "answer": "Grog"
+        },
+        {
+          "question": "A stash of extra cash, named after the money raised from selling leftover fat or grease.\n(SF)",
+          "answer": "Slush fund"
+        },
+        {
+          "question": "A cask or fountain of drinking water kept on the ship’s deck, now a slang term for gossip or rumours.\n(S)",
+          "answer": "Scuttlebutt"
+        },
+        {
+          "question": "Meaning ‘in general’ or ‘broadly speaking’, this term originally referred to how a ship handles both sailing with and against the wind. \n(BAL)",
+          "answer": "By and large"
+        },
+        {
+          "question": "An order to stop talking, delivered to a ship’s crew at bedtime in the form of a high-pitched whistle.\n(PD)",
+          "answer": "Pipe down"
+        }
+      ]
+    },
+    {
+      "name": "Scale Mail",
+      "color": "green",
+      "description": "Reptiles with reputations.",
+      "questions": [
+        {
+          "question": "Named after one of the Indonesian islands to which it’s native, the biggest lizard species is a monitor known as the what dragon?",
+          "answer": "Komodo"
+        },
+        {
+          "question": "Which country boasts the highest number of native reptile species?",
+          "answer": "Australia"
+        },
+        {
+          "question": "Are rattlesnakes a type of cobra, asp, or viper?",
+          "answer": "Viper"
+        },
+        {
+          "question": "The largest living species of tortoise is found on which Pacific archipelago?",
+          "answer": "The Galápagos Islands"
+        },
+        {
+          "question": "The tuatara is a unique spiny reptile native only to which Southern Hemisphere country?",
+          "answer": "New Zealand"
+        }
+      ]
+    },
+    {
+      "name": "Niche Names",
+      "color": "orange",
+      "description": "Can you name the type of product these brands are best known for?",
+      "questions": [
+        {
+          "question": "Zippo",
+          "answer": "Lighters"
+        },
+        {
+          "question": "Montblanc",
+          "answer": "Pens"
+        },
+        {
+          "question": "Fiskars",
+          "answer": "Scissors"
+        },
+        {
+          "question": "Chemex",
+          "answer": "Coffee brewing equipment"
+        },
+        {
+          "question": "Zildjian",
+          "answer": "Cymbals"
+        }
+      ]
+    }
+  ]
+}

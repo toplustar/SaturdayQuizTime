@@ -1,0 +1,141 @@
+{
+  "id": "00158",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Spreadsheets",
+      "description": "Giving those accountants a bit of extra practice before tax season.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "The AutoSum button in most spreadsheet programs is represented by which letter of the Greek alphabet - Epsilon, Sigma or Zeta?",
+          "answer": "Sigma (Σ)"
+        },
+        {
+          "question": "What word given to a type of data table is also used to describe a business changing its core focus or product?",
+          "answer": "Pivot"
+        },
+        {
+          "question": "Which car manufacturer produced an ‘Excel’ model car from 1985 - 2000?",
+          "answer": "Hyundai"
+        },
+        {
+          "question": "The first spreadsheet computer program available on personal computers, VisiCalc, was released in what decade?",
+          "answer": "The 1970s (1979 - released on the Apple II home computer)"
+        },
+        {
+          "question": "What is the current limit of rows in Microsoft Excel: 1 million, 10 million or 100 million? ",
+          "answer": "1 million (1,048,576)"
+        }
+      ]
+    },
+    {
+      "name": "Sound",
+      "description": "Prick up your ears.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which broadcasting method offers higher fidelity - AM or FM?",
+          "answer": "FM"
+        },
+        {
+          "question": "What rock musician produced and directed the 2013 documentary film Sound City, about the recording studio of the same name based in Los Angeles?",
+          "answer": "Dave Grohl"
+        },
+        {
+          "question": "What is the lowest decibel level a human without hearing loss can hear?",
+          "answer": "0 dB"
+        },
+        {
+          "question": "A person who creates sounds for films and other media is called a what?",
+          "answer": "Foley artist"
+        },
+        {
+          "question": "What is the only Oscar Best Picture-winning film with the word ‘sound’ in its title?",
+          "answer": "The Sound of Music"
+        }
+      ]
+    },
+    {
+      "name": "Half-Time",
+      "description": "Can you believe we’re halfway through 2023 already?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Name one of the two artists who have performed in the NFL Super Bowl Half-time Show three times.",
+          "answer": "Gloria Estefan (1992, 1995 & 1999) or Justin Timberlake (2001, 2004 & 2018)"
+        },
+        {
+          "question": "Half Moon Bay is located in which Australian state or territory?",
+          "answer": "Victoria"
+        },
+        {
+          "question": "Which of the following sports has the shortest half-time - basketball, Aussie rules football or netball?",
+          "answer": "Netball"
+        },
+        {
+          "question": "In a leap year, what date is the halfway point of the year? ",
+          "answer": "2 July (183rd day)"
+        },
+        {
+          "question": "Who is the titular Half-Blood prince in the sixth Harry Potter novel?",
+          "answer": "Severus Snape"
+        }
+      ]
+    },
+    {
+      "name": "Politics",
+      "description": "Are you more an upper or lower house person?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Who is the current premier of Western Australia, replacing Mark McGowan in June 2023?",
+          "answer": "Roger Cook"
+        },
+        {
+          "question": "What political theory is derived from a Greek word meaning “without a ruler”?",
+          "answer": "Anarchism"
+        },
+        {
+          "question": "During a visit to a produce farm in 2015, Prime Minister Tony Abbott ate what on live TV?",
+          "answer": "A raw onion"
+        },
+        {
+          "question": "In George Orwell’s book Nineteen Eighty-Four, protagonist Winston Smith works in what ministry?",
+          "answer": "Ministry of Truth"
+        },
+        {
+          "question": "What is the name of the United Kingdom’s lower house?",
+          "answer": "House of Commons"
+        }
+      ]
+    },
+    {
+      "name": "Varieties",
+      "description": "Can you name the fruit or vegetable when given three varieties? ",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Portobello, Shiitake, Enoki",
+          "answer": "Mushroom"
+        },
+        {
+          "question": "Bartlett, Red Anjou, Beurré Bosc",
+          "answer": "Pear"
+        },
+        {
+          "question": "Hass, Reed, Lula",
+          "answer": "Avocado"
+        },
+        {
+          "question": "Cavendish, Goldfinger, Mysore",
+          "answer": "Banana"
+        },
+        {
+          "question": "Cipollini, Vidalia, Redwing",
+          "answer": "Onion"
+        }
+      ]
+    }
+  ]
+}

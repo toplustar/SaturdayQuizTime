@@ -1,0 +1,142 @@
+{
+  "id": "00090",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Ireland",
+      "description": "Kiss me I'm Irish!",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What is the official national symbol of Ireland?",
+          "answer": "Harp"
+        },
+        {
+          "question": "\"The Joshua Tree\", \"War\" and \"Achtung Baby\" are albums from which Irish rock group?",
+          "answer": "U2"
+        },
+        {
+          "question": "Which Irishman was the first and only non-Australian-born recipient of an AFL Brownlow Medal?",
+          "answer": "Jim Stynes"
+        },
+        {
+          "question": "St. Patrick is said to have banished what animal from the island of Ireland?",
+          "answer": "Snakes"
+        },
+        {
+          "question": "Hugh Beaver, the managing director of Guinness, published the first Guinness Book of World Records to help settle what?",
+          "answer": "Pub arguments"
+        }
+      ],
+      "guest": "Guest category from David, Richmond (via Ireland)"
+    },
+    {
+      "name": "Footy's Back",
+      "description": "We know NRL was last week, but we waited for both codes.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What word formally used to mean 'to jeer at someone or ridicule them' has been transformed by Australians to mean 'to give support or encouragement'?",
+          "answer": "Barrack"
+        },
+        {
+          "question": "Daisy Pearce plays for which AFLW team?",
+          "answer": "Melbourne Demons"
+        },
+        {
+          "question": "Name the three team nicknames that are used both by teams in the AFL and the NRL.",
+          "answer": "Tigers, Eagles and Bulldogs"
+        },
+        {
+          "question": "At the start of the 2022 AFL season, which player needs just 5 goals to become only the sixth player to reach 1000 career goals?",
+          "answer": "Lance Franklin"
+        },
+        {
+          "question": "Which former Melbourne Storm rugby player holds the NRL record for most games with 430 matches played?",
+          "answer": "Cameron Smith"
+        }
+      ]
+    },
+    {
+      "name": "High culture",
+      "description": "We need to balance out the riff raff of the footy category.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What word starting with the letter H used colloquially as a noun or adjective relates to being highly cultured or intellectual?",
+          "answer": "Highbrow"
+        },
+        {
+          "question": "Frédéric Chopin was a Polish composer and pianist from what period of classical music?",
+          "answer": "Romantic"
+        },
+        {
+          "question": "'All the world’s a stage, and all the men and women merely players.' is a phrase from which Shakespeare play?",
+          "answer": "As You Like It"
+        },
+        {
+          "question": "In what city would you find the most notable works of architect and artist Antoni Gaudí?",
+          "answer": "Barcelona"
+        },
+        {
+          "question": "Which one of the Brontë sisters shares her name with one of the lead characters from Sex & the City?",
+          "answer": "Charlotte"
+        }
+      ]
+    },
+    {
+      "name": "Fish'n'Chips",
+      "description": "One of the all time combinations, now in quiz form.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What is Dory's motivational catchphrase in the film Finding Nemo?",
+          "answer": "Just keep swimming"
+        },
+        {
+          "question": "What word ending in the letter M commonly precedes the word \"chips\" on the menu of an Australian fish'n'chip shop?",
+          "answer": "Minimum"
+        },
+        {
+          "question": "The town of Swan Hill, Victoria features a monument of what type of fish?",
+          "answer": "Cod (Giant Murray Cod)"
+        },
+        {
+          "question": "Belgian fries are most commonly served with what sauce?",
+          "answer": "Mayonnaise"
+        },
+        {
+          "question": "What is the name given to a Japanese dish of bite-sized pieces of raw fish eaten with soy sauce and wasabi paste?",
+          "answer": "Sashimi"
+        }
+      ]
+    },
+    {
+      "name": "Alphabetically first",
+      "description": "Quickfire time: can you name what item in the following groups comes first alphabetically?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Signs of the Zodiac",
+          "answer": "Aquarius"
+        },
+        {
+          "question": "US States",
+          "answer": "Alabama"
+        },
+        {
+          "question": "Feature length films starring Leonardo DiCaprio (excludes prefixes)",
+          "answer": "The Aviator"
+        },
+        {
+          "question": "Countries of the world",
+          "answer": "Afghanistan"
+        },
+        {
+          "question": "Capital cities of the world",
+          "answer": "Abu Dhabi"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+---
+import type { Quiz } from "~/lib/core/content";
+import ReplayManager from "./replay_manager.vue";
+
+interface Props {
+  edition: string;
+  quiz: Quiz;
+  has_replay_query_param: boolean;
+}
+
+const { edition, quiz, has_replay_query_param } = Astro.props;
+---
+
+<div
+  class="mt-10 rounded-t-3xl bg-accent p-4 pb-32 text-utility-black lg:rounded-b-3xl lg:py-8"
+  style={{
+    "--accent-color": `var(--color-theme-${quiz.color})`,
+  }}
+>
+  <div class="text-center">
+    <h2 class="font-heading text-4xl md:text-7xl">#{edition}</h2>
+    <h3
+      class="mt-8 text-balance break-words text-center font-heading text-4xl leading-[0.9] md:text-7xl lg:text-9xl"
+    >
+      {quiz.title}
+    </h3>
+  </div>
+  <div class="mx-auto mt-10 h-12 w-full max-w-60">
+    <ReplayManager client:only="vue" {edition} {has_replay_query_param}>
+      <div
+        slot="fallback"
+        class="h-full w-full animate-pulse rounded bg-accent-contrast/20"
+      >
+      </div>
+    </ReplayManager>
+  </div>
+</div>

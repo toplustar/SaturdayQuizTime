@@ -1,0 +1,46 @@
+{
+  "id": "00257",
+  "axis": {
+    "top": "Larger area",
+    "bottom": "Smaller area"
+  },
+  "startingOrder": [3, 5, 1, 6, 7, 4, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Spain",
+      "value": "498,980 km2"
+    },
+    {
+      "position": 2,
+      "name": "Germany ",
+      "value": "348,672 km2"
+    },
+    {
+      "position": 3,
+      "name": "Italy",
+      "value": "294,140 km2"
+    },
+    {
+      "position": 4,
+      "name": "United Kingdom",
+      "value": "241,930 km2"
+    },
+    {
+      "position": 7,
+      "name": "Switzerland",
+      "value": "39,997 km2"
+    },
+    {
+      "position": 5,
+      "name": "Greece",
+      "value": "130,647 km2"
+    },
+    {
+      "position": 6,
+      "name": "Iceland",
+      "value": "100,250 km2"
+    }
+  ],
+  "disclaimer": "Based on area in Europe according to CIA World Factbook."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00078",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Christmas",
+      "color": "red",
+      "description": "For those that celebrate it.",
+      "questions": [
+        {
+          "question": "What festive plant can cause blurred vision, diarrhoea, nausea and vomiting if ingested?",
+          "answer": "Mistletoe"
+        },
+        {
+          "question": "Which one of Santa's reindeer names would score the highest points if played in a game of Scrabble?",
+          "answer": "Blitzen"
+        },
+        {
+          "question": "In Home Alone, where are the McCallisters going on vacation when they leave Kevin behind?",
+          "answer": "Paris"
+        },
+        {
+          "question": "Saint Nicholas was born in Myra, a town that is in what modern-day country?",
+          "answer": "Turkey (Myra is now called Demre)"
+        },
+        {
+          "answer": "Panettone",
+          "question": "Which type of sweet bread loaf, which originated in Milan, is traditionally eaten at Christmas in Italy and many other European countries?"
+        }
+      ]
+    },
+    {
+      "name": "Not Christmas",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The Jewish festival Hanukkah is celebrated over how many days and nights?",
+          "answer": "8"
+        },
+        {
+          "question": "In the Sydney to Hobart yacht race, what is the name given to the most direct course between the start and finish lines?",
+          "answer": "Rhumb line"
+        },
+        {
+          "question": "Which world leader resigned on the 25th December 1991?",
+          "answer": "Mikhail Gorbachev"
+        },
+        {
+          "question": "On what date was the 2021 summer solstice observed in the Southern Hemisphere?",
+          "answer": "22nd December"
+        },
+        {
+          "question": "The first Falls Festival was held at what location?",
+          "answer": "Lorne, Victoria"
+        }
+      ],
+      "description": "For those that don't celebrate it."
+    },
+    {
+      "name": "The Next Line",
+      "description": "Singalong time. Can you name the next line of the following Christmas songs?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Oh, the weather outside is frightful\nBut the fire is so delightful\nSince we've no place to go",
+          "answer": "Let it snow, let it snow, let it snow (Let it snow)"
+        },
+        {
+          "question": "I'm dreaming of a white Christmas\nJust like the ones I used to know\nWhere the tree tops glisten",
+          "answer": "And children listen (White Christmas)"
+        },
+        {
+          "question": "Silent night, holy night!\nAll is calm, and all is bright\nRound yon Virgin, Mother and Child",
+          "answer": "Holy infant so tender and mild (Silent Night)"
+        },
+        {
+          "question": "I don't want a lot for Christmas\nThere is just one thing I need\nI don't care about the presents underneath the Christmas tree",
+          "answer": "I just want you for my own (All I Want for Christmas Is You)"
+        },
+        {
+          "question": "I feel it in my fingers\nI feel it in my toes\nChristmas is all around me",
+          "answer": "And so the feeling grows (Christmas is All Around)"
+        }
+      ]
+    },
+    {
+      "name": "Toys",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What country is the home of Lego?",
+          "answer": "Denmark"
+        },
+        {
+          "question": "What six colours are on the faces of an original Rubik's Cube?",
+          "answer": "White, red, blue, orange, green, and yellow"
+        },
+        {
+          "question": "Introduced in 1965, what geometric drawing toy produces mathematical roulette curves?",
+          "answer": "Spirograph"
+        },
+        {
+          "question": "What brand of dolls have the slogan \"The girls with a passion for fashion\" ?",
+          "answer": "Bratz"
+        },
+        {
+          "question": "What toy released in 1998 was the first successful domestically-aimed robot ?",
+          "answer": "Furby"
+        }
+      ],
+      "description": "To infinity and beyond!"
+    },
+    {
+      "name": "Film by Cast",
+      "description": "Quickfire time. Can you name the Christmas themed films by cast members?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Cameron Diaz, Kate Winslet, Jude Law, Jack Black",
+          "answer": "The Holiday (2006)"
+        },
+        {
+          "question": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell",
+          "answer": "It's a Wonderful Life (1946)"
+        },
+        {
+          "question": "Cate Blanchett, Rooney Mara, Sarah Paulson, Kyle Chandler",
+          "answer": "Carol (2015)"
+        },
+        {
+          "question": "Kristen Stewart, Mackenzie Davis, Dan Levy, Alison Brie",
+          "answer": "Happiest Season (2020)"
+        },
+        {
+          "question": "Bruce Willis, Alan Rickman, Bonnie Bedelia, Reginald VelJohnson",
+          "answer": "Die Hard (1988)"
+        }
+      ]
+    }
+  ]
+}

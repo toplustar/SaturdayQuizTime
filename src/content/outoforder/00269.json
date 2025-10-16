@@ -1,0 +1,45 @@
+{
+  "id": "00269",
+  "axis": {
+    "top": "Faster",
+    "bottom": "Slower"
+  },
+  "items": [
+    {
+      "position": 1,
+      "name": "Prestissimo",
+      "value": "200+ bpm"
+    },
+    {
+      "position": 2,
+      "name": "Presto",
+      "value": "168-200 bpm"
+    },
+    {
+      "position": 5,
+      "name": "Andante",
+      "value": "76-108 bpm"
+    },
+    {
+      "position": 3,
+      "name": "Allegro",
+      "value": "120-168 bpm"
+    },
+    {
+      "position": 6,
+      "name": "Adagio",
+      "value": "66-76 bpm"
+    },
+    {
+      "position": 4,
+      "name": "Moderato",
+      "value": "108-120 bpm"
+    },
+    {
+      "position": 7,
+      "name": "Larghissimo",
+      "value": "25 bpm and below"
+    }
+  ],
+  "startingOrder": [5, 3, 4, 2, 1, 7, 6]
+}

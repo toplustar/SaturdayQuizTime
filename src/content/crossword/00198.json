@@ -1,0 +1,50 @@
+{
+  "id": "00198",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "#", "N", "A", "P", "S"],
+    ["#", "#", "B", "E", "B", "O", "P"],
+    ["#", "C", "O", "W", "B", "O", "Y"],
+    ["C", "A", "R", "T", "E", "R", "#"],
+    ["A", "N", "N", "O", "Y", "#", "#"],
+    ["B", "E", "E", "N", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4],
+    ["#", "#", 5, 0, 0, 0, 0],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0, "#"],
+    [8, 0, 0, 0, 0, "#", "#"],
+    [9, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Back to the Country",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 6
+  },
+  "clues": {
+    "Down": [
+      [1, "Quadruple Gold Logie award-winning entertainer Bert"],
+      [2, "Westminster, e.g."],
+      [3, "Low in quality"],
+      [4, "Black Widow, for one"],
+      [5, "Suffix with air or water"],
+      [6, "Prop for Willy Wonka or Lucius Malfoy"],
+      [7, "Uber alternative"]
+    ],
+    "Across": [
+      [1, "Kips"],
+      [5, "Fast tempo jazz genre"],
+      [6, "With 7-Across, 2024 Beyoncé studio album "],
+      [7, "See 6-Across"],
+      [8, "Bother"],
+      [9, "Has-___"]
+    ]
+  }
+}

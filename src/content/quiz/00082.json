@@ -1,0 +1,142 @@
+{
+  "id": "00082",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Music Festivals",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The Meredith Supernatural Amphitheatre is situated in which Australian state or territory?",
+          "answer": "Victoria (Wadawurrung)"
+        },
+        {
+          "question": "Which famous music festival is held at Worthy Farm?",
+          "answer": "Glastonbury"
+        },
+        {
+          "question": "Which city hosts the largest jazz music festival in the world?",
+          "answer": "Montréal"
+        },
+        {
+          "question": "Who was the closing act of Woodstock 1969?",
+          "answer": "Jimi Hendrix"
+        },
+        {
+          "question": "Who appeared alongside Dr. Dre and Snoop Dogg as a hologram at Coachella in 2012?",
+          "answer": "Tupac Shakur"
+        }
+      ],
+      "description": "Everyone has had a good time or a bad time at one of these."
+    },
+    {
+      "name": "Weddings",
+      "description": "It's a nice day for an Australian wedding.",
+      "guest": "Shout out to two of our friends getting married today - Shan and Castle!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "White Wedding is a 1982 song by what punk rock musician?",
+          "answer": "Billy Idol"
+        },
+        {
+          "question": "In the 2005 film Wedding Crashers, the lead characters John and Jeremy (portrayed by Owen Wilson and Vince Vaughn) worked in what profession?",
+          "answer": "Divorce mediators / lawyers"
+        },
+        {
+          "question": "What colour do Hindu brides traditionally wear?",
+          "answer": "Red"
+        },
+        {
+          "question": "In a Jewish wedding what does the couple typically step on and break at the end of the ceremony?",
+          "answer": "A glass wrapped in cloth"
+        },
+        {
+          "question": "Name the three decades that featured the royal weddings of Elizabeth & Phillip, Charles & Diana and William & Kate.",
+          "answer": "1940s (1947), 1980s (1981) and 2010s (2011)"
+        }
+      ]
+    },
+    {
+      "name": "Australian Birds",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What Australian bird serves as the namesake of a tomato sauce brand?",
+          "answer": "Rosella"
+        },
+        {
+          "question": "What family of birds does the kookaburra belong to?",
+          "answer": "Kingfisher"
+        },
+        {
+          "question": "What Australian bird eats an astounding 250 to 350 possums a year?",
+          "answer": "Powerful Owl"
+        },
+        {
+          "question": "The emu is featured on what side of the Australian Coat of Arms?",
+          "answer": "Right"
+        },
+        {
+          "question": "What Australian bird is also derogatory Australian slang for 'fool', 'clown' or 'idiot'?",
+          "answer": "Galah"
+        }
+      ],
+      "description": "Let's be honest, we have the best birds in the world."
+    },
+    {
+      "name": "The Australian Open",
+      "description": "Australia was closed and now it's open (to some).",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The 1969 Australian Open was the first Australian Open to allow both amateurs and professionals. In which city was it held - Sydney, Brisbane or Adelaide?",
+          "answer": "Brisbane"
+        },
+        {
+          "question": "From 1988 to 2007, what type of tennis court surface was used at the Australian Open?",
+          "answer": "Rebound Ace"
+        },
+        {
+          "question": "Which three people have courts named after them at Melbourne Park?",
+          "answer": "Rod Laver, Margaret Court and John Cain"
+        },
+        {
+          "question": "Who won the Australian Open in 1997 to become the youngest singles Grand Slam winner ever in the Open Era?",
+          "answer": "Martina Hingis (16 years and 117 days)"
+        },
+        {
+          "question": "Before Dylan Alcott won his first of six titles in 2015, who was the last Australian to win a singles title at the Australian Open?",
+          "answer": "Chris O'Neill (1978)"
+        }
+      ]
+    },
+    {
+      "name": "Old Professions",
+      "description": "Quickfire time: can you describe the following professions based on these old terms?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Cooper",
+          "answer": "A maker or repairer of casks and barrels."
+        },
+        {
+          "question": "Apothecary",
+          "answer": "A person who prepares and sells medicines and drugs."
+        },
+        {
+          "question": "Chandler",
+          "answer": "A person who makes and sells candles."
+        },
+        {
+          "question": "Wainwright",
+          "answer": "A maker and repairer of wagons."
+        },
+        {
+          "question": "Fletcher",
+          "answer": "A person who makes and sells arrows."
+        }
+      ]
+    }
+  ]
+}

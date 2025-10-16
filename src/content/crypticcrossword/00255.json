@@ -1,0 +1,375 @@
+{
+  "id": "00255",
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, "#", "#", 2, "#", 3, ":", 4, ":"],
+    [5, ":", ":", ":", ":", ":", "#", ":", "#"],
+    [":", "#", "#", ":", "#", ":", "#", ":", "#"],
+    [6, ":", ":", ":", "#", 7, ":", ":", 8],
+    [":", "#", "#", 9, ":", ":", "#", "#", ":"],
+    [10, 11, ":", ":", "#", 12, ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", "#", ":"],
+    ["#", ":", "#", 13, ":", ":", ":", ":", ":"],
+    [14, ":", ":", ":", "#", ":", "#", "#", ":"]
+  ],
+  "copyright": "2025",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.39",
+  "empty": ":",
+  "title": "May82025",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "4",
+        "number": 3,
+        "clue": "Noodles for teetotallers, I hear?"
+      },
+      {
+        "enumeration": "6",
+        "number": 5,
+        "clue": "Priest of Reformed Circle"
+      },
+      {
+        "enumeration": "4",
+        "number": 6,
+        "clue": "DVD for instance, or flipped CD is in"
+      },
+      {
+        "enumeration": "4",
+        "number": 7,
+        "clue": "Cut off faux head evenly"
+      },
+      {
+        "enumeration": "3",
+        "number": 9,
+        "clue": "Meat dropped in the Thames"
+      },
+      {
+        "enumeration": "4",
+        "number": 10,
+        "clue": "Framed by fancy and bright hue"
+      },
+      {
+        "enumeration": "4",
+        "number": 12,
+        "clue": "Fill first bag to the edge?"
+      },
+      {
+        "enumeration": "6",
+        "number": 13,
+        "clue": "<i>Top Gun</i> character came in, shattered"
+      },
+      {
+        "enumeration": "4",
+        "number": 14,
+        "clue": "Scrape which initially some knock - I don't!"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "6",
+        "number": 1,
+        "clue": "A concept I doubt is complex, first of all, definitely not basic!"
+      },
+      {
+        "enumeration": "9",
+        "number": 2,
+        "clue": "Road chain, tangled and spiderlike"
+      },
+      {
+        "enumeration": "9",
+        "number": 3,
+        "clue": "Prepared eggs - or anagrams"
+      },
+      {
+        "enumeration": "4",
+        "number": 4,
+        "clue": "Lurid and sad"
+      },
+      {
+        "enumeration": "6",
+        "number": 8,
+        "clue": "Monsters' show losing feature on stage"
+      },
+      {
+        "enumeration": "4",
+        "number": 11,
+        "clue": "Pull an American?"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "Sawbones",
+  "solution": [
+    [
+      {
+        "value": "A",
+        "cell": 1
+      },
+      "#",
+      "#",
+      {
+        "value": "A",
+        "cell": 2
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 3
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": 4
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 5
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "D",
+        "cell": 6
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 7
+      },
+      {
+        "value": "X",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": 8
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "H",
+        "cell": 9
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 10
+      },
+      {
+        "value": "Y",
+        "cell": 11
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": 12
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": 13
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 14
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ]
+  ]
+}

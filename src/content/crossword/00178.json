@@ -1,0 +1,90 @@
+{
+  "id": "00178",
+  "copyright": "2023",
+  "solution": [
+    ["#", "P", "L", "S", "#", "B", "L", "O", "T", "#", "#"],
+    ["D", "O", "I", "T", "#", "R", "U", "R", "A", "L", "#"],
+    ["E", "S", "K", "Y", "#", "E", "M", "B", "L", "E", "M"],
+    ["B", "E", "E", "R", "T", "A", "P", "#", "K", "A", "A"],
+    ["#", "#", "B", "E", "A", "D", "#", "D", "I", "S", "C"],
+    ["S", "O", "U", "N", "D", "S", "F", "I", "S", "H", "Y"],
+    ["H", "A", "T", "E", "#", "T", "A", "L", "C", "#", "#"],
+    ["I", "T", "T", "#", "F", "I", "R", "E", "H", "A", "T"],
+    ["P", "H", "O", "B", "I", "C", "#", "M", "E", "M", "E"],
+    ["#", "S", "N", "E", "A", "K", "#", "M", "A", "I", "D"],
+    ["#", "#", "S", "E", "T", "S", "#", "A", "P", "E", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, "#", 4, 5, 6, 7, "#", "#"],
+    [8, 0, 0, 0, "#", 9, 0, 0, 0, 10, "#"],
+    [11, 0, 0, 0, "#", 12, 0, 0, 0, 0, 13],
+    [14, 0, 0, 0, 15, 0, 0, "#", 16, 0, 0],
+    ["#", "#", 17, 0, 0, 0, "#", 18, 0, 0, 0],
+    [19, 20, 0, 0, 0, 0, 21, 0, 0, 0, 0],
+    [22, 0, 0, 0, "#", 23, 0, 0, 0, "#", "#"],
+    [24, 0, 0, "#", 25, 0, 0, 0, 0, 26, 27],
+    [28, 0, 0, 29, 0, 0, "#", 30, 0, 0, 0],
+    ["#", 31, 0, 0, 0, 0, "#", 32, 0, 0, 0],
+    ["#", "#", 33, 0, 0, 0, "#", 34, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Do you smell that?",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Influencer's stance"],
+      [2, "Dopamine givers (4,7)"],
+      [3, "Compound used in some disposable cups"],
+      [4, "Italian appetizers also known as grissini"],
+      [5, "Some sums"],
+      [6, "Sceptre's partner at the coronation of a new Sovereign"],
+      [
+        7,
+        "Chet Faker hit that was voted number one on Triple J's Hottest 100 of 2014 (4,2,5)"
+      ],
+      [8, "*The Secret Life Of ___*, portrait of Australian actress Mailman"],
+      [10, "Off ___ Area, sign at a dog park"],
+      [13, "Soul singer Gray"],
+      [15, "Tiny amount"],
+      [18, "Problem, to a prisoner?"],
+      [19, "\"___ it!\" (Project manager's request)"],
+      [20, "Pinky promises"],
+      [21, "Word that can precede out, off and gone"],
+      [25, "European car manufacturer whose name is an acronym"],
+      [26, "Friend, in Toulouse"],
+      [27, "Big ___, part of the Play School family since the beginning"],
+      [29, "\"Have a ___ in one's bonnet\""]
+    ],
+    "Across": [
+      [1, "\"I beg you,\"  in a text"],
+      [4, "Stain, as a reputation"],
+      [8, "Words of encouragement"],
+      [9, "Like Mudgee or Creswick"],
+      [11, "Kiwi's call it a chilly bin"],
+      [12, "The Golden Wattle, to Australia"],
+      [14, "Brewpub fixture (4,3)"],
+      [16, "Python from *The Jungle Book*"],
+      [17, "Necklace component"],
+      [18, "The D in CD"],
+      [19, "\"This seems dodgy.\" (6,5)"],
+      [22, "*10 Things I ___ About  You*, Heath Ledger's Hollywood debut"],
+      [23, "Ingredient found in many cosmetics"],
+      [24, "Cousin of the Addams family"],
+      [25, "Protective headgear for a person holding a hose (4,3)"],
+      [28, "Extremely fearful"],
+      [30, "Viral sensation"],
+      [31, "Move, like a ninja"],
+      [32, "Cluedo's Mrs White, for one"],
+      [33, "Tennis units"],
+      [34, "Gorilla or Orangutan"]
+    ]
+  }
+}

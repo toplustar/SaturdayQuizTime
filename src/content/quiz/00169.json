@@ -1,0 +1,141 @@
+{
+  "id": "00169",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Sports & Games",
+      "description": "You don’t have to play it, but can you answer it?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What position does WD stand for in netball?",
+          "answer": "Wing Defence"
+        },
+        {
+          "question": "The Fosbury Flop is a technique used in what sport?",
+          "answer": "High Jump"
+        },
+        {
+          "question": "How many triple-word scores are there on a Scrabble board?",
+          "answer": "8"
+        },
+        {
+          "question": "Name one of the two countries to have won both the women’s and men’s FIFA World Cup.",
+          "answer": "Germany or Spain"
+        },
+        {
+          "question": "What ship in the game Battleship takes up the most squares - Carrier, Battleship or Destroyer?",
+          "answer": "Carrier"
+        }
+      ]
+    },
+    {
+      "name": "Signs",
+      "description": "They’re everywhere.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which of these star signs is not a water sign - Aquarius, Scorpio or Pisces?",
+          "answer": "Aquarius (Aquarius is an air sign)"
+        },
+        {
+          "question": "In Auslan, what letter of the alphabet is made by hooking both pinky fingers together? ",
+          "answer": "S"
+        },
+        {
+          "question": "What word was removed from the Hollywood sign in 1949?",
+          "answer": "Land"
+        },
+        {
+          "question": "What sign has two lines in the USA and only one in Australia?",
+          "answer": "The dollar sign ($)"
+        },
+        {
+          "question": "Queer Eye’s Fab Five posed in front of the sign for what regional NSW town in 2018?",
+          "answer": "Yass"
+        }
+      ]
+    },
+    {
+      "name": "Connect Three",
+      "description": "There may be more ways than one to connect these clues, but can you give us the answer we’re looking for?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The crew of the Mary Celeste in 1967, Amelia Earhart in 1937 and Harold Holt in 1979.",
+          "answer": "They all disappeared at sea"
+        },
+        {
+          "question": "The flag of Sri Lanka, House Gryffindor in Harry Potter and the French car manufacturer Peugeot.",
+          "answer": "They all use a lion or lions on their flag/emblem/logo"
+        },
+        {
+          "question": "Antoni Gaudi’s La Sagrada Familia, Franz Schubert’s Symphony No. 8 and Leonardo Da Vinci’s The Adoration of the Magi.",
+          "answer": "They are all unfinished or incomplete works"
+        },
+        {
+          "question": "Jason Donovan in 1988, Nick Cave and the Bad Seeds in 1995 and Robbie Williams in 2000.",
+          "answer": "They all released songs/duets featuring Kylie Minogue"
+        },
+        {
+          "question": "King Edward VIII of the United Kingdom in 1936, Queen Elsa of Arendelle in the film Frozen 2 and King Joffrey Baratheon in season four of the HBO Television series Game of Thrones.",
+          "answer": "They were all succeeded by a sibling (George VI succeeded Edward VIII, Anna succeeded Elsa and Tommen Baratheon succeeded Joffrey Baratheon)"
+        }
+      ]
+    },
+    {
+      "name": "Clowns",
+      "description": "No clowning around here. ",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What comic book character is sometimes known as The Clown Prince of Crime?",
+          "answer": "The Joker"
+        },
+        {
+          "question": "Actors Tim Curry and Bill Skarsgård have portrayed what fictional clown onscreen?",
+          "answer": "Pennywise the Dancing Clown (a.k.a. It)"
+        },
+        {
+          "question": "“I'm Pierrot. I'm Everyman. What I'm doing is theatre, and only theatre … What you see on stage isn't sinister. It's pure clown” is a 1976 quote from what English singer?",
+          "answer": "David Bowie"
+        },
+        {
+          "question": "In what decade did Ronald McDonald first appear on tv screens in ads for McDonald’s?",
+          "answer": "1960s (1963)"
+        },
+        {
+          "question": "In the Simpsons, what colour is Krusty the Clown’s hair?",
+          "answer": "Green (or aqua green)"
+        }
+      ]
+    },
+    {
+      "name": "Sandwiches",
+      "description": "Name that sandwich based on the ingredients listed. ",
+      "color": "green",
+      "questions": [
+        {
+          "question": "French baguette, roast pork, pâté, mayo, pickled veggies, chillies and coriander.",
+          "answer": "Bánh mì"
+        },
+        {
+          "question": "Rye bread, corned beef, Swiss cheese, sauerkraut and Russian dressing.",
+          "answer": "Reuben"
+        },
+        {
+          "question": "Hoagie bun, thinly sliced beef, American cheese and peppers.",
+          "answer": "Philly Cheesesteak"
+        },
+        {
+          "question": "Bread, ham, gruyère cheese, Dijon mustard, béchamel sauce.",
+          "answer": "Croque Monsieur"
+        },
+        {
+          "question": "Toasted French bread, fried shrimp, lettuce, tomato, pickles, mayo and hot sauce.",
+          "answer": "Po’ boy"
+        }
+      ]
+    }
+  ]
+}

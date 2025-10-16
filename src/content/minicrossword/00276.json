@@ -1,0 +1,48 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["O", "A", "T", "#", "#"],
+    ["V", "E", "I", "L", "#"],
+    ["U", "S", "M", "A", "N"],
+    ["M", "O", "T", "T", "O"],
+    ["#", "P", "A", "T", "E"],
+    ["#", "#", "M", "E", "L"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, "#", "#"],
+    [4, 0, 0, 5, "#"],
+    [6, 0, 0, 0, 7],
+    [8, 0, 0, 0, 0],
+    ["#", 9, 0, 0, 0],
+    ["#", "#", 10, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Mini #1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 5,
+    "height": 6
+  },
+  "clues": {
+    "Down": [
+      [1, "Reproductive cell"],
+      [2, "Greek storyteller"],
+      [3, "Australian icon introduced in 1964 (3,3)"],
+      [5, "Milk, in Milan"],
+      [7, "Gallagher or Fielding"]
+    ],
+    "Across": [
+      [1, "Bit of Uncle Toby's"],
+      [4, "Facial concealer"],
+      [6, "Cricketer Khawaja"],
+      [8, "*Be Prepared*, for one"],
+      [9, "Spread for Banh Mi"],
+      [10, "Tullamarine airport code"]
+    ]
+  },
+  "id": "00276"
+}

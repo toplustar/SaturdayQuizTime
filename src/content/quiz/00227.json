@@ -1,0 +1,141 @@
+{
+  "id": "00227",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Hello-ween",
+      "color": "yellow",
+      "description": "We’re here to jaunt, not to haunt.",
+      "questions": [
+        {
+          "question": "Thomas Edison popularised the use of “hello” when answering the phone. His rival, Alexander Graham Bell, proposed what older nautical term to use instead?",
+          "answer": "Ahoy"
+        },
+        {
+          "question": "What five-letter word paired with “Hello” results in the title of a 1964 musical?",
+          "answer": "Dolly (Hello, Dolly!)"
+        },
+        {
+          "question": "What five digits can be typed into a calculator in order to spell HELLO when turned upside down?",
+          "answer": "07734 (or 0.7734)"
+        },
+        {
+          "question": "In the film _Jerry Maguire_, what does Renée Zellweger’s character Dorothy Boyd say immediately before the iconic “You had me at hello” line? ",
+          "answer": "Shut up (just shut up!)"
+        },
+        {
+          "question": "In which song is the word “hello” mentioned the most in the lyrics - “Hello” by Adele, “Hello” by Oasis, “Hello” by The Cat Empire, or “Hello” by Lionel Richie?",
+          "answer": "“Hello” by The Cat Empire (32 times, 10 times in Oasis, nine times in Adele and three times in Lionel Richie)"
+        }
+      ]
+    },
+    {
+      "name": "Spiders, Bats and Cats",
+      "color": "purple",
+      "description": "It’s a busy time of year for these animals.",
+      "questions": [
+        {
+          "question": "Which Australian spider species have females that can grow to a body size of up to 4 centimetres in length, while the tiny red-brown coloured males are significantly smaller, reaching only 6 millimetres in body size?",
+          "answer": "Golden Orb Weaving"
+        },
+        {
+          "question": "Relative to the size of its body, the tube-lipped nectar bat has the longest what compared to any other mammal?",
+          "answer": "Tongue (used to drink nectar)"
+        },
+        {
+          "question": "Often referred to as a ‘parlour panther’, which black domestic cat breed is named after the former name of an Asian city?",
+          "answer": "Bombay"
+        },
+        {
+          "question": "What do Americans call the drink known in Australia & New Zealand as a ‘spider’?",
+          "answer": "Float (ice cream float)"
+        },
+        {
+          "question": "Arrange these superheroes into the order in which they first appeared in comics - Catwoman, Spider-Man and Batman.",
+          "answer": "Batman (1939), Catwoman (1940) and Spider-Man (1962)"
+        }
+      ]
+    },
+    {
+      "name": "Is this a trick?",
+      "color": "pink",
+      "description": "Are you going to double guess yourself? Are you going to double guess yourself? ",
+      "questions": [
+        {
+          "question": "In the Shrek movies, what is the name of the donkey voiced by Eddie Murphy?",
+          "answer": "Donkey"
+        },
+        {
+          "question": "Along with hydrogen and oxygen, what two primary elements are found in Sodium bicarbonate?",
+          "answer": "Sodium and carbon (NaHCO3)"
+        },
+        {
+          "question": "Known for its rocky terrain, what major mountain range stretches from western Canada to New Mexico in the United States?",
+          "answer": "The Rocky Mountains (The Rockies)"
+        },
+        {
+          "question": "In which card game do players try to avoid being stuck with the ‘Old Maid’ card?",
+          "answer": "Old Maid"
+        },
+        {
+          "question": "Featuring a plain white sleeve with nothing on the cover except for the band’s name, what is the official title of the double album released by The Beatles in 1968?",
+          "answer": "The Beatles (Commonly referred to colloquially as The White Album)"
+        }
+      ]
+    },
+    {
+      "name": "Cryptozoology",
+      "color": "blue",
+      "description": "We had the real animals; let’s do the fake ones.",
+      "questions": [
+        {
+          "question": "What six-letter prefix meaning “false” is often added to the word science when describing cryptozoology?",
+          "answer": "Pseudo"
+        },
+        {
+          "question": "What often-released mythical sea monster lends its name to a Caribbean black spiced rum?",
+          "answer": "The Kraken"
+        },
+        {
+          "question": "Also the name of a Cadbury chocolate brand, what is the Australian counterpart to the “Yeti” or “Bigfoot”?",
+          "answer": "Yowie"
+        },
+        {
+          "question": "The home of a famous monster, what Scottish body of water contains more water than all the lakes in England and Wales combined?",
+          "answer": "Loch Ness"
+        },
+        {
+          "question": "In the 1984 film *Splash*, Tom Hanks’ character falls in love with a woman who is secretly a what?",
+          "answer": "Mermaid"
+        }
+      ]
+    },
+    {
+      "name": "Treat Taglines",
+      "color": "red",
+      "description": "Can you name the treat known for the following taglines?",
+      "questions": [
+        {
+          "question": "It's a monster chew!",
+          "answer": "Chomp"
+        },
+        {
+          "question": "It’s moments like these you need…",
+          "answer": "Minties"
+        },
+        {
+          "question": "Deliciously ugly.",
+          "answer": "Picnic"
+        },
+        {
+          "question": "Get a hole lot more out of life.",
+          "answer": "Lifesavers"
+        },
+        {
+          "question": "All will be revealed!",
+          "answer": "Clinkers"
+        }
+      ]
+    }
+  ]
+}

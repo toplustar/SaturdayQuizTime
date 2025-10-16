@@ -1,0 +1,45 @@
+{
+  "id": "00264",
+  "start_sequence": [
+    11, 13, 20, 1, 16, 19, 5, 14, 21, 15, 10, 3, 22, 12, 6, 25, 23, 8, 4, 2, 17,
+    9, 24, 7, 18
+  ],
+  "theme": "Words of Indigenous Origin",
+  "entries": [
+    "yakka",
+    "billabong",
+    "cooee",
+    "corroboree",
+    "jarrah",
+    "witchetty",
+    "woomera",
+    "dingo"
+  ],
+  "tiles": [
+    "yak",
+    "ka",
+    "bi",
+    "ll",
+    "ab",
+    "ong",
+    "co",
+    "oee",
+    "co",
+    "rr",
+    "ob",
+    "or",
+    "ee",
+    "ja",
+    "rr",
+    "ah",
+    "wi",
+    "tc",
+    "he",
+    "tty",
+    "wo",
+    "om",
+    "era",
+    "din",
+    "go"
+  ]
+}

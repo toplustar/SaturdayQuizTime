@@ -1,0 +1,45 @@
+{
+  "id": "00253",
+  "axis": {
+    "top": "Gained Independence earlier",
+    "bottom": "Gained independence later"
+  },
+  "startingOrder": [3, 1, 6, 7, 4, 2, 5],
+  "items": [
+    {
+      "position": 1,
+      "name": "USA (from the UK)",
+      "value": "1776"
+    },
+    {
+      "position": 2,
+      "name": "Haiti (from France)",
+      "value": "1804"
+    },
+    {
+      "position": 4,
+      "name": "Cuba (from the USA)",
+      "value": "1902"
+    },
+    {
+      "position": 7,
+      "name": "South Sudan (from Sudan)",
+      "value": "2011"
+    },
+    {
+      "position": 3,
+      "name": "Mexico (from Spain)",
+      "value": "1821"
+    },
+    {
+      "position": 6,
+      "name": "Pakistan (from the UK)",
+      "value": "1947"
+    },
+    {
+      "position": 5,
+      "name": "Finland (from Russia)",
+      "value": "1917"
+    }
+  ]
+}

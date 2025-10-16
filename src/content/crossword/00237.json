@@ -1,0 +1,59 @@
+{
+  "id": "00237",
+  "copyright": "© 2024",
+  "solution": [
+    ["P", "A", "W", "#", "D", "I", "N"],
+    ["O", "W", "E", "#", "R", "N", "A"],
+    ["P", "E", "N", "R", "I", "T", "H"],
+    ["#", "S", "T", "E", "V", "E", "#"],
+    ["W", "O", "O", "M", "E", "R", "A"],
+    ["A", "M", "F", "#", "R", "I", "B"],
+    ["D", "E", "F", "#", "S", "M", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6],
+    [7, 0, 0, "#", 8, 0, 0],
+    [9, 0, 0, 10, 0, 0, 0],
+    ["#", 11, 0, 0, 0, 0, "#"],
+    [12, 0, 0, 0, 0, 0, 13],
+    [14, 0, 0, "#", 15, 0, 0],
+    [16, 0, 0, "#", 17, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT_7x7_004",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "What the weasel went"],
+      [2, "Amazing"],
+      [3, "Got really lively (as in a party) (4,3)"],
+      [4, "Woods for whacking"],
+      [5, "Temporary"],
+      [6, "Slangy refusal"],
+      [10, "\"Losing My Religion\" band"],
+      [12, "Bundle of bills"],
+      [13, "Stomach muscles"]
+    ],
+    "Across": [
+      [1, "Furred foot"],
+      [4, "Cacophony"],
+      [7, "Have bills to pay"],
+      [8, "Genetic molecule"],
+      [9, "Winners of the last four NRL grand finals"],
+      [11, "Jobs or Price"],
+      [12, "Aboriginal spear-throwing device"],
+      [14, "Worldwide bowling alley operator"],
+      [15, "Part of a skeletal cage"],
+      [16, "___ Leppard"],
+      [17, "Text message"]
+    ]
+  }
+}

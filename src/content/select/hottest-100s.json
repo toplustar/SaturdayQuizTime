@@ -1,0 +1,169 @@
+{
+  "id": "hottest-100s",
+  "title": "Hottest 100s",
+  "description": "We go back to 1989 and look at the world’s biggest music poll.",
+  "categories": [
+    {
+      "name": "The Early Years",
+      "description": "Back when postal votes were the only vote.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "The first Triple J Hottest 100, held in 1989, was a poll of the most popular songs of all time. Which song took out the number one spot?",
+          "answer": "Love Will Tear Us Apart (Joy Division)"
+        },
+        {
+          "question": "Fronted by Ella Hooper, which Australian band was the first Triple J Unearthed artist to score a top 5 entry?",
+          "answer": "Killing Heidi"
+        },
+        {
+          "question": "Which Australian political figure announced “No Aphrodisiac” as the year’s most popular song live on air in 1997?",
+          "answer": "Gough Whitlam"
+        },
+        {
+          "question": "In 1991, another “All Time” poll was conducted. Which English band scored nine tracks in the countdown?",
+          "answer": "The Cure"
+        },
+        {
+          "question": "In 1993, the Hottest 100 introduced a rule limiting entries to songs released within the past 12 months. The first three number-one songs after this change had a one-word title. Name one of them.",
+          "answer": "One of: Asshole (Dennis Leary in 1993), Zombie (The Cranberries in 1994) or Wonderwall (Oasis in 1995)"
+        }
+      ]
+    },
+    {
+      "name": "Prolific Pollers",
+      "description": "We’ll give you a cheeky clue about these artists that polled most entries in a Hottest 100. Can you name them?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "This Queensland unit scored a then-record four songs in the 1998 poll. It makes sense - their old stuff is better than their new stuff.",
+          "answer": "Regurgitator"
+        },
+        {
+          "question": "This band scored five numbers in the 2002 poll. Honestly, no one knows how they did it.",
+          "answer": "Queens of the Stone Age"
+        },
+        {
+          "question": "What a great night for this trio from Adelaide. After taking the hard road, they polled six tracks in 2006.",
+          "answer": "Hilltop Hoods"
+        },
+        {
+          "question": "This left-handed rocker scored four tracks in the 2015 countdown. Not bad for someone who’s pedestrian at best.",
+          "answer": "Courtney Barnett"
+        },
+        {
+          "question": "Let’s hope this multi-instrumentalist didn’t drink too much after scoring seven tracks in the 2023 countdown, setting the record for most appearances by a single artist.",
+          "answer": "G Flip"
+        }
+      ]
+    },
+    {
+      "name": "The New Millennium",
+      "description": "Once we got past the Y2K bug, things really kicked into gear.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "The new millennium kicked off in 2000 with Powderfinger going back-to-back, winning the poll with what song?",
+          "answer": "My Happiness"
+        },
+        {
+          "question": "Which Australian band currently holds the record for the most consecutive entries in the Hottest 100, making the chart every year between 1997 and 2006 - Grinspoon, Silverchair or The Living End?",
+          "answer": "The Living End"
+        },
+        {
+          "question": "In 2003, Frenzal Rhomb set the record for the shortest song to ever make the countdown with an anthem trashing the band of which celebrity?",
+          "answer": "Russell Crowe"
+        },
+        {
+          "question": "At just over six minutes, which 2007 tune is the longest song to reach Number 1?",
+          "answer": "Knights of Cydonia (Muse)"
+        },
+        {
+          "question": "Name one of the two famous people whose names are also titles of songs featured in Hottest 100 countdowns - one in 2001 and the other in 2010.",
+          "answer": "One of: Clint Eastwood (Gorillaz - 2001) or Barbra Streisand (Duck Sauce - 2010)"
+        }
+      ]
+    },
+    {
+      "name": "Fill in the Blank",
+      "description": "Can you fill in the missing word from these opening lyrics of Hottest 100 winning songs?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "So if you're lonely\nYou know I'm here waiting for you\nI'm just a _________\nI'm just a shot away from you\n\n(Number 1 in 2004)",
+          "answer": "Crosshair (Franz Ferdinand - Take Me Out)"
+        },
+        {
+          "question": "White shirt now red, my bloody nose\nSleeping, you're on your tippy toes\nCreeping around like no one knows\nThink you're so ________\n\n(Number 1 in 2019)",
+          "answer": "Criminal (Billie Eilish - Bad Guy)"
+        },
+        {
+          "question": "I was scared of dentists and the dark\nI was scared of pretty girls and starting conversations\nOh, all my friends are turning _____\nYou're the magician's assistant in their dream\n\n(Number 1 in 2013)",
+          "answer": "Green (Vance Joy - Riptide)"
+        },
+        {
+          "question": "Don’t you want to be\nA ___________\nAn ocean in the sea\n\n(Number 1 in 1996)",
+          "answer": "Personality (Spiderbait - Buy Me A Pony)"
+        },
+        {
+          "question": "Yeah, bitch, I said what I said\nI'd rather be ______ instead \nI let all that get to my head\nI don't care, I paint the town red\n\n(Number 1 in 2023)",
+          "answer": "Famous (Doja Cat - Paint the Town Red)"
+        }
+      ]
+    },
+    {
+      "name": "Modern Times",
+      "description": "Am I so out of touch? No. It's the children who are wrong.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The longest gap between Hottest 100 entries is 26 years, a record held by which singer who polled with “Padam Padam” in 2023 after last featuring in 1997 with “Did It Again”?",
+          "answer": "Kylie Minogue"
+        },
+        {
+          "question": "Following a campaign from Buzzfeed, which hit single from Taylor Swift was notably disqualified from the 2014 countdown?",
+          "answer": "Shake It Off"
+        },
+        {
+          "question": "Who is the only act in the countdown's history to rank a song in every position of the top 5, achieving this feat with entries from 2016 to 2020?",
+          "answer": "Flume"
+        },
+        {
+          "question": "Which singer scored five songs from her debut album _Sour_ into the 2021 countdown?",
+          "answer": "Olivia Rodrigo"
+        },
+        {
+          "question": "Who was the most recent artist to achieve the number one spot in a Hottest 100, without polling any other entries in the same countdown?",
+          "answer": "The Wiggles (2021 with Elephant, other artists to achieve this include The Rubens, Augie March and Denis Leary)"
+        }
+      ]
+    },
+    {
+      "name": "Second is the Best",
+      "description": "Who cares who won? Can you name the artist that polled number 2 from the song and year?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Bullet with Butterfly Wings\n(1995)",
+          "answer": "The Smashing Pumpkins"
+        },
+        {
+          "question": "Black Fingernails, Red Wine\n(2006)",
+          "answer": "Eskimo Joe"
+        },
+        {
+          "question": "Little Talks\n(2012)",
+          "answer": "Of Monsters and Men"
+        },
+        {
+          "question": "Adore\n(2016)",
+          "answer": "Amy Shark"
+        },
+        {
+          "question": "B.O.T.A. (Baddest of Them All)\n(2022)",
+          "answer": "Eliza Rose (and Interplanetary Criminal)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00157",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Pop Culture",
+      "description": "You may be in trouble if you like to live under a rock.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In social media, a person encouraged to spend time outside may be told to touch what?",
+          "answer": "Grass"
+        },
+        {
+          "question": "What is informally known as Bazball?",
+          "answer": "England’s style of play in Test Cricket matches (from 2022 under coach Brendon ‘Baz’ McCullum)"
+        },
+        {
+          "question": "Who is the director of the upcoming Barbie film starring Margot Robbie and Ryan Gosling?",
+          "answer": "Greta Gerwig"
+        },
+        {
+          "question": "Author Elizabeth Gilbert, best known for her 2006 novel Eat Pray Love, recently pulled her latest book, The Snow Forest, for what reason?",
+          "answer": "Due to backlash against the book’s setting in Russia"
+        },
+        {
+          "question": "Announced at its 2023 Worldwide Developers Conference, what is the name of Apple’s new mixed reality headset?",
+          "answer": "Vision Pro"
+        }
+      ]
+    },
+    {
+      "name": "Home & Garden",
+      "description": "The grass is greener on the other side.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What does the acronym MDF stand for?",
+          "answer": "Medium Density Fibreboard"
+        },
+        {
+          "question": "Ikebana is the name given to the Japanese art of arranging what?",
+          "answer": "Flowers"
+        },
+        {
+          "question": "What do Americans call a spanner?",
+          "answer": "Wrench"
+        },
+        {
+          "question": "Plums, cherries, peaches, apricots, and almonds are in the same family as what perennial flowering plant?",
+          "answer": "Rose"
+        },
+        {
+          "question": "What is the term for the final post that marks the end of a handrail on a stair bannister?",
+          "answer": "Newel post"
+        }
+      ]
+    },
+    {
+      "name": "Name the Year",
+      "description": "Given three events, can you name the year they took place?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The Cold War ends with the Berlin Wall crumbling down. The Velvet Revolution begins in Czechoslovakia. Protests take place in Tiananmen Square, Beijing.",
+          "answer": "1989"
+        },
+        {
+          "question": "The Beatles’ twelfth and final studio album, Let It Be, is released. Carlton defeat Collingwood in the VFL grand final in front of over 120,000 people. NASA’s Apollo 13 mission suffers an oxygen explosion, aborting its landing on the moon.",
+          "answer": "1970"
+        },
+        {
+          "question": "Japan experiences a catastrophic nuclear accident at a nuclear power plant in Fukushima. Osama bin Laden dies after a US military raid in Pakistan. Australian Prime Minister Julia Gillard introduces the carbon tax scheme.",
+          "answer": "2011"
+        },
+        {
+          "question": "The Blu-ray disc format is released worldwide. Pluto is reclassified as a dwarf planet. Shakira’s “Hips Don’t Lie” is released and reaches number one in seventeen countries.",
+          "answer": "2006"
+        },
+        {
+          "question": "Bolshevik revolutionaries assassinate the Russian Romanov family. The Spanish Flu spreads worldwide. Following the Armistice of Mudros, the dissolution of the Ottoman Empire begins.",
+          "answer": "1918"
+        }
+      ]
+    },
+    {
+      "name": "World Cuisine",
+      "description": "Every country has their own version of a sandwich.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What are the three main ingredients of the Canadian dish poutine?",
+          "answer": "Cheese (curds), chips and gravy"
+        },
+        {
+          "question": "Name one of the two countries where the spongy, slightly sour flatbread, injera, is considered a national dish.",
+          "answer": "Ethiopia or Eritrea"
+        },
+        {
+          "question": "What Greek word is used to describe meat cooked on a vertical rotisserie?",
+          "answer": "Gyros"
+        },
+        {
+          "question": "In the Jamaican dish Ackee and Saltfish, what is Ackee - a fruit, a nut or a spice?",
+          "answer": "A fruit"
+        },
+        {
+          "question": "In some South Asian regions, what fruit is commonly known as the “King of Fruits”?",
+          "answer": "Durian"
+        }
+      ]
+    },
+    {
+      "name": "Phonetic Alphabet",
+      "description": "Can you name the words representing the following letters in the NATO phonetic alphabet?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "A",
+          "answer": "Alfa"
+        },
+        {
+          "question": "F",
+          "answer": "Foxtrot"
+        },
+        {
+          "question": "L",
+          "answer": "Lima"
+        },
+        {
+          "question": "Q",
+          "answer": "Quebec"
+        },
+        {
+          "question": "T",
+          "answer": "Tango"
+        }
+      ]
+    }
+  ]
+}

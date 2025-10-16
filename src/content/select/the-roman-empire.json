@@ -1,0 +1,169 @@
+{
+  "id": "the-roman-empire",
+  "title": "The Roman Empire",
+  "description": "How often do you think about the Roman Empire? Well, let’s find out!",
+  "categories": [
+    {
+      "name": "It’s Ancient History",
+      "color": "purple",
+      "description": "All roads lead to here.",
+      "questions": [
+        {
+          "question": "Part of Rome's founding lore is that it was built on seven _what_?",
+          "answer": "Hills"
+        },
+        {
+          "question": "Described in Pliny the Younger's eyewitness account, what natural disaster is believed to have occurred on August 24, 79 CE?",
+          "answer": "Eruption of Mt Vesuvius near Pompeii"
+        },
+        {
+          "question": "Lasting over a century, the Punic Wars saw Rome battling which Phoenician city located in modern-day Tunisia?",
+          "answer": "Carthage"
+        },
+        {
+          "question": "Still seen on ancient ruins around Rome, the symbol 'SPQR' represents a Latin phrase which translates to \"The _what_ and the People of Rome\"?",
+          "answer": "Senate"
+        },
+        {
+          "question": "Before it became a Republic, Rome was governed by Kings, the last of whom was nicknamed Tarquin the _what_?",
+          "answer": "Proud"
+        }
+      ]
+    },
+    {
+      "name": "Everyday Roman Words",
+      "color": "yellow",
+      "description": "Can you name these commonly used terms that derive from ancient Rome?",
+      "questions": [
+        {
+          "question": "It now refers to any autocratic leader with complete power. In Ancient Rome, it referred to a chief magistrate appointed in emergencies and given absolute authority.\n\n(8 letters)",
+          "answer": "Dictator"
+        },
+        {
+          "question": "In Ancient Rome, this term referred to a marketplace or public square. Now you can see (and post in) them everywhere on the internet.\n\n(5 letters)",
+          "answer": "Forum"
+        },
+        {
+          "question": "You might describe your own small victories using this word but for the Romans, it was a military parade usually paired with sacrificial offerings and a public feast to celebrate their success.\n\n(7 letters)",
+          "answer": "Triumph"
+        },
+        {
+          "question": "It’s now expanded its meaning, but in Ancient Rome it was a form of military discipline in which every tenth person in a group was executed by members of their cohort.\n\n(8 letters)",
+          "answer": "Decimate"
+        },
+        {
+          "question": "You might use this word when passing the point of no return. The point? It’s a river that Caesar crossed.\n\n(7 letters)",
+          "answer": "Rubicon"
+        }
+      ]
+    },
+    {
+      "name": "Roman Connections",
+      "color": "orange",
+      "description": "Can you spot the link between these Roman clues?",
+      "questions": [
+        {
+          "question": "Legion, Century, Contubernium",
+          "answer": "Army units"
+        },
+        {
+          "question": "Virgil, Ovid, Horace",
+          "answer": "Poets"
+        },
+        {
+          "question": "Epicureanism, Neoplatonism, Skepticism",
+          "answer": "Schools of philosophy"
+        },
+        {
+          "question": "Frigidarium, tepidarium, caldarium",
+          "answer": "Rooms in a public bath"
+        },
+        {
+          "question": "Patricians, Plebeians, Liberti",
+          "answer": "Social classes"
+        }
+      ]
+    },
+    {
+      "name": "Rome in Popular Culture",
+      "color": "beige",
+      "description": "Gladiators, emperors and backstabbing, what’s not to like?",
+      "questions": [
+        {
+          "question": "According to an iconic quote from the 2000 film *Gladiator*, Russell Crowe’s character Maximus is General of what?",
+          "answer": "Felix Legions"
+        },
+        {
+          "question": "*The Rise of Rome* was a 1998 expansion pack for which 1997 real-time strategy video game?",
+          "answer": "Age of Empires"
+        },
+        {
+          "question": "Which band sang the lyrics “Julius Caesar, and the Roman Empire, couldn’t conquer the blue sky” in a 1991 hit from their album *Woodface*?",
+          "answer": "Crowded House (from the song ‘Weather With You’)"
+        },
+        {
+          "question": "In the TV series _Succession_, Logan Roy frequently calls his son Roman what name in reference to the founder and first king of Rome?",
+          "answer": "Romulus"
+        },
+        {
+          "question": "When asked “How often do you think about the Roman Empire?” in the wake of an internet trend, which British comedian, actor and known history buff said “If I'm honest, probably a couple of times a day.”?",
+          "answer": "David Mitchell"
+        }
+      ]
+    },
+    {
+      "name": "Roman Around",
+      "color": "red",
+      "description": "We'll give you a clue about a structure built by the Romans (or at least commissioned by the Romans to be built by locals), you tell us the modern-day countries where they're located. ",
+      "questions": [
+        {
+          "question": "Stretching 73 miles from coast to coast, Hadrian’s Wall located in this country was built to guard the north-west frontier of the Roman Empire.",
+          "answer": "England, United Kingdom"
+        },
+        {
+          "question": "Baalbek, called Heliopolis during the Roman Empire, is located in this country whose flag features a green cedar tree.",
+          "answer": "Lebanon"
+        },
+        {
+          "question": "One of the oldest Greek settlements in the world, the city of Ephesus in this modern-day country would later be the provincial seat of Roman government in Asia.",
+          "answer": "Türkiye"
+        },
+        {
+          "question": "One of the best surviving examples of the grid plan used by Ancient Roman city planners, the city of Timgad in this country is also nicknamed the “African Pompeii”.",
+          "answer": "Algeria"
+        },
+        {
+          "question": "Built in first century CE, the Pont du Gard is one of the best preserved Roman aqueduct bridges, crossing the river Gardon in the southern region of this European country.",
+          "answer": "France"
+        }
+      ]
+    },
+    {
+      "name": "Greek to Roman Goddesses",
+      "color": "green",
+      "description": "Aphrodite? She doesn't even go here. We’ll give you a Greek deity, you give us their Roman name.\n\nTo help you out, we’ve also given you the first initial.",
+      "questions": [
+        {
+          "question": "Athena, goddess of wisdom.\n(M)",
+          "answer": "Minerva"
+        },
+        {
+          "question": "Hera, goddess of marriage.\n(J)",
+          "answer": "Juno"
+        },
+        {
+          "question": "Artemis, goddess of the hunt.\n(D)",
+          "answer": "Diana"
+        },
+        {
+          "question": "Demeter, goddess of the harvest.\n(C)",
+          "answer": "Ceres"
+        },
+        {
+          "question": "Hestia, goddess of the hearth.\n(V)",
+          "answer": "Vesta"
+        }
+      ]
+    }
+  ]
+}

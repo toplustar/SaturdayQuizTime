@@ -1,0 +1,73 @@
+{
+  "id": "00242",
+  "copyright": "© 2024",
+  "solution": [
+    ["L", "E", "G", "S", "#", "B", "L", "I", "P"],
+    ["A", "E", "R", "O", "D", "R", "O", "M", "E"],
+    ["G", "L", "A", "D", "I", "A", "T", "O", "R"],
+    ["#", "#", "N", "A", "Y", "#", "H", "U", "T"],
+    ["F", "E", "D", "S", "#", "M", "A", "T", "H"],
+    ["O", "B", "I", "#", "P", "E", "R", "#", "#"],
+    ["L", "O", "O", "S", "E", "L", "I", "P", "S"],
+    ["I", "N", "S", "I", "D", "E", "O", "U", "T"],
+    ["E", "Y", "E", "S", "#", "E", "S", "P", "Y"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8],
+    [9, 0, 0, 0, 10, 0, 0, 0, 0],
+    [11, 0, 0, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 12, 0, 0, "#", 13, 0, 0],
+    [14, 15, 0, 0, "#", 16, 0, 0, 0],
+    [17, 0, 0, "#", 18, 0, 0, "#", "#"],
+    [19, 0, 0, 20, 0, 0, 0, 21, 22],
+    [23, 0, 0, 0, 0, 0, 0, 0, 0],
+    [24, 0, 0, 0, "#", 25, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT_9x9_004",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Zoom slowness, perhaps?"],
+      [2, "Seafood selection"],
+      [3, "Impressive in size or scope"],
+      [4, "Fizzy drinks"],
+      [5, "Undergarment for support"],
+      [6, "Serial seducers"],
+      [7, "Declaration of non-participation (2,3)"],
+      [8, "City on the Swan"],
+      [10, "Self-managed type of project"],
+      [14, "2024 Joaquin Phoenix film *Joker: ___ à Deux*"],
+      [15, "Dark, dense wood"],
+      [16, "Violent ruckus"],
+      [18, "Prefix meaning foot"],
+      [20, "Close rellie"],
+      [21, "Baby shark"],
+      [22, "Messy place"]
+    ],
+    "Across": [
+      [1, "Itinerary segments"],
+      [5, "Radar reading"],
+      [9, "Small plane hub"],
+      [11, "2000 Joaquin Phoenix film"],
+      [12, "Dissenting vote"],
+      [13, "Simple dwelling"],
+      [14, "FBI employees"],
+      [16, "Suffix after \"poly\" or \"after\""],
+      [17, "Kimono sash"],
+      [18, "Apiece"],
+      [19, "Ship sinkers (5,4)"],
+      [23, "2015 Disney Pixar film with a 2024 sequel (6,3)"],
+      [24, "Peepers"],
+      [25, "Famous pub in St Kilda"]
+    ]
+  }
+}

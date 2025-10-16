@@ -1,0 +1,141 @@
+{
+  "id": "00127",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Summer",
+      "description": "It’s time for another wet mild summer.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "5SOS is the acronym for what Australian pop band?",
+          "answer": "5 Seconds of Summer"
+        },
+        {
+          "question": "The plot of William Shakespeare’s A Midsummer Night’s Dream revolves around the marriage of Theseus to which Amazon queen?",
+          "answer": "Hippolyta"
+        },
+        {
+          "question": "Billie Holiday, The Zombies and Willie Nelson have famously covered what 1934 composition by George Gershwin?",
+          "answer": "Summertime"
+        },
+        {
+          "question": "To the Greeks and Romans, the “dog days of summer” occurred around the time what star appeared in the sky just before the sun?",
+          "answer": "Sirius"
+        },
+        {
+          "question": "For two weeks every year, millions of endemic red crabs migrate from the forest to the beach during the wet summer afternoons on what Australian external territory?",
+          "answer": "Christmas Island"
+        }
+      ]
+    },
+    {
+      "name": "Nutrition",
+      "description": "You are what you eat.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Found in dairy products, what mineral is responsible for building and maintaining strong bones?",
+          "answer": "Calcium "
+        },
+        {
+          "question": "The intestines and what other organ produces cholesterol?",
+          "answer": "Liver"
+        },
+        {
+          "question": "What vitamin is also known as ascorbic acid?",
+          "answer": "Vitamin C"
+        },
+        {
+          "question": "A diet high in fibre keeps what human body system healthy?",
+          "answer": "Digestive"
+        },
+        {
+          "question": "A deficiency of what metal can cause anaemia?",
+          "answer": "Iron"
+        }
+      ]
+    },
+    {
+      "name": "Come Visit",
+      "description": "Can you name the following cities based on excerpts from travel guides?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "With its proximity to the Great Barrier Reef and Daintree Rainforest, this city is a Mecca for scuba divers, snorkelers, reef cruises, fishing, rainforest walks and native bird watching.",
+          "answer": "Cairns, Australia"
+        },
+        {
+          "question": "Called “Music City”, this place is home to the Grand Ole Opry and the world-renowned Country Music Hall of Fame. With live shows every night of the week, see and hear why this city earns its nickname.",
+          "answer": "Nashville, Tennessee"
+        },
+        {
+          "question": "Fondly known as “Auld Reekie”, this is one of Europe's most unique and memorable cities. Explore the historic cobblestone Royal Mile in the Old Town between Castle Rock and Holyrood Palace.",
+          "answer": "Edinburgh, Scotland"
+        },
+        {
+          "question": "A metropolis surrounded by incredible nature, this city is the capital of the country’s northernmost prefecture. The city is well known for its ramen, beer and the annual snow festival held in February.",
+          "answer": "Sapporo, Japan"
+        },
+        {
+          "question": "A meeting place of the East and West, this metropolis straddles two continents. Filled with historic mosques and palaces featuring colourful tile work and dramatic architecture, explore the city's buzzing bars and lively cafes.",
+          "answer": "Istanbul, Turkey"
+        }
+      ]
+    },
+    {
+      "name": "One and Only",
+      "description": "The only time these events have happened... yet.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What is the only human disease to have been eradicated by vaccination?",
+          "answer": "Smallpox"
+        },
+        {
+          "question": "The only use of nuclear weapons in armed conflict was against what country in 1945?",
+          "answer": "Japan"
+        },
+        {
+          "question": "Halle Berry is the only black woman to have won the Academy Award for Best Actress for her role in what 2001 film?",
+          "answer": "Monster’s Ball"
+        },
+        {
+          "question": "Which European country is the only country to have won medals at the Winter, but not Summer Olympic Games - Luxembourg, Liechtenstein or Andorra?",
+          "answer": "Liechtenstein"
+        },
+        {
+          "question": "Irish singer Johnny Logan is the only performer to have won the Eurovision Song Contest multiple times; how many times did he win?",
+          "answer": "Twice (1980 & 1987)"
+        }
+      ]
+    },
+    {
+      "name": "Something Borrowed",
+      "description": "Quickfire time: can you name the language from which English has borrowed these words?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Waltz",
+          "answer": "German (walzen, a verb meaning “to dance”)"
+        },
+        {
+          "question": "Moped ",
+          "answer": "Swedish (a portmanteau of trampcykel med "
+        },
+        {
+          "question": "Klutz",
+          "answer": "Yiddish (klots, a noun meaning “wooden beam or block”"
+        },
+        {
+          "question": "Cartoon",
+          "answer": "Italian (cartone, a noun meaning “pasteboard or cardboard”)"
+        },
+        {
+          "question": "Utensil",
+          "answer": "French (utensile, a noun meaning “implement”)"
+        }
+      ]
+    }
+  ]
+}

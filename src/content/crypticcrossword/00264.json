@@ -1,0 +1,387 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, ":", 5],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [6, ":", ":", ":", ":", "#", 7, ":", ":"],
+    [":", "#", "#", "#", ":", "#", ":", "#", ":"],
+    [8, ":", 9, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", "#", "#", ":"],
+    [10, ":", ":", "#", 11, ":", 12, ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [13, ":", ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v1",
+  "origin": "",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "9",
+        "number": 1,
+        "clue": "Spooner's goat frightens clovers"
+      },
+      {
+        "enumeration": "5",
+        "number": 6,
+        "clue": "In front, first and foremost"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Go to the toilet audibly under a royal's mattress?"
+      },
+      {
+        "enumeration": "4,5",
+        "number": 8,
+        "clue": "Weak hit from cone"
+      },
+      {
+        "enumeration": "1.1.1",
+        "number": 10,
+        "clue": "'Oh my god!' reflected top mutant"
+      },
+      {
+        "enumeration": "5",
+        "number": 11,
+        "clue": "Undercover criminal examiner who's always listening?"
+      },
+      {
+        "enumeration": "9",
+        "number": 13,
+        "clue": "According to Spooner, patriarchal nation is at an impasse"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "4,5",
+        "number": 1,
+        "clue": "Celebrity gestures to twins and water bearer, perhaps"
+      },
+      {
+        "enumeration": "3",
+        "number": 2,
+        "clue": "Broadcast rower with wonder"
+      },
+      {
+        "enumeration": "9",
+        "number": 3,
+        "clue": "Arse hider rearranges in Uber"
+      },
+      {
+        "enumeration": "5",
+        "number": 4,
+        "clue": "Experience a salty preserve"
+      },
+      {
+        "enumeration": "5,4",
+        "number": 5,
+        "clue": "Nate games naughtily with Lady Gaga and Chappel Roan"
+      },
+      {
+        "enumeration": "5",
+        "number": 9,
+        "clue": "Princess of Amalfi on an exhibit"
+      },
+      {
+        "enumeration": "1.1.1",
+        "number": 12,
+        "clue": "When will you get around here?"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "CC",
+  "solution": [
+    [
+      {
+        "value": "S",
+        "cell": 1
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 2
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 3
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 4
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 5
+      }
+    ],
+    [
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 6
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 7
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 8
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": 9
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "G",
+        "cell": 10
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 11
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 12
+      },
+      {
+        "value": "X",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 13
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00264"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00072",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Positions",
+      "description": "From positions of power to positions on the football pitch.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "In November, Tony Smith will be stepping down from what position?",
+          "answer": "The Speaker of the House of Representatives"
+        },
+        {
+          "question": "What letter is located furthest to the right on a standard US keyboard?",
+          "answer": "P"
+        },
+        {
+          "question": "The geographical centre of the contiguous United States is located in what state?",
+          "answer": "Kansas"
+        },
+        {
+          "question": "What is commonly located in the middle of each side on a Monopoly board?",
+          "answer": "Railroad stations"
+        },
+        {
+          "question": "In soccer what name is given to the player positioned nearest to the opponent’s goal, whose primary role is to score goals for their team?",
+          "answer": "Striker"
+        }
+      ]
+    },
+    {
+      "name": "Law & Order",
+      "description": "Guest round from Dick Wolf.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "“You can’t handle the truth” is a famous quote from what film?",
+          "answer": "A Few Good Men"
+        },
+        {
+          "question": "The Firm, The Pelican Brief and The Rainmaker are all novels by what author?",
+          "answer": "John Grisham"
+        },
+        {
+          "question": "What are the three moral character alignments used in the game Dungeons & Dragons that begin with the word \"lawful\"?",
+          "answer": "Lawful good, lawful neutral and lawful evil"
+        },
+        {
+          "question": "What is the name of the mallet used by a judge?",
+          "answer": "Gavel"
+        },
+        {
+          "question": "Which British-Lebanese barrister who specialises in international law and human rights is also known for their marriage to an American film star?",
+          "answer": "Amal Clooney"
+        }
+      ]
+    },
+    {
+      "name": "Wikipedia Intros",
+      "description": "Can you name the famous person based on the first paragraph from their Wikipedia page?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (born 2 March 1968) is an English actor. He gained international fame playing James Bond in the eponymous film series, beginning with Casino Royale (2006), and in four further instalments, up until No Time to Die (2021).",
+          "answer": "Daniel Craig"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (June 27, 1880 – June 1, 1968) was an American author, disability rights advocate, political activist and lecturer. Born in West Tuscumbia, Alabama, she lost her sight and hearing after a bout of illness at the age of nineteen months.",
+          "answer": "Helen Keller"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (born December 17, 1978), is a Filipino politician and former professional boxer. He is regarded as one of the greatest professional boxers of all time. He has been serving as a senator of the Philippines since 2016.",
+          "answer": "Manny Pacquiao"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (February 4, 1913 – October 24, 2005) was an African-American activist in the civil rights movement best known for her pivotal role in the Montgomery bus boycott. The United States Congress has honoured her as \"the first lady of civil rights\" and \"the mother of the freedom movement\".",
+          "answer": "Rosa Parks"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (2 August 1861 – 9 June 1932) was an Australian social reformer who worked for the rights and welfare of women and children. She is best known as the first Australian woman to serve as a member of parliament. She has been featured on the reverse of Australia's 50-dollar note since 1995.",
+          "answer": "Edith Cowan"
+        }
+      ]
+    },
+    {
+      "name": "Colours",
+      "description": "Not everything is black and white.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "DeWalt power tools are known for their colour scheme consisting of what two colours?",
+          "answer": "Yellow and black"
+        },
+        {
+          "question": "According to a song by the Rolling Stones - what colour door does Mick Jagger want painted black?",
+          "answer": "Red"
+        },
+        {
+          "question": "What pigment is present in all green plants that give them their color?",
+          "answer": "Chlorophyll"
+        },
+        {
+          "question": "The Indian city Jaipur is also known by what nickname?",
+          "answer": "The Pink City"
+        },
+        {
+          "question": "What colour is the zero pocket on a roulette wheel?",
+          "answer": "Green"
+        }
+      ]
+    },
+    {
+      "name": "Film Trilogies",
+      "description": "Quickfire time: can you name the title or subtitle of each film in the following trilogies?",
+      "color": "red",
+      "questions": [
+        {
+          "answer": "The Phantom Menace, Attack of the Clones, Revenge of the Sith",
+          "question": "Star Wars prequel trilogy (1999, 2002, 2005)"
+        },
+        {
+          "question": "The Dollars trilogy (1964, 1965, 1966)",
+          "answer": "A Fistful of Dollars, For a Few Dollars More, The Good, The Bad & The Ugly"
+        },
+        {
+          "question": "Austin Powers trilogy (1997, 1999, 2002)",
+          "answer": "International Man of Mystery, The Spy Who Shagged Me, Goldmember"
+        },
+        {
+          "question": "Three Flavours Cornetto trilogy (2004, 2007, 2013)",
+          "answer": "Shaun of the Dead, Hot Fuzz, The World's End"
+        },
+        {
+          "question": "Indiana Jones trilogy (1981, 1984, 1989)",
+          "answer": "Raiders of the Lost Ark, The Temple of Doom, The Last Crusade"
+        }
+      ]
+    }
+  ]
+}

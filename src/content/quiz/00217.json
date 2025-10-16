@@ -1,0 +1,141 @@
+{
+  "id": "00217",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Some Like It Hot",
+      "color": "red",
+      "description": "Heating things up after last week’s cold opener.",
+      "questions": [
+        {
+          "question": "Which Australian city is home to the Scorchers in cricket’s Big Bash League?",
+          "answer": "Perth"
+        },
+        {
+          "question": "At 3414 °C, which metal has the highest melting point: tungsten, iron or platinum? ",
+          "answer": "Tungsten"
+        },
+        {
+          "question": "In the lyrics of the 2005 song Temperature, Sean Paul says he has the right temperature to shelter you from what?",
+          "answer": "The storm"
+        },
+        {
+          "question": "Also a setting found in most smartphones, what geological name is given to volcanic locales where the plume is generating heat?",
+          "answer": "Hotspot"
+        },
+        {
+          "question": "What condition does an antipyretic treat? ",
+          "answer": "Fever"
+        }
+      ]
+    },
+    {
+      "name": "Southeast Asia",
+      "color": "blue",
+      "description": "Covering just 3% of the world’s total land area.",
+      "questions": [
+        {
+          "question": "What is the official currency of Indonesia?",
+          "answer": "Rupiah"
+        },
+        {
+          "question": "The island of Borneo is politically divided between Malaysia, Indonesia and what other country? ",
+          "answer": "Brunei"
+        },
+        {
+          "question": "The fall of Saigon in 1975 marked the end of what war?",
+          "answer": "Vietnam War"
+        },
+        {
+          "question": "Which bear species, native to Southeast Asia, is the smallest of all bears - sun bear, spectacled bear or spirit bear?",
+          "answer": "Sun bear"
+        },
+        {
+          "question": "Due to the use of the Buddhist calendar, which Southeast Asian country is currently in the year 2567 B.E. (equivalent to 2024 A.D.) - Thailand, Laos or Cambodia?",
+          "answer": "Thailand"
+        }
+      ]
+    },
+    {
+      "name": "Artistic Endeavours",
+      "color": "purple",
+      "description": "Honouring those who were able to see a project through to completion.",
+      "questions": [
+        {
+          "question": "Renaissance painter Michelangelo painted the ceiling of the Sistine Chapel near the beginning of what century?",
+          "answer": "16th (1500s)"
+        },
+        {
+          "question": "What theatrical art form is the focus of the 2001 film Center Stage?",
+          "answer": "Ballet"
+        },
+        {
+          "question": "Inspiring hundreds of similar blogs in other cities, the original \"Humans of...\" photoblog series was started by Brandon Stanton in what city?",
+          "answer": "New York City"
+        },
+        {
+          "question": "American artist Jeff Koons is best known for his series of sculptures depicting what animal?",
+          "answer": "Dog"
+        },
+        {
+          "question": "Sometimes called “The Princess of Polka Dots” is which Japanese artist known for her infinity mirror rooms?",
+          "answer": "Yayoi Kusuma"
+        }
+      ]
+    },
+    {
+      "name": "Fictional Hospitality",
+      "color": "pink",
+      "description": "Fictional people gotta eat too.",
+      "questions": [
+        {
+          "question": "What is the name of the fictional fast food chain that features in the television series Better Call Saul and Breaking Bad?",
+          "answer": "Los Pollos Hermanos"
+        },
+        {
+          "question": "What animated character works as a fry cook at the Krusty Krab?",
+          "answer": "SpongeBob SquarePants"
+        },
+        {
+          "question": "Portrayed by Ted Danson, the character Sam Malone is the owner and head bartender of what bar? ",
+          "answer": "Cheers"
+        },
+        {
+          "question": "On what planet would you find the Mos Eisley Cantina in the Star Wars films?  ",
+          "answer": "Tatooine"
+        },
+        {
+          "question": "The Incredibles is the only Pixar film that doesn’t feature a reference to what fictional restaurant first seen in Toy Story?",
+          "answer": "Pizza Planet"
+        }
+      ]
+    },
+    {
+      "name": "Sports Odds",
+      "color": "orange",
+      "description": "What are the chances that all the answers here are an odd number? 100%",
+      "questions": [
+        {
+          "question": "AFL teams located outside of metropolitan Melbourne.",
+          "answer": "9"
+        },
+        {
+          "question": "Rounds in a UFC championship fight.",
+          "answer": "5 (regular fights are 3 rounds)"
+        },
+        {
+          "question": "Number of players on the field per team in Rugby Union.",
+          "answer": "15"
+        },
+        {
+          "question": "Points awarded for a win in the English Premier League (soccer).",
+          "answer": "3"
+        },
+        {
+          "question": "Grand slam singles titles won by Serena Williams.",
+          "answer": "23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00182",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Pull Up A Chair",
+      "color": "orange",
+      "description": "And take a seat.",
+      "questions": [
+        {
+          "question": "As of 2023, how many US states still reserve the use of the electric chair as an option for execution: 4, 8 or 16?",
+          "answer": "4 (Alabama, Florida, Kentucky & Tennessee)"
+        },
+        {
+          "question": "Silverchair and what other Australian artist hold the joint record for most ARIA Music Awards won, with 21?",
+          "answer": "John Farnham"
+        },
+        {
+          "question": "Danish designer Henrik Thor-Larsen’s retro-futuristic 1968 Ovalia Egg Chair regained prominence when it was featured in what 1997 film?",
+          "answer": "Men In Black"
+        },
+        {
+          "question": "In an orchestra the first chair of what instrument section is considered the concertmaster?",
+          "answer": "Violin "
+        },
+        {
+          "question": "What English word, associated with the seats of bishops, derives its root from the Latin word for chair?",
+          "answer": "Cathedral"
+        }
+      ]
+    },
+    {
+      "name": "It’s Only Natural",
+      "color": "green",
+      "description": "Life, finds a way.",
+      "questions": [
+        {
+          "question": "Ningaloo Reef in Western Australia is most famed for what species that visit between March and July each year?",
+          "answer": "Whale sharks"
+        },
+        {
+          "question": "What organisms does a phycologist study? ",
+          "answer": "Algae"
+        },
+        {
+          "question": "What spice comes from the orchid plant?",
+          "answer": "Vanilla"
+        },
+        {
+          "question": "What do you get when you cross a blackberry and a raspberry?",
+          "answer": "Loganberry"
+        },
+        {
+          "question": "What are the spines on a porcupine called? ",
+          "answer": "Quills"
+        }
+      ]
+    },
+    {
+      "name": "Isms",
+      "color": "yellow",
+      "description": "Name the -ism based on its definition. ",
+      "questions": [
+        {
+          "question": "A social and economic system that calls for public rather than private ownership or control of property and natural resources.",
+          "answer": "Socialism "
+        },
+        {
+          "question": "A 19th-century art movement focusing on capturing transient effects of light and colour, along with psychological nuances.",
+          "answer": "Impressionism"
+        },
+        {
+          "question": "The pursuit of goods and services beyond basic needs, often linked to personal identity and social status, and seen as a key driver of economic growth.",
+          "answer": "Consumerism"
+        },
+        {
+          "question": "A global movement in society and culture that emerged in the early 20th century, driven by rapid industrialisation and social change, that sought to find new forms of expression and rejected traditional or accepted ideas.",
+          "answer": "Modernism"
+        },
+        {
+          "question": "A stark style of functionalist architecture, especially of the 1950s and 1960s, characterised by the use of steel and concrete in massive blocks.",
+          "answer": "Brutalism "
+        }
+      ]
+    },
+    {
+      "name": "Song Storylines",
+      "color": "pink",
+      "description": "Can you name the song based on a synopsis of the lyrics?",
+      "questions": [
+        {
+          "question": "A woman is worried she's going to lose her beau to a red-headed beauty. (1973)",
+          "answer": "Jolene (Dolly Parton)"
+        },
+        {
+          "question": "A man returns to his childhood hometown. He reminisces, tries not to think about his ex and has concerns about the effect of the local flowering trees on tired motorists. (1984)",
+          "answer": "Flame Trees (Cold Chisel)"
+        },
+        {
+          "question": "A man tries to convince his girlfriend that he hasn’t been cheating on her even though she’s caught him. (2000)",
+          "answer": "It Wasn’t Me (Shaggy)"
+        },
+        {
+          "question": "The narrator struggles with the end of a relationship and insists on silence over explanations or reasons, as hearing them would hurt too much. (1995)",
+          "answer": "Don’t Speak (No Doubt)"
+        },
+        {
+          "question": "A woman hears news that her ex has gotten married and shows up to let him know that her feelings are still the same. (2011)",
+          "answer": "Someone Like You (Adele)"
+        }
+      ]
+    },
+    {
+      "name": "The Flip Side",
+      "color": "gold",
+      "description": "Can you name the Australian coin (current and no longer in circulation) based on the animal on the reverse side? ",
+      "questions": [
+        {
+          "question": "Echidna",
+          "answer": "5 cent "
+        },
+        {
+          "question": "Frill-necked lizard",
+          "answer": "2 cent"
+        },
+        {
+          "question": "Platypus",
+          "answer": "20 cent"
+        },
+        {
+          "question": "Feather tailed glider",
+          "answer": "1 cent"
+        },
+        {
+          "question": "Lyrebird",
+          "answer": "10 cent"
+        }
+      ]
+    }
+  ]
+}

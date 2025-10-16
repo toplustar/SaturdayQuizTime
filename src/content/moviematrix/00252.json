@@ -1,0 +1,36 @@
+{
+  "id": "00252",
+  "start_sequence": "ab-cd-d-bc-b-a-c-d-a-c-b-da",
+  "movies": [
+    {
+      "title": "Forrest Gump",
+      "year": 1994
+    },
+    {
+      "title": "Willy Wonka & the Chocolate Factory",
+      "year": 1971
+    },
+    {
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975
+    },
+    {
+      "title": "Donnie Darko",
+      "year": 2001
+    }
+  ],
+  "tiles": [
+    "Two-word Title",
+    "Vietnam War",
+    "Tom Hanks",
+    "Chocolate",
+    "Golden Eggs",
+    "Gene Wilder",
+    "Released in 1970s",
+    "King Arthur",
+    "Coconuts",
+    "Rabbit",
+    "Jake Gyllenhaal",
+    "Drew Barrymore"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "00218",
+  "copyright": "2024",
+  "solution": [
+    ["L", "A", "R", "R", "Y", "#", "#", "#", "#", "#"],
+    ["A", "R", "E", "N", "A", "S", "#", "A", "S", "H"],
+    ["M", "O", "N", "A", "S", "H", "#", "M", "I", "A"],
+    ["A", "N", "O", "#", "#", "R", "A", "I", "N", "Y"],
+    ["#", "#", "#", "T", "W", "I", "N", "N", "E", "D"],
+    ["C", "O", "M", "E", "O", "N", "D", "O", "W", "N"],
+    ["R", "O", "O", "M", "K", "E", "Y", "#", "#", "#"],
+    ["I", "H", "O", "P", "E", "#", "#", "I", "M", "S"],
+    ["M", "E", "L", "#", "S", "N", "A", "P", "A", "T"],
+    ["P", "D", "A", "#", "T", "A", "R", "A", "N", "A"],
+    ["#", "#", "#", "#", "#", "E", "M", "D", "U", "R"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#", "#", "#", "#"],
+    [6, 0, 0, 0, 0, 7, "#", 8, 9, 10],
+    [11, 0, 0, 0, 0, 0, "#", 12, 0, 0],
+    [13, 0, 0, "#", "#", 14, 15, 0, 0, 0],
+    ["#", "#", "#", 16, 17, 0, 0, 0, 0, 0],
+    [18, 19, 20, 0, 0, 0, 0, 0, 0, 0],
+    [21, 0, 0, 0, 0, 0, 0, "#", "#", "#"],
+    [22, 0, 0, 0, 0, "#", "#", 23, 24, 25],
+    [26, 0, 0, "#", 27, 28, 29, 0, 0, 0],
+    [30, 0, 0, "#", 31, 0, 0, 0, 0, 0],
+    ["#", "#", "#", "#", "#", 32, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "The Price Is Right",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 10,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Tibetan monk"],
+      [
+        2,
+        "Elvis' middle name per his birth certificate that would later be changed to the more traditional spelling"
+      ],
+      [3, "Reason for a pub closure, perhaps"],
+      [4, "Vaccine component"],
+      [5, "\"Fab-u-lous!\""],
+      [7, "___ of Remembrance, Melbourne war memorial"],
+      [8, "Kind of acid"],
+      [9, "Muscle-bone connector"],
+      [10, "Composer nicknamed \"Father of the Symphony\""],
+      [15, "Name found under Woody's boot"],
+      [16, "BoM stat"],
+      [17, "Most socially aware"],
+      [
+        18,
+        "Important step in the recipe for Arnott's chicken flavoured Shapes?"
+      ],
+      [19, "Audibly gasped"],
+      [20, "Dollarydoos"],
+      [23, "Device with Pro, Air &amp; Mini models"],
+      [24, "\"Red devils\" English Premier League football club, to fans"],
+      [25, "Item that gives you temporary invincibility in Super Mario games"],
+      [
+        28,
+        "Potential response from Ewan McGregor if asked \"Are you English?\""
+      ],
+      [29, "\"___ Yourself\", Australia's COVID-19 vaccination campaign"]
+    ],
+    "Across": [
+      [1, "With 32-Across, 2024 Gold Logie winner"],
+      [6, "Rod Laver and John Cain, for two"],
+      [8, "Name found in 11-Across"],
+      [11, "Military commander of the First World War"],
+      [12, "Whereabouts unknown, for short"],
+      [13, "Likely Wheel of Fortune purchase for \"L___se as a g___se\" (2,1)"],
+      [14, "Day you'll save something for"],
+      [16, "Wore the same outfit as your colleague"],
+      [
+        18,
+        "Catchphrase from television show once hosted by 1- and 32-Across (4,2,4)"
+      ],
+      [21, "Hotel arrival gift? (4,3)"],
+      [22, "\"Let's see shall we!\" (1,4)"],
+      [23, "Uses WhatsApp, say"],
+      [26, "Name before B or C, in a famous lineup"],
+      [27, "Be short with (4,2)"],
+      [30, "Kissing on the street, e.g."],
+      [
+        31,
+        "Aboriginal word meaning watering hole that is both the name of a town in NSW and a heritage listed residence in Sydney"
+      ],
+      [32, "See 1-Across"]
+    ]
+  }
+}

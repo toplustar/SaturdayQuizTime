@@ -1,0 +1,142 @@
+{
+  "id": "00135",
+  "color": "red",
+  "shoutouts": "Happy birthday to Rich from Lian!\n\nCongrats to newly weds Tones and Scotty!",
+  "categories": [
+    {
+      "name": "Tennis",
+      "description": "Don’t worry only 5 questions, not the whole quiz.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What tennis term is used as the title of the 2023 Netflix documentary series about the sport?",
+          "answer": "Break Point"
+        },
+        {
+          "question": "In what form of tennis does a valid serve need to touch the penthouse roof?",
+          "answer": "Royal Tennis (Indoor)"
+        },
+        {
+          "question": "Before 2023 who has won more Australian Open singles titles - Novak Djokovic, Serena Williams or Dylan Alcott?",
+          "answer": "Novak Djokovic (9, compared to Dylan Alcott and Serena Williams with 7 each)"
+        },
+        {
+          "question": "In 1968 Grand Slam tournaments allowed professional players to compete with amateurs in what is known as what era?",
+          "answer": "Open (The Open Era)"
+        },
+        {
+          "question": "Excluding the two small centre marks, how many straight lines are used to mark up a standard tennis court?",
+          "answer": "9 (2 baselines, 2 singles sidelines, 2 doubles sidelines, 2 service lines, 1 centre service line)"
+        }
+      ]
+    },
+    {
+      "name": "Celebrity Feuds",
+      "description": "In honour of this week’s very public and very bogan stand-off.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Long before this week’s animosity,  following a victory Michael Clarke was famously physically confronted in the SCG change-rooms by which former Australian Test opener?",
+          "answer": "Simon Katich"
+        },
+        {
+          "question": "During his infamous interruption of Taylor Swift’s acceptance speech, what music video did Kayne West claim to have been the ‘greatest of all time’?",
+          "answer": "All the Single Ladies (Beyoncé)"
+        },
+        {
+          "question": "After a 'faulty belt buckle' caused mayhem at an Elton John concert this week, who told Molly Meldrum to “hang up his hat” and claimed he’d never speak to him again?",
+          "answer": "Samuel Johnson"
+        },
+        {
+          "question": "Which Sex and the City cast member did not appear in the rebooted show And Just Like That due to an ongoing due to an ongoing feud with the show's star Sarah Jessica Parker?",
+          "answer": "Kim Cattrall"
+        },
+        {
+          "question": "During his time as Channel 9 CEO in 2014, David Gyngell had a public punch on in the street with which Australian billionaire?",
+          "answer": "James Packer"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "description": "You’ll need to think outside the box here.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which day of the week is the only day with a one-word anagram?",
+          "answer": "Monday (Anagram is dynamo)"
+        },
+        {
+          "question": "What European country name also contains the name of a Middle-Eastern country?",
+          "answer": "Romania (includes Oman)"
+        },
+        {
+          "question": "The company Swatch is a contraction of what two words?",
+          "answer": "Second watch"
+        },
+        {
+          "question": "Every line of \"Weird Al” Yankovic’s song “Bob” consists of what literary device?",
+          "answer": "Palindrome"
+        },
+        {
+          "question": "What David Fincher film has a one-word title that is a number but also includes the digit of the number?",
+          "answer": "Se7en"
+        }
+      ]
+    },
+    {
+      "name": "Revenge",
+      "description": "If you wrong us shall we not revenge?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What colour was the ‘revenge dress’ Princess Diana wore to a dinner after the then Prince Charles publicly admitted to being unfaithful?",
+          "answer": "Black"
+        },
+        {
+          "question": "Singer Carly Simon has confirmed that the second verse in her 1971 song You’re So Vain is about what actor?",
+          "answer": "Warren Beatty"
+        },
+        {
+          "question": "In Shakespeare’s play Hamlet, against whom does Hamlet vow revenge for killing his father?",
+          "answer": "Claudius"
+        },
+        {
+          "question": "The plot of the TV series Revenge was inspired by what  Alexandre Dumas novel?",
+          "answer": "The Count of Monte Cristo "
+        },
+        {
+          "question": "Queen Anne's Revenge was the flagship of what famous 18th century English pirate?",
+          "answer": "Blackbeard (Edward Teach)"
+        }
+      ]
+    },
+    {
+      "name": "City of Origin",
+      "description": "Can you name the city that the following bands originated from?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "The Beatles",
+          "answer": "Liverpool"
+        },
+        {
+          "question": "Silverchair",
+          "answer": "Newcastle"
+        },
+        {
+          "question": "Pussy Riot",
+          "answer": "Moscow"
+        },
+        {
+          "question": "Haim",
+          "answer": "Los Angeles"
+        },
+        {
+          "question": "The Arctic Monkeys",
+          "answer": "Sheffield"
+        }
+      ]
+    }
+  ]
+}

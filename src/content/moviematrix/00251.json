@@ -1,0 +1,36 @@
+{
+  "id": "00251",
+  "start_sequence": "b-ab-cd-a-d-c-b-a-da-c-d-bc",
+  "movies": [
+    {
+      "title": "Final Destination",
+      "year": 2000
+    },
+    {
+      "title": "Practical Magic",
+      "year": 1998
+    },
+    {
+      "title": "Crash",
+      "year": 2004
+    },
+    {
+      "title": "Scream",
+      "year": 1996
+    }
+  ],
+  "tiles": [
+    "Horror franchise",
+    "Plane explosion",
+    "Ali Larter",
+    "Deadly omen",
+    "Witches",
+    "Nicole Kidman",
+    "Sandra Bullock",
+    "Best Picture winner",
+    "A car accident",
+    "Title is a verb",
+    "Drew Barrymore",
+    "Masks"
+  ]
+}

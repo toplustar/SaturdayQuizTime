@@ -1,0 +1,40 @@
+{
+  "id": "00230",
+  "axis": {
+    "top": "Invented Earlier",
+    "bottom": "Invented Later"
+  },
+  "startingOrder": [3, 1, 6, 5, 4, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Printing Press",
+      "value": "1440"
+    },
+    {
+      "position": 4,
+      "name": "Light Bulb",
+      "value": "1879"
+    },
+    {
+      "position": 3,
+      "name": "Steam Engine",
+      "value": "1712"
+    },
+    {
+      "position": 5,
+      "name": "Aeroplane",
+      "value": "1903"
+    },
+    {
+      "position": 6,
+      "name": "Television",
+      "value": "1927"
+    },
+    {
+      "position": 2,
+      "name": "Telescope",
+      "value": "1608"
+    }
+  ]
+}

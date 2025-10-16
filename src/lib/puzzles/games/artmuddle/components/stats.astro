@@ -1,0 +1,30 @@
+---
+import { format_time } from "~/lib/core/format";
+import PuzzleStatCard from "~/lib/statistics/components/partials/puzzle_stat_card.astro";
+import Stat from "~/lib/statistics/components/partials/stat.astro";
+import type { PuzzleModuleMetadata } from "~/lib/puzzles/modules/helpers";
+
+interface Props {
+  metadata: PuzzleModuleMetadata;
+  current_streak: number;
+  average_moves: number;
+  fastest_time: number;
+  average_time: number;
+}
+
+const { metadata, current_streak, average_moves, fastest_time, average_time } =
+  Astro.props;
+---
+
+<PuzzleStatCard {metadata}>
+  <Stat value={Math.floor(current_streak).toString()} label="Current streak" />
+  <Stat value={Math.floor(average_moves).toString()} label="Average moves" />
+  <Stat
+    value={format_time(Math.floor(fastest_time), false)}
+    label="Fastest time"
+  />
+  <Stat
+    value={format_time(Math.floor(average_time), false)}
+    label="Average time"
+  />
+</PuzzleStatCard>

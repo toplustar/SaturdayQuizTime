@@ -1,0 +1,45 @@
+{
+  "id": "00275",
+  "theme": "Say Cheese",
+  "entries": [
+    "brie",
+    "camembert",
+    "gorgonzola",
+    "mozzarella",
+    "pecorino",
+    "edam",
+    "gouda",
+    "gruyere"
+  ],
+  "tiles": [
+    "br",
+    "ie",
+    "cam",
+    "emb",
+    "ert",
+    "go",
+    "rgo",
+    "nz",
+    "ola",
+    "mo",
+    "zz",
+    "ar",
+    "el",
+    "la",
+    "pe",
+    "co",
+    "ri",
+    "no",
+    "ed",
+    "am",
+    "go",
+    "uda",
+    "gr",
+    "uye",
+    "re"
+  ],
+  "start_sequence": [
+    15, 25, 8, 24, 10, 12, 2, 6, 21, 4, 5, 14, 16, 3, 11, 13, 7, 23, 17, 19, 9,
+    18, 20, 1, 22
+  ]
+}

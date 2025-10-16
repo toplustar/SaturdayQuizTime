@@ -1,0 +1,36 @@
+{
+  "id": "00234",
+  "start_sequence": "b-c-d-a-b-da-c-d-bc-a-cd-ab",
+  "movies": [
+    {
+      "title": "The Sixth Sense",
+      "year": 1999
+    },
+    {
+      "title": "Little Miss Sunshine",
+      "year": 2006
+    },
+    {
+      "title": "Thelma & Louise",
+      "year": 1991
+    },
+    {
+      "title": "12 Monkeys",
+      "year": 1995
+    }
+  ],
+  "tiles": [
+    "Bruce Willis",
+    "M. Night Shyamalan",
+    "Psychologist",
+    "Toni Collette",
+    "Steve Carell",
+    "Beauty Pageant",
+    "Road trip",
+    "Susan Sarandon",
+    "Geena Davis",
+    "Brad Pitt",
+    "Dystopian",
+    "Number in Title"
+  ]
+}

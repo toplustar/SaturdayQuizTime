@@ -1,0 +1,141 @@
+{
+  "id": "00105",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Tax",
+      "description": "Commiserating the end of the financial year.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Is the 1966 song \"Taxman\" by Bob Dylan, The Rolling Stones or The Beatles?",
+          "answer": "The Beatles"
+        },
+        {
+          "question": "In what decade did GST come into effect in Australia?",
+          "answer": "2000s (2000)"
+        },
+        {
+          "question": "What type of tax would you need to pay if you landed between the properties of Park Lane and Mayfair on a Monopoly board?",
+          "answer": "Super tax (Luxury tax in the US version)"
+        },
+        {
+          "question": "What is the name of the department in the United States that is responsible for collecting tax?",
+          "answer": "IRS"
+        },
+        {
+          "question": "What 1980 film plot involves two men going on a mission to raise $5000 to pay back taxes on their childhood orphanage?",
+          "answer": "The Blues Brothers"
+        }
+      ]
+    },
+    {
+      "name": "Espionage",
+      "description": "We're here to deceive you.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Mossad is the national intelligence agency of what country?",
+          "answer": "Israel"
+        },
+        {
+          "question": "What is a spy's legend?",
+          "answer": "A spy's claimed background or biography, usually supported by documents and memorised details"
+        },
+        {
+          "question": "What is the name of the English country house where British codebreakers cracked the German Enigma code during WWII?",
+          "answer": "Bletchley Park"
+        },
+        {
+          "question": "American author Robert Ludlum was the creator of which fictional intelligence officer?",
+          "answer": "Jason Bourne"
+        },
+        {
+          "question": "What happened to former Russian military intelligence officer Sergei Skripal and his daughter Yulia in 2018? ",
+          "answer": "They were poisoned with a Russian nerve agent "
+        }
+      ]
+    },
+    {
+      "name": "Homonyms",
+      "description": "Given two separate definitions, can you name the word?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "An English mother.\nA dead body that has been embalmed.",
+          "answer": "Mummy"
+        },
+        {
+          "question": "A financial institution.\nThe edge of a river.",
+          "answer": "Bank"
+        },
+        {
+          "question": "Treating a group of people equally.\nA gathering of stalls and amusements.",
+          "answer": "Fair"
+        },
+        {
+          "question": "An upright stake or support.\nThe place where a soldier or guard is told to be.",
+          "answer": "Post"
+        },
+        {
+          "question": "A male Australian basketball player.\nA person born just after World War II.",
+          "answer": "Boomer"
+        }
+      ]
+    },
+    {
+      "name": "How many?",
+      "description": "We're looking for numbers only.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "How many hours would it roughly take you to walk from Sydney to Melbourne along the Hume Highway according to Google Maps - 100, 200 or 300?",
+          "answer": "200 (188)"
+        },
+        {
+          "question": "How many countries in the world have a population of over 200 million people?",
+          "answer": "7 (China, India, U.S.A., Indonesia, Pakistan, Nigeria & Brazil)"
+        },
+        {
+          "question": "How many stars feature on the flag of the European Union?",
+          "answer": "12"
+        },
+        {
+          "question": "How many current NRL and AFL teams are based in Queensland? ",
+          "answer": "5 (Brisbane Broncos, Gold Coast Titans, North Queensland Cowboys, Brisbane Lions & Gold Coast Suns)"
+        },
+        {
+          "question": "How many times has an Australian Prime Minster lost both their seat and the election?",
+          "answer": "2 (John Howard in 2007, Stanley Bruce in 1929)"
+        }
+      ]
+    },
+    {
+      "name": "Actor by Characters",
+      "description": "Quickfire time: can you name the actor based on characters they have portrayed in film?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Han Solo, Indiana Jones, Rick Deckard",
+          "answer": "Harrison Ford"
+        },
+        {
+          "question": "The White Queen, Fantine, The Grand High Witch",
+          "answer": "Anne Hathaway"
+        },
+        {
+          "question": "The Mask, The Riddler, The Grinch",
+          "answer": "Jim Carrey"
+        },
+        {
+          "question": "Maria, Mary Poppins, Queen Clarisse",
+          "answer": "Julie Andrews"
+        },
+        {
+          "question": "Count Dracula, Count Dooku, Saruman",
+          "answer": "Christopher Lee"
+        }
+      ]
+    }
+  ]
+}

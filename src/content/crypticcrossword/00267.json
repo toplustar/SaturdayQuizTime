@@ -1,0 +1,254 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", "#"],
+    [":", "#", ":", "#", ":", "#", 4],
+    [5, ":", ":", ":", ":", ":", ":"],
+    [":", "#", "#", "#", "#", "#", ":"],
+    [6, ":", 7, ":", 8, ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    ["#", 9, ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 9.11",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "6",
+        "number": 1,
+        "clue": "Heard Shakespeare got banned!?"
+      },
+      {
+        "enumeration": "7",
+        "number": 5,
+        "clue": "Depressed, left out of meeting of cardinals"
+      },
+      {
+        "enumeration": "7",
+        "number": 6,
+        "clue": "Appreciate without one's vision?"
+      },
+      {
+        "enumeration": "6",
+        "number": 9,
+        "clue": "Catch fish on first trip"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "6",
+        "number": 1,
+        "clue": "Protective garment to drink coupe of soda?"
+      },
+      {
+        "enumeration": "3",
+        "number": 2,
+        "clue": "Manage step before completion"
+      },
+      {
+        "enumeration": "3",
+        "number": 3,
+        "clue": "Are letters returned in time?"
+      },
+      {
+        "enumeration": "6",
+        "number": 4,
+        "clue": "Move away from improper decree"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Small container cut through"
+      },
+      {
+        "enumeration": "3",
+        "number": 8,
+        "clue": "Fish up bit of cloth"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "author": "Chris Black",
+  "solution": [
+    [
+      {
+        "value": "B",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 2
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 3
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": 5
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": 6
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": 7
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 8
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "T",
+        "cell": 9
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00267"
+}

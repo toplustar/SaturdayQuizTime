@@ -1,0 +1,29 @@
+---
+import type { PuzzleModuleMetadata } from "~/lib/puzzles/modules/helpers";
+
+interface Props {
+  metadata: PuzzleModuleMetadata;
+  notes?: string;
+}
+
+const { metadata, notes } = Astro.props;
+---
+
+<div
+  class="rounded-2xl bg-accent p-4 text-utility-black"
+  style={{ "--accent-color": `var(--color-theme-${metadata.accent})` }}
+>
+  <h2 class="text-center font-heading text-2xl">{metadata.title}</h2>
+  <div
+    class="mt-6 grid grid-cols-2 gap-x-2 gap-y-6 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2"
+  >
+    <slot />
+  </div>
+  {
+    notes && (
+      <div class="mt-6 text-balance px-8 text-center font-subheading text-sm leading-[1]">
+        {notes}
+      </div>
+    )
+  }
+</div>

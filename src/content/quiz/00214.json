@@ -1,0 +1,141 @@
+{
+  "id": "00214",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Paris",
+      "color": "beige",
+      "description": "Come for the Olympics, stay for the pastries.",
+      "questions": [
+        {
+          "question": "What nickname do British Prime Minister Margaret Thatcher and the Eiffel Tower share? ",
+          "answer": "Iron Lady (La Dame de Fer in French)"
+        },
+        {
+          "question": "The Basilica of Sacré-Coeur is located at the top of which hill that also gives its name to the surrounding neighbourhood?",
+          "answer": "Montmartre"
+        },
+        {
+          "question": "Which of the following movies is not set in Paris - The French Connection, Amélie or Before Sunset?",
+          "answer": "The French Connection "
+        },
+        {
+          "question": "The University of Paris is more commonly known by what nickname in honour of a 13th century chaplain?",
+          "answer": "The Sorbonne"
+        },
+        {
+          "question": "France’s most successful football club calls Paris home and is commonly known by what three-letter abbreviation?",
+          "answer": "PSG (Paris St. Germain)"
+        }
+      ]
+    },
+    {
+      "name": "Cattle Call",
+      "color": "green",
+      "description": "Cowabunga dudes!",
+      "questions": [
+        {
+          "question": "What colour is the cow mascot of The Laughing Cow cheese?",
+          "answer": "Red"
+        },
+        {
+          "question": "Bovine spongiform encephalopathy (BSE) is a fatal brain disease in cattle more commonly known as what?",
+          "answer": "Mad cow disease"
+        },
+        {
+          "question": "Which country has the most cattle - Brazil, India or China?",
+          "answer": "India"
+        },
+        {
+          "question": "What are castrated male cattle called?",
+          "answer": "Steers (Bullocks)"
+        },
+        {
+          "question": "Which sign in the Western zodiac is represented by a bull?",
+          "answer": "Taurus"
+        }
+      ]
+    },
+    {
+      "name": "Venn Diagram Intersections",
+      "color": "olive",
+      "description": "Can you name the only example that represents both categories?\n\nE.g. States of Australia and names of British Monarchs = Victoria.",
+      "questions": [
+        {
+          "question": "Disney princesses and types of rice.",
+          "answer": "Jasmine"
+        },
+        {
+          "question": "Taylor Swift US number-one singles and articles of clothing.",
+          "answer": "Cardigan"
+        },
+        {
+          "question": "Arnott’s Assorted biscuits and world capital cities.",
+          "answer": "Kingston"
+        },
+        {
+          "question": "Oscar Best Picture winners and African cities.",
+          "answer": "Casablanca"
+        },
+        {
+          "question": "Surnames of 1900s British Prime Ministers and surnames of 1900s US Presidents.",
+          "answer": "Wilson (Harold Wilson and Woodrow Wilson)"
+        }
+      ]
+    },
+    {
+      "name": "Literary Links",
+      "color": "purple",
+      "description": "These connections are rather novel. ",
+      "questions": [
+        {
+          "question": "What city features in the titles of works by Agatha Christie, William Shakespeare and Thomas Mann? ",
+          "answer": "Venice (Christie’s A Haunting in Venice, Shakespeare’s The Merchant of Venice & Mann’s Death in Venice)"
+        },
+        {
+          "question": "Gary Oldman, Jonathan Rhys Meyers and Nicolas Cage have all portrayed which literary villain onscreen? ",
+          "answer": "Dracula "
+        },
+        {
+          "question": "_Chai Time At Cinnamon Gardens_ by Shankari Chandran, _The Yield_ by Tara June Winch and _Cloudstreet_ by Tim Winton have all won which literary prize? ",
+          "answer": "Miles Franklin Award"
+        },
+        {
+          "question": "_Gone with the Wind_, _The Killer Angels_ and _Cold Mountain_ are all novels set during which war?",
+          "answer": "American Civil War"
+        },
+        {
+          "question": "_The Metamorphosis_, _The Neverending Story_ and _All Quiet on the Western Front_ were all originally published in what language? ",
+          "answer": "German"
+        }
+      ]
+    },
+    {
+      "name": "A River Runs Through It",
+      "color": "blue",
+      "description": "Can you name the river that runs through the following cities?",
+      "questions": [
+        {
+          "question": "Wagga Wagga, Australia",
+          "answer": "Murrumbidgee "
+        },
+        {
+          "question": "Rome, Italy",
+          "answer": "Tiber"
+        },
+        {
+          "question": "Dublin, Ireland",
+          "answer": "Liffey"
+        },
+        {
+          "question": "Vientiane, Laos",
+          "answer": "Mekong"
+        },
+        {
+          "question": "Baghdad, Iraq",
+          "answer": "Tigris"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "00240",
+  "axis": {
+    "top": "More times married",
+    "bottom": "Fewer times married"
+  },
+  "startingOrder": [6, 3, 1, 7, 2, 5, 4],
+  "items": [
+    {
+      "position": 2,
+      "name": "King Henry VIII",
+      "value": "6 times"
+    },
+    {
+      "position": 1,
+      "name": "Elizabeth Taylor",
+      "value": "8 times"
+    },
+    {
+      "position": 5,
+      "name": "Kim Kardashian",
+      "value": "3 times"
+    },
+    {
+      "position": 4,
+      "name": "Jennifer Lopez",
+      "value": "4 times"
+    },
+    {
+      "position": 3,
+      "name": "Gary Oldman",
+      "value": "5 times"
+    },
+    {
+      "position": 6,
+      "name": "Kevin Bacon",
+      "value": "1 time"
+    },
+    {
+      "position": 7,
+      "name": "Oprah Winfrey",
+      "value": "0 times"
+    }
+  ]
+}

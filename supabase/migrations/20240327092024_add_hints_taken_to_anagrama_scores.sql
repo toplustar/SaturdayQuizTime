@@ -1,0 +1,1 @@
+alter table public.anagrama_scores add column hints_taken boolean not null;

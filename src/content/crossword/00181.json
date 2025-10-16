@@ -1,0 +1,59 @@
+{
+  "id": "00181",
+  "copyright": "2023",
+  "solution": [
+    ["T", "E", "D", "#", "C", "R", "Y"],
+    ["I", "C", "E", "F", "L", "O", "E"],
+    ["L", "O", "L", "L", "I", "E", "S"],
+    ["#", "#", "I", "A", "M", "#", "#"],
+    ["M", "I", "L", "K", "B", "A", "R"],
+    ["P", "L", "A", "Y", "E", "R", "S"],
+    ["H", "E", "H", "#", "D", "M", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6],
+    [7, 0, 0, 8, 0, 0, 0],
+    [9, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 10, 0, 0, "#", "#"],
+    [11, 12, 0, 0, 0, 13, 14],
+    [15, 0, 0, 0, 0, 0, 0],
+    [16, 0, 0, "#", 17, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "50c",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Shop ___ you drop"],
+      [2, "Green prefix"],
+      [3, "Old testament temptress"],
+      [4, "Scaled"],
+      [5, "What came first, the fish or the ___?"],
+      [6, "1999 campaign headed by Malcolm Turnbull "],
+      [8, "Like the crust of a vanilla slice"],
+      [11, "Speed initials, in imperial"],
+      [12, "Paris's ___ de la Cité"],
+      [13, "Branch"],
+      [14, "Blog feed format, for short"]
+    ],
+    "Across": [
+      [1, "\"Thanks for coming to my ___ talk.\""],
+      [4, "Shed tears"],
+      [7, "Polar bear's resting spot, perhaps (3,4)"],
+      [9, "Pineapples, cars or snakes, e.g."],
+      [10, "Answer to \"Who's hungry?\" (1,2)"],
+      [11, "Nostalgic place to buy a mixed bag of 9-Across (4,3)"],
+      [15, "Don't hate them, hate the game"],
+      [16, "Nervous little laugh"],
+      [17, "You might slide into them"]
+    ]
+  }
+}

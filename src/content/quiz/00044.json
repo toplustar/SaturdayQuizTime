@@ -1,0 +1,141 @@
+{
+  "id": "00044",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "The Daily Grind",
+      "questions": [
+        {
+          "question": "What song by New Order with the opening lyrics \"How does it feel\" is the best-selling 12\" single of all time?",
+          "answer": "Blue Monday"
+        },
+        {
+          "question": "What day takes place exactly 47 days before Easter Sunday?",
+          "answer": "Shrove Tuesday (Pancake Day)"
+        },
+        {
+          "question": "What fictional character is known for her pigtail braids, obsession with death and deep interest in the Bermuda Triangle?",
+          "answer": "Wednesday Addams"
+        },
+        {
+          "question": "What does the popular internet hashtag #TBT stand for?",
+          "answer": "Throwback Thursday"
+        },
+        {
+          "question": "Jodie Foster and Lindsay Lohan have played the same character in different versions of what film?",
+          "answer": "Freaky Friday (1976 and 2003)"
+        }
+      ],
+      "description": "Thinking of the week behind us that got us to this morning.",
+      "color": "yellow"
+    },
+    {
+      "name": "The Red Carpet",
+      "description": "Don't worry we only have one Academy Award question and it's a true or false question.",
+      "questions": [
+        {
+          "question": "True or False: a person named Oscar has won an Oscar (Academy Award)",
+          "answer": "True (Oscar Hammerstein II)"
+        },
+        {
+          "question": "Which award named after a naturalist is one that you would likely not want to receive?",
+          "answer": "Darwin Award"
+        },
+        {
+          "question": "Who is the only woman to win four Gold Logie awards?",
+          "answer": "Lisa McCune"
+        },
+        {
+          "question": "In 2009, Kanye West made headlines when he crashed the stage and grabbed the microphone from Taylor Swift during her acceptance speech at what awards ceremony?",
+          "answer": "MTV Video Music Awards"
+        },
+        {
+          "question": "What were the five original Nobel prize categories?",
+          "answer": "Physics, chemistry, physiology or medicine, peace and literature"
+        }
+      ],
+      "color": "pink"
+    },
+    {
+      "name": "Who Said It?",
+      "questions": [
+        {
+          "question": "You get a car, you get a car, you get a car! Everybody gets a car!",
+          "answer": "Oprah Winfrey"
+        },
+        {
+          "question": "Is this chicken that I have or is it fish? I know it's tuna but it says chicken by the sea.",
+          "answer": "Jessica Simpson"
+        },
+        {
+          "question": "Any boss who sacks anyone for not turning up today is a bum.",
+          "answer": "Bob Hawke"
+        },
+        {
+          "question": "You can't be serious, man. YOU CANNOT BE SERIOUS! That ball was on the line. Chalk flew up.",
+          "answer": "John McEnroe"
+        },
+        {
+          "question": "You can't be a revolutionary if you don't eat chillies.",
+          "answer": "Mao Zedong"
+        }
+      ],
+      "description": "We give you the quote, you tell us the person.",
+      "color": "beige"
+    },
+    {
+      "name": "WWII",
+      "questions": [
+        {
+          "question": "The USA entered the war as a result of what event on 7 December 1941?",
+          "answer": "Attack on Pearl Harbour"
+        },
+        {
+          "question": "With approximately 27 million total fatalities (both military and civilian), what country lost the most lives in World War II?",
+          "answer": "The Soviet Union"
+        },
+        {
+          "question": "The Manhattan Project was the name given to the program that eventually produced what weapon?",
+          "answer": "Nuclear bomb"
+        },
+        {
+          "question": "Which of these European countries remained officially neutral during the war - Bulgaria, Portugal or Hungary?",
+          "answer": "Portugal"
+        },
+        {
+          "question": "Which British Prime Minister is best known for his foreign policy of appeasement?",
+          "answer": "Neville Chamberlain"
+        }
+      ],
+      "description": "Happy birthday to Sam from Launceston, a self-proclaimed WW2 expert.",
+      "color": "yellow"
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Can you name the country these famous drinks originated from?",
+      "questions": [
+        {
+          "question": "Sake",
+          "answer": "Japan"
+        },
+        {
+          "question": "Caesar",
+          "answer": "Canada"
+        },
+        {
+          "question": "Pilsner",
+          "answer": "Czech Republic"
+        },
+        {
+          "question": "Irn-Bru",
+          "answer": "Scotland"
+        },
+        {
+          "question": "Tej",
+          "answer": "Ethiopia"
+        }
+      ],
+      "color": "purple"
+    }
+  ]
+}

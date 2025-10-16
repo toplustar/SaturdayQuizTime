@@ -1,0 +1,142 @@
+{
+  "id": "00014",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Music",
+      "color": "pink",
+      "description": "Back in the day people used to go watch music be performed live, which is just crazy to think about.",
+      "questions": [
+        {
+          "question": "In Western music theory, which major scale contains no sharps or flats?",
+          "answer": "C"
+        },
+        {
+          "question": "Which Kanye West album received a rare perfect 10 score from the music publication Pitchfork?",
+          "answer": "My Beautiful Dark Twisted Fantasy"
+        },
+        {
+          "question": "Which 90s hit opens with the lyrics “Let's go girls”?",
+          "answer": "Man! I Feel Like A Woman! (Shania Twain)"
+        },
+        {
+          "question": "What is The Beatles' most streamed song on Spotify, with over 500 million plays?",
+          "answer": "Here Comes The Sun"
+        },
+        {
+          "question": "The dance music genre House originated in the underground club culture of which city?",
+          "answer": "Chicago"
+        }
+      ]
+    },
+    {
+      "name": "Back to Nature",
+      "description": "In Nature nothing is perfect- maybe that’s why we love it so much.",
+      "color": "olive",
+      "guest": "Guest category from Judy, Zoologist from Launceston, Tasmania",
+      "questions": [
+        {
+          "question": "Which living bird produces the largest egg?",
+          "answer": "Ostrich (1.5kg)"
+        },
+        {
+          "question": "What colour are the caterpillars of the cabbage white butterfly?",
+          "answer": "Green"
+        },
+        {
+          "question": "During cold weather some animals are able to enter a lighter, short term state of hibernation known as what?",
+          "answer": "Torpor"
+        },
+        {
+          "question": "In which Australian state was the European wasp first accidentally introduced?",
+          "answer": "Tasmania (1959)"
+        },
+        {
+          "question": "The last of the Husky dogs were taken from Antarctica in 1994, a consequence of an environmental clause in the Antarctic Treaty. What did the treaty require?",
+          "answer": "Non-native species to be removed (they were removed as a precaution to stop the spread of disease to native animals)"
+        }
+      ]
+    },
+    {
+      "name": "Alliterations",
+      "description": "Can you name these people with alliterative names? (both names start with the same letter, ie. Amy Adams).",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Archduke of Austria whose assassination in 1914 is considered the most immediate cause of World War I",
+          "answer": "Franz Ferdinand"
+        },
+        {
+          "question": "London born Canadian boxer who is a a three-time world heavyweight champion",
+          "answer": "Lennox Lewis"
+        },
+        {
+          "question": "French model and actress who was one of the best known sex symbols of the 1950s and 1960s",
+          "answer": "Brigitte Bardot"
+        },
+        {
+          "question": "American poet, writer of \"O Captain! O Captain!\" and \"When Lilacs Last in the Dooryard Bloom'd\"",
+          "answer": "Walt Whitman"
+        },
+        {
+          "question": "Chinese actress who starred in The Grandmaster, Memoirs of a Geisha and Crouching Tiger, Hidden Dragon",
+          "answer": "Zhang Ziyi"
+        }
+      ]
+    },
+    {
+      "name": "Hats",
+      "description": "Shamelessly doing a round on hats, because you can win one of our Saturday hats in this week's [Puzzle of Fortune.](/puzzle/)",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What famous literary figure is known for wearing a deerstalker cap, despite the fact that his creator never actually mentions him wearing one?",
+          "answer": "Sherlock Holmes"
+        },
+        {
+          "question": "What does Paddington Bear keep under his hat in case of emergencies?",
+          "answer": "Marmalade sandwich"
+        },
+        {
+          "question": "What name is given to the design, manufacture and sale of hats?",
+          "answer": "Millinery"
+        },
+        {
+          "question": "The infamous “pretzel” fascinator Princess Beatrice wore to the wedding of the Duke and Duchess of Cambridge was sold at auction in 2011 for how much - £40,000, £80,000 or £120,000?",
+          "answer": "£80,000 (£81,100.01)"
+        },
+        {
+          "question": "Panama hats originate from which country?",
+          "answer": "Ecuador"
+        }
+      ]
+    },
+    {
+      "name": "Cities by Neighborhood",
+      "description": "Quickfire time. Can you name the cities based on its neighborhoods?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Mission District, Tenderloin, The Castro, Haight-Ashbury",
+          "answer": "San Francisco"
+        },
+        {
+          "question": "Woolloongabba, Fortitude Valley, West End, Newstead",
+          "answer": "Brisbane"
+        },
+        {
+          "question": "Le Plateau, Mile End, Saint-Henri, Little Burgundy, Westmount",
+          "answer": "Montreal"
+        },
+        {
+          "question": "Neve Tzedek, Lev Ha’ir, Kerem Hateimanim, Florentin",
+          "answer": "Tel Aviv"
+        },
+        {
+          "question": "Central, SoHo, Mid-Levels, Causeway Bay",
+          "answer": "Hong Kong"
+        }
+      ]
+    }
+  ]
+}

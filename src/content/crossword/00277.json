@@ -1,0 +1,84 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "#", "#", "T", "H", "I", "R", "D"],
+    ["#", "#", "#", "S", "O", "O", "N", "E", "R"],
+    ["#", "#", "S", "T", "O", "W", "A", "G", "E"],
+    ["#", "P", "E", "R", "K", "I", "N", "S", "#"],
+    ["J", "A", "N", "E", "I", "T", "E", "#", "#"],
+    ["I", "N", "S", "E", "T", "S", "#", "#", "#"],
+    ["B", "E", "E", "T", "#", "T", "S", "K", "S"],
+    ["#", "#", "#", "S", "T", "A", "C", "I", "E"],
+    ["#", "#", "E", "M", "I", "R", "A", "T", "E"],
+    ["#", "P", "R", "A", "T", "T", "L", "E", "#"],
+    ["P", "E", "A", "R", "L", "E", "D", "#", "#"],
+    ["V", "E", "S", "T", "E", "D", "#", "#", "#"],
+    ["C", "R", "E", "S", "S", "#", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", "#", 1, 2, 3, 4, 5],
+    ["#", "#", "#", 6, 0, 0, 0, 0, 0],
+    ["#", "#", 7, 0, 0, 0, 0, 0, 0],
+    ["#", 8, 0, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, 0, 0, 0, 0, "#", "#"],
+    [10, 0, 0, 0, 0, 0, "#", "#", "#"],
+    [11, 0, 0, 0, "#", 12, 13, 14, 15],
+    ["#", "#", "#", 16, 17, 0, 0, 0, 0],
+    ["#", "#", 18, 0, 0, 0, 0, 0, 0],
+    ["#", 19, 0, 0, 0, 0, 0, 0, "#"],
+    [20, 0, 0, 0, 0, 0, 0, "#", "#"],
+    [21, 0, 0, 0, 0, 0, "#", "#", "#"],
+    [22, 0, 0, 0, 0, "#", "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "October #2",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 13
+  },
+  "clues": {
+    "Down": [
+      [1, "Copped criticism (4,2)"],
+      [2, "Opening phrase on a before-and-after meme"],
+      [3, "Lacking 7-Down"],
+      [4, "Rules and ___"],
+      [5, "Death Row Doctor"],
+      [6, "Knowledge derived from life experience (6,6)"],
+      [7, "Word after common or moral"],
+      [8, "Window division"],
+      [9, "You might not like the cut of it"],
+      [13, "Burn, as milk"],
+      [14, "Toy seen in *Mary Poppins*"],
+      [15, "\"Capeesh?\""],
+      [17, "Championships"],
+      [18, "Wipe"],
+      [19, "Either of the Ps in P2P"],
+      [20, "Pipe type"]
+    ],
+    "Across": [
+      [1, "Like the Brisbane Lions, on the 2025 AFL ladder"],
+      [6, "Later's alternative"],
+      [7, "Cargo area"],
+      [
+        8,
+        "Kieren who won gold from lane 8 in the 1996 Atlanta Summer Olympics"
+      ],
+      [9, "Fan of Austen's work"],
+      [10, "Maps within maps"],
+      [11, "Vegetable in a Grill'd \"Mighty\" burger, for short"],
+      [12, "Sounds of disapproval"],
+      [16, "___ Roberts, one of Barbie's younger sisters"],
+      [18, "Dubai or Abu Dhabi"],
+      [19, "Babble"],
+      [20, "Adorned like Queen Elizabeth II, say"],
+      [21, "Like a construction worker, or an interest"],
+      [22, "Leafy green herb"]
+    ]
+  },
+  "id": "00277"
+}

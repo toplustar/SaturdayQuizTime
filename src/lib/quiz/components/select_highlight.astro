@@ -1,0 +1,23 @@
+---
+import type { Select } from "~/lib/core/content";
+import { SELECT_DATA } from "~/lib/select/data";
+import { link } from "astro-typed-links/link";
+import GameHighlight from "./game_highlight.astro";
+
+interface Props {
+  select: Select;
+}
+
+const { select } = Astro.props;
+---
+
+<GameHighlight
+  icon={SELECT_DATA.icon}
+  title={select.title}
+  subtitle={`Introducing ${SELECT_DATA.title}`}
+  description={SELECT_DATA.description}
+  href={link("/selects/[handle]-quiz/", {
+    params: { handle: select.id },
+  })}
+  variant="monochrome"
+/>

@@ -1,0 +1,169 @@
+{
+  "id": "horror-films",
+  "title": "Horror Films",
+  "description": "There are certain rules that one must abide by in order to successfully survive this quiz.",
+  "categories": [
+    {
+      "name": "Horrifying History",
+      "description": "Is there anything more terrifying than the past?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "After her shrieking performance as Ann Darrow in 1933’s *King Kong*, actress Fay Wray was one of the first to be dubbed what colloquial term?",
+          "answer": "Scream Queen"
+        },
+        {
+          "question": "The early horror films *Nosferatu*, *The Cabinet of Dr Caligari* and *The Golem: How He Came into the World* are all examples of what kind of cinema known for its use of dramatic chiaroscuro lighting technique?",
+          "answer": "German Expressionism"
+        },
+        {
+          "question": "Although the famous vampire has been depicted in more than 200 films, which actor has portrayed Dracula more than any other actor - Bela Lugosi, John Carradine or Christopher Lee? ",
+          "answer": "Christopher Lee (10 times, John Carradine and Bela Lugosi portrayed Dracula four times each)"
+        },
+        {
+          "question": "“Why, she wouldn't even harm a fly” is the final line of what classic horror film?",
+          "answer": "Psycho"
+        },
+        {
+          "question": "Six years before his ground-breaking film *Le Voyage dans la Lune*, which director made what is considered the first horror film, *La Manoir du Diable/The Haunted Castle*?",
+          "answer": "Georges Méliès"
+        }
+      ]
+    },
+    {
+      "name": "Cluedo Accusations",
+      "description": "Can you guess the horror film based on a Cluedo-style accusation?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Jason in the summer camp with the machete.",
+          "answer": "Friday the 13th (1980)"
+        },
+        {
+          "question": "Jack in the hotel with the axe.",
+          "answer": "The Shining (1980)"
+        },
+        {
+          "question": "Patrick in the stairwell with a chainsaw.",
+          "answer": "American Psycho (2000)"
+        },
+        {
+          "question": "Damien at the church with his thoughts.",
+          "answer": "The Omen (1976)"
+        },
+        {
+          "question": "Bruce at the beach with his teeth.",
+          "answer": "Jaws (1975)"
+        }
+      ]
+    },
+    {
+      "name": "Spooky Seventies & Eerie Eighties",
+      "description": "What a time to be alive! Unless you’re a character in these films.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Becoming the subject of the Mandela Effect, many people remember Freddy Krueger’s sweater being red and black; however, it is actually red and what other colour?",
+          "answer": "Green"
+        },
+        {
+          "question": "What is the name of the main antagonist in *The Exorcist* - Pazuzu, Asmodeus or Beelzebub?",
+          "answer": "Pazuzu"
+        },
+        {
+          "question": "Jamie Lee Curtis stars alongside her scream-queen mother Janet Leigh in what 1980 John Carpenter film? ",
+          "answer": "The Fog"
+        },
+        {
+          "question": "In the 1976 film *Carrie*, Nancy plots her revenge by setting up a bucket of what to fall on Carrie’s head at prom?",
+          "answer": "Pig’s blood"
+        },
+        {
+          "question": "In the 1984 film *Gremlins*, what are the three rules one should follow when looking after one of these mischievous title creatures?",
+          "answer": "1) Avoid sunlight\n2) Don’t get them wet\n3) Don’t feed them after midnight"
+        }
+      ]
+    },
+    {
+      "name": "Directors by Filmography",
+      "description": "We’ll give you the films, you name the director.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Hereditary, Midsommar, Beau is Afraid",
+          "answer": "Ari Aster"
+        },
+        {
+          "question": "The Last House on the Left, The Hills Have Eyes, Red Eye",
+          "answer": "Wes Craven"
+        },
+        {
+          "question": "The Babadook, The Nightingale, Monster",
+          "answer": "Jennifer Kent"
+        },
+        {
+          "question": "Get Out, Us, Nope",
+          "answer": "Jordan Peele"
+        },
+        {
+          "question": "The Conjuring, Saw, Insidious",
+          "answer": "James Wan"
+        }
+      ]
+    },
+    {
+      "name": "Modern Macabre",
+      "description": "From the 1990s to the present.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Made for an estimated $15,000 and earning $194 million at the box office, what 2007 horror film is widely regarded as one of the most profitable films of all time on a return on investment (ROI) basis?",
+          "answer": "Paranormal Activity"
+        },
+        {
+          "question": "Serving as the setting for a number of Stephen King’s novels, what is the fictional town in the films *It* and *It Chapter Two*?",
+          "answer": "Derry"
+        },
+        {
+          "question": "Which of the following horror films was *not* a feature directorial debut - *Talk To Me* (2022), *The Lighthouse* (2019), *A Girl Walks Home Alone At Night* (2014) or *10 Cloverfield Lane* (2016)?",
+          "answer": "The Lighthouse (2019)"
+        },
+        {
+          "question": "What four letter word is given to the virus in the 2002 film *28 Days Later*?",
+          "answer": "Rage"
+        },
+        {
+          "question": "A callback to the description of this quiz, what are the three rules for surviving a horror film outlined in the 1996 film *Scream*?",
+          "answer": "1) You can never have sex\n2) You can never drink or do drugs\n3) Don’t say “I’ll be right back”"
+        }
+      ]
+    },
+    {
+      "name": "The Final Girl",
+      "description": "Can you name the horror film from the final girl?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Nancy Thompson",
+          "answer": "A Nightmare On Elm Street (1984)"
+        },
+        {
+          "question": "Sally Hardesty",
+          "answer": "The Texas Chainsaw Massacre (1974)"
+        },
+        {
+          "question": "Laurie Strode",
+          "answer": "Halloween (1978)"
+        },
+        {
+          "question": "Ellen Ripley",
+          "answer": "Alien (1979)"
+        },
+        {
+          "question": "Maxine Minx",
+          "answer": "X (2022)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00225",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Through the Generations",
+      "color": "beige",
+      "description": "Entertainment from boomer to alpha.",
+      "questions": [
+        {
+          "question": "Peaking in popularity in the 1960s, what dance style would you most associate with American singer Chubby Checker?",
+          "answer": "The Twist"
+        },
+        {
+          "question": "One of the most influential video games of all time, which shoot ‘em up arcade game released in 1978 was the first to feature endless gameplay?",
+          "answer": "Space Invaders"
+        },
+        {
+          "question": "At the 2001 MTV Video Music Awards,  a caged tiger and a large albino python accompanied which pop star’s performance?",
+          "answer": "Britney Spears"
+        },
+        {
+          "question": "Popularised in 2022 on TikTok, which internet aesthetic has been summarised as “[I] just got out of the shower, and I’m effortlessly gorgeous” - Minimal Girl, Honest Girl or Clean Girl?",
+          "answer": "Clean Girl"
+        },
+        {
+          "question": "Fill in the blank in the title of this YouTube cartoon series with over millions of views from Generation Alpha: _______ Toilet.",
+          "answer": "Skibidi"
+        }
+      ]
+    },
+    {
+      "name": "Art of War",
+      "color": "purple",
+      "description": "When battle lines are actually drawn.",
+      "questions": [
+        {
+          "question": "Sidney Nolan’s painting *Glenrowan* features which Australian figure?",
+          "answer": "Ned Kelly"
+        },
+        {
+          "question": "_Leonidas at Thermopylae_ is an oil painting of a king preparing to battle the Persians alongside his 300 soldiers from which Greek city-state?",
+          "answer": "Sparta"
+        },
+        {
+          "question": "An 1851 painting by Emanuel Leutze depicts General and later inaugural president of the United States George Washington crossing what river - Mississippi, Delaware or Colorado?",
+          "answer": "Delaware"
+        },
+        {
+          "question": "Which famous anti-war mural by Pablo Picasso was a reaction to the bombing of a town during the Spanish Civil War? ",
+          "answer": "Guernica"
+        },
+        {
+          "question": "Depicting resistance to Napoleon’s armies, _The Third of May 1808_ is a famous painting by which Spanish artist?",
+          "answer": "(Francisco) Goya"
+        }
+      ]
+    },
+    {
+      "name": "Before & Laughter",
+      "color": "red",
+      "description": "We’ll give you clues about the cast and characters, you give us the blended names of these comedy TV series.\n\ne.g. Trey Parker and Matt Stone as schoolboys in Colorado + Amy Poehler and Nick Offerman as Pawnee council employees = South Parks and Recreation)  ",
+      "questions": [
+        {
+          "question": "Ty Burrell, Eric Stonestreet, Jesse Tyler Ferguson and Ed O’Neil as fathers & Michael J. Fox, Justine Bateman and Tina Yothers as siblings.",
+          "answer": "Modern Family Ties"
+        },
+        {
+          "question": "Taylor Schilling, Uzo Aduba and Natasha Lyonne as prison mates & Anthony Anderson and Tracee Ellis Ross as high-flying husband and wife.",
+          "answer": "Orange Is The New Black-ish"
+        },
+        {
+          "question": "Lisa Loring and Ken Weatherwax as gothic siblings & Mila Kunis and Seth Green as cartoon siblings.",
+          "answer": "The Addams Family Guy"
+        },
+        {
+          "question": "Sarah Jessica Parker, Cynthia Nixon and Kristin Davis returning as New York friends & Kurtwood Smith and Debra Jo Rapp returning as adults surrounded by Wisconsin teenagers.",
+          "answer": "And Just Like That 90’s Show"
+        },
+        {
+          "question": "Peter Capaldi and his group of not-so-reliable civil servants work in the British government & Danny DeVito and his group of toxically co-dependent friends run an Irish bar.",
+          "answer": "The Thick Of It’s Always Sunny In Philadelphia"
+        }
+      ]
+    },
+    {
+      "name": "Something Blue",
+      "color": "blue",
+      "description": "Check out these blues clues.",
+      "questions": [
+        {
+          "question": "Originating from France, Italy, and England, name two of the three so-called “heavyweights” of blue cheeses.",
+          "answer": "Two of: Roquefort (France), Gorgonzola (Italy) and Stilton (England)"
+        },
+        {
+          "question": "In regards to the short-range wireless technology, where did the name “Bluetooth” come from - a Scandinavian king, the bottlenose dolphin, or a 1980s supercomputer?",
+          "answer": "A Scandinavian king"
+        },
+        {
+          "question": "True or false: blue whales have teeth.",
+          "answer": "False (they have ‘baleen’ plates in their mouths instead of teeth)"
+        },
+        {
+          "question": "According to the lyrics of Eiffel 65’s 1998 megahit, *Blue*, the little guy that lives in a blue world drives a blue what? ",
+          "answer": "Corvette"
+        },
+        {
+          "question": "Snoop, Superstar, Sky Babe and Sell Out are all blue hues of what product?",
+          "answer": "Paints (from Dulux)"
+        }
+      ]
+    },
+    {
+      "name": "First & Last",
+      "color": "olive",
+      "description": "We’ll give you the first and last examples of a category, you tell us the category.\n\nE.g. A and Z = letters of the English alphabet.",
+      "questions": [
+        {
+          "question": "Red and Violet",
+          "answer": "Colours of the rainbow"
+        },
+        {
+          "question": "Winston Churchill and Liz Truss",
+          "answer": "British Prime Ministers serving Queen Elizabeth II "
+        },
+        {
+          "question": "Domain and species",
+          "answer": "Taxonomic ranks in biology"
+        },
+        {
+          "question": "Sakhir, Bahrain and Yas Marina, Abu Dhabi",
+          "answer": "Formula 1 Grand Prix locations in 2024 "
+        },
+        {
+          "question": "SG-1000 and Dreamcast",
+          "answer": "Home consoles produced by Sega"
+        }
+      ]
+    }
+  ]
+}

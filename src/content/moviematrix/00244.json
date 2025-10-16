@@ -1,0 +1,36 @@
+{
+  "id": "00244",
+  "start_sequence": "a-cd-a-c-b-d-da-b-ab-d-c-bc",
+  "movies": [
+    {
+      "title": "Glengarry Glenn Ross",
+      "year": 1992
+    },
+    {
+      "title": "Any Given Sunday",
+      "year": 1999
+    },
+    {
+      "title": "Gangs Of New York",
+      "year": 2002
+    },
+    {
+      "title": "Romeo + Juliet",
+      "year": 1996
+    }
+  ],
+  "tiles": [
+    "Based on a play",
+    "Real estate agents",
+    "Jack Lemmon",
+    "Al Pacino",
+    "Day of the week in title",
+    "Sports Drama",
+    "Cameron Diaz",
+    "Martin Scorsese",
+    "Set in 1800s",
+    "Gang Wars",
+    "Baz Luhrmann",
+    "Claire Danes"
+  ]
+}

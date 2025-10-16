@@ -1,0 +1,36 @@
+{
+  "id": "00260",
+  "start_sequence": "da-bc-cd-b-a-b-d-d-ab-a-c-c",
+  "movies": [
+    {
+      "title": "Three Billboards Outside Ebbing, Missouri",
+      "year": 2017
+    },
+    {
+      "title": "My Own Private Idaho",
+      "year": 1991
+    },
+    {
+      "title": "West Side Story",
+      "year": 1961
+    },
+    {
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975
+    }
+  ],
+  "tiles": [
+    "Five words in title",
+    "Frances McDormand",
+    "Sam Rockwell",
+    "US State in Title",
+    "River Phoenix",
+    "Keanu Reeves",
+    "Inspired by Shakespeare",
+    "Street Gangs",
+    "Natalie Wood",
+    "Musical",
+    "Susan Sarandon",
+    "Time Warping"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00240",
+  "start_sequence": "da-d-bc-c-a-d-c-a-b-b-cd-ab",
+  "movies": [
+    {
+      "title": "Challengers",
+      "year": 2024
+    },
+    {
+      "title": "Spider-Man: Homecoming",
+      "year": 2017
+    },
+    {
+      "title": "Beetlejuice Beetlejuice",
+      "year": 2024
+    },
+    {
+      "title": "Match Point",
+      "year": 2005
+    }
+  ],
+  "tiles": [
+    "Love triangle",
+    "One word title",
+    "Trent Reznor & Atticus Ross",
+    "Zendaya",
+    "Franchise reboot",
+    "Tom Holland",
+    "Michael Keaton",
+    "Sequel",
+    "Jenna Ortega",
+    "Two word title",
+    "Jonathan Rhys Meyers",
+    "Scarlett Johansson"
+  ]
+}

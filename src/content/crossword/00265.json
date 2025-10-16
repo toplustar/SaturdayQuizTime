@@ -1,0 +1,93 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "S", "W", "A", "M", "#", "C", "F", "O", "S"],
+    ["#", "M", "E", "O", "W", "S", "#", "L", "A", "N", "A"],
+    ["M", "A", "C", "R", "O", "N", "#", "A", "R", "T", "Y"],
+    ["A", "T", "O", "L", "L", "#", "S", "U", "M", "O", "S"],
+    ["B", "E", "N", "D", "#", "C", "O", "D", "A", "#", "#"],
+    ["O", "D", "D", "S", "A", "N", "D", "E", "N", "D", "S"],
+    ["#", "#", "G", "A", "W", "N", "#", "M", "I", "C", "K"],
+    ["S", "O", "U", "P", "S", "#", "T", "O", "M", "E", "I"],
+    ["A", "R", "E", "A", "#", "R", "O", "N", "A", "L", "D"],
+    ["U", "S", "S", "R", "#", "S", "W", "E", "L", "L", "#"],
+    ["L", "O", "S", "T", "#", "A", "N", "T", "S", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, 4, "#", 5, 6, 7, 8],
+    ["#", 9, 0, 0, 0, 0, "#", 10, 0, 0, 0],
+    [11, 0, 0, 0, 0, 0, "#", 12, 0, 0, 0],
+    [13, 0, 0, 0, 0, "#", 14, 0, 0, 0, 0],
+    [15, 0, 0, 0, "#", 16, 0, 0, 0, "#", "#"],
+    [17, 0, 0, 0, 18, 0, 0, 0, 0, 19, 20],
+    ["#", "#", 21, 0, 0, 0, "#", 22, 0, 0, 0],
+    [23, 24, 0, 0, 0, "#", 25, 0, 0, 0, 0],
+    [26, 0, 0, 0, "#", 27, 0, 0, 0, 0, 0],
+    [28, 0, 0, 0, "#", 29, 0, 0, 0, 0, "#"],
+    [30, 0, 0, 0, "#", 31, 0, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "11x11 July",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Question a decision after it's already been made (6,5)"],
+      [2, "Completely different (6,5)"],
+      [3, "Nowhere to be found, colloquially"],
+      [4, "___ Messenger, 2000s chat platform"],
+      [
+        5,
+        "Painter that Cher in *Clueless* references with the quote \"From far away, it's OK, but up close, it's a big old mess.\" (6,5)"
+      ],
+      [6, "Cows and pigs, but not wolves (4,7)"],
+      [7, "Aware of"],
+      [8, "Simon ___"],
+      [9, "Befriended an Aussie?"],
+      [11, "___ vs Queensland (landmark legal case)"],
+      [14, "Turf"],
+      [16, "American channel satired by The Chaser"],
+      [18, "\"Totes adorbs\" sounds"],
+      [19, "Big battery type (1,4)"],
+      [20, "Lose traction"],
+      [23, "*Better Call ___*"],
+      [24, "Approximately (2,2)"],
+      [25, "Bigger than a village but smaller than a city"],
+      [27, "Certificate for pouring pints"]
+    ],
+    "Across": [
+      [1, "Did some laps, perhaps"],
+      [5, "Execs who know their way around a spreadsheet"],
+      [9, "Cat calls"],
+      [10, "Singer Del Rey"],
+      [11, "French president Emmanuel"],
+      [12, "Like many a character in a Sally Rooney novel"],
+      [13, "Ring-shaped coral island"],
+      [14, "Athletes who throw salt as part of a purification ritual"],
+      [15, "With \"snap\", a manoeuvre showcased in the film *Legally Blonde*"],
+      [16, "2022 Best Picture winner"],
+      [17, "Various things of different types (4,3,4)"],
+      [21, "Melbourne Demons captain Max"],
+      [22, "Crocodile Dundee's first name"],
+      [23, "Borscht and pho, for two"],
+      [25, "Actress Marisa of *My Cousin Vinny*"],
+      [26, "___ 51 (US Air Force facility)"],
+      [
+        27,
+        "Name that results in two famous soccer players when you add \"O\" to the end"
+      ],
+      [28, "\"Back in the ___\", song by The Beatles"],
+      [29, "Become larger"],
+      [30, "At sea"],
+      [31, "Fire and sugar, for two"]
+    ]
+  },
+  "id": "00265"
+}

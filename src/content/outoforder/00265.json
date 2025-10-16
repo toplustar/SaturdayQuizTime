@@ -1,0 +1,51 @@
+{
+  "id": "00265",
+  "axis": {
+    "top": "More Instagram followers",
+    "bottom": "Fewer Instagram followers"
+  },
+  "startingOrder": [3, 1, 6, 2, 4, 7, 8, 5],
+  "disclaimer": "Based on total followers in July 2025",
+  "items": [
+    {
+      "position": 1,
+      "name": "Cristiano Ronaldo",
+      "value": "661M"
+    },
+    {
+      "position": 2,
+      "name": "Selena Gomez",
+      "value": "418M"
+    },
+    {
+      "position": 3,
+      "name": "Dwayne “The Rock” Johnson",
+      "value": "393M"
+    },
+    {
+      "position": 4,
+      "name": "Beyoncé",
+      "value": "311M"
+    },
+    {
+      "position": 5,
+      "name": "Virat Kohli",
+      "value": "274M"
+    },
+    {
+      "position": 6,
+      "name": "Zendaya",
+      "value": "178M"
+    },
+    {
+      "position": 7,
+      "name": "Dua Lipa",
+      "value": "88M"
+    },
+    {
+      "position": 8,
+      "name": "Chris Hemsworth",
+      "value": "58M"
+    }
+  ]
+}

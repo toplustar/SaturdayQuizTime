@@ -1,0 +1,141 @@
+{
+  "id": "00163",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Italian Food",
+      "description": "Buon appetito.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What white sauce is traditionally used in a lasagne recipe?",
+          "answer": "Béchamel sauce"
+        },
+        {
+          "question": "What type of pasta has a distinctive \"bow tie\" shape?",
+          "answer": "Farfalle"
+        },
+        {
+          "question": "The name *arancini* derives from the Sicilian for what fruit?",
+          "answer": "Orange "
+        },
+        {
+          "question": "What condiment is the city of Modena known for? ",
+          "answer": "Balsamic vinegar"
+        },
+        {
+          "question": "What has a higher fat content - pancetta or guanciale?",
+          "answer": "Guanciale (Guanciale is made from pork cheeks and has a higher fat content than pancetta, which is made from pork belly)"
+        }
+      ]
+    },
+    {
+      "name": "Comparative Geography",
+      "description": "Size does matter. ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which is larger in area - The Great Barrier Reef or Serengeti National Park?",
+          "answer": "The Great Barrier Reef"
+        },
+        {
+          "question": "How many times could New Zealand fit into Australia - 10, 20 or 30 times?",
+          "answer": "30 times (29 times to be more precise)"
+        },
+        {
+          "question": "Which is longer - The Nile River or the distance between New York City and Los Angeles?",
+          "answer": "The Nile River"
+        },
+        {
+          "question": "Which South American capital city has the highest elevation - La Paz, Bogotá or Quito?",
+          "answer": "La Paz (Bolivia)"
+        },
+        {
+          "question": "Which sea is larger - The Arabian Sea or The Mediterranean Sea?",
+          "answer": "The Arabian Sea"
+        }
+      ]
+    },
+    {
+      "name": "Horses",
+      "description": "Giddy up!",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Robert Redford and Kristin Scott Thomas star in what 1998 movie based on a novel of the same name?",
+          "answer": "The Horse Whisperer"
+        },
+        {
+          "question": "Horses have the biggest what of any land mammal?",
+          "answer": "Eyes"
+        },
+        {
+          "question": "What Australian thoroughbred remained undefeated for all 25 of her races and is considered one of the greatest racehorses of all time?",
+          "answer": "Black Caviar"
+        },
+        {
+          "question": "Horses have a “stay-apparatus”, a system of tendons and ligaments that allow them to do what?",
+          "answer": "Sleep standing up"
+        },
+        {
+          "question": "Recognised as a seminal recording in the history of punk rock, Horses is the 1975 debut album of what American singer-songwriter?",
+          "answer": "Patti Smith"
+        }
+      ]
+    },
+    {
+      "name": "Blank Lyric",
+      "description": "Can you name the missing word in the following song lyrics?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "It's me, hi, I'm the problem, it's me\nAt tea time, everybody agrees\nI'll stare directly at the sun but never in the mirror\nIt must be ______ always rooting for the anti-hero\n\n(Taylor Swift - Anti-Hero)",
+          "answer": "Exhausting"
+        },
+        {
+          "question": "Never gonna give you up\nNever gonna let you down\nNever gonna run around and ______ you\n\n(Rick Astley - Never Gonna Give You Up)",
+          "answer": "Desert"
+        },
+        {
+          "question": "Stars shining bright above you\nNight breezes seem to whisper \"I love you\"\nBirds singin' in the ________ trees\nDream a little dream of me\n\n(Ella Fitzgerald - Dream a Little Dream Of Me)",
+          "answer": "Sycamore"
+        },
+        {
+          "question": "Imagine there's no countries\nIt isn't hard to do\nNothing to kill or die for\nAnd no ______, too\n\n(John Lennon - Imagine)",
+          "answer": "Religion"
+        },
+        {
+          "question": "I'm just a poor boy nobody loves me\nHe's just a poor boy from a poor family\nSpare him his life from this monstrosity\nEasy come, easy go, will you let me go\n__________! No, we will not let you go\n\n(Queen - Bohemian Rhapsody)",
+          "answer": "Bismillah"
+        }
+      ]
+    },
+    {
+      "name": "Medical Professionals",
+      "description": "Can you name the medical professional based on the description of their specialty?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Treatment of infants, children, and adolescents.",
+          "answer": "Paediatrician"
+        },
+        {
+          "question": "Pain relief for patients before, during, and after surgery.",
+          "answer": "Anesthesiologist / Anaesthetist"
+        },
+        {
+          "question": "Use imaging technology to diagnose and treat disease.",
+          "answer": "Radiologist"
+        },
+        {
+          "question": "Provide specialised medical care during pregnancy and birth.",
+          "answer": "Obstetrician"
+        },
+        {
+          "question": "Identify, diagnose and treat people with cancer.",
+          "answer": "Oncologist"
+        }
+      ]
+    }
+  ]
+}

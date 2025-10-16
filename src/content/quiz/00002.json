@@ -1,0 +1,141 @@
+{
+  "id": "00002",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Famous People",
+      "color": "beige",
+      "description": "Kicking off this week with a round on Famous People. We've got the question - you just need to get the name.",
+      "questions": [
+        {
+          "question": "Which former Australian Prime Minister was last seen swimming at Portsea, Victoria?",
+          "answer": "Harold Holt"
+        },
+        {
+          "question": "Which pop singer is known as The Material Girl?",
+          "answer": "Madonna"
+        },
+        {
+          "question": "Which Australian aviator is Sydney's airport named after?",
+          "answer": "Sir Charles Kingsford-Smith"
+        },
+        {
+          "question": "Which Kenyan-Mexican actress starred in the films 12 Years A Slave, Black Panther and Us?",
+          "answer": "Lupita Nyong'o"
+        },
+        {
+          "question": "What name was T.E. Lawrence better known as?",
+          "answer": "Lawrence of Arabia"
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "description": "We've combined sport and games into the one category in an attempt to please both sports and non-sports fans.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What four spaces occupy each corner of a standard Monopoly board?",
+          "answer": "Go, Jail / Just Visiting, Free Parking, Go to Jail"
+        },
+        {
+          "question": "Michael Jordan played basketball for which two NBA teams?",
+          "answer": "Chicago Bulls, Washington Wizards"
+        },
+        {
+          "question": "Which four cities currently host tennis Grand-Slam tournaments?",
+          "answer": "Melbourne, Paris, London, New York"
+        },
+        {
+          "question": "Which two Australian Rules Football clubs hold the record for most premierships?",
+          "answer": "Carlton Blues and Essendon Bombers (16 each)."
+        },
+        {
+          "question": "Which game consists of players trying to guess a word or phrase from the actions of another player who may not speak?",
+          "answer": "Charades"
+        }
+      ]
+    },
+    {
+      "name": "Opening Lines",
+      "description": "Can you guess the name of the novel based on its opening line?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+          "answer": "Pride and Prejudice (Jane Austen)"
+        },
+        {
+          "question": "Mr. and Mrs. Dursley of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
+          "answer": "Harry Potter and the Philosopher's Stone (JK Rowling)"
+        },
+        {
+          "question": "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold.",
+          "answer": "Fear and Loathing In Las Vegas (Hunter S Thompson)"
+        },
+        {
+          "question": "It was a bright cold day in April, and the clocks were striking thirteen.",
+          "answer": "Nineteen Eighty-Four (George Orwell)"
+        },
+        {
+          "question": "It was the best of times, it was the worst of times.",
+          "answer": "A Tale Of Two Cities (Charles Dickens)"
+        }
+      ]
+    },
+    {
+      "name": "The Colour Blue",
+      "description": "The coolest of the primary colours.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which marine species can grow up to a length of 30 metres and weigh up to 150,000 kg?",
+          "answer": "Blue Whale"
+        },
+        {
+          "question": "Which French artist has a shade of blue named after him?",
+          "answer": "Yves Klein"
+        },
+        {
+          "question": "Which Australian children's show features the characters Bingo, Bandit and Chilli?",
+          "answer": "Bluey"
+        },
+        {
+          "question": "Miles Davis released what critically acclaimed jazz album in the year 1959?",
+          "answer": "Kind Of Blue"
+        },
+        {
+          "question": "What is the name given to the reproduction of a technical drawing using a contact print process on light-sensitive sheets?",
+          "answer": "Blueprint"
+        }
+      ]
+    },
+    {
+      "name": "Arch-enemies",
+      "description": "Finishing off with another quick fire round this week. Can you name the arch-enemies of the following characters?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Superman",
+          "answer": "Lex Luthor"
+        },
+        {
+          "question": "Ariel",
+          "answer": "Ursula"
+        },
+        {
+          "question": "Sherlock Holmes",
+          "answer": "Professor James Moriarty "
+        },
+        {
+          "question": "Jerry Seinfeld",
+          "answer": "Newman"
+        },
+        {
+          "question": "Robin Hood",
+          "answer": "The Sheriff of Nottingham"
+        }
+      ]
+    }
+  ]
+}

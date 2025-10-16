@@ -1,0 +1,58 @@
+---
+import { resolve_icon } from "~/lib/core/ui";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import Layout from "~/lib/core/layouts/basic.astro";
+import Archive from "~/lib/puzzles/components/archive/archive.astro";
+
+if (!Astro.params.name) {
+  return new Response(null, { status: 404 });
+}
+
+const match = (slug: string) => {
+  for (const module of puzzles_server_modules) {
+    const res = module.match_url({
+      metadata: module.metadata,
+      slug,
+    });
+
+    if (res.matched) {
+      return {
+        metadata: module.metadata,
+        module,
+      };
+    }
+  }
+};
+
+const result = match(Astro.params.name);
+
+if (!result) {
+  return new Response(null, { status: 404 });
+}
+
+const { accent, icon, description } = result.metadata;
+
+const page_title = `${result.metadata.title} Archive`;
+---
+
+<Layout title={page_title}>
+  <main
+    style={{ "--accent-color": `var(--color-theme-${accent})` }}
+    class="mx-auto mb-8 max-w-screen-md"
+  >
+    <div class="px-2 pb-12">
+      <div
+        class="mx-auto size-20 rounded-full dark:bg-background-alt dark:p-2"
+        set:html={resolve_icon(icon)}
+      />
+      <h1 class="m-0 mt-4 text-center font-heading text-6xl lg:text-8xl">
+        {page_title}
+      </h1>
+      <p class="my-4 text-center font-subheading">
+        {description}
+      </p>
+    </div>
+
+    <Archive metadata={result.metadata} name={result.module.client.name} />
+  </main>
+</Layout>

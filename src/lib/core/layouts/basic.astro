@@ -1,0 +1,16 @@
+---
+import Footer from "~/lib/navigation/components/Footer.astro";
+import Header from "~/lib/navigation/components/Header.astro";
+import BaseLayout, {
+  type Props as BaseLayoutProps,
+} from "~/lib/core/layouts/base.astro";
+
+export type Props = BaseLayoutProps;
+---
+
+<BaseLayout {...Astro.props}>
+  <slot name="above-header" />
+  <Header />
+  <slot />
+  <Footer />
+</BaseLayout>

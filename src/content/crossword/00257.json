@@ -1,0 +1,283 @@
+{
+  "id": "00257",
+  "copyright": "2025",
+  "solution": [
+    ["M", "A", "L", "#", "#", "#", "#", "#", "T", "O", "E", "#", "E", "E", "L"],
+    ["R", "A", "E", "#", "H", "I", "T", "#", "O", "P", "S", "#", "M", "A", "A"],
+    ["S", "A", "N", "R", "E", "M", "O", "#", "S", "A", "T", "#", "I", "S", "H"],
+    ["#", "#", "#", "S", "N", "I", "P", "#", "C", "L", "E", "A", "R", "Y", "#"],
+    ["#", "M", "E", "A", "N", "T", "#", "E", "A", "S", "E", "L", "#", "#", "#"],
+    ["D", "A", "B", "#", "E", "A", "T", "S", "#", "#", "#", "U", "F", "O", "S"],
+    ["A", "R", "O", "#", "S", "T", "E", "P", "S", "#", "A", "M", "O", "R", "E"],
+    ["L", "O", "O", "K", "S", "E", "E", "#", "M", "C", "L", "#", "R", "I", "T"],
+    ["A", "O", "K", "A", "Y", "#", "S", "T", "O", "L", "I", "#", "A", "G", "O"],
+    ["I", "N", "S", "T", "#", "#", "#", "A", "G", "O", "G", "#", "G", "I", "N"],
+    ["#", "#", "#", "S", "T", "O", "R", "M", "#", "S", "H", "E", "E", "N", "#"],
+    ["#", "B", "L", "U", "R", "R", "Y", "#", "P", "U", "T", "T", "#", "#", "#"],
+    ["A", "L", "A", "#", "I", "N", "A", "#", "E", "R", "E", "A", "D", "E", "R"],
+    ["P", "U", "N", "#", "B", "O", "N", "#", "R", "E", "D", "#", "O", "M", "A"],
+    ["P", "E", "G", "#", "E", "T", "S", "#", "#", "#", "#", "#", "T", "O", "M"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Kiera Hart",
+  "puzzle": [
+    [1, 2, 3, "#", "#", "#", "#", "#", 4, 5, 6, "#", 7, 8, 9],
+    [
+      10,
+      0,
+      0,
+      "#",
+      11,
+      12,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 13
+      },
+      "#",
+      14,
+      0,
+      0,
+      "#",
+      15,
+      0,
+      0
+    ],
+    [16, 0, 0, 17, 0, 0, 0, "#", 18, 0, 0, "#", 19, 0, 0],
+    [
+      "#",
+      "#",
+      "#",
+      20,
+      0,
+      0,
+      0,
+      "#",
+      21,
+      0,
+      0,
+      22,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      "#"
+    ],
+    ["#", 23, 24, 0, 0, 0, "#", 25, 0, 0, 0, 0, "#", "#", "#"],
+    [26, 0, 0, "#", 27, 0, 28, 0, "#", "#", "#", 29, 30, 31, 32],
+    [33, 0, 0, "#", 34, 0, 0, 0, 35, "#", 36, 0, 0, 0, 0],
+    [37, 0, 0, 38, 0, 0, 0, "#", 39, 40, 0, "#", 41, 0, 0],
+    [
+      42,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      "#",
+      43,
+      44,
+      0,
+      0,
+      0,
+      "#",
+      45,
+      0,
+      0
+    ],
+    [46, 0, 0, 0, "#", "#", "#", 47, 0, 0, 0, "#", 48, 0, 0],
+    [
+      "#",
+      "#",
+      "#",
+      49,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 50
+      },
+      51,
+      52,
+      0,
+      "#",
+      53,
+      0,
+      54,
+      0,
+      0,
+      "#"
+    ],
+    ["#", 55, 56, 0, 0, 0, 0, "#", 57, 0, 0, 0, "#", "#", "#"],
+    [
+      58,
+      0,
+      0,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 59
+      },
+      0,
+      0,
+      "#",
+      60,
+      0,
+      0,
+      0,
+      61,
+      62,
+      63
+    ],
+    [
+      64,
+      0,
+      0,
+      "#",
+      65,
+      0,
+      0,
+      "#",
+      66,
+      0,
+      0,
+      "#",
+      67,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0
+    ],
+    [
+      68,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      "#",
+      69,
+      0,
+      0,
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      70,
+      0,
+      0
+    ]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Try Time",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "\"___  Doubtfire\""],
+      [2, "Common battery size for a remote"],
+      [3, "Male name hidden in \"gentleness\""],
+      [4, "Famous opera about an opera singer"],
+      [5, "Nickname of the Aussie women's basketball team"],
+      [6, "___ Lauder, fragrance and cosmetics mogul"],
+      [7, "Middle Eastern dignitary with a title that means \"commander\""],
+      [8, "Like 1-2-3 or A-B-C, perhaps"],
+      [9, "___-di-dah"],
+      [11, "Tanya ___, Aussie comedian and presenter"],
+      [12, "Parrot"],
+      [13, "___ eight, where NRL teams want to finish at season's end"],
+      [17, "Certification for a bartender: Abbr."],
+      [22, "High school reunion attendee"],
+      [23, "Queensland's team colour in 31-Down"],
+      [24, "Downloads for 60-Across (1-5)"],
+      [25, "Psychic ability: Abbr."],
+      [26, "___ Lama, Tibetan spiritual leader"],
+      [28, "Casual, comfy garments"],
+      [30, "Hunt for wild ingredients"],
+      [31, "State of ___, annual series between QLD  and NSW"],
+      [32, "Committed and determined"],
+      [35, "Cause of inner-city air pollution"],
+      [36, "Got off, as a bus or train"],
+      [38, "Japanese fried pork or chicken"],
+      [40, "Ending or finality"],
+      [44, "Tim ___, biscuit that can be 'slammed'"],
+      [50, "Extended family or social group"],
+      [51, "\"Ripley's Believe It ___\" (2,3)"],
+      [52, "NRL players Papenhuyzen and Matterson"],
+      [54, "GPS prediction, abbr."],
+      [55, "NSW team colour in 31-Down"],
+      [56, "___ Park, former name of Suncorp Stadium"],
+      [57, "Word that can go before \"capita\" or \"annum\""],
+      [58, "Tinder or Instagram, for short"],
+      [61, "Over the black ___, like a perfect conversion kick"],
+      [62, "Angsty black-clad teenager"],
+      [63, "Aries zodiac symbol"]
+    ],
+    "Across": [
+      [1, "___ Meninga, legendary Maroons and Raiders centre"],
+      [4, "Kick deftly, as a football"],
+      [7, "Long and slippery fish, or Parramatta player"],
+      [10, "Carly ___ Jepsen, the \"Me\" in the song \"Call Me Maybe\""],
+      [11, "Big ___, ferocious tackle"],
+      [14, "Surgical procedures, for short"],
+      [15, "Sound made by a goat"],
+      [16, "Popular pasta brand, or former Grand Prix location (3,4)"],
+      [18, "Warmed the bench, say"],
+      [19, "Suffix meaning \"sorta, kinda, maybe\""],
+      [20, "Cut with scissors"],
+      [21, "Surname of father-and-son Penrith legends Ivan and Nathan"],
+      [23, "Intended, or signified"],
+      [25, "Item found in an artist's studio"],
+      [26, "Apply, as makeup"],
+      [27, "Uber ___"],
+      [29, "Vehicles piloted by 69-Across"],
+      [33, "Person who prefers platonic relationships, for short"],
+      [34, "Parts of a dance routine, say"],
+      [36, "\"When the moon hits your eye like a big pizza pie, that's ___\""],
+      [37, "Quick peek (4-3)"],
+      [39, "Commonly-injured knee ligament, abbr."],
+      [41, "Slowing down, as seen on sheet music, for short"],
+      [42, "\"Good to go\" (1-4)"],
+      [43, "Popular vodka brand, informally"],
+      [45, "Many moons ___, not recently"],
+      [46, "Research organisation, for short"],
+      [47, "Wide-eyed with amazement"],
+      [48, "Spirit usually served with tonic"],
+      [49, "Weather event, or Melbourne NRL team"],
+      [53, "Mr ___, well-known name in furniture polish"],
+      [55, "Difficult to see"],
+      [57, "When repeated, novelty indoor golf"],
+      [58, "___ carte, according to the menu"],
+      [59, "As snug as a bug ___ rug (2,1)"],
+      [60, "Portable device for bookworms (1-6)"],
+      [64, "Many a dad joke"],
+      [65, "___ Scott, former AC/DC member"],
+      [66, "With blue, the colours of NRL's Newcastle Knights"],
+      [67, "German or Dutch grandma"],
+      [68, "One of many used to hang up washing"],
+      [69, "Creatures on *The X-Files*, for short"],
+      [70, "One of the Manly Sea Eagles' three Trbojevic brothers"]
+    ]
+  }
+}

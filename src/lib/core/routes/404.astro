@@ -1,0 +1,50 @@
+---
+import { link } from "astro-typed-links/link";
+import ErrorPage from "~/lib/core/components/error_page.astro";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+
+const editions = await load_editions();
+const is_premium = Astro.locals.auth.user.role === "premium";
+
+const published_editions = editions.filter(
+  (entry) => new Date() >= new Date(entry.date)
+);
+
+const edition_to_show = is_premium
+  ? published_editions[0]
+  : published_editions[1] || published_editions[0];
+const quiz = await edition_to_show.getQuiz();
+---
+
+<Layout title="Page not found">
+  <ErrorPage
+    title="No page found"
+    description="We usually have all the answers - not this time."
+    links={[
+      {
+        href: link("/"),
+        title: "Home",
+        description:
+          "Don't know where to go from here? The home page is always a safe bet.",
+      },
+      {
+        href: link("/editions/[id]/", { params: { id: edition_to_show.id } }),
+        title: `Edition #${edition_to_show.id}`,
+        description: quiz.title,
+      },
+      {
+        href: link("/quizzes/"),
+        title: "Quizzes",
+        description:
+          "Challenge your knowledge with quizzes of 25 questions spread across five categories.",
+      },
+      {
+        href: link("/puzzles/"),
+        title: "Puzzles",
+        description: `${puzzles_server_modules.map((m) => m.metadata.title).join(", ")}... We've got you covered!`,
+      },
+    ]}
+  />
+</Layout>

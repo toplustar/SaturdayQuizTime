@@ -1,0 +1,73 @@
+{
+  "id": "00203",
+  "copyright": "204",
+  "solution": [
+    ["M", "I", "L", "O", "#", "#", "L", "I", "D"],
+    ["A", "T", "O", "M", "#", "#", "E", "R", "R"],
+    ["M", "O", "N", "O", "M", "A", "N", "I", "A"],
+    ["A", "N", "G", "#", "A", "N", "T", "S", "Y"],
+    ["#", "#", "B", "O", "N", "Z", "A", "#", "#"],
+    ["A", "B", "O", "D", "E", "#", "H", "A", "M"],
+    ["H", "E", "A", "D", "S", "P", "A", "C", "E"],
+    ["O", "A", "R", "#", "#", "E", "N", "I", "D"],
+    ["Y", "T", "D", "#", "#", "A", "D", "D", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, "#", "#", 5, 6, 7],
+    [8, 0, 0, 0, "#", "#", 9, 0, 0],
+    [10, 0, 0, 0, 11, 12, 0, 0, 0],
+    [13, 0, 0, "#", 14, 0, 0, 0, 0],
+    ["#", "#", 15, 16, 0, 0, 0, "#", "#"],
+    [17, 18, 0, 0, 0, "#", 19, 20, 21],
+    [22, 0, 0, 0, 0, 23, 0, 0, 0],
+    [24, 0, 0, "#", "#", 25, 0, 0, 0],
+    [26, 0, 0, "#", "#", 27, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Airlines",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Word before \"oooh\" in *Bohemian Rhapsody*"],
+      [2, "2000 cheerleader comedy, Bring ___ (2,2)"],
+      [3, "Oversized platform for skaters or surfers"],
+      [4, "Laundry detergent brand"],
+      [5, "Assisted (4,1,4)"],
+      [6, "Part of the eye"],
+      [7, "Heavy horse cart"],
+      [11, "Unicorn features"],
+      [12, "One of the \"Big Four\" banks"],
+      [16, "Bizarre"],
+      [17, "Pirate greeting"],
+      [18, "Defeat"],
+      [20, "Sour substance"],
+      [21, "Pharmaceuticals"],
+      [23, "Soup ingredient with 19-across"]
+    ],
+    "Across": [
+      [1, "Chocolate malt powder in a green can"],
+      [5, "\"Keep a --- on it!\""],
+      [8, "Word deriving from ancient Greek for \"indivisible\""],
+      [9, "Make a blunder"],
+      [10, "Unhealthy obsession with one thing in particular"],
+      [13, "Taiwanese director Lee"],
+      [14, "On edge"],
+      [15, "Australian airline that entered voluntary administration in 2024"],
+      [17, "Dwelling"],
+      [19, "Word sometimes seen after \"grandmother\" on cafe menus"],
+      [22, "National youth mental health foundation"],
+      [24, "Paddle"],
+      [25, "Noddy creator's first name"],
+      [26, "Payslip acronym"],
+      [27, "Utters an afterthought"]
+    ]
+  }
+}

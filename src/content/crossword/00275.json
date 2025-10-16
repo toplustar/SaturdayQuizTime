@@ -1,0 +1,280 @@
+{
+  "copyright": "© 2025",
+  "solution": [
+    ["S", "B", "S", "#", "#", "S", "C", "A", "P", "E", "#", "A", "K", "O", "N"],
+    ["A", "L", "A", "#", "M", "O", "R", "S", "E", "L", "#", "L", "I", "M", "O"],
+    ["C", "A", "L", "C", "U", "L", "A", "T", "E", "S", "#", "D", "E", "N", "T"],
+    ["R", "R", "A", "T", "E", "D", "M", "O", "V", "I", "V", "I", "V", "I", "E"],
+    ["E", "T", "H", "O", "S", "#", "#", "#", "E", "E", "L", "#", "#", "#", "#"],
+    ["#", "#", "#", "#", "L", "A", "V", "#", "#", "#", "O", "H", "B", "T", "W"],
+    ["#", "L", "I", "V", "I", "V", "I", "V", "I", "N", "G", "D", "E", "A", "D"],
+    ["D", "O", "M", "E", "#", "I", "D", "E", "A", "S", "#", "M", "A", "P", "S"],
+    ["E", "V", "I", "V", "I", "V", "I", "L", "G", "E", "N", "I", "U", "S", "#"],
+    ["V", "E", "N", "O", "M", "#", "#", "#", "O", "W", "E", "#", "#", "#", "#"],
+    ["#", "#", "#", "#", "P", "L", "A", "#", "#", "#", "W", "A", "L", "E", "S"],
+    ["M", "A", "R", "K", "S", "O", "F", "T", "H", "E", "B", "E", "A", "S", "T"],
+    ["O", "W", "I", "E", "#", "F", "L", "U", "O", "R", "I", "D", "I", "S", "E"],
+    ["N", "O", "S", "Y", "#", "T", "I", "N", "O", "R", "E", "#", "K", "E", "V"],
+    ["A", "L", "E", "S", "#", "S", "P", "A", "T", "S", "#", "#", "A", "X", "E"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Ava Vu",
+  "intro": "Today's theme: hell-bent.",
+  "puzzle": [
+    [1, 2, 3, "#", "#", 4, 5, 6, 7, 8, "#", 9, 10, 11, 12],
+    [13, 0, 0, "#", 14, 0, 0, 0, 0, 0, "#", 15, 0, 0, 0],
+    [16, 0, 0, 17, 0, 0, 0, 0, 0, 0, "#", 18, 0, 0, 0],
+    [
+      19,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 20
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0
+    ],
+    [21, 0, 0, 0, 0, "#", "#", "#", 22, 0, 0, "#", "#", "#", "#"],
+    ["#", "#", "#", "#", 23, 24, 25, "#", "#", "#", 26, 27, 28, 29, 30],
+    [
+      "#",
+      31,
+      32,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 33
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 34
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 35
+      },
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [37, 0, 0, 0, "#", 38, 0, 0, 0, 0, "#", 39, 0, 0, 0],
+    [
+      40,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 41
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      0,
+      42,
+      0,
+      0,
+      0,
+      "#"
+    ],
+    [43, 0, 0, 0, 0, "#", "#", "#", 44, 0, 0, "#", "#", "#", "#"],
+    ["#", "#", "#", "#", 45, 46, 47, "#", "#", "#", 48, 49, 50, 51, 52],
+    [53, 54, 55, 56, 0, 0, 0, 57, 58, 59, 0, 0, 0, 0, 0],
+    [60, 0, 0, 0, "#", 61, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [62, 0, 0, 0, "#", 63, 0, 0, 0, 0, 0, "#", 64, 0, 0],
+    [65, 0, 0, 0, "#", 66, 0, 0, 0, 0, "#", "#", 67, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Sinister",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "\"___ bleu!\""],
+      [2, "Mall cop of movies"],
+      [3, "\"Egyptian King\" of Liverpool"],
+      [4, "\"Going once . . . Going twice . . . ___!\""],
+      [5, "Last minute exam prep"],
+      [6, "\"___ your other question ...\" (2,2)"],
+      [7, "Pet ___"],
+      [8, "Woman's name that sounds like two letters of the alphabet"],
+      [9, "Supermarket chain outside the \"Big Two\""],
+      [10, "Chicken ___"],
+      [11, "Prefix meaning \"all\""],
+      [12, "Word after foot or key"],
+      [14, "Vegan brekkie"],
+      [17, "Exec at X"],
+      [20, "YouTube journal"],
+      [24, "Tel ___"],
+      [25, "\"Veni, ___, vici\""],
+      [27, "Port behind a computer monitor"],
+      [28, "Older brother of Jeff Bridges"],
+      [29, "Faucets"],
+      [30, "Entries in the OED"],
+      [31, "What \"&lt;3&lt;3&lt;3\" signifies"],
+      [32, "\"You sold me!\" (2,2)"],
+      [33, "Letters that often follow a musician's name on YouTube"],
+      [34, "Dist. divided by time"],
+      [35, "\"Othello\" villain"],
+      [36, "Compass rose acronym"],
+      [37, "Patel of \"Lion\""],
+      [41, "Little hellish creature"],
+      [42, "They might be seen reading a \"For Dummies\" book"],
+      [46, "Some inner city flats"],
+      [47, "With ___ of a coin... (1,4)"],
+      [49, "Defib letters"],
+      [50, "First dog sent to space"],
+      [
+        51,
+        "\"There’s still a young girl from ___\" (Lorde lyric referencing Charli xcx)"
+      ],
+      [52, "\"A Minecraft Movie\" protagonist"],
+      [
+        53,
+        "Tassie gallery that shares its name with part of a da Vinci painting"
+      ],
+      [54, "Gone walkabout, in military jargon"],
+      [55, "Greet the day"],
+      [56, "Australian Open winner Madison"],
+      [57, "Fish often used in cat food"],
+      [58, "Owl noise"],
+      [59, "Goofs up"]
+    ],
+    "Across": [
+      [1, "TV Channel originally set up to broadcast for ethnic minorities"],
+      [4, "___ goat"],
+      [9, "\"Right Now (Na Na Na)\" artist"],
+      [13, "\"In the style of\" in the style of a Frenchman"],
+      [14, "Small bite"],
+      [15, "Vehicle used for dramatic entrances, briefly"],
+      [16, "Runs the numbers"],
+      [18, "Tomato can flaw"],
+      [
+        19,
+        "*\"The Texas Chain Saw Massacre\" or \"Cannibal Apocalypse\" (1-5,9)"
+      ],
+      [21, "Value system"],
+      [22, "Snakelike fish"],
+      [23, "Loo, briefly"],
+      [26, "\"hey u should know\" (2,3)"],
+      [31, "*Zombie or mummy (10,4)"],
+      [37, "There's only half of one in Yosemite National Park"],
+      [38, "Think tank output"],
+      [39, "Treasure locators"],
+      [40, "*Mad-with-power scientist (8,6)"],
+      [43, "Spiderman symbiote"],
+      [44, "Be in debt"],
+      [45, "Mao's mil. force"],
+      [48, "Country with a dragon on its flag"],
+      [
+        53,
+        "The devil's signatures, that are also hidden in 19-Across, 32-Across, and 40-Across (5,2,3,5)"
+      ],
+      [60, "Booboo"],
+      [61, "Process drinking water to improve dental health"],
+      [62, "Too curious"],
+      [63, "Mined Indonesian export (3,3)"],
+      [64, "Prime Minister Rudd, to a mate"],
+      [65, "Pale and stout"],
+      [66, "Petty quarrels"],
+      [67, "Tool used in a lumberjack competition"]
+    ]
+  },
+  "id": "00275"
+}

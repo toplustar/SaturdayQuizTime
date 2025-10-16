@@ -1,0 +1,110 @@
+{
+  "id": "00208",
+  "copyright": "2024",
+  "solution": [
+    ["M", "U", "M", "#", "P", "E", "T", "#", "D", "A", "D"],
+    ["I", "S", "A", "#", "A", "R", "I", "#", "E", "M", "U"],
+    ["D", "E", "N", "#", "S", "A", "M", "#", "L", "I", "E"],
+    ["#", "R", "E", "S", "T", "S", "T", "O", "P", "S", "#"],
+    ["#", "#", "T", "O", "O", "M", "A", "N", "Y", "#", "#"],
+    ["#", "#", "#", "B", "R", "U", "M", "M", "#", "#", "#"],
+    ["#", "P", "R", "E", "S", "S", "S", "E", "N", "D", "#"],
+    ["S", "E", "E", "#", "#", "#", "#", "#", "A", "A", "S"],
+    ["A", "P", "R", "E", "S", "#", "A", "M", "U", "C", "K"],
+    ["A", "S", "A", "N", "A", "#", "P", "E", "R", "R", "Y"],
+    ["B", "I", "N", "G", "O", "#", "B", "L", "U", "E", "Y"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, "#", 7, 8, 9],
+    [10, 0, 0, "#", 11, 0, 0, "#", 12, 0, 0],
+    [13, 0, 0, "#", 14, 0, 0, "#", 15, 0, 0],
+    ["#", 16, 0, 17, 0, 0, 0, 18, 0, 0, "#"],
+    ["#", "#", 19, 0, 0, 0, 0, 0, 0, "#", "#"],
+    ["#", "#", "#", 20, 0, 0, 0, 0, "#", "#", "#"],
+    ["#", 21, 22, 0, 0, 0, 0, 0, 23, 24, "#"],
+    [25, 0, 0, "#", "#", "#", "#", "#", 26, 0, 27],
+    [28, 0, 0, 29, 30, "#", 31, 32, 0, 0, 0],
+    [33, 0, 0, 0, 0, "#", 34, 0, 0, 0, 0],
+    [35, 0, 0, 0, 0, "#", 36, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Woof",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Prefix with day or night"],
+      [2, "App downloader"],
+      [3, "French modernist painter known for *The Luncheon on the Grass*"],
+      [4, "Service leaders"],
+      [5, "European exchange program whose acronym is also a Dutch humanist"],
+      [6, "Biscuits named after a Kentucky Derby winner (3,4)"],
+      [7, "French actress Julie of *Before Sunrise*"],
+      [8, "Friends, to Brigitte Bardot"],
+      [9, "Expected"],
+      [17, "\"___ ___ it!\""],
+      [18, "\"My round!\" (2,2)"],
+      [
+        21,
+        "Drink that was the first foreign product sanctioned for sale in the Soviet Union"
+      ],
+      [22, "Aired again (2-3)"],
+      [
+        23,
+        "Island country whose wealth was built from guano (droppings from sea birds, bats and seals)"
+      ],
+      [24, "Actor Montgomery of *Stranger Things* and *Elvis*"],
+      [25, "Swedish auto"],
+      [27, "Vodka in a cobalt blue bottle"],
+      [29, "The Lionesses, on the FIFA World Cup scoreboard"],
+      [30, "___ Paulo"],
+      [31, "What Americans call a KLO4 (Keep a look out for)"],
+      [32, "Tullamarine airport code"]
+    ],
+    "Across": [
+      [1, "It's the word"],
+      [4, "Type of rock that boomed in 1975"],
+      [7, "Old man"],
+      [10, "Mount ___, birthplace of Deborah Mailman and Pat Rafter"],
+      [11, "Name found in \"plagiarism\""],
+      [
+        12,
+        "Brand with the slogan \"Beer for Western Australia\" on their cans"
+      ],
+      [13, "Home to some dragons"],
+      [
+        14,
+        "Fireman who served the fictional Welsh rural village of Pontypandy"
+      ],
+      [15, "Pork pie"],
+      [16, "Road trip breaks (4,5)"],
+      [19, "An undesirable amount of cooks (3,4)"],
+      [
+        20,
+        "Joe ___, creator of the television show that's this puzzle's theme"
+      ],
+      [21, "Take the plunge with a risky text, say (5,4)"],
+      [25, "\"Understand?\""],
+      [26, "Batteries for most remotes"],
+      [28, "___-ski"],
+      [31, "\"I've made ___ ___ of it!\""],
+      [33, "Yoga pose"],
+      [
+        34,
+        "Sports star Ellyse who has represented Australia in both cricket and soccer"
+      ],
+      [35, "Drag queens' game"],
+      [
+        36,
+        "Nickname for a redhead, or with 1-,7- &amp; 35-Across, words in the theme song of an Aussie kids show created by 20-Across"
+      ]
+    ]
+  }
+}

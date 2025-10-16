@@ -1,0 +1,47 @@
+{
+  "id": "00236",
+  "start_sequence": [
+    11, 22, 12, 8, 21, 14, 24, 15, 19, 2, 16, 25, 7, 9, 18, 6, 13, 10, 20, 3, 1,
+    5, 17, 4, 23
+  ],
+  "theme": "What's Your Poison?",
+  "entries": [
+    "Wine",
+    "Beer",
+    "Vodka",
+    "Tequila",
+    "Cider",
+    "Absinthe",
+    "Sake",
+    "Mead",
+    "Whiskey",
+    "Sangria"
+  ],
+  "tiles": [
+    "wi",
+    "ne",
+    "be",
+    "er",
+    "vod",
+    "ka",
+    "te",
+    "qu",
+    "ila",
+    "ci",
+    "der",
+    "ab",
+    "si",
+    "nt",
+    "he",
+    "sa",
+    "ke",
+    "me",
+    "ad",
+    "wh",
+    "isk",
+    "ey",
+    "sa",
+    "ng",
+    "ria"
+  ]
+}

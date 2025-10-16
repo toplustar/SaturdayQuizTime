@@ -1,0 +1,620 @@
+{
+  "id": "00274",
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, "#", 4, ":", 5, ":", 6],
+    [":", "#", ":", "#", 7, ":", ":", "#", ":", "#", ":"],
+    [8, ":", ":", ":", ":", "#", 9, ":", ":", ":", ":"],
+    [":", "#", ":", "#", 10, ":", ":", "#", ":", "#", ":"],
+    [11, 12, ":", 13, ":", "#", 14, 15, ":", 16, ":"],
+    ["#", ":", "#", 17, ":", ":", ":", ":", "#", ":", "#"],
+    [18, ":", 19, ":", ":", "#", 20, ":", 21, ":", 22],
+    [":", "#", ":", "#", 23, ":", ":", "#", ":", "#", ":"],
+    [24, ":", ":", ":", ":", "#", 25, ":", ":", ":", ":"],
+    [":", "#", ":", "#", 26, ":", ":", "#", ":", "#", ":"],
+    [27, ":", ":", ":", ":", "#", 28, ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.39",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "5",
+        "number": 1,
+        "clue": "Nerd may be wed when drunk"
+      },
+      {
+        "enumeration": "5",
+        "number": 4,
+        "clue": "Guide to other lands is paid first of all around"
+      },
+      {
+        "enumeration": "1,2",
+        "number": 7,
+        "clue": "In the style of a Calais resident?"
+      },
+      {
+        "enumeration": "2,3",
+        "number": 8,
+        "clue": "Improvised finale revolved around first horn"
+      },
+      {
+        "enumeration": "5",
+        "number": 9,
+        "clue": "Source of blue light: a planet in space, initially"
+      },
+      {
+        "enumeration": "3",
+        "number": 10,
+        "clue": "This fish sounds shy"
+      },
+      {
+        "enumeration": "5",
+        "number": 11,
+        "clue": "Pulse and blend the broth"
+      },
+      {
+        "enumeration": "5",
+        "number": 14,
+        "clue": "Convert dinar at its lowest point"
+      },
+      {
+        "enumeration": "5",
+        "number": 17,
+        "clue": "Yielding to doom in the midst of extreme brutality"
+      },
+      {
+        "enumeration": "5",
+        "number": 18,
+        "clue": "Mark, for example, split in two"
+      },
+      {
+        "enumeration": "5",
+        "number": 20,
+        "clue": "Defer turning hourglass"
+      },
+      {
+        "enumeration": "3",
+        "number": 23,
+        "clue": "Dove's song sounds like a success"
+      },
+      {
+        "enumeration": "5",
+        "number": 24,
+        "clue": "Man in thrall brought round a tithe and then some"
+      },
+      {
+        "enumeration": "5",
+        "number": 25,
+        "clue": "Saw limit, without hesitation"
+      },
+      {
+        "enumeration": "3",
+        "number": 26,
+        "clue": "Even leakier scrape"
+      },
+      {
+        "enumeration": "5",
+        "number": 27,
+        "clue": "A king to measure up to"
+      },
+      {
+        "enumeration": "5",
+        "number": 28,
+        "clue": "Yank Pope's pants?"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "5",
+        "number": 1,
+        "clue": "Recruit's first day on small vessel"
+      },
+      {
+        "enumeration": "5",
+        "number": 2,
+        "clue": "One or the other, losing one number"
+      },
+      {
+        "enumeration": "11",
+        "number": 3,
+        "clue": "Politician's seat held by supporter"
+      },
+      {
+        "enumeration": "11",
+        "number": 4,
+        "clue": "Phrases, when reflected, can be never odd or even"
+      },
+      {
+        "enumeration": "5",
+        "number": 5,
+        "clue": "Fat facial feature on driver's licence, perhaps"
+      },
+      {
+        "enumeration": "5",
+        "number": 6,
+        "clue": "Stare confusedly at something shocking"
+      },
+      {
+        "enumeration": "3",
+        "number": 12,
+        "clue": "Cut down something in the way"
+      },
+      {
+        "enumeration": "3",
+        "number": 13,
+        "clue": "Disrobing, clutching sash"
+      },
+      {
+        "enumeration": "3",
+        "number": 15,
+        "clue": "Sounds like a looker, yes?"
+      },
+      {
+        "enumeration": "3",
+        "number": 16,
+        "clue": "A few odd ones out of militia"
+      },
+      {
+        "enumeration": "5",
+        "number": 18,
+        "clue": "Voice heard in theatre - Not ER, wildly"
+      },
+      {
+        "enumeration": "5",
+        "number": 19,
+        "clue": "Cancel, yearly, after heading out"
+      },
+      {
+        "enumeration": "3-2",
+        "number": 21,
+        "clue": "A mistake in an anagram, perhaps?"
+      },
+      {
+        "enumeration": "5",
+        "number": 22,
+        "clue": "Ends cut off totem pole in time"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "author": "Sawbones",
+  "solution": [
+    [
+      {
+        "value": "D",
+        "cell": 1
+      },
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 2
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": 3
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 4
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": 5
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 6
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 7
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 8
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": 9
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "K",
+        "cell": 10
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "T",
+        "cell": 11
+      },
+      {
+        "value": "H",
+        "cell": 12
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 13
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": 14
+      },
+      {
+        "value": "A",
+        "cell": 15
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": 16
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": 17
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "T",
+        "cell": 18
+      },
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 19
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": 20
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": 21
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 22
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": 23
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "N",
+        "cell": 24
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": 25
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "X",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": 26
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": 27
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 28
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "edition": "00235",
+  "categories": [
+    {
+      "name": "Bonus",
+      "description": "",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What's something Josh has been waiting for the perfect moment to ask?",
+          "answer": "Will You Marry Me?"
+        }
+      ]
+    }
+  ]
+}

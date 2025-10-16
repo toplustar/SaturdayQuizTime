@@ -1,0 +1,141 @@
+{
+  "id": "00269",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Around the World",
+      "description": "This round is all over the place.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Found 23 degrees north and south from the equator respectively, the tropics are named after which two signs of the Western zodiac?",
+          "answer": "Cancer and Capricorn"
+        },
+        {
+          "question": "What is the official currency of South Korea?",
+          "answer": "The won"
+        },
+        {
+          "question": "True or false: It’s possible to drive uninterrupted from Alaska to Argentina.",
+          "answer": "False (The Darién Gap located on the border of Panama and Colombia has no road access)"
+        },
+        {
+          "question": "Jamaica is the only country whose current flag contains no shades of blue, white or red. What three colours does it use?",
+          "answer": "Green, yellow and black"
+        },
+        {
+          "question": "What six-letter word starting with G appears in the name of three different African nations?",
+          "answer": "Guinea (Equatorial Guinea, Guinea-Bissau, and the Republic of Guinea aka Guinea-Conakry)"
+        }
+      ]
+    },
+    {
+      "name": "Mixed Bag",
+      "description": "Sooo, do you like stuff?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "A pre-fame Cate Blanchett starred in a 90s TV ad in which she asked a genie for a never-ending packet of what treat?",
+          "answer": "Tim Tams"
+        },
+        {
+          "question": "The remains of which British monarch were discovered under a Leicester car park in 2012? ",
+          "answer": "King Richard III"
+        },
+        {
+          "question": "The acronym 'DINK' is used to describe what kind of household?",
+          "answer": "Double (or Dual) income, no kids"
+        },
+        {
+          "question": "The shoulder blade is also known by what term derived from the Latin for trowel or small shovel?",
+          "answer": "Scapula"
+        },
+        {
+          "question": "Though it’s sampled in their remixed news theme to this day, which protest anthem by hip hop group N.W.A. was triple j banned from playing in 1989?",
+          "answer": "“F*** tha Police”"
+        }
+      ]
+    },
+    {
+      "name": "Palindromes",
+      "description": "Each answer is a word or phrase that's spelled the same backwards and forwards. ",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "A South Asian flatbread traditionally cooked in a tandoor oven.",
+          "answer": "Naan"
+        },
+        {
+          "question": "A bodyweight exercise that will leave your lats sore.",
+          "answer": "Pull up"
+        },
+        {
+          "question": "A principle or precept, from the Latin \"to hold\".",
+          "answer": "Tenet"
+        },
+        {
+          "question": "A musical note representing the duration of two crotchets, also known as a half-note.",
+          "answer": "Minim"
+        },
+        {
+          "question": "A citizen of the world's smallest island nation.",
+          "answer": "Nauruan"
+        }
+      ]
+    },
+    {
+      "name": "Spaced Out",
+      "description": "\"We choose to ask questions about space, not because they are easy, but because space is awesome.\" – John F. Kennedy, probably",
+      "color": "green",
+      "questions": [
+        {
+          "question": "The adjective “Jovian” means of or relating to which planet?",
+          "answer": "Jupiter"
+        },
+        {
+          "question": "In Star Wars a “parsec” is a unit of time – what is it used to measure in reality?",
+          "answer": "Length/distance (about 3.26 light years)"
+        },
+        {
+          "question": "With a name referencing a mythological creature, what is the nearest star to Earth, other than our Sun?",
+          "answer": "Proxima Centauri (part of the Alpha Centauri star system)"
+        },
+        {
+          "question": "In what decade will Halley’s Comet next be visible from Earth?",
+          "answer": "The 2060s (mid-2061)"
+        },
+        {
+          "question": "Which is not a recognised stage/colour of dwarf star: red, white, brown, or green?",
+          "answer": "Green"
+        }
+      ]
+    },
+    {
+      "name": "Sports Movies",
+      "description": "Name the sport featured in each of these films.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "White Men Can’t Jump (1992)",
+          "answer": "Basketball"
+        },
+        {
+          "question": "I, Tonya (2017)",
+          "answer": "Figure skating"
+        },
+        {
+          "question": "Challengers (2024)",
+          "answer": "Tennis"
+        },
+        {
+          "question": "A League of Their Own (1992)",
+          "answer": "Baseball"
+        },
+        {
+          "question": "Crackerjack (2002)",
+          "answer": "Lawn bowls"
+        }
+      ]
+    }
+  ]
+}

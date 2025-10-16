@@ -1,0 +1,36 @@
+{
+  "id": "00271",
+  "movies": [
+    {
+      "title": "CODA",
+      "year": 2021
+    },
+    {
+      "title": "WALL-E",
+      "year": 2008
+    },
+    {
+      "title": "Gravity",
+      "year": 2013
+    },
+    {
+      "title": "The Perfect Storm",
+      "year": 2000
+    }
+  ],
+  "tiles": [
+    "Fishing",
+    "Sign language",
+    "Best Picture winner",
+    "Title is an acronym",
+    "Pixar",
+    "Garbage",
+    "Space",
+    "Sandra Bullock",
+    "Best Cinematography winner",
+    "George Clooney",
+    "Released in 2000",
+    "Based on true story"
+  ],
+  "start_sequence": "b-d-b-da-a-bc-d-ab-c-a-c-cd"
+}

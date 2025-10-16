@@ -1,0 +1,32 @@
+{
+  "edition": "00173",
+  "categories": [
+    {
+      "name": "Hidden Meanings",
+      "description": "Can you guess the missing song lyric?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Love was when I loved you, one true time I hold to, in my life __ always go on.",
+          "answer": "Will (My Heart Will Go On - Celine Dion)"
+        },
+        {
+          "question": "I can't live, with or without __.",
+          "answer": "You (With or Without You - U2)"
+        },
+        {
+          "question": "Who cares, baby, I think I wanna __ you.",
+          "answer": "Marry (Marry You - Bruno Mars)"
+        },
+        {
+          "question": "But here's my number, so call __ maybe.",
+          "answer": "Me (Call Me Maybe - Carly Rae Jepsen)"
+        },
+        {
+          "question": "_____’s Storm.",
+          "answer": "Jeremy (Jeremy’s Storm - Tame Impala)"
+        }
+      ]
+    }
+  ]
+}

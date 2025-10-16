@@ -1,0 +1,46 @@
+{
+  "id": "00237",
+  "axis": {
+    "top": "More national borders",
+    "bottom": "Fewer national borders"
+  },
+  "startingOrder": [4, 5, 2, 7, 6, 3, 1],
+  "items": [
+    {
+      "position": 1,
+      "name": "Brazil",
+      "value": "10"
+    },
+    {
+      "position": 2,
+      "name": "Germany",
+      "value": "9"
+    },
+    {
+      "position": 4,
+      "name": "Pakistan",
+      "value": "4"
+    },
+    {
+      "position": 3,
+      "name": "Saudi Arabia",
+      "value": "7"
+    },
+    {
+      "position": 6,
+      "name": "Haiti",
+      "value": "1"
+    },
+    {
+      "position": 5,
+      "name": "Mongolia",
+      "value": "2"
+    },
+    {
+      "position": 7,
+      "name": "New Zealand",
+      "value": "0"
+    }
+  ],
+  "disclaimer": "Based on land borders."
+}

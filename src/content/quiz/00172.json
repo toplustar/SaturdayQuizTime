@@ -1,0 +1,141 @@
+{
+  "id": "00172",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Metals",
+      "description": "Starting with the hard stuff.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Starting with L, what metal is the least  dense?",
+          "answer": "Lithium "
+        },
+        {
+          "question": "The first officially recognised gold find in Australia occurred in what state or territory? ",
+          "answer": "New South Wales (1823)"
+        },
+        {
+          "question": "What fictional metal resembling silver is used in The Lord of the Rings to make protective armour and other objects? ",
+          "answer": "Mithril"
+        },
+        {
+          "question": "$1 and $2 coins are made of copper, aluminium and what other metal?",
+          "answer": "Nickel"
+        },
+        {
+          "question": "Pigments made from cobalt are what colour? ",
+          "answer": "Blue"
+        }
+      ]
+    },
+    {
+      "name": "Welcome to the Jungle",
+      "description": "We've got fun and games.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Who played George of the Jungle in the 1997 movie of the same name?",
+          "answer": "Brendan Fraser"
+        },
+        {
+          "question": "What rodent, native to the Amazon jungle, is the subject of the “OK, I pull up” meme?",
+          "answer": "Capybaras"
+        },
+        {
+          "question": "What island, the third largest in the world, is almost entirely jungle?",
+          "answer": "Borneo"
+        },
+        {
+          "question": "Starting with R, what is the name for the black patterns on a leopard’s fur?",
+          "answer": "Rosettes"
+        },
+        {
+          "question": "The word jungle, meaning rough and arid, originates from what language?",
+          "answer": "Sanskrit"
+        }
+      ]
+    },
+    {
+      "name": "From A to B",
+      "description": "Can you name the words or phrases that start with with the letter A and end in the letter B? ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Spontaneous, unscripted, or improvised delivery of lines, actions, or performances.",
+          "answer": "Ad lib"
+        },
+        {
+          "question": "A nuclear weapon that was a plot point of the 2023 film Oppenheimer. ",
+          "answer": "Atomic bomb"
+        },
+        {
+          "question": "Self-confidence or assurance, especially when in a demanding situation.",
+          "answer": "Aplomb"
+        },
+        {
+          "question": "The name of the captain in the 1851 novel Moby Dick.",
+          "answer": "Ahab"
+        },
+        {
+          "question": "A word like *be*, *have* or *do*, used to communicate complex grammatical tenses that explain different aspects of time or how long an action takes place. ",
+          "answer": "Auxiliary verb"
+        }
+      ]
+    },
+    {
+      "name": "Bridges",
+      "description": "We’ve come to it, let’s cross it.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What name is given to a bridge constructed to convey water across a valley or ravine?",
+          "answer": "Aqueduct"
+        },
+        {
+          "question": "The Bridge of No Return connects  which two formerly united but now warring countries?",
+          "answer": "North Korea & South Korea"
+        },
+        {
+          "question": "London’s Stamford Bridge football stadium is home to what Premier League team? ",
+          "answer": "Chelsea"
+        },
+        {
+          "question": "In Norse mythology what is the name of the rainbow bridge between Earth and Asgard, the realm of the gods? ",
+          "answer": "The Bifröst"
+        },
+        {
+          "question": "American rapper and actor Christopher Brian Bridges is better known by what name? ",
+          "answer": "Ludacris"
+        }
+      ]
+    },
+    {
+      "name": "City by Square",
+      "description": "Can you name the city that feature the following famous squares?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Federation Square",
+          "answer": "Melbourne, Australia"
+        },
+        {
+          "question": "Trafalgar Square",
+          "answer": "London, England"
+        },
+        {
+          "question": "Tiananmen Square",
+          "answer": "Beijing, China"
+        },
+        {
+          "question": "Piazza San Marco",
+          "answer": "Venice, Italy"
+        },
+        {
+          "question": "Jemaa el-Fnaa",
+          "answer": "Marrakesh, Morocco"
+        }
+      ]
+    }
+  ]
+}

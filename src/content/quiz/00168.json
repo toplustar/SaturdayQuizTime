@@ -1,0 +1,141 @@
+{
+  "id": "00168",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Airlines",
+      "description": "Getting off to a flying start. ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "As of 5 September 2023, who is the new CEO of Qantas?",
+          "answer": "Vanessa Hudson "
+        },
+        {
+          "question": "After operating for 65 years, Ansett Australia was placed into administration in what year?",
+          "answer": "2001"
+        },
+        {
+          "question": "In the 2002 film Catch Me If You Can, protagonist Frank Abagnale Jr. impersonates a pilot from what airline?",
+          "answer": "Pan Am"
+        },
+        {
+          "question": "The airline Iberia is the flag carrier of what country?",
+          "answer": "Spain"
+        },
+        {
+          "question": "British Airways, Cathay Pacific and Qatar Airways are members of what airline alliance - Oneworld, Star or Skyteam?",
+          "answer": "Oneworld"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "description": "It keeps repeating, just like this category on the quiz. ",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Australia's first Surf Life Saving Club was founded at what beach in 1907?",
+          "answer": "Bondi"
+        },
+        {
+          "question": "What future patron saint was nicknamed the Maid of Orleans after her death?",
+          "answer": "Joan of Arc"
+        },
+        {
+          "question": "Why wasn't calculus part of the original curriculum at Harvard?",
+          "answer": "It was only invented roughly 40 years after Harvard opened"
+        },
+        {
+          "question": "With only one known defeat and a reported 300 victories, which US President was officially recognised by the National Wrestling Hall of Fame in 1992?",
+          "answer": "Abraham Lincoln"
+        },
+        {
+          "question": "Becoming obsolete around the time of the Industrial Revolution, what were \"knocker uppers\"?",
+          "answer": "People whose job it was to knock on people's doors or windows to wake them for work"
+        }
+      ]
+    },
+    {
+      "name": "1-Star Reviews",
+      "description": "Based on a real 1-star review, can you name the book it was written about?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Writing this was a crime and reading it was a punishment.",
+          "answer": "Crime & Punishment (Fyodor Dostoevsky)"
+        },
+        {
+          "question": "An annoying scientist and an ugly tall man fight over who is more depressed.",
+          "answer": "Frankenstein (Mary Shelley)"
+        },
+        {
+          "question": "FELLOW FLY LOVERS DON’T BUY THIS BOOK!!! It consists of boys running around killing pigs and chanting WITCHCRAFT!!",
+          "answer": "Lord of the Flies (William Golding)"
+        },
+        {
+          "question": "I found the narrator, a racist German war veteran imprisoned for an attempted coup, very unrelatable. He was just not very sympathetic or likeable.",
+          "answer": "Mein Kampf (Adolf Hitler)"
+        },
+        {
+          "question": "Just a bunch of people going to each other's houses.",
+          "answer": "Pride & Prejudice (Jane Austen)"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "description": "Love it or hate it, it’s not going away.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What symbol was added to Morse Code in 2003, the first change to the system since before WWII?",
+          "answer": "@"
+        },
+        {
+          "question": "What is the term for 1024 terabytes?",
+          "answer": "Petabyte"
+        },
+        {
+          "question": "What family member from The Simpsons shares their name with the first commercial computer with a Graphical User Interface and mouse?",
+          "answer": "Lisa (Logical Integrated Software Architecture)"
+        },
+        {
+          "question": "What major tech company's first logo featured Sir Isaac Newton sitting under a tree?",
+          "answer": "Apple"
+        },
+        {
+          "question": "What was invented in 2008 by an unknown person or group of people using the name Satoshi Nakamoto?",
+          "answer": "Bitcoin"
+        }
+      ]
+    },
+    {
+      "name": "How Many?",
+      "description": "Can you name how many items or people are in the following groups?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Horsemen of the Apocalypse",
+          "answer": "4"
+        },
+        {
+          "question": "Angry Men in a 1957 courtroom drama",
+          "answer": "12"
+        },
+        {
+          "question": "Thieves associated with Ali Baba",
+          "answer": "40"
+        },
+        {
+          "question": "Nations in an international rugby union tournament sponsored by Guinness",
+          "answer": "6"
+        },
+        {
+          "question": "Immortals in Chinese Mythology",
+          "answer": "8"
+        }
+      ]
+    }
+  ]
+}

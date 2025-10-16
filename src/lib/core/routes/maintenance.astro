@@ -1,0 +1,31 @@
+---
+import BaseLayout from "~/lib/core/layouts/base.astro";
+import Logo from "~icons/sqt/logo";
+
+const title = "Temporary maintenance";
+---
+
+<BaseLayout {title}>
+  <main
+    class="flex flex-1 flex-col items-center justify-center border-8 border-theme-orange bg-background px-6 py-24 sm:py-32 lg:px-8"
+  >
+    <Logo height="auto" class="mb-6 w-24" />
+    <div class="mx-auto max-w-xl text-center">
+      <h1
+        class="font-heading text-4xl font-bold tracking-tight text-theme-orange sm:text-6xl"
+      >
+        {title}
+      </h1>
+      <p class="mt-12 text-lg leading-6 text-foreground">
+        Apologies for the interruption! Our website is currently undergoing
+        enhancements for an even smoother experience. Thank you for your
+        understanding and patience during this maintenance.
+      </p>
+      <p class="mt-6 hidden">
+        It should end around <span class="font-bold"
+          >May 27th 2024 at 06:30 PM AEST</span
+        >
+      </p>
+    </div>
+  </main>
+</BaseLayout>

@@ -1,0 +1,141 @@
+{
+  "id": "00219",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Rings of Power",
+      "color": "gold",
+      "description": "One quiz to rule them all.",
+      "questions": [
+        {
+          "question": "In the Olympic rings symbol, what colour is the top right ring?",
+          "answer": "Red"
+        },
+        {
+          "question": "The ringtail, also known as the ring-tailed cat, is endemic to which continent?",
+          "answer": "North America"
+        },
+        {
+          "question": "How many rings would you associate with a 2019 hit single from Ariana Grande - 3, 5 or 7?",
+          "answer": "7"
+        },
+        {
+          "question": "According to anniversary gift traditions, if you’re considering getting a ring for your partner on your 40th anniversary, which gemstone should be included?",
+          "answer": "Ruby"
+        },
+        {
+          "question": "Dendrochronology is the scientific method of analysing rings to determine the age of what?",
+          "answer": "Trees"
+        }
+      ]
+    },
+    {
+      "name": "Album Art",
+      "color": "beige",
+      "description": "This one is for the vinyl lovers.",
+      "questions": [
+        {
+          "question": "The model used on the cover of whose 1991 album ended up suing the band, citing “permanent harm” and a “lifelong loss of income-earning capacity”?",
+          "answer": "Nirvana (the baby on the cover of Nevermind)"
+        },
+        {
+          "question": "What is featured on the album artwork of both Beyoncé's Renaissance and Cowboy Carter's albums?",
+          "answer": "A horse"
+        },
+        {
+          "question": "What is the only Beatles studio album to NOT feature the name of the band or the album on the official cover?",
+          "answer": "Abbey Road"
+        },
+        {
+          "question": "What Joni Mitchell album shares its name with the colour of its cover?",
+          "answer": "Blue"
+        },
+        {
+          "question": "The artwork for The Velvet Underground & Nico debut studio album featured a peel-off sticker of a banana by which artist?",
+          "answer": "Andy Warhol"
+        }
+      ]
+    },
+    {
+      "name": "Kompound Words",
+      "color": "purple",
+      "description": "We’ll give you clues for two words, you tell us the compound word they form when put together.\n\nHint: they all start with the letter 'K'.",
+      "questions": [
+        {
+          "question": "A child\n\n\\+ a short sleep\n\n\\= ?\n(6 letters)",
+          "answer": "Kidnap (Kid + nap)"
+        },
+        {
+          "question": "To cause something to die\n\n\\+ a feeling of happiness\n\n\\= ?\n(7 Letters)",
+          "answer": "Killjoy (Kill + joy)"
+        },
+        {
+          "question": "Act as a goalie\n\n\\+ Japanese rice wine\n\n\\= ?\n(8 letters)",
+          "answer": "Keepsake (Keep + sake)"
+        },
+        {
+          "question": "A chess piece\n\n\\+ what Americans call a bonnet\n\n\\= ?\n(10 letters)",
+          "answer": "Knighthood (Knight + hood)"
+        },
+        {
+          "question": "Type of duster\n\n\\+ someone in charge of an organisation\n\n\\= ?\n(11 letters)",
+          "answer": "Knucklehead (Knuckle + head)"
+        }
+      ]
+    },
+    {
+      "name": "TV Families",
+      "color": "pink",
+      "description": "Family Ties, literally.",
+      "questions": [
+        {
+          "question": "A catch-cry made famous by which TV patriarch was added to the Oxford English Dictionary in 2001?",
+          "answer": "Homer Simpson (D’oh!)"
+        },
+        {
+          "question": "What family have lived at 28 Ramsay St since 1994?",
+          "answer": "The Kennedys"
+        },
+        {
+          "question": "In Round the Twist, what is the surname of the rival family headed by slimy real-estate agent Harold - Gribble, Gobble or Grumble?",
+          "answer": "Gribble"
+        },
+        {
+          "question": "The Belcher family is the main family on what animated sitcom show?",
+          "answer": "Bob’s Burgers"
+        },
+        {
+          "question": "Episode 1 of what show debuting in 2010 opens with the sinking of the Titanic and the death of the family’s singular heir?",
+          "answer": "Downton Abbey"
+        }
+      ]
+    },
+    {
+      "name": "Specialists’ Specialties",
+      "color": "olive",
+      "description": "Can you name the area of the human body with which these medical specialists are associated?",
+      "questions": [
+        {
+          "question": "Cardiologist",
+          "answer": "Heart"
+        },
+        {
+          "question": "Dermatologist",
+          "answer": "Skin"
+        },
+        {
+          "question": "Haematologist ",
+          "answer": "Blood"
+        },
+        {
+          "question": "Orthopaedist",
+          "answer": "Bones"
+        },
+        {
+          "question": "Nephrologist",
+          "answer": "Kidneys"
+        }
+      ]
+    }
+  ]
+}

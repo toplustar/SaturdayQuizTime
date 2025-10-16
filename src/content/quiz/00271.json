@@ -1,0 +1,141 @@
+{
+  "id": "00271",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Connect Four",
+      "description": "Four seemingly unrelated questions. For question five, we'll ask what connects their answers.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "“Mulligan” is a term primarily used in which sport?",
+          "answer": "Golf"
+        },
+        {
+          "question": "What is Peru's capital city?",
+          "answer": "Lima"
+        },
+        {
+          "question": "Hugh Jackman, Lin-Manuel Miranda, and Cyndi Lauper are all the same award short of an EGOT – which one are they missing?",
+          "answer": "Oscar"
+        },
+        {
+          "question": "Which six-letter Spanish word translates to ‘saw’ or, fittingly, ‘a jagged mountain range’ in English?",
+          "answer": "Sierra"
+        },
+        {
+          "question": "What specific connection links the answers to the first four questions in this category?",
+          "answer": "They are all words in the NATO phonetic alphabet"
+        }
+      ]
+    },
+    {
+      "name": "Numerical Novels",
+      "description": "Words AND numbers? What will they think of next?",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Which 19th-century novelist is the author of *Around The World In Eighty Days*, *20,000 Leagues Under The Sea*, and *Five Weeks In A Balloon*?",
+          "answer": "Jules Verne"
+        },
+        {
+          "question": "In *11/22/63* by Stephen King, a time traveller attempts to prevent what pivotal historical event? ",
+          "answer": "The assassination of John F. Kennedy"
+        },
+        {
+          "question": "Yann Martel’s *Life Of Pi* follows a young boy stranded on a life raft for over 200 days with what animal?",
+          "answer": "A (Bengal) tiger"
+        },
+        {
+          "question": "Which 2019 book by Taylor Jenkins Reid is loosely inspired by Fleetwood Mac's many break-ups?",
+          "answer": "Daisy Jones & The Six"
+        },
+        {
+          "question": "Which of these is NOT one of the titular *Seven Little Australians* in Ethel Turner's classic novel: Bunty, Baby or Betty?",
+          "answer": "Betty"
+        }
+      ]
+    },
+    {
+      "name": "Her Mother’s Daughter",
+      "description": "Deduce the famous mother and daughter pairs from the clues.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "A wild legacy: These American-Australian conservationists and TV personalities both have names ending in “i”.",
+          "answer": "Terri and Bindi Irwin"
+        },
+        {
+          "question": "Genetic GOATs: The recording artist with the most Grammys, and the youngest individually credited Grammy winner ever.",
+          "answer": "Beyoncé and Blue Ivy Carter"
+        },
+        {
+          "question": "A superpowered bond: The stretchy matriarch and sometimes-invisible eldest of the family who feature in the fourth-highest-grossing film of 2004.",
+          "answer": "Helen (aka Elastigirl or Mrs. Incredible) and Violet Parr"
+        },
+        {
+          "question": "A 16th-century court drama: the second of six consorts and her daughter who ruled for almost six decades.",
+          "answer": "Anne Boleyn and Elizabeth I"
+        },
+        {
+          "question": "*Stranger* than *Fiction*: A Tarantino regular, and her Netflix-famous nepo baby.",
+          "answer": "Uma Thurman and Maya Hawke"
+        }
+      ]
+    },
+    {
+      "name": "Creature Feature",
+      "description": "A round that’s not really about animals.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "In which European country is Grey Goose vodka made?",
+          "answer": "France"
+        },
+        {
+          "question": "A flashy stunt on which classic TV show inspired the term “jumping the shark”?",
+          "answer": "Happy Days (The Fonz jumped over a literal shark on a waterski)"
+        },
+        {
+          "question": "The canopic jars – vessels topped with the heads of a baboon, falcon, jackal and human – served what purpose in Ancient Egyptian royal burial rituals?",
+          "answer": "Stored/guarded vital organs of the deceased (lungs, intestines, stomach, liver)"
+        },
+        {
+          "question": "Which British overseas territory and tax haven features a green turtle on its official flag?",
+          "answer": "Cayman Islands"
+        },
+        {
+          "question": "A long-running meme about Perth act Tame Impala involves telling people, “Did you know it’s just one guy?” Name that one guy. ",
+          "answer": "Kevin Parker"
+        }
+      ]
+    },
+    {
+      "name": "What Colour?",
+      "description": "Can you name the colour of the following things?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Dorothy’s slippers in the film *The Wizard of Oz* (1939).",
+          "answer": "Ruby (red)"
+        },
+        {
+          "question": "The seats in the Australian federal House of Representatives.",
+          "answer": "Green (specifically eucalyptus green)"
+        },
+        {
+          "question": "An aircraft’s flight recorder, aka “black box”.",
+          "answer": "Orange"
+        },
+        {
+          "question": "Where’s Wally’s usual trousers.",
+          "answer": "Blue"
+        },
+        {
+          "question": "Cricket ball produced by Kookaburra for day-night Test matches.",
+          "answer": "Pink"
+        }
+      ]
+    }
+  ]
+}

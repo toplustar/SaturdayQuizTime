@@ -1,0 +1,141 @@
+{
+  "id": "00057",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Go for Gold",
+      "description": "Like our Olympians, we go for gold on getting these questions right.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In which state or territory was the first gold rush in Australia?",
+          "answer": "New South Wales (Ophir, 1851)"
+        },
+        {
+          "answer": "Au",
+          "question": "The chemical element gold is found on the periodic table under what symbol?"
+        },
+        {
+          "answer": "Goldfinger, The Man with the Golden Gun and GoldenEye",
+          "question": "Name the three James Bond films that contain gold in their title"
+        },
+        {
+          "answer": "Gold standard",
+          "question": "What is the name given to a monetary system in which the currency is defined as a fixed weight of gold?"
+        },
+        {
+          "answer": "The Stone Roses",
+          "question": "Fools Gold is a 1989 hit song by what English rock band?"
+        }
+      ]
+    },
+    {
+      "name": "Ok Boomer",
+      "description": "Age before beauty.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "If you were said to be \"bogarting\" something what were you doing?",
+          "answer": "Keeping it to yourself (Don't bogart that joint my friend)"
+        },
+        {
+          "question": "Before the advent of the electronic calculator, what analogue device was the most commonly used calculation tool in science and engineering?",
+          "answer": "Slide rule"
+        },
+        {
+          "question": "Frank Sinatra, Dean Martin and Sammy Davis Jr were members of what informal group?",
+          "answer": "The Rat Pack"
+        },
+        {
+          "question": "What is the name given to the generation that preceded the baby boomers?",
+          "answer": "Silent Generation"
+        },
+        {
+          "question": "What is the name given to the style of trousers that gained popularity in the 1960s and were also known as flares?",
+          "answer": "Bell-bottoms"
+        }
+      ]
+    },
+    {
+      "name": "Magic",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What NBA team did Magic Johnson play for?",
+          "answer": "LA Lakers"
+        },
+        {
+          "answer": "Séance",
+          "question": "What is a kind of magical ritual that involves summoning ghosts or spirits of people who have died, often led by a spiritual medium?"
+        },
+        {
+          "answer": "Melissa Joan Hart or Kiernan Shipka",
+          "question": "Name one of the two actresses who have portrayed the teenage witch Sabrina Spellman in a live action television series"
+        },
+        {
+          "answer": "Wingardium Leviosa",
+          "question": "In Harry Potter what spell command is used to make objects fly or levitate?"
+        },
+        {
+          "answer": "It is highly unlikely",
+          "question": "Which of the following is not a reply on a standard Magic-8 ball - It is decidedly so, Better not tell you now, or It is highly unlikely?"
+        }
+      ],
+      "description": "Let us put a spell on you with these supernatural questions."
+    },
+    {
+      "name": "Big Birds",
+      "color": "olive",
+      "description": "Birds that dominate the sky and birds that can't get up into the sky.",
+      "questions": [
+        {
+          "question": "Which bird is bigger when fully grown - ostrich or emu?",
+          "answer": "Ostrich"
+        },
+        {
+          "question": "The wandering albatross is known for having the longest what of any bird?",
+          "answer": "Wingspan"
+        },
+        {
+          "question": "What kind of bird is Mumble in the 2006 film Happy Feet?",
+          "answer": "Emperor penguin"
+        },
+        {
+          "question": "Black swans are native to what country?",
+          "answer": "Australia"
+        },
+        {
+          "question": "To the nearest 10cm, how tall is Big Bird from Sesame Street?",
+          "answer": "250cm (249cm)"
+        }
+      ]
+    },
+    {
+      "name": "Flags",
+      "description": "Quickfire time: can you name the three colours that appear on these country's national flags?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Ireland",
+          "answer": "Green, white and orange"
+        },
+        {
+          "question": "Egypt",
+          "answer": "Black, white and red"
+        },
+        {
+          "question": "Jamaica",
+          "answer": "Black, green and gold (yellow)"
+        },
+        {
+          "question": "Thailand",
+          "answer": "Red, white and blue"
+        },
+        {
+          "question": "Estonia",
+          "answer": "Blue, black and white"
+        }
+      ]
+    }
+  ]
+}

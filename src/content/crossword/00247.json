@@ -1,0 +1,92 @@
+{
+  "id": "00247",
+  "copyright": "2025",
+  "solution": [
+    ["E", "N", "S", "#", "S", "M", "S", "#", "M", "O", "A"],
+    ["D", "O", "H", "#", "W", "A", "I", "T", "I", "N", "G"],
+    ["E", "V", "E", "#", "E", "X", "P", "A", "N", "S", "E"],
+    ["M", "E", "L", "E", "E", "#", "#", "B", "E", "E", "S"],
+    ["A", "L", "F", "S", "T", "E", "W", "A", "R", "T", "#"],
+    ["#", "#", "#", "C", "A", "F", "E", "S", "#", "#", "#"],
+    ["#", "P", "L", "A", "S", "T", "I", "C", "B", "A", "G"],
+    ["L", "O", "O", "P", "#", "#", "R", "O", "U", "G", "H"],
+    ["A", "L", "T", "E", "R", "E", "D", "#", "L", "A", "O"],
+    ["S", "A", "U", "S", "A", "G", "E", "#", "L", "P", "S"],
+    ["S", "R", "S", "#", "T", "O", "R", "#", "Y", "E", "T"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, "#", 7, 8, 9],
+    [10, 0, 0, "#", 11, 0, 0, 12, 0, 0, 0],
+    [13, 0, 0, "#", 14, 0, 0, 0, 0, 0, 0],
+    [15, 0, 0, 16, 0, "#", "#", 17, 0, 0, 0],
+    [18, 0, 0, 0, 0, 19, 20, 0, 0, 0, "#"],
+    ["#", "#", "#", 21, 0, 0, 0, 0, "#", "#", "#"],
+    ["#", 22, 23, 0, 0, 0, 0, 0, 24, 25, 26],
+    [27, 0, 0, 0, "#", "#", 28, 0, 0, 0, 0],
+    [29, 0, 0, 0, 30, 31, 0, "#", 32, 0, 0],
+    [33, 0, 0, 0, 0, 0, 0, "#", 34, 0, 0],
+    [35, 0, 0, "#", 36, 0, 0, "#", 37, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Galah",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Plant swelling"],
+      [2, "Cloudstreet, for one"],
+      [3, "Book keeper?"],
+      [4, "Kiwi affirmative (5,2)"],
+      [5, "Tasmanian cricketer and VFL player Walker"],
+      [6, "Paint's partner (in a popular Hen's party activity)"],
+      [7, "Ballarat basketballer (or early settler)"],
+      [8, "Beginning"],
+      [9, "Yonks"],
+      [12, "Ubiquitous hot sauce brand"],
+      [16, "Some are narrow"],
+      [19, "Way to pay, initially"],
+      [20, "More odd"],
+      [22, "Type of bear"],
+      [23, "Yoga position"],
+      [24, "Schoolyard menace"],
+      [25, "In awe"],
+      [26, "90s move that continues to inspire an amateur interest in pottery"],
+      [27, "Glasgow gal"],
+      [30, "Scabbers or Remy, e.g."],
+      [31, "It's not a dirty word, according to Shirley Strachan"]
+    ],
+    "Across": [
+      [1, "Right in the middle of dinner?"],
+      [4, "Text, briefly"],
+      [7, "Extinct New Zealander"],
+      [10, "Play-___"],
+      [
+        11,
+        "Room where it's inappropriate to play explicit YouTube videos on your phone"
+      ],
+      [13, "Night before"],
+      [14, "Wide-open space"],
+      [15, "Brawl (particularly at the footy)"],
+      [17, "Queen's subject"],
+      [18, "One of the 18 original characters on *Home & Away* (3,7)"],
+      [21, "Informal eateries"],
+      [22, "You can't get a single-use one at Coles anymore (7,3)"],
+      [27, "In the ___"],
+      [28, "Sandpapery, perhaps"],
+      [29, "Photoshopped, perhaps"],
+      [32, "Southeast Asian language"],
+      [33, "Snag"],
+      [34, "CD predecessors"],
+      [35, "\"Really?\" via 4-Across"],
+      [36, "Rocky peak"],
+      [37, "\"You ain't seen nothin' ___\""]
+    ]
+  }
+}

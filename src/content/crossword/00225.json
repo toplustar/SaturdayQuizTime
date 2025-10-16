@@ -1,0 +1,85 @@
+{
+  "id": "00225",
+  "copyright": "2024",
+  "solution": [
+    ["P", "I", "A", "#", "I", "A", "N", "#", "#"],
+    ["I", "D", "I", "O", "T", "B", "O", "X", "#"],
+    ["C", "A", "R", "P", "E", "N", "T", "E", "R"],
+    ["#", "#", "G", "E", "M", "#", "R", "N", "A"],
+    ["F", "O", "U", "R", "#", "P", "E", "A", "T"],
+    ["A", "N", "I", "#", "B", "U", "D", "#", "#"],
+    ["M", "E", "T", "A", "L", "B", "A", "N", "D"],
+    ["#", "S", "A", "L", "E", "S", "M", "A", "N"],
+    ["#", "#", "R", "A", "W", "#", "E", "B", "B"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, "#", "#"],
+    [7, 0, 0, 8, 0, 0, 0, 9, "#"],
+    [10, 0, 0, 0, 0, 0, 0, 0, 11],
+    ["#", "#", 12, 0, 0, "#", 13, 0, 0],
+    [14, 15, 0, 0, "#", 16, 0, 0, 0],
+    [17, 0, 0, "#", 18, 0, 0, "#", "#"],
+    [19, 0, 0, 20, 0, 0, 0, 21, 22],
+    ["#", 23, 0, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 24, 0, 0, "#", 25, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "OCTW1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Insta upload"],
+      [
+        2,
+        "Feminine given name of German and Greek origin found in \"mid Atlantic\""
+      ],
+      [3, "Instrument you can play anywhere (3,6)"],
+      [4, "Celebrity couple"],
+      [5, "Abbr. seen on an invoice"],
+      [6, "L'île de la Cité landmark (5,4)"],
+      [8, "Abbr. on a hotel phone"],
+      [9, "Warrior princess of TV"],
+      [11, "Word before race or after water"],
+      [14, "___ bam"],
+      [15, "Snake eyes"],
+      [16, "Locals"],
+      [18, "Sounded, as a car horn"],
+      [20, "Chicken ___ ___ King"],
+      [21, "Financial org. with the tagline \"More Than Money\""],
+      [22, "Music genre characterised by breakbeats, for short"]
+    ],
+    "Across": [
+      [
+        1,
+        "___ Miranda, *Looking For Alibrandi* star and *Australian Survivor* winner"
+      ],
+      [4, "Thorpe or Healy"],
+      [
+        7,
+        "1996 Aussie flick starring Ben Mendelsohn that's also a slang term for a television (5,3)"
+      ],
+      [10, "Jesus, for one"],
+      [
+        12,
+        "Free-to-air TV channel providing \"general entertainment and movie programming\""
+      ],
+      [13, "Genetic messenger"],
+      [14, "With 16-Across, what the Penrith Panthers achieved in 2024"],
+      [16, "See 14-Across"],
+      [17, "Darth Vader's nickname in *The Phantom Menace*"],
+      [18, "Mate"],
+      [19, "Black Sabbath or Iron Maiden (5,4)"],
+      [23, "*Death of a ___*, Arthur Miller play"],
+      [24, "How beef in steak tartare is served"],
+      [25, "Recede, as the tide"]
+    ]
+  }
+}

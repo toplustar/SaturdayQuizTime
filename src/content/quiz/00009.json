@@ -1,0 +1,141 @@
+{
+  "id": "00009",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Pop Culture",
+      "description": "Google defines popular culture as “the tastes of ordinary people rather than an educated elite”. Sorry high-brow fans - good luck with this category.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "With which other artist did Cardi B recently release the single WAP?",
+          "answer": "Megan Thee Stallion"
+        },
+        {
+          "question": "Channel's Ten's current Bachelor, Locky, previously appeared in which other reality tv show?",
+          "answer": "Survivor"
+        },
+        {
+          "question": "What verb has gained recent popularity as a slang term to describe when someone purposely brags or shows off? ",
+          "answer": "Flex"
+        },
+        {
+          "question": "Finish the sentence of this popular 2020 meme: Nature is Healing...",
+          "answer": "We are the virus"
+        },
+        {
+          "question": "Which former couple caused a stir when they were photographed reuniting at the 2020 SAG awards?",
+          "answer": "Brad Pitt and Jennifer Aniston"
+        }
+      ]
+    },
+    {
+      "name": "Architecture",
+      "description": "Do well here and you'll be laying down foundations for a solid score.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Fallingwater is a house designed by which architect?",
+          "answer": "Frank Lloyd Wright"
+        },
+        {
+          "question": "Notre Dame in Paris, Lincoln Cathedral in England and Westminster Abbey in London are all examples of what style of architecture?",
+          "answer": "Gothic"
+        },
+        {
+          "question": "What is the name of a landmark in New York City that was built on an abandoned railroad spur? ",
+          "answer": "The High Line"
+        },
+        {
+          "question": "In 2010, the Burj Khalifa in Dubai replaced what building as the tallest in the world?",
+          "answer": "Tapei 101"
+        },
+        {
+          "question": "In 1957, Danish architect Jørn Utzon won a competition to design which building?",
+          "answer": "Sydney Opera House"
+        }
+      ]
+    },
+    {
+      "name": "Famous Cats & Dogs",
+      "description": "Now that most pets have their own Instagram account it was quite a task to filter out just five questions here.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "In The Adventures of Milo and Otis, was Otis a cat or a dog?",
+          "answer": "Dog"
+        },
+        {
+          "question": "What is the name of The Simpsons' pet cat?",
+          "answer": "Snowball II"
+        },
+        {
+          "question": "In the cartoon Peanuts, what kind of breed is Snoopy?",
+          "answer": "Beagle"
+        },
+        {
+          "question": "In Alice in Wonderland, what part of the Cheshire Cat typically remains after he has disappeared?",
+          "answer": "His smile"
+        },
+        {
+          "question": "A dog called Laika was the first dog to do what?",
+          "answer": "Go into space"
+        }
+      ]
+    },
+    {
+      "name": "Unsolved Mysteries",
+      "questions": [
+        {
+          "question": "Ripperology is the study of which infamous murderer, whose crimes remain unsolved?",
+          "answer": "Jack the Ripper"
+        },
+        {
+          "question": "What was Amelia Earhart attempting to do when she disappeared without a trace in 1937?",
+          "answer": "Circumnavigate the globe by plane"
+        },
+        {
+          "question": "In 1872 a ship was found abandoned and adrift in the Atlantic Ocean with 6 months worth of food and water, its cargo intact but no signs of its passengers. What was the ship's name?",
+          "answer": "The Mary Celeste"
+        },
+        {
+          "question": "Frank Morris, John Anglin and Clarence Anglin disappeared after escaping from where in 1962?",
+          "answer": "Alcatraz"
+        },
+        {
+          "question": "Brothers Edward V, King of England and Richard of Shrewsbury, Duke of York are more commonly referred to by what collective name?",
+          "answer": "The Princes in the Tower "
+        }
+      ],
+      "color": "red",
+      "description": "A mystery we'd like to see solved is how 2020 has felt like an eternity yet it's going to be September next week."
+    },
+    {
+      "name": "Autobiographies",
+      "description": "Can you name the person based on the title of their autobiography?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Becoming",
+          "answer": "Michelle Obama"
+        },
+        {
+          "question": "Kitchen Confidential",
+          "answer": "Anthony Bourdain"
+        },
+        {
+          "question": "On Writing: A Memoir of the Craft",
+          "answer": "Stephen King"
+        },
+        {
+          "question": "Bossypants",
+          "answer": "Tina Fey"
+        },
+        {
+          "question": "The Diary of a Young Girl",
+          "answer": "Anne Frank"
+        }
+      ]
+    }
+  ]
+}

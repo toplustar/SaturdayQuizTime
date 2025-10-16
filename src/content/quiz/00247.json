@@ -1,0 +1,141 @@
+{
+  "id": "00247",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "The Ides of March",
+      "color": "green",
+      "description": "The first quarter of the year is almost over, just as we were getting warmed up!",
+      "questions": [
+        {
+          "question": "In Shakespeare's *Julius Caesar*, the title character is warned “to beware the ides of March” before he is murdered and utters what phrase as his final words?",
+          "answer": "Et tu, Brute? (Then fall, Caesar)"
+        },
+        {
+          "question": "March Madness is an annual elimination tournament in the US where college teams compete in what sport? ",
+          "answer": "Basketball"
+        },
+        {
+          "question": "In an ordinary (non-leap) year, March and which other two months start on the same day of the week?",
+          "answer": "February (4 weeks before March 1st) and November (35 weeks after March 1st)"
+        },
+        {
+          "question": "The folklore surrounding Saint Patrick, the subject of celebrations around the world on March 17, credits him with banishing which creatures from Ireland?",
+          "answer": "Snakes / Serpents"
+        },
+        {
+          "question": "Which Hollywood A-lister directed and starred as a US Governor in the 2011 film *The Ides of March*?",
+          "answer": "George Clooney"
+        }
+      ]
+    },
+    {
+      "name": "Hot Drinks",
+      "color": "red",
+      "description": "There is no use crying over spilt coffee.",
+      "questions": [
+        {
+          "question": "According to a phrase popularised via social media, what hot drink is someone figuratively spilling when they share gossip?",
+          "answer": "Tea"
+        },
+        {
+          "question": "Popular as a hot or cold drink, what product was developed by chemical engineer Thomas Mayne in 1934 as way to give children more vitamins and minerals?",
+          "answer": "Milo"
+        },
+        {
+          "question": "In 2015, after more than a decade on the market, Starbucks amended their Pumpkin Spice Latte recipe to include what ingredient?",
+          "answer": "(Japanese) Pumpkin / Kabocha squash (puree)"
+        },
+        {
+          "question": "An old-fashioned Dutch “night-cap”, Anijsmelk is a hot drink made with milk, honey and what spice plant?",
+          "answer": "Anise"
+        },
+        {
+          "question": "Giving its name to Mocha coffee and situated on the coast of the Red Sea, Mokha is a port city in which country?",
+          "answer": "Yemen"
+        }
+      ]
+    },
+    {
+      "name": "Name the Other",
+      "color": "purple",
+      "description": "We’ll give you a clue that only has two. Can you name the other?",
+      "questions": [
+        {
+          "question": "Countries that contain the letter sequence ‘ka’ in their name.\n\nKazakhstan and…",
+          "answer": "Sri Lanka"
+        },
+        {
+          "question": "Actors who have portrayed the character Clarice Starling in films opposite Anthony Hopkins as Hannibal Lecter.\n\nJodie Foster and…",
+          "answer": "Julianne Moore"
+        },
+        {
+          "question": "Rappers featured on the song *Yeah!* by Usher.\n\nLudacris and…",
+          "answer": "Lil Jon"
+        },
+        {
+          "question": "Volkswagen car models that are also sports.\n\nGolf and…",
+          "answer": "Polo"
+        },
+        {
+          "question": "Bones between the knee and the ankle.\n\nTibia and…",
+          "answer": "Fibula"
+        }
+      ]
+    },
+    {
+      "name": "All Things Design",
+      "color": "beige",
+      "description": "Perfectly aligned, as all things should be.",
+      "questions": [
+        {
+          "question": "Wishbone, Barcelona and Navy are all famous designs of what piece of furniture?",
+          "answer": "Chairs"
+        },
+        {
+          "question": "What was named Pantone Color of the Year 2025 - Mocha Mousse, Peach Fuzz or Tangerine Tango?",
+          "answer": "Mocha Mousse"
+        },
+        {
+          "question": "Fashion designer Jenny Kee’s colourful knitwear became world-famous after Princess Diana was pictured wearing a jumper featuring what Australian animal?",
+          "answer": "Koala"
+        },
+        {
+          "question": "Created by a former Philips employee Tony Fadell and further developed by industrial designer Jonathan Ive, the revolutionary but now discontinued Apple iPod was first released in what year?",
+          "answer": "2001"
+        },
+        {
+          "question": "What iconic building completed in 1973 has over 1 million ceramic tiles covering its roof?",
+          "answer": "Sydney Opera House"
+        }
+      ]
+    },
+    {
+      "name": "There is an ‘I’ in Team",
+      "color": "orange",
+      "description": "We’ll give you the city and the sports competition, you tell us the team name containing the letter ‘i’.\n\ne.g. Brisbane (AFL) = Lions ",
+      "questions": [
+        {
+          "question": "Gold Coast (NRL)",
+          "answer": "Titans"
+        },
+        {
+          "question": "Cleveland (NBA)",
+          "answer": "Cavaliers"
+        },
+        {
+          "question": "NSW (Super Netball)",
+          "answer": "Swifts"
+        },
+        {
+          "question": "Fictional Springfield (Baseball)",
+          "answer": "Isotopes"
+        },
+        {
+          "question": "Boston (NHL)",
+          "answer": "Bruins"
+        }
+      ]
+    }
+  ]
+}

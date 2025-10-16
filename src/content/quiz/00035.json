@@ -1,0 +1,141 @@
+{
+  "id": "00035",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "One to Five",
+      "description": "You'll see how this category works as you move through it.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What is the world’s only national flag that is non-quadrilateral in shape?",
+          "answer": "Nepal"
+        },
+        {
+          "question": "Which two film sequels have won the Academy Award for Best Picture?",
+          "answer": "The Godfather Part II and Lord Of The Rings: The Return Of The King"
+        },
+        {
+          "question": "What are the three parts of the Holy Trinity?",
+          "answer": "Father, Son and the Holy Spirit"
+        },
+        {
+          "question": "According to tradition, what are the four things a bride should wear on their wedding day?",
+          "answer": "Something old, something new, something borrowed, something blue"
+        },
+        {
+          "question": "Which five powers combine to summon Captain Planet?",
+          "answer": "Earth, Fire, Wind, Water, and Heart"
+        }
+      ]
+    },
+    {
+      "color": "pink",
+      "name": "Reality TV",
+      "description": "Snap back to reality, ope there goes gravity",
+      "questions": [
+        {
+          "question": "America's Next Top Model is hosted by what model?",
+          "answer": "Tyra Banks"
+        },
+        {
+          "question": "Jackie O, Dannii Minogue and Dave Hughes were the judges on season 2 of which singing show?",
+          "answer": "The Masked Singer"
+        },
+        {
+          "answer": "RuPaul's Drag Race",
+          "question": "'Sashay, away' and 'Shante, you stay' are catchphrases from which American competition?"
+        },
+        {
+          "answer": "Julie Goodwin",
+          "question": "Who beat Poh Ling Yeow to become MasterChef Australia's first winner in 2009?"
+        },
+        {
+          "answer": "The Netherlands (1999)",
+          "question": "In which country was the first Big Brother show broadcast?"
+        }
+      ]
+    },
+    {
+      "name": "Science Fiction ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which of the following films was not based on story written by Philip K. Dick? Blade Runner, Minority Report, 2001: A Space Odyssey, or A Scanner Darkly?",
+          "answer": "2001: A Space Odyssey (based on a story by Arthur C. Clarke)"
+        },
+        {
+          "question": "Whose novels include Journey to the Center of the Earth (1864), Twenty Thousand Leagues Under the Seas (1870), and Around the World in Eighty Days (1872)?",
+          "answer": "Jules Verne"
+        },
+        {
+          "question": "Captain James T. Kirk, Spock, Nyota Uhura and Montgomery Scott are among the crew members of which space ship?",
+          "answer": "USS Enterprise"
+        },
+        {
+          "question": "Who voices AI virtual assistant Samantha in the 2013 film Her?",
+          "answer": "Scarlett Johansson"
+        },
+        {
+          "question": "What is a method of inquiry in artificial intelligence for determining whether or not a computer is capable of thinking like a human being?",
+          "answer": "Turing Test"
+        }
+      ],
+      "description": "Usually a lot more exciting than Science Non-Fiction"
+    },
+    {
+      "name": "The Colour Red",
+      "description": "This category goes faster.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What does *Moulin Rouge* translate to in English?",
+          "answer": "Red Mill / The Red Windmill"
+        },
+        {
+          "question": "According to Tom Clancy’s 1984 spy novel, which month is coloured red?",
+          "answer": "October (The Hunt for Red October)"
+        },
+        {
+          "question": "Which city is the home of the baseball team nicknamed the Red Sox?",
+          "answer": "Boston"
+        },
+        {
+          "question": "In nature, what is a red admiral?",
+          "answer": "Butterfly"
+        },
+        {
+          "question": "Which country has the highest number of red-haired people per capita?",
+          "answer": "Ireland"
+        }
+      ]
+    },
+    {
+      "name": "Artists by Albums",
+      "description": "Quickfire time: can you name the following artists based on titles of their albums?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Blonde on Blonde, Blood on the Tracks, Highway 61 Revisited, Desire",
+          "answer": "Bob Dylan"
+        },
+        {
+          "question": "The Bends, OK Computer, Kid A, In Rainbows",
+          "answer": "Radiohead"
+        },
+        {
+          "question": "Dangerously in Love, B'Day, I Am... Sasha Fierce, Lemonade",
+          "answer": "Beyoncé"
+        },
+        {
+          "question": "Bleach, Nevermind, Incesticide, In Utero",
+          "answer": "Nirvana"
+        },
+        {
+          "question": "Section.80, Good Kid, M.A.A.D City, To Pimp a Butterfly, Damn",
+          "answer": "Kendrick Lamar"
+        }
+      ]
+    }
+  ]
+}

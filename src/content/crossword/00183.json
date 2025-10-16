@@ -1,0 +1,222 @@
+{
+  "id": "00183",
+  "copyright": "2023",
+  "solution": [
+    ["C", "A", "S", "H", "#", "#", "S", "C", "O", "F", "F"],
+    ["S", "A", "H", "I", "B", "#", "C", "O", "O", "E", "E"],
+    ["I", "H", "A", "V", "E", "N", "O", "C", "L", "U", "E"],
+    ["#", "#", "N", "E", "A", "R", "T", "O", "#", "#", "#"],
+    ["C", "O", "N", "S", "U", "L", "#", "A", "B", "B", "A"],
+    ["A", "V", "O", "#", "#", "#", "#", "#", "E", "E", "L"],
+    ["M", "A", "N", "C", "#", "M", "O", "S", "D", "E", "F"],
+    ["#", "#", "#", "A", "L", "B", "U", "M", "S", "#", "#"],
+    ["Y", "O", "U", "R", "E", "A", "S", "A", "I", "N", "T"],
+    ["S", "U", "P", "E", "S", "#", "T", "U", "D", "O", "R"],
+    ["L", "I", "S", "T", "S", "#", "#", "G", "E", "R", "I"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#", "#", 5, 6, 7, 8, 9],
+    [10, 0, 0, 0, 11, "#", 12, 0, 0, 0, 0],
+    [
+      13,
+      0,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 14
+      },
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "#",
+      "#",
+      15,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      16,
+      17,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 18
+      },
+      19,
+      20,
+      21
+    ],
+    [22, 0, 0, "#", "#", "#", "#", "#", 23, 0, 0],
+    [
+      24,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 25
+      },
+      "#",
+      26,
+      27,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 28
+      },
+      0,
+      0,
+      0
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      29,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 30
+      },
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      "#",
+      "#"
+    ],
+    [
+      31,
+      32,
+      33,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      0,
+      34,
+      35
+    ],
+    [36, 0, 0, 0, 0, "#", 37, 0, 0, 0, 0],
+    [38, 0, 0, 0, 0, "#", "#", 39, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "It's the Most Wonderful Time of the Year",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Show with Miami and NY spinoffs"],
+      [2, "\"Ooh ___ Glenn McGrath\", classic cricket chant"],
+      [3, "\"What About Me\" singer Noll"],
+      [4, "See 20-Down"],
+      [5, "Angus or Malcolm Young, by birth"],
+      [6, "Ivory Coast export"],
+      [7, "Airport code for Gold Coast Airport"],
+      [8, "Pot-au-___ (French stew)"],
+      [9, "Price to pay"],
+      [11, "Boyfriend"],
+      [14, "Where you'll find Dolphins and Sharks: Abbv."],
+      [16, "Golfer Smith, to his mates"],
+      [17, "Eggs, in Latin"],
+      [19, "___ manner (doctor's attitude)"],
+      [20, "With 4-Down, busy homes, or some retro hairstyles"],
+      [21, "*Home &amp; Away* character who loves to say \"flamin\""],
+      [25, "^"],
+      [26, "Degree for a future CEO"],
+      [27, "Expel"],
+      [28, "Dragon in *The Hobbit*"],
+      [30, "It's more?"],
+      [31, "French fashion inits"],
+      [32, "Yes, to Emmanuel Macron"],
+      [33, "Big ___ (praise)"],
+      [34, "Neither's partner"],
+      [35, "Prefix with -angle"]
+    ],
+    "Across": [
+      [1, "Pat who won Wimbledon"],
+      [5, "Laugh (at)"],
+      [10, "Sir, in colonial India"],
+      [12, "Outback call"],
+      [13, "\"Beats me!\" (1,4,2,4)"],
+      [15, "Not far from (4,2)"],
+      [16, "\"Bonaparte, First ___\", 1804 portrait of Napoleon"],
+      [18, "Palindromic Swedish group"],
+      [22, "Smashed ___, classic Aussie cafe meal"],
+      [23, "Eric the ___, 2000 Sydney Olympics star swimmer"],
+      [24, "Noel or Liam Gallagher, for short"],
+      [
+        26,
+        "American rapper with the hits \"Ms. Fat Booty\" and \"Mathematics\" (3,3)"
+      ],
+      [
+        29,
+        "King Gizzard &amp; the Lizard Wizard have released over 25 of these"
+      ],
+      [31, "\"Thanks a million for doing this!\" (5,1,5)"],
+      [
+        36,
+        "Colloquial term for the \"heroes\" in the television show *The Boys*"
+      ],
+      [37, "House of King Henry VIII"],
+      [38, "The person in this puzzle's circled letters keeps two"],
+      [39, "Girl who used to hang with Victoria, Emma, Melanie and Melanie"]
+    ]
+  }
+}

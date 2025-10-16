@@ -1,0 +1,78 @@
+{
+  "id": "00212",
+  "copyright": "2024",
+  "solution": [
+    ["S", "U", "G", "A", "R", "#", "T", "A", "J"],
+    ["U", "N", "I", "F", "Y", "#", "I", "R", "E"],
+    ["V", "O", "L", "T", "A", "#", "A", "I", "L"],
+    ["#", "#", "#", "E", "N", "A", "M", "E", "L"],
+    ["H", "A", "I", "R", "#", "M", "O", "L", "Y"],
+    ["O", "W", "N", "S", "U", "P", "#", "#", "#"],
+    ["N", "O", "S", "#", "R", "E", "A", "M", "S"],
+    ["E", "K", "E", "#", "A", "R", "I", "S", "E"],
+    ["Y", "E", "T", "#", "L", "E", "M", "O", "N"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", 6, 7, 8],
+    [9, 0, 0, 0, 0, "#", 10, 0, 0],
+    [11, 0, 0, 0, 0, "#", 12, 0, 0],
+    ["#", "#", "#", 13, 0, 14, 0, 0, 0],
+    [15, 16, 17, 0, "#", 18, 0, 0, 0],
+    [19, 0, 0, 0, 20, 0, "#", "#", "#"],
+    [21, 0, 0, "#", 22, 0, 23, 24, 25],
+    [26, 0, 0, "#", 27, 0, 0, 0, 0],
+    [28, 0, 0, "#", 29, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Tasty Animals",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "4WD"],
+      [2, "Game with a 'skip' card"],
+      [3, "Bumbling salesman from The Simpsons"],
+      [4, "Dessert"],
+      [
+        5,
+        "Monique ___ , 'Teal' politician who unseated Josh Frydenberg in 2022"
+      ],
+      [6, "Italian for \"I love you\""],
+      [7, "Disney mermaid"],
+      [8, "___ fish"],
+      [14, "Electric current unit"],
+      [15, "___ badger"],
+      [16, "Ceased dozing"],
+      [17, "Small pic within a larger pic"],
+      [20, "Russian river dividing Europe and Asia"],
+      [23, "Archery verb"],
+      [24, "Orchestra based in postcode 3000: Abbr."],
+      [25, "Australian sports radio station"]
+    ],
+    "Across": [
+      [1, "___ glider"],
+      [6, "Hindi for 'crown' - and part of a famous palace"],
+      [9, "Make one"],
+      [10, "Displeasure"],
+      [11, "Inventor of the electric battery"],
+      [12, "Bedevil"],
+      [13, "Vulnerable part of a sweet tooth"],
+      [15, "It grows in a pit"],
+      [18, "Holy ___"],
+      [19, "Confesses (4,2)"],
+      [21, "Rejections"],
+      [22, "Packs of Reflex"],
+      [26, "Barely get (by)"],
+      [27, "Pay respect to a magistrate, say"],
+      [28, "Thus far"],
+      [29, "___ shark"]
+    ]
+  }
+}

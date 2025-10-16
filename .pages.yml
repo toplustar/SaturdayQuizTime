@@ -1,0 +1,538 @@
+components:
+  id:
+    label: ID
+    type: string
+  color:
+    label: Color
+    type: select
+    options:
+      values:
+        [red, green, orange, yellow, pink, beige, blue, purple, gold, olive]
+  categories:
+    label: Categories
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.name}"
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: color
+        component: color
+      - name: questions
+        label: Questions
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.question}"
+          min: 5
+          max: 5
+        fields:
+          - name: question
+            label: Question
+            type: text
+            required: true
+          - name: answer
+            label: Answer
+            type: text
+            required: true
+
+content:
+  - name: quiz
+    label: Quiz
+    path: src/content/quiz
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: color
+        component: color
+      - name: categories
+        component: categories
+        list:
+          collapsible: true
+          min: 5
+          max: 5
+
+  - name: whoami
+    label: Who Am I
+    path: src/content/whoami
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, solution]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: solution
+        label: Solution
+        type: string
+        required: true
+      - name: clues
+        label: Clues
+        type: text
+        required: true
+        list:
+          collapsible: true
+          min: 6
+          max: 6
+      - name: misspellings
+        label: Misspellings
+        type: string
+        required: true
+        list:
+          collapsible: true
+
+  - name: quizmasterflash
+    label: Quizmaster Flash
+    path: src/content/quizmasterflash
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, location]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: location
+        label: Location
+        type: string
+        required: true
+      - name: coordinates
+        label: Coordinates
+        type: object
+        fields:
+          - name: latitude
+            label: Latitude
+            type: number
+            required: true
+          - name: longitude
+            label: Longitude
+            type: number
+            required: true
+      - name: clues
+        label: Clues
+        type: text
+        required: true
+        list:
+          collapsible: true
+          min: 5
+          max: 5
+
+  - name: fragments
+    label: Fragments
+    path: src/content/fragments
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, theme]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: theme
+        label: Theme
+        type: string
+      - name: entries
+        label: Entries
+        type: string
+        list: true
+      - name: tiles
+        label: Tiles
+        type: string
+        list:
+          collapsible: true
+          min: 25
+          max: 25
+      - name: start_sequence
+        label: Start sequence
+        type: number
+        list: true
+
+  - name: moviematrix
+    label: Movie Matrix
+    path: src/content/moviematrix
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: movies
+        label: Movies
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+          min: 4
+          max: 4
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: year
+            label: Year
+            type: number
+            required: true
+      - name: tiles
+        label: Tiles
+        type: string
+        list:
+          collapsible: true
+          min: 12
+          max: 12
+      - name: start_sequence
+        label: Start sequence
+        type: string
+
+  - name: outoforder
+    label: Out of Order
+    path: src/content/outoforder
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: axis
+        label: Axis
+        type: object
+        fields:
+          - name: top
+            label: Top
+            type: string
+            required: true
+          - name: bottom
+            label: Bottom
+            type: string
+            required: true
+      - name: items
+        label: Items
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}"
+          min: 3
+          max: 8
+        fields:
+          - name: position
+            label: Position
+            type: number
+            required: true
+            options:
+              min: 1
+              max: 8
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: value
+            label: Value
+            type: string
+            required: true
+      - name: disclaimer
+        label: Disclaimer
+        type: text
+      - name: startingOrder
+        label: Starting order
+        type: number
+        list: true
+
+  - name: artmuddle
+    label: Art Muddle
+    path: src/content/artmuddle
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, title, artist]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: artist
+        label: Artist
+        type: string
+        required: true
+      - name: image
+        label: Image
+        type: string
+      - name: sequence
+        label: Sequence
+        type: number
+        list: true
+
+  - name: anagrama
+    label: Anagrama
+    path: src/content/anagrama
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, anagram]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: category
+        label: Category
+        type: string
+        required: true
+      - name: anagram
+        label: Anagram
+        type: string
+        required: true
+      - name: solution
+        label: Solution
+        type: string
+        description: This must be a Base64 string. You must convert the solution to Base64 first.
+        required: true
+
+  - name: wordoku
+    label: Wordoku
+    path: src/content/wordoku
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: solution
+        label: Solution
+        type: string
+        required: true
+        list:
+          collapsible: true
+          min: 4
+          max: 4
+
+  - name: cryptex
+    label: Cryptex
+    path: src/content/cryptex
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      default:
+        order: desc
+
+  - name: sudoku
+    label: Sudoku
+    path: src/content/sudoku
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: easy
+        label: Easy
+        type: object
+        fields:
+          - name: givens
+            label: Givens
+            type: string
+            required: true
+          - name: solution
+            label: Solution
+            type: string
+            required: true
+      - name: medium
+        label: Medium
+        type: object
+        fields:
+          - name: givens
+            label: Givens
+            type: string
+            required: true
+          - name: solution
+            label: Solution
+            type: string
+            required: true
+      - name: hard
+        label: Hard
+        type: object
+        fields:
+          - name: givens
+            label: Givens
+            type: string
+            required: true
+          - name: solution
+            label: Solution
+            type: string
+            required: true
+
+  - name: crossword
+    label: Crossword
+    path: src/content/crossword
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      default:
+        order: desc
+
+  - name: cryptic-crossword
+    label: Cryptic Crossword
+    path: src/content/crypticcrossword
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      default:
+        order: desc
+
+  - name: selects
+    label: Selects
+    path: src/content/select
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, title]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: categories
+        component: categories
+        list:
+          collapsible: true
+          min: 6
+          max: 6
+
+  - name: titletrace
+    label: Title Trace
+    path: src/content/titletrace
+    type: collection
+    filename: "{id}.json"
+    format: json
+    view:
+      fields: [id, solution]
+      primary: id
+      sort: [id]
+      default:
+        search: ""
+        sort: id
+        order: desc
+    fields:
+      - name: id
+        component: id
+      - name: solution
+        label: Solution
+        type: string
+        required: true
+      - name: clues
+        label: Clues
+        type: string
+        list:
+          collapsible: true
+          min: 5
+          max: 5
+      - name: first_sentence
+        label: First Sentence
+        type: text
+        required: true
+      - name: article_url
+        label: Article URL
+        type: string
+        required: true

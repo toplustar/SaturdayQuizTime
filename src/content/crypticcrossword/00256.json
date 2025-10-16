@@ -1,0 +1,547 @@
+{
+  "id": "00256",
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, ":", 5, ":", 6],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [7, ":", ":", ":", ":", ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [8, ":", ":", ":", ":", ":", "#", 9, ":", ":", ":"],
+    ["#", "#", ":", "#", ":", "#", 10, "#", ":", "#", "#"],
+    [11, ":", ":", ":", "#", 12, ":", ":", ":", ":", 13],
+    [":", "#", ":", "#", 14, "#", ":", "#", ":", "#", ":"],
+    [15, ":", ":", ":", ":", ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [16, ":", ":", ":", ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.39",
+  "empty": ":",
+  "title": "May2025",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "11",
+        "number": 1,
+        "clue": "Left paramedic hiring oddball in fast car"
+      },
+      {
+        "enumeration": "11",
+        "number": 7,
+        "clue": "Blanket with stain repaired in country"
+      },
+      {
+        "enumeration": "6",
+        "number": 8,
+        "clue": "Drink thrown back in pub? Quite the opposite! This could be productive..."
+      },
+      {
+        "enumeration": "4",
+        "number": 9,
+        "clue": "First be like other countries in alliance"
+      },
+      {
+        "enumeration": "4",
+        "number": 11,
+        "clue": "Like a family"
+      },
+      {
+        "enumeration": "6",
+        "number": 12,
+        "clue": "Credo of 51 trapped in feud"
+      },
+      {
+        "enumeration": "11",
+        "number": 15,
+        "clue": "Troublemaker makes a covert pour"
+      },
+      {
+        "enumeration": "11",
+        "number": 16,
+        "clue": "Once cleaned, princess is home, repairs defect"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "5",
+        "number": 1,
+        "clue": "Am I all turned around without one animal?"
+      },
+      {
+        "enumeration": "11",
+        "number": 2,
+        "clue": "Again summon drunk, to be forgiving"
+      },
+      {
+        "enumeration": "6",
+        "number": 3,
+        "clue": "Hidden in Ecuador, a clever prophet"
+      },
+      {
+        "enumeration": "4",
+        "number": 4,
+        "clue": "Walk to entrance, by the sound of it"
+      },
+      {
+        "enumeration": "11",
+        "number": 5,
+        "clue": "Smart home? Inform Irish man!"
+      },
+      {
+        "enumeration": "5",
+        "number": 6,
+        "clue": "Remove Charlie from legendary column, perhaps?"
+      },
+      {
+        "enumeration": "6",
+        "number": 10,
+        "clue": "Calm and extremely secure rendezvous"
+      },
+      {
+        "enumeration": "5",
+        "number": 11,
+        "clue": "Excited stampede set out"
+      },
+      {
+        "enumeration": "5",
+        "number": 13,
+        "clue": "Let go, friend ends anger inside"
+      },
+      {
+        "enumeration": "4",
+        "number": 14,
+        "clue": "Not up to drink"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "author": "Sawbones",
+  "solution": [
+    [
+      {
+        "value": "L",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": 2
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 3
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": 4
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": 5
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": 6
+      }
+    ],
+    [
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 7
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 8
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": 9
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 10
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 11
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": 12
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": 13
+      }
+    ],
+    [
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": 14
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "P",
+        "cell": 15
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "D",
+        "cell": 16
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ]
+}

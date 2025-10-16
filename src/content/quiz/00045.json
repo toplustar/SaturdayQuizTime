@@ -1,0 +1,141 @@
+{
+  "id": "00045",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Aliens",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What does UFO stand for?",
+          "answer": "Unidentified flying object"
+        },
+        {
+          "question": "What device do the Men in Black use to wipe the memory of people who see aliens?",
+          "answer": "A neuralyzer"
+        },
+        {
+          "question": "Roswell is located in what US state?",
+          "answer": "New Mexico"
+        },
+        {
+          "question": "Are the Ferengi a fictional extraterrestrial species in Star Trek or Star Wars?",
+          "answer": "Star Trek"
+        },
+        {
+          "question": "Animated alien Experiment 626 is better known by what name?",
+          "answer": "Stitch"
+        }
+      ],
+      "description": "The truth is out there."
+    },
+    {
+      "name": "Geography",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In which Australian state or territory would you find The Big Lobster?",
+          "answer": "South Australia"
+        },
+        {
+          "question": "What is the only major city located on two continents?",
+          "answer": "Istanbul"
+        },
+        {
+          "question": "The Kingdom of Lesotho is completely surrounded by what country?",
+          "answer": "South Africa"
+        },
+        {
+          "question": "If you travelled directly south from the island nation of Malta you would arrive at what country?",
+          "answer": "Libya"
+        },
+        {
+          "question": "Name one of the three one-word countries in the world that contain the letter A only three times, but don't start or end with the letter A",
+          "answer": "Paraguay, Bahamas or Kazakhstan"
+        }
+      ],
+      "description": "Putting this category back on the map."
+    },
+    {
+      "name": "Opening Lyrics",
+      "description": "Can you name the artist or title of the following songs based on the opening lyrics?",
+      "questions": [
+        {
+          "question": "Dig if you will the picture\nOf you and I engaged in a kiss\nThe sweat of your body covers me\nCan you my darling\nCan you picture this?",
+          "answer": "When Doves Cry - Prince"
+        },
+        {
+          "question": "You have so many relationships in this life\nOnly one or two will last\nYou go through all the pain and strife\nThen you turn your back and they're gone so fast",
+          "answer": "MMMBop - Hanson"
+        },
+        {
+          "question": "They say oh my god I see the way you shine\nTake your hand, my dear, and place them both in mine\nYou know you stopped me dead while I was passing by\nAnd now I beg to see you dance just one more time",
+          "answer": "Dance Monkey - Tones and I"
+        },
+        {
+          "question": "Hey, where did we go?\nDays when the rains came\nDown in the hollow\nPlayin' a new game",
+          "answer": "Brown Eyed Girl - Van Morrison"
+        },
+        {
+          "question": "Y'all haters corny with that Illuminati mess\nPaparazzi, catch my fly, and my cocky fresh\nI'm so reckless when I rock my Givenchy dress (stylin')\nI'm so possessive so I rock his Roc necklaces",
+          "answer": "Formation - Beyoncé"
+        }
+      ],
+      "color": "purple"
+    },
+    {
+      "name": "Diseases",
+      "description": "Lucky for us Covid isn't the only thing we have to worry about.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "The Ice Bucket Challenge that went viral on social media in 2014-2015 aimed to promote awareness of what disease?",
+          "answer": "ALS (or motor neurone disease)"
+        },
+        {
+          "question": "Is it male or female mosquitos that can transmit malaria?",
+          "answer": "Female (male mosquitos don't bite)"
+        },
+        {
+          "question": "What 2001 biopic is about John Nash, a Nobel Laureate in Economics who suffered from schizophrenia?",
+          "answer": "A Beautiful Mind"
+        },
+        {
+          "question": "Encephalitis is the inflammation of what body part?",
+          "answer": "Brain (brain tissue)"
+        },
+        {
+          "question": "Australian Prime Ministers Joseph Lyons and John Curtin both died in office as a result of what?",
+          "answer": "Heart attack (heart disease)"
+        }
+      ]
+    },
+    {
+      "description": "Quickfire time: can you name the city of these airports based on their 3 letter code?",
+      "name": "Airports",
+      "color": "red",
+      "questions": [
+        {
+          "answer": "Los Angeles (Los Angeles International Airport)",
+          "question": "LAX"
+        },
+        {
+          "question": "FRA",
+          "answer": "Frankfurt (Frankfurt am Main International)"
+        },
+        {
+          "question": "PEK",
+          "answer": "Beijing (Beijing Capital International)"
+        },
+        {
+          "question": "OOL",
+          "answer": "Gold Coast (Gold Coast Airport)"
+        },
+        {
+          "question": "FCO",
+          "answer": "Rome (Rome–Fiumicino International Airport Leonardo da Vinci)"
+        }
+      ]
+    }
+  ]
+}

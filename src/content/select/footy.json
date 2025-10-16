@@ -1,0 +1,169 @@
+{
+  "id": "footy",
+  "title": "Footy!",
+  "description": "A footy quiz for all the football people – and the non-footy people who love them.",
+  "categories": [
+    {
+      "name": "Kick Off",
+      "description": "Let’s take it one category at a time.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "In what year was the Victorian Football League renamed the Australian Football League?",
+          "answer": "1990 (the VFL name was taken over by the Victorian Football Association in 1996)"
+        },
+        {
+          "question": "Which venue has hosted the largest ever crowd for a rugby league State of Origin match?",
+          "answer": "Melbourne Cricket Ground (91,513)"
+        },
+        {
+          "question": "Which rugby sevens Olympic bronze medallist was runner up in the 2024 US version of *Dancing with the Stars*?",
+          "answer": "Ilona Maher"
+        },
+        {
+          "question": "A Bonzini model foosball table, used in official tournaments, features how many players per team including the goalie?",
+          "answer": "11"
+        },
+        {
+          "question": "Since the introduction of the English Premier League in 1992, six teams have never been relegated from the top flight. Name four of them.",
+          "answer": "Any four of: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Tottenham Hotspur."
+        }
+      ]
+    },
+    {
+      "name": "Football On Screen",
+      "description": "Can you name the movie or show featuring these footballers?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "A Bostonian turned Boer, it’s Matt Damon as Springboks captain Francois Pienaar in a 2009 docudrama.",
+          "answer": "Invictus"
+        },
+        {
+          "question": "Parminder Nagra and Keira Knightley are soccer players – and their mums are *a lot* – in this British teen classic.",
+          "answer": "Bend It Like Beckham"
+        },
+        {
+          "question": "The world was introduced to Paul Mescal as a chain-wearing Gaelic footballer in this series based on a Sally Rooney novel.",
+          "answer": "Normal People"
+        },
+        {
+          "question": "Young Ryan Gosling’s Mickey Mouse Club skills are handy for locker-room singalongs in this true story about American high school football.",
+          "answer": "Remember the Titans"
+        },
+        {
+          "question": "This stage-to-film adaptation has John Howard (the other one) as a new recruit for a team that’s “not” the Collingwood Magpies.",
+          "answer": "The Club"
+        }
+      ]
+    },
+    {
+      "name": "Two-Timing Terms",
+      "description": "The answer is a term you'll find in the glossary of its respective sport. We’ll give you a clue relating to another meaning.\n\nE.g. Slang for buttocks (AFL) = Behind.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "A spice used to season béchamel sauce and eggnog. (Soccer)",
+          "answer": "Nutmeg"
+        },
+        {
+          "question": "A currency replaced by the Euro. (AFL)",
+          "answer": "Mark"
+        },
+        {
+          "question": "An agile project management framework. (Rugby)",
+          "answer": "Scrum"
+        },
+        {
+          "question": "The indented bottom of a wine bottle. (American Football)",
+          "answer": "Punt"
+        },
+        {
+          "question": "“My transmission has ended and I’m waiting for a reply”, on the radio. (International Rules)",
+          "answer": "Over"
+        }
+      ]
+    },
+    {
+      "name": "The Next Line",
+      "description": "Can you quote (or sing) the next line of these crowd-rousing sporting anthems?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Buddy, you're a boy, make a big noise\nPlaying in the street, gonna be a big man someday\n…",
+          "answer": "You got mud on your face, you big disgrace\n(Queen - We Will Rock You)"
+        },
+        {
+          "question": "Woke up this morning\nFrom the strangest dream\nI was in the biggest army\n…",
+          "answer": "The world has even seen\n(Hunters & Collectors - Holy Grail)"
+        },
+        {
+          "question": "You're simply the best\nBetter than all the rest\nBetter than anyone\n…",
+          "answer": "Anyone I've ever met\n(Tina Turner -  The Best)"
+        },
+        {
+          "question": "Hands\nTouchin' hands\nReachin' out\n…",
+          "answer": "Touching me, touchin' you\n(Neil Diamond - Sweet Caroline)"
+        },
+        {
+          "question": "Walk on through the wind\nWalk on through the rain\n…",
+          "answer": "Tho' your dreams be tossed and blown\n(Gerry & the Pacemakers - You’ll Never Walk Alone, originally from Rodgers and Hammerstein's *Carousel*)"
+        }
+      ]
+    },
+    {
+      "name": "Kick a (Mixed) Bag",
+      "description": "All in!",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Also the name of a 2005 documentary about the sport, what is the vicious-sounding nickname for wheelchair rugby?",
+          "answer": "Murderball"
+        },
+        {
+          "question": "Who was the Matildas’ leading goal scorer in the 2023 FIFA Women’s World Cup?",
+          "answer": "Hayley Raso (3 goals)"
+        },
+        {
+          "question": "A team sport originating in Malaysia, Sepak Takraw is often described as a mix of soccer and which other sport?",
+          "answer": "Volleyball"
+        },
+        {
+          "question": "Believed to be the inspiration for Australian Rules, what is the umbrella term for traditional Indigenous Australian team ball games?",
+          "answer": "Marngrook or marn grook (simply meaning “ball game”)"
+        },
+        {
+          "question": "In 2000, after polling both the public and industry experts, FIFA named two men Player Of The 20th Century – name both.",
+          "answer": "Diego Maradona and Pelé"
+        }
+      ]
+    },
+    {
+      "name": "Huge Fans",
+      "description": "We’ll give you the celebrity/character and the sport; you tell us the team they support.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Russell Crowe (NRL)",
+          "answer": "South Sydney Rabbitohs"
+        },
+        {
+          "question": "Julia Gillard (AFL)",
+          "answer": "Western Bulldogs"
+        },
+        {
+          "question": "Matthew McConaughey (American college football)",
+          "answer": "University of Texas (Longhorns)"
+        },
+        {
+          "question": "Prince William (English Premier League football)",
+          "answer": "Aston Villa"
+        },
+        {
+          "question": "Kath Day-Knight from *Kath & Kim* (AFL)",
+          "answer": "Richmond Tigers"
+        }
+      ]
+    }
+  ]
+}

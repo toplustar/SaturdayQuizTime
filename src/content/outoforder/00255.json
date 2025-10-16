@@ -1,0 +1,50 @@
+{
+  "id": "00255",
+  "axis": {
+    "top": "Lower atomic number",
+    "bottom": "Higher atomic number"
+  },
+  "startingOrder": [8, 4, 6, 7, 1, 3, 5, 2],
+  "items": [
+    {
+      "position": 2,
+      "name": "Beryllium ",
+      "value": "4"
+    },
+    {
+      "position": 4,
+      "name": "Neon",
+      "value": "10"
+    },
+    {
+      "position": 1,
+      "name": "Hydrogen ",
+      "value": "1"
+    },
+    {
+      "position": 3,
+      "name": "Carbon",
+      "value": "6"
+    },
+    {
+      "position": 5,
+      "name": "Nickel",
+      "value": "28"
+    },
+    {
+      "position": 6,
+      "name": "Palladium",
+      "value": "46"
+    },
+    {
+      "position": 7,
+      "name": "Iridium",
+      "value": "77"
+    },
+    {
+      "position": 8,
+      "name": "Bohrium",
+      "value": "107"
+    }
+  ]
+}

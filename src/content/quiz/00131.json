@@ -1,0 +1,141 @@
+{
+  "id": "00131",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "One to Five",
+      "description": "Hurry up, or we’ll be here until Christmas!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is the only country in the world whose largest city includes the word 'Santa' in its name?",
+          "answer": "Bolivia (Santa Cruz de la Sierra)"
+        },
+        {
+          "question": "What two items are in the title of the Christmas song made famous by Cliff Richard?",
+          "answer": "Mistletoe and Wine"
+        },
+        {
+          "question": "What three names are used in a phrase, particularly by Catholics, to convey shock, surprise, or exasperation? ",
+          "answer": "Jesus, Mary and Joseph"
+        },
+        {
+          "question": "Which four of Santa’s reindeer have a name ending in ‘er’?",
+          "answer": "Dasher, Dancer, Prancer and Donner"
+        },
+        {
+          "question": "What are the last five gifts revealed in the song ‘The Twelve Days of Christmas’?",
+          "answer": "Eight maids a-milking\nNine ladies dancing\nTen lords a-leaping\nEleven pipers piping\nTwelve drummers drumming"
+        }
+      ]
+    },
+    {
+      "name": "Movies",
+      "description": "A classic Hollywood cash grab.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In Home Alone 2, who gives Kevin McAllister directions to the hotel lobby?",
+          "answer": "Donald Trump"
+        },
+        {
+          "question": "In the 1946 film It’s a Wonderful Life, George Bailey offers to throw a lasso and pull down what to give to Mary?",
+          "answer": "The Moon"
+        },
+        {
+          "question": "Name at least two of the three films in which either Billy Bob Thornton, Ed Asner or Kurt Russell portrays Santa Claus.",
+          "answer": "Bad Santa (Billy Bob Thornton), Elf (Ed Asner) or The Christmas Chronicles (Kurt Russell)"
+        },
+        {
+          "question": "Which Game of Thrones actress stars in the lead role in the 2019 film Last Christmas?",
+          "answer": "Emilia Clarke"
+        },
+        {
+          "question": "Jack Skellington is the main character from what stop-motion animated film?",
+          "answer": "The Nightmare Before Christmas"
+        }
+      ]
+    },
+    {
+      "name": "Name the Decade",
+      "description": "Can you name the decade in which these Christmas-timed events occurred?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "German and British troops celebrate Christmas together during a temporary ceasefire known as the Christmas Truce.",
+          "answer": "1910s (1914)"
+        },
+        {
+          "question": "On Christmas Day, Tim Berners-Lee accesses the first Web page, on the first Web server, using the first Web browser.",
+          "answer": "1990s (1990)"
+        },
+        {
+          "question": "The Soviet Union invades Afghanistan under the pretext of upholding the Soviet-Afghan Friendship Treaty.",
+          "answer": "1970s (1979)"
+        },
+        {
+          "question": "An apprentice engineer from Liverpool named Richard Starkey gets his first real set of drums for Christmas at age seventeen.",
+          "answer": "1950s (1957)"
+        },
+        {
+          "question": "The U.S. Senate passes a historic $871 billion health care reform bill, handing President Obama a Christmas Eve victory on his top domestic priority.",
+          "answer": "2000s (2009)"
+        }
+      ]
+    },
+    {
+      "name": "Food & Drink",
+      "description": "The best part of Christmas day.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What Christmas drink is a leading cause of food poisoning due to one of its ingredients?",
+          "answer": "Eggnog (raw, unpasteurised eggs can contain Salmonella)"
+        },
+        {
+          "question": "What popular Australian dessert is made from Copha, Rice Bubbles and mixed fruit?",
+          "answer": "White Christmas"
+        },
+        {
+          "question": "Oysters Kilpatrick are a dish of oysters typically topped with what two ingredients?",
+          "answer": "Bacon and Worcestershire sauce"
+        },
+        {
+          "question": "What nut is traditionally added to pudding in Scandinavian countries to bring good fortune in the coming year?",
+          "answer": "Almond"
+        },
+        {
+          "question": "Beginning with the letter A, what traditional Dutch alcoholic beverage is used in a Snowball cocktail?",
+          "answer": "Advocaat"
+        }
+      ]
+    },
+    {
+      "name": "Finish the Song Title",
+      "description": "Quickfire time: can you complete the titles of these Christmas songs?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "It’s the Most Wonderful Time…",
+          "answer": "of the Year"
+        },
+        {
+          "question": "Rockin’ Around the…",
+          "answer": "Christmas Tree"
+        },
+        {
+          "question": "Happy Xmas…",
+          "answer": "(War is Over)"
+        },
+        {
+          "question": "What Christmas…",
+          "answer": "Means to Me"
+        },
+        {
+          "question": "I Saw Mommy…",
+          "answer": "Kissing Santa Claus"
+        }
+      ]
+    }
+  ]
+}

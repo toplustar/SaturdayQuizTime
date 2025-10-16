@@ -1,0 +1,20 @@
+---
+import type { Edition } from "~/lib/core/content";
+import { link } from "astro-typed-links/link";
+import { QUIZ_DATA } from "~/lib/quiz/data";
+import GameHighlight from "~/lib/quiz/components/game_highlight.astro";
+
+interface Props {
+  edition: Edition;
+}
+
+const { edition } = Astro.props;
+---
+
+<GameHighlight
+  icon={QUIZ_DATA.icon}
+  title={QUIZ_DATA.title}
+  description={QUIZ_DATA.description}
+  href={link("/editions/[id]/quiz/", { params: { id: edition.id } })}
+  variant="monochrome"
+/>

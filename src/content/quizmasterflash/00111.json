@@ -1,0 +1,15 @@
+{
+  "id": "00111",
+  "coordinates": {
+    "latitude": 30.5782357,
+    "longitude": 32.3543925
+  },
+  "location": "Suez Canal",
+  "clues": [
+    "I am on a navigable body of water.",
+    "This body of water has a length of approximately 200km.",
+    "This body of water is man-made waterway and was completed in 1869.",
+    "This waterway divides two continents.",
+    "I am in the middle of this waterway - a boat ahead of me is stuck and I can't pass it!"
+  ]
+}

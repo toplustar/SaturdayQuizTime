@@ -1,0 +1,141 @@
+{
+  "id": "00043",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Earth Day",
+      "description": "Just how green are you?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "When was the first Earth Day - 1970, 1984 or 2003?",
+          "answer": "1970"
+        },
+        {
+          "question": "What colour lid is most commonly associated with recycling bins in Australia?",
+          "answer": "Yellow"
+        },
+        {
+          "question": "At the U.N.'s Climate Action Summit in 2019, who said \"This is all wrong. I shouldn't be up here. I should be back in school on the other side of the ocean.\"?",
+          "answer": "Greta Thunberg"
+        },
+        {
+          "question": "Who is the current leader of the Australian Greens?",
+          "answer": "Adam Bandt"
+        },
+        {
+          "question": "What four word slogan was used in an Australian advertising campaign that delivered a 70% reduction in litter between 1979 and 1990?",
+          "answer": "Do The Right Thing"
+        }
+      ]
+    },
+    {
+      "name": "Literature",
+      "description": "Don't judge a category by its cover.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Tom Clancy is known for creating which fictional US Marine turned stockbroker turned CIA analyst?",
+          "answer": "Jack Ryan"
+        },
+        {
+          "question": "What classic novel begins with the line \"All happy families are alike; each unhappy family is unhappy in its own way.\"?",
+          "answer": "Anna Karenina by Leo Tolstoy"
+        },
+        {
+          "question": "Bernardine Evaristo became the first black woman, and first black British author, to win the Booker Prize for which novel?",
+          "answer": "Girl, Woman, Other"
+        },
+        {
+          "question": "Starting with Tomorrow, When the War Began, how many books are there in John Marsden's Tomorrow series?",
+          "answer": "7"
+        },
+        {
+          "question": "Anne of Green Gables is set in what fictional town on Prince Edward Island in Canada?",
+          "answer": "Avonlea"
+        }
+      ]
+    },
+    {
+      "name": "Triple Trouble",
+      "description": "Upping the game here, we're looking for three answers to each question.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Name the three countries in the world that begin with the letter J",
+          "answer": "Japan, Jamaica and Jordan"
+        },
+        {
+          "question": "In the film The Wizard Of Oz, what were Dorothy's three companions looking for?",
+          "answer": "A heart, a brain and courage (bravery)"
+        },
+        {
+          "question": "What are the three components of a fire safety technique that someone should follow in the event their clothing catches fire?",
+          "answer": "Stop, drop and roll"
+        },
+        {
+          "question": "By atomic number, what are the first three elements in the periodic table?",
+          "answer": "Hydrogen (H), Helium (He) and Lithium (Li)"
+        },
+        {
+          "question": "What are the names of the three current judges on MasterChef Australia?",
+          "answer": "Andy Allen, Melissa Leong and Jock Zonfrillo"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which of the following are you not likely to find on your plate if you are eating a full English breakfast - tomatoes, bacon or waffles?",
+          "answer": "Waffles"
+        },
+        {
+          "question": "A rift occurred between the Kellogg brothers, the inventors of corn flakes, when one of them wanted to add what ingredient to the recipe, to make it more palatable for a wider audience?",
+          "answer": "Sugar"
+        },
+        {
+          "question": "In J.R.R. Tolkien's Middle-earth how many breakfasts do hobbits eat?",
+          "answer": "Two"
+        },
+        {
+          "question": "What is the main ingredient in congee?",
+          "answer": "Rice"
+        },
+        {
+          "question": "If you're having breakfast with the singer Jack Johnson, what kind of pancakes is he most likely to make you?",
+          "answer": "Banana"
+        }
+      ],
+      "description": "We were going to have a question on smashed avocado but couldn't afford it."
+    },
+    {
+      "name": "Sports Equipment",
+      "description": "Quickfire time: can you name the sport based on the following equipment?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Tee",
+          "answer": "Golf"
+        },
+        {
+          "question": "Bails",
+          "answer": "Cricket"
+        },
+        {
+          "question": "Shuttlecock",
+          "answer": "Badminton"
+        },
+        {
+          "question": "Puck",
+          "answer": "Hockey"
+        },
+        {
+          "question": "Épée",
+          "answer": "Fencing"
+        }
+      ]
+    }
+  ]
+}

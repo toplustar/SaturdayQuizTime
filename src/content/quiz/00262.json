@@ -1,0 +1,142 @@
+{
+  "id": "00262",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Around The World",
+      "description": "It's a big place.",
+      "guest": "Where are you quizzing from today?\nTag us on Instagram @satquiztime",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which continent is closest to the spot on Earth where the Prime Meridian crosses the equator?",
+          "answer": "Africa"
+        },
+        {
+          "question": "Which is the only US state with a one-syllable name?",
+          "answer": "Maine"
+        },
+        {
+          "question": "What name is given to the Japanese art of using lacquer or resin with gold, silver or platinum dust to repair cracks in ceramics?",
+          "answer": "Kintsugi"
+        },
+        {
+          "question": "Pop stars Shakira and J Balvin both hail from which South American nation?",
+          "answer": "Colombia"
+        },
+        {
+          "question": "Europeans first named Aotearoa/New Zealand after Zeeland, a province in which country?",
+          "answer": "The Netherlands"
+        }
+      ]
+    },
+    {
+      "name": "Stew On It",
+      "description": "It’s cold. We’re shifting into soup mode.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which brand of canned soup featured in multiple famous works by Andy Warhol?",
+          "answer": "Campbell’s"
+        },
+        {
+          "question": "Assam, lemak, curry mee, and nyonya are all regional varieties of what broth-based noodle dish?",
+          "answer": "Laksa"
+        },
+        {
+          "question": "What bright red vegetable soup, sometimes served cold, is a national dish of Ukraine?",
+          "answer": "Borsch (borscht)"
+        },
+        {
+          "question": "A common element in classic French stew recipes is mirepoix [mee-ruh-pwa], a finely chopped mixture of what three vegetables?",
+          "answer": "Carrot, celery, onion"
+        },
+        {
+          "question": "What name is shared by a stew from the North African Maghreb region and the cone-lidded dish in which it's cooked?",
+          "answer": "Tagine"
+        }
+      ]
+    },
+    {
+      "name": "EOFY Party",
+      "description": "All answers contain the letters E,O,F & Y at least once, though not necessarily in that order. \n\n(e.g. A legal document that allows a person to conduct another person’s affairs = power of attorney)",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "A great beauty in Greek myth who was labelled an indirect cause of the Trojan War.",
+          "answer": "Helen of Troy"
+        },
+        {
+          "question": "An insect-inspired term for an outgoing person who interacts with lots of people.",
+          "answer": "Social butterfly"
+        },
+        {
+          "question": "The business magnate who said “Any customer can have a car painted any colour that he wants so long as it’s black.”",
+          "answer": "Henry Ford"
+        },
+        {
+          "question": "A form of therapy where pressure is applied to feet and other parts of the body.",
+          "answer": "Reflexology"
+        },
+        {
+          "question": "A non-commissioned naval rank with a name partly derived from the French for 'small'.",
+          "answer": "Petty Officer"
+        }
+      ]
+    },
+    {
+      "name": "Yeah, Science!",
+      "description": "I’m something of a scientist myself.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Named for a former NASA administrator, what is the largest telescope currently in space?",
+          "answer": "The (James) Webb Space Telescope"
+        },
+        {
+          "question": "What 21st-century insult is also a synonym for alkaline?",
+          "answer": "Basic"
+        },
+        {
+          "question": "What is the anatomical term for the pigmented area directly surrounding a human nipple?",
+          "answer": "Areola"
+        },
+        {
+          "question": "What two kinds of particles make up the nucleus of an atom?",
+          "answer": "Protons and neutrons"
+        },
+        {
+          "question": "An enclosure covered in conductive mesh, protecting the interior from electromagnetism, is known as a *what* cage?",
+          "answer": "Faraday"
+        }
+      ]
+    },
+    {
+      "name": "Minions & Masters",
+      "description": "We give you a loyal lackey; you name the fictional villain they serve.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Waylon Smithers",
+          "answer": "Mr Burns (The Simpsons)"
+        },
+        {
+          "question": "R. M. Renfield",
+          "answer": "Count Dracula (Bram Stoker’s Dracula)"
+        },
+        {
+          "question": "Kronk",
+          "answer": "Yzma (The Emperor’s New Groove)"
+        },
+        {
+          "question": "Baldrick",
+          "answer": "Edmund Blackadder (Blackadder)"
+        },
+        {
+          "question": "Gunter the Penguin",
+          "answer": "Ice King (Adventure Time)"
+        }
+      ]
+    }
+  ]
+}

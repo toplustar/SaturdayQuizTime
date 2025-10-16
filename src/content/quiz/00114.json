@@ -1,0 +1,141 @@
+{
+  "id": "00114",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Spring",
+      "description": "Life, uh, finds a way.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What is a rare kind of hot spring that is under pressure and erupts, sending jets of water and steam into the air?",
+          "answer": "Geyser"
+        },
+        {
+          "question": "Spring Breakers was one of the first films released by what independent film distributor?",
+          "answer": "A24"
+        },
+        {
+          "question": "In the Simpsons, who is the mayor of Springfield? ",
+          "answer": "Joe Quimby"
+        },
+        {
+          "question": "The first Slinky spring toy was made of what material?",
+          "answer": "Steel"
+        },
+        {
+          "question": "Marked annually on the spring equinox in the Northern Hemisphere, what is the name of the Persian New Year?",
+          "answer": "Nowruz"
+        }
+      ]
+    },
+    {
+      "name": "Finals",
+      "description": "Finals footy has arrived - for non footy fans that means just four more weeks.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which AFL team finished on top of the ladder at the end of the 2022 home and away season?",
+          "answer": "Geelong Cats"
+        },
+        {
+          "question": "The Final Frontier is the title of a 1989 film in what franchise?",
+          "answer": "Star Trek"
+        },
+        {
+          "question": "The tv show M\\*A\\*S*H holds the record for the most watched final episode in US television history; from what show was the second most watched final episode?",
+          "answer": "Cheers"
+        },
+        {
+          "question": "The Final Countdown is a 1986 song by what Swedish rock band?",
+          "answer": "Europe"
+        },
+        {
+          "question": "Final Draft is a software used for writing and formatting what?",
+          "answer": "Screenplays"
+        }
+      ]
+    },
+    {
+      "name": "1950s",
+      "description": "One of our subscribers Kate wanted more questions for the boomers - let's look at the decade most of them were born in.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What artist had the most US Billboard number one hits in the 1950s?",
+          "answer": "Elvis Presley"
+        },
+        {
+          "question": "How many Prime Ministers did Australia have during the 1950s?",
+          "answer": "1 (Robert Menzies)"
+        },
+        {
+          "question": "Launched in 1957, what was the name of the first artificial Earth satellite?",
+          "answer": "Sputnik 1"
+        },
+        {
+          "question": "What set of events at the 1956 Melbourne Summer Olympics were held in Stockholm, Sweden?",
+          "answer": "Equestrian (Due to Australia's strict quarantine regulations)"
+        },
+        {
+          "question": "In 1959 the first Barbie Doll was released, selling for what single digit dollar amount? ",
+          "answer": "$3"
+        }
+      ]
+    },
+    {
+      "name": "Composers",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Who composed the waltz The Blue Danube?",
+          "answer": "Johann Strauss II"
+        },
+        {
+          "question": "What American composer is known for scoring films such as Jaws, E.T. the Extra-Terrestrial and Jurassic Park?",
+          "answer": "John Williams"
+        },
+        {
+          "answer": "Emma",
+          "question": "In 1996, Rachel Portman became the first female composer to win an Oscar for her score in what Jane Austen adaptation?"
+        },
+        {
+          "question": "Eric Carmen’s power ballad All By Myself (famously covered by Celine Dion in 1996) heavily samples a concerto by what Russian composer?",
+          "answer": "Sergei Rachmaninoff (Carmen thought the Rachmaninoff music was in the public domain. After this song came out, he found out it wasn't and agreed to a settlement with the Rachmaninoff estate.)"
+        },
+        {
+          "answer": "The performer or performers remain silent for the entire duration of the performance.",
+          "question": "What is unusual about the three-movement composition 4′33″ (pronounced \"four minutes, thirty-three seconds\") by American experimental composer John Cage?"
+        }
+      ],
+      "description": "The pop stars of yesteryear."
+    },
+    {
+      "name": "Literal Logos",
+      "description": "Quickfire time: can you name the famous logo based on a description?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "An oscilloscope waveform known as a Lissajous curve.",
+          "answer": "ABC"
+        },
+        {
+          "question": "Four overlapping circles in a row.",
+          "answer": "Audi"
+        },
+        {
+          "question": "A circle outlined in red inter-cut with a blue bar.",
+          "answer": "London Underground"
+        },
+        {
+          "question": "Blue and yellow winged foot of the Roman god Mercury.",
+          "answer": "Goodyear"
+        },
+        {
+          "question": "A cresting wave and snow capped mountain.",
+          "answer": "Quiksilver"
+        }
+      ]
+    }
+  ]
+}

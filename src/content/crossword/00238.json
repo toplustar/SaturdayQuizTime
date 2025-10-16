@@ -1,0 +1,73 @@
+{
+  "id": "00238",
+  "copyright": "© 2025",
+  "solution": [
+    ["P", "U", "M", "A", "#", "A", "M", "O", "K"],
+    ["E", "N", "O", "S", "#", "D", "A", "V", "E"],
+    ["A", "I", "R", "T", "A", "S", "K", "E", "R"],
+    ["S", "T", "A", "R", "R", "#", "E", "R", "R"],
+    ["#", "#", "T", "O", "O", "L", "S", "#", "#"],
+    ["I", "S", "O", "#", "M", "A", "R", "I", "A"],
+    ["C", "U", "R", "R", "A", "W", "O", "N", "G"],
+    ["E", "R", "I", "E", "#", "N", "O", "N", "O"],
+    ["S", "E", "A", "M", "#", "S", "M", "O", "G"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8],
+    [9, 0, 0, 0, "#", 10, 0, 0, 0],
+    [11, 0, 0, 0, 12, 0, 0, 0, 0],
+    [13, 0, 0, 0, 0, "#", 14, 0, 0],
+    ["#", "#", 15, 0, 0, 16, 0, "#", "#"],
+    [17, 18, 0, "#", 19, 0, 0, 20, 21],
+    [22, 0, 0, 23, 0, 0, 0, 0, 0],
+    [24, 0, 0, 0, "#", 25, 0, 0, 0],
+    [26, 0, 0, 0, "#", 27, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT_9x9_005",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Veggies in pods"],
+      [2, "Building block"],
+      [3, "Legally sanctioned halts"],
+      [4, "Prefix relating to stars or space"],
+      [5, "Promotional messages"],
+      [6, "Rearranges to fit more in (5,4)"],
+      [7, "Word before head or hang"],
+      [8, "Aussie sports star Sam"],
+      [12, "Something that wafts"],
+      [16, "Bowling surfaces"],
+      [17, "Coats with frost"],
+      [18, "Exceedingly confident"],
+      [20, "\"___ uncertain terms\" (2,2)"],
+      [21, "Wide-eyed"],
+      [23, "Sleep stage"]
+    ],
+    "Across": [
+      [1, "Big feline"],
+      [5, "In a frenzy"],
+      [9, "Grandson of Adam and Eve"],
+      [10, "Aussie radio personality Hughes"],
+      [11, "Gig economy service based in Australia"],
+      [13, "Drummer for many Harrison songs"],
+      [14, "Make a mistake"],
+      [15, "Bunnings buys"],
+      [17, "Pandemic seclusion in slang"],
+      [19, "Tennis player Sharapova"],
+      [22, "Australian bird"],
+      [24, "One of the Great Lakes"],
+      [25, "Inadvisable action (2-2)"],
+      [26, "Cricket ball feature"],
+      [27, "Urban air pollution"]
+    ]
+  }
+}

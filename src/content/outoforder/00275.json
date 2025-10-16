@@ -1,0 +1,41 @@
+{
+  "id": "00275",
+  "axis": {
+    "top": "Larger Beer Glass",
+    "bottom": "Smaller Beer Glass"
+  },
+  "items": [
+    {
+      "position": 2,
+      "name": "Pint",
+      "value": "570ml"
+    },
+    {
+      "position": 3,
+      "name": "Schooner",
+      "value": "425ml"
+    },
+    {
+      "position": 4,
+      "name": "Pot",
+      "value": "285ml"
+    },
+    {
+      "position": 1,
+      "name": "Jug",
+      "value": "1,140ml"
+    },
+    {
+      "position": 6,
+      "name": "Pony",
+      "value": "140ml"
+    },
+    {
+      "position": 5,
+      "name": "Glass",
+      "value": "200ml"
+    }
+  ],
+  "disclaimer": "Based on standard Victorian sizes. Sorry, everyone else...especially you South Australians.",
+  "startingOrder": [6, 3, 5, 1, 2, 4]
+}

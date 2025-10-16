@@ -1,0 +1,141 @@
+{
+  "id": "00258",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Connect Four",
+      "description": "Four seemingly unrelated questions. For question five, we’ll ask what connects them.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Beurré Bosc, Corella and Packham's Triumph are all varieties of what fruit?",
+          "answer": "Pear"
+        },
+        {
+          "question": "What 8-letter word appears in the title of a 1987 film starring Robin Wright, and in the title of a 2001 film starring Anne Hathaway?",
+          "answer": "Princess (The Princess Bride & The Princess Diaries)"
+        },
+        {
+          "question": "What gem is the traditional birthstone for May?",
+          "answer": "Emerald"
+        },
+        {
+          "question": "Also the venue for Sir Donald Bradman's last Test match, which London cricket ground is the traditional venue for the final Test of the English season?",
+          "answer": "The Oval"
+        },
+        {
+          "question": "What specific connection links the answers to the first four questions in this category?",
+          "answer": "Diamond and other gemstone cuts (pear, princess, emerald, oval)"
+        }
+      ]
+    },
+    {
+      "name": "Uniforms",
+      "description": "Casual Saturday? Not today.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Associated with military uniforms, the name of what colour is derived from the Persian word for “dust”?",
+          "answer": "Khaki"
+        },
+        {
+          "question": "Famous for their colourful Renaissance-era dress uniform, what is the name of the armed force that protects the Pope?",
+          "answer": "Swiss Guard"
+        },
+        {
+          "question": "For the last 10 years in May, AFL teams have worn specially-designed uniforms for a round celebrating Indigenous culture named in honour of which footballer and activist?",
+          "answer": "Sir Doug Nicholls"
+        },
+        {
+          "question": "Starting with the letter D, what is the name given to the uniform worn by practitioners of Korean martial arts such as taekwondo?",
+          "answer": "Dobok"
+        },
+        {
+          "question": "According to folklore, the folds in a chef’s hat are said to represent the number of ways they should know to cook what food?",
+          "answer": "Egg"
+        }
+      ]
+    },
+    {
+      "name": "Anagram Pairs",
+      "description": "Can you name the two words we're describing that happen to be anagrams of each other?\n\ne.g. Third planet from the sun + cardiac organ = Earth & Heart",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Key typically found above caps lock & the animal seen in the Bacardi logo.\n\n(3 letters)",
+          "answer": "Tab & Bat"
+        },
+        {
+          "question": "Traditional Mexican dish & an article of clothing for cold weather.\n\n(4 letters)",
+          "answer": "Taco & Coat"
+        },
+        {
+          "question": "Lower part of the digestive system & a joint of the human body.\n\n(5 letters)",
+          "answer": "Bowel & Elbow"
+        },
+        {
+          "question": "Showed a sign of tiredness & The Rock’s first name.\n\n(6 letters)",
+          "answer": "Yawned & Dwayne"
+        },
+        {
+          "question": "Highest active rank of the Australian army & to make something bigger.\n\n(7 letters)",
+          "answer": "General & Enlarge"
+        }
+      ]
+    },
+    {
+      "name": "Cetaceans",
+      "description": "We made this round all about dolphins and whales… on porpoise.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Starting with K, what is the name for the tiny crustaceans that form the main food group for baleen whales?",
+          "answer": "Krill"
+        },
+        {
+          "question": "What is the name of the 2013 documentary on orcas in captivity, focusing on SeaWorld Orlando and its mistreatment of the killer whale Tilikum?",
+          "answer": "Blackfish"
+        },
+        {
+          "question": "A fatty organ in the head known as the melon is thought to help toothed whales with what physiological process: eating, echolocation, or erotic interactions?",
+          "answer": "Echolocation"
+        },
+        {
+          "question": "What species of whale native to the Arctic are also known as the “unicorn of the sea”?",
+          "answer": "Narwhal"
+        },
+        {
+          "question": "The Amazon river dolphin is known for developing a hint of what colour in adulthood, especially the males?",
+          "answer": "Pink"
+        }
+      ]
+    },
+    {
+      "name": "Next in Sequence",
+      "description": "Can you name the next item or person in the following sequences?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Mercury, Venus, Earth, Mars, …",
+          "answer": "Jupiter (Planets in order from the sun)"
+        },
+        {
+          "question": "Do, Re, Mi, Fa, …",
+          "answer": "So (Names of musical notes from the song “Do-Re-Mi”)"
+        },
+        {
+          "question": "Albatross, eagle, birdie, par, …",
+          "answer": "Bogey (Golf scoring terminology)"
+        },
+        {
+          "question": "JD Vance, Kamala Harris, Mike Pence, Joe Biden, …",
+          "answer": "Dick Cheney (US Vice Presidents going backwards)"
+        },
+        {
+          "question": "Italy in 2021,  Ukraine in 2022, Sweden in 2023, Switzerland in 2024, …",
+          "answer": "Austria in 2025 (Eurovision Song Contest-winning countries)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+---
+import type { QuizStats } from "~/lib/statistics/usecases/get_user_statistics";
+import Stat from "./partials/stat.astro";
+
+interface Props {
+  stats: QuizStats;
+}
+
+const { stats } = Astro.props;
+
+interface StatData {
+  value: number;
+  label: string;
+  description: string;
+}
+
+const data: Array<StatData> = [
+  {
+    value: stats.total_score,
+    label: "Total points",
+    description: "All questions you've answered correctly.",
+  },
+  {
+    value: stats.average_score,
+    label: "Average score",
+    description: "Average score per quiz.",
+  },
+  {
+    value: stats.category_sweeps,
+    label: "Category sweeps",
+    description: "Categories where you've scored 5/5.",
+  },
+  {
+    value: stats.top_answer_streak,
+    label: "Top answer streak",
+    description: "Most questions you've got correct in a row.",
+  },
+];
+---
+
+<div class="grid grid-cols-2 gap-4">
+  {
+    data.map(({ value, ...rest }) => (
+      <Stat value={Math.round(value).toString()} {...rest} />
+    ))
+  }
+</div>

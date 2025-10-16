@@ -1,0 +1,142 @@
+{
+  "id": "00149",
+  "color": "beige",
+  "shoutouts": "Ruby sends all her love and wishes Da Happy Anniversary!",
+  "categories": [
+    {
+      "name": "Clocks",
+      "description": "It’s about time.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The phrase “tick-tock” is a form of what literary device beginning with the letter O? ",
+          "answer": "Onomatopoeia"
+        },
+        {
+          "question": "Big Ben is a nickname not for London’s Great Clock of Westminster but for what?",
+          "answer": "The Great Bell (bell inside the clock tower)"
+        },
+        {
+          "question": "As of April 2023, the Doomsday Clock currently stands at how many seconds to midnight - 30, 60 or 90?",
+          "answer": "90 seconds"
+        },
+        {
+          "question": "What rapper and hype man is known for wearing a large clock as a necklace?",
+          "answer": "Flavor Flav"
+        },
+        {
+          "question": "What type of clock is attached to the Old Town Hall in Prague, Czechia?",
+          "answer": "Astronomical clock"
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts",
+      "description": "Will you go all-out attack or stick to defence?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What discipline is known as the “art of eight limbs”?",
+          "answer": "Muay Thai"
+        },
+        {
+          "question": "Krav Maga was developed by and for the defence force of what country?",
+          "answer": "Israel"
+        },
+        {
+          "question": "What Afro-Brazilian martial art combines elements of dance, acrobatics, music and spirituality?",
+          "answer": "Capoeira"
+        },
+        {
+          "question": "What martial art was introduced at the 2020 Tokyo Olympics but will not be contested at the 2024 Paris Olympics?",
+          "answer": "Karate"
+        },
+        {
+          "question": "What is the name of the uniform worn by practitioners of Taekwondo?",
+          "answer": "Dobok"
+        }
+      ]
+    },
+    {
+      "name": "Feuds & Rivalries",
+      "description": "What is life without a bit of unhealthy competition?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Who leads on wins in the tennis rivalry between Chris Evert and Martina Navratilova?",
+          "answer": "Martina Navratilova (43–37)"
+        },
+        {
+          "question": "The first season of the TV series Feud was about the rivalry between what two actresses of Hollywood’s Golden Age?",
+          "answer": "Bette Davis and Joan Crawford"
+        },
+        {
+          "question": "Starting in 1978, who was the host of the first Australian Family Feud?",
+          "answer": "Tony Barber"
+        },
+        {
+          "question": "Who appeared on film first - Godzilla or King Kong?",
+          "answer": "King Kong (1933)"
+        },
+        {
+          "question": "The War of the Roses over the English throne was fought in what century?",
+          "answer": "15th century (1455 – 1487)"
+        }
+      ]
+    },
+    {
+      "name": "Ancient Civilisation",
+      "description": "A long time ago, but in the same galaxy. ",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What was the first capital city of Ancient Egypt?",
+          "answer": "Memphis"
+        },
+        {
+          "question": "On what island did ancient Greek civilisation originate - Corfu, Chios or Crete?",
+          "answer": "Crete"
+        },
+        {
+          "question": "The phrase “the face that launched a thousand ships” refers to what historical figure?",
+          "answer": "Helen of Troy"
+        },
+        {
+          "question": "Using modern-day countries, what is the only ancient Wonder of the World that is not located in Greece, Turkey or Egypt?",
+          "answer": "The Hanging Gardens of Babylon (Iraq)"
+        },
+        {
+          "question": "What mineral was deemed more valuable than gold in Mayan culture?",
+          "answer": "Jade"
+        }
+      ]
+    },
+    {
+      "name": "Pluck, Strike or Blow",
+      "description": "Do you pluck, strike or blow the following musical instruments?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Timpani",
+          "answer": "Strike"
+        },
+        {
+          "question": "Koto",
+          "answer": "Pluck"
+        },
+        {
+          "question": "Bugle",
+          "answer": "Blow"
+        },
+        {
+          "question": "Hang",
+          "answer": "Strike"
+        },
+        {
+          "question": "Oud",
+          "answer": "Pluck"
+        }
+      ]
+    }
+  ]
+}

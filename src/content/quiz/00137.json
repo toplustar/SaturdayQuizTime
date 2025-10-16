@@ -1,0 +1,143 @@
+{
+  "id": "00137",
+  "color": "yellow",
+  "shoutouts": "Happy wedding day to Kev and Za!",
+  "categories": [
+    {
+      "name": "Back to school",
+      "description": "Now it’s the adults’ turn to return to the classroom.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "In The Simpsons, who was  Bart’s 4th-grade teacher at Springfield Elementary School until her retirement in 2013? ",
+          "answer": "Mrs Krabappel"
+        },
+        {
+          "question": "Which author is best known for his picture books Animalia and The Eleventh Hour?",
+          "answer": "Graeme Base"
+        },
+        {
+          "question": "In education, what does the acronym EAL stand for?",
+          "answer": "English as an Additional Language"
+        },
+        {
+          "question": "In a game of downball (also known as handball or four-square), what name is given to the lowest-ranked square?",
+          "answer": "Dunce"
+        },
+        {
+          "question": "The study of religion is known as what 'ology' word?",
+          "answer": "Theology"
+        }
+      ]
+    },
+    {
+      "name": "Sans Alcohol",
+      "description": "For those doing Feb Fast.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What are the two main ingredients used to make a spider? ",
+          "answer": "Ice cream and soft drink/soda"
+        },
+        {
+          "question": "Which continent would you most associate with the herbal drink ‘mate’?",
+          "answer": "South America"
+        },
+        {
+          "question": "What flavour is Cottee’s Coola cordial?",
+          "answer": "Lime"
+        },
+        {
+          "question": "What name is given to Japanese hostesses who specialise in Japanese tea ceremonies?",
+          "answer": "Geisha"
+        },
+        {
+          "question": "Over 60% of Australia’s milk production comes from what state?",
+          "answer": "Victoria"
+        }
+      ]
+    },
+    {
+      "name": "Rocks",
+      "description": "Let's hope you haven’t been living under one.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What sea surrounds the Rock of Gibraltar?",
+          "answer": "Mediterranean Sea"
+        },
+        {
+          "question": "What does it mean to have a whiskey ‘on the rocks’?",
+          "answer": "To have it served over ice"
+        },
+        {
+          "question": "What is the opening line in Dwayne “The Rock” Johnson’s WWE entrance theme song?",
+          "answer": "If you smell what The Rock is cookin’"
+        },
+        {
+          "question": "The game Rock Paper Scissors is thought to have originated in what country around 200 BCE?",
+          "answer": "China"
+        },
+        {
+          "question": "The three geological groupings of rocks are sedimentary, igneous, and what?",
+          "answer": "Metamorphic"
+        }
+      ],
+      "guest": "Shoutout to @clareazeline for the rocking category idea."
+    },
+    {
+      "name": "2010s",
+      "description": "It was only ten years ago; how much do you remember?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Protests that led to the Arab Spring began in what country in December 2010?",
+          "answer": "Tunisia"
+        },
+        {
+          "question": "Name one of the two singers to win two Album of the Year Grammy awards between 2010 and 2019.",
+          "answer": "Taylor Swift (2010 and 2016) or Adele (2012 and 2017)"
+        },
+        {
+          "question": "Who did Barack Obama defeat in the 2012 United States presidential election?",
+          "answer": "Mitt Romney"
+        },
+        {
+          "question": "Anastasia Steele and Christian Grey are the main characters in what trilogy of novels published in the 2010s?",
+          "answer": "The Fifty Shades Trilogy "
+        },
+        {
+          "question": "Who was the first Australian to win the Tour de France in 2011?",
+          "answer": "Cadel Evans"
+        }
+      ]
+    },
+    {
+      "name": "Film Taglines",
+      "description": "Quickfire time: can you name the film based on its tagline? ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "An adventure 65 million years in the making. (1993)",
+          "answer": "Jurassic Park"
+        },
+        {
+          "question": "In space no one can hear you scream.(1979)",
+          "answer": "Alien"
+        },
+        {
+          "question": "Life is in their hands - death is in their minds. (1957)",
+          "answer": "12 Angry Men"
+        },
+        {
+          "question": "The true story of a real fake. (2002)",
+          "answer": "Catch Me If You Can"
+        },
+        {
+          "question": "In Vietnam the wind doesn't blow, it sucks. (1987)",
+          "answer": "Full Metal Jacket"
+        }
+      ]
+    }
+  ]
+}

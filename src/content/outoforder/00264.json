@@ -1,0 +1,51 @@
+{
+  "id": "00264",
+  "axis": {
+    "top": "Larger Champagne Bottle Size",
+    "bottom": "Smaller Champagne Bottle Size"
+  },
+  "items": [
+    {
+      "position": 1,
+      "name": "Melchizedek",
+      "value": "30L"
+    },
+    {
+      "position": 2,
+      "name": "Goliath",
+      "value": "27L"
+    },
+    {
+      "position": 3,
+      "name": "Melchior",
+      "value": "18L"
+    },
+    {
+      "position": 4,
+      "name": "Nebuchadnezzar",
+      "value": "15L"
+    },
+    {
+      "position": 5,
+      "name": "Rehoboam",
+      "value": "4.5L"
+    },
+    {
+      "position": 6,
+      "name": "Jeroboam",
+      "value": "3L"
+    },
+    {
+      "position": 7,
+      "name": "Magnum",
+      "value": "1.5L"
+    },
+    {
+      "position": 8,
+      "name": "Piccolo",
+      "value": "187.5mL"
+    }
+  ],
+  "disclaimer": "A standard bottle is 750mL.",
+  "startingOrder": [2, 5, 1, 6, 3, 4, 8, 7]
+}

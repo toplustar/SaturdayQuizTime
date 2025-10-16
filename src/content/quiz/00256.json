@@ -1,0 +1,141 @@
+{
+  "id": "00256",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Make Room!",
+      "color": "green",
+      "description": "If these walls could talk…",
+      "questions": [
+        {
+          "question": "“The Room Where It Happens” is a song from which 2010s Broadway musical?",
+          "answer": "Hamilton"
+        },
+        {
+          "question": "According to the Australian National Construction Code (NCC), what is the minimum height required for ceilings of any habitable room, like a bedroom: 2.4m, 2.8m or 3.2m?",
+          "answer": "2.4m"
+        },
+        {
+          "question": "Also the name of a documentary about the movie, what number hotel room do Danny and Jack Torrance each discover is haunted in Stanley Kubrick's film adaptation of *The Shining*?",
+          "answer": "Room 237 (changed from Room 217 in Stephen King's novel)"
+        },
+        {
+          "question": "What term starting with C describes the room of a house that is usually filled with plants and typically features walls and a ceiling made of glass?",
+          "answer": "Conservatory"
+        },
+        {
+          "question": "In all three versions of Vincent van Gogh’s painting *The Bedroom* (aka *Bedroom in Arles*), how many chairs are there?",
+          "answer": "Two"
+        }
+      ]
+    },
+    {
+      "name": "Can You Dig It?",
+      "color": "beige",
+      "description": "My love is mine, all mine.",
+      "questions": [
+        {
+          "question": "The largest alluvial gold nugget ever found, discovered in the Victorian goldfields in 1869, is commonly known by what name: Welcome Stranger, Howdy Friend, or G'day Mate?",
+          "answer": "Welcome Stranger"
+        },
+        {
+          "question": "Dating back to approximately 4,300BCE, the site widely considered to be world's oldest man-made mine is found on which continent?",
+          "answer": "Africa (the Ngwenya Mines in Eswatini)"
+        },
+        {
+          "question": "Welsh coal miners going on strike partly inspired which director to make his 1986 animated film *Castle In The Sky*?",
+          "answer": "Hayao Miyazaki"
+        },
+        {
+          "question": "What name starting with E is commonly given to a naturally occurring alloy of silver and gold?",
+          "answer": "Electrum"
+        },
+        {
+          "question": "The world's largest land vehicle, Bagger 293, is what kind of machine: a bucket-wheel excavator, dump truck, or electric rope shovel?",
+          "answer": "Bucket-wheel excavator"
+        }
+      ]
+    },
+    {
+      "name": "Visions of Europe",
+      "color": "blue",
+      "description": "We'll give you the sights, you tell us the European city where you'll find them.",
+      "questions": [
+        {
+          "question": "Kastellet Fortress, The Little Mermaid, and Gefion Fountain.",
+          "answer": "Copenhagen (Denmark)"
+        },
+        {
+          "question": "The Cannaregio Canal, Ponte di Rialto, and St Mark's Basilica.",
+          "answer": "Venice (Italy)"
+        },
+        {
+          "question": "Temple Bar, Trinity College, and the Poolbeg Chimneys.",
+          "answer": "Dublin (Ireland)"
+        },
+        {
+          "question": "25 de Abril Bridge, Belém Tower, and São Jorge Castle.",
+          "answer": "Lisbon (Portugal)"
+        },
+        {
+          "question": "Fisherman's Bastion, Szechenyi Baths, and Magyar Allami Operahaz.",
+          "answer": "Budapest (Hungary)"
+        }
+      ]
+    },
+    {
+      "name": "Hey Big Spender",
+      "color": "gold",
+      "description": "In this economy??",
+      "questions": [
+        {
+          "question": "According to *The Hollywood Reporter*, who secured the highest ever upfront salary paid to a female actor to appear in a single film (for a 2013 movie in which she is on screen for 73 of its 91 minutes)?",
+          "answer": "Sandra Bullock (who was paid $20 million for Gravity, not counting her contracted share of box office earnings)"
+        },
+        {
+          "question": "Valued at over $10 million, one of the most expensive celebrity engagement rings was given to Mariah Carey by which former beau?",
+          "answer": "James Packer"
+        },
+        {
+          "question": "In 2017, which player set a record for the most expensive football transfer when they joined Paris Saint-Germain for a fee of 220 million Euros?",
+          "answer": "Neymar (da Silva Santos Júnior)"
+        },
+        {
+          "question": "Businessman Mukesh Ambani spent US$2 billion building a 27-floor home on Altamount Road, known as the Billionaire's Row of which city?",
+          "answer": "Mumbai"
+        },
+        {
+          "question": "Breaking the record in 2022, the most expensive car ever sold at auction was produced by which European car manufacturer?",
+          "answer": "Mercedes-Benz (a 1955 Mercedes-Benz 300 SLR Uhlenhaut Coupe sold for nearly US$143 million)"
+        }
+      ]
+    },
+    {
+      "name": "Author By Detective",
+      "color": "olive",
+      "description": "We’ll give you the names of famous literary sleuths (and their creator's initials); you tell us the writer who created them.",
+      "questions": [
+        {
+          "question": "Sherlock Holmes \n(ACD)",
+          "answer": "Arthur Conan Doyle"
+        },
+        {
+          "question": "Miss Marple \n(AC)",
+          "answer": "Agatha Christie"
+        },
+        {
+          "question": "C. Auguste Dupin \n(EAP)",
+          "answer": "Edgar Allan Poe"
+        },
+        {
+          "question": "Precious Ramotswe \n(AMS)",
+          "answer": "Alexander McCall Smith"
+        },
+        {
+          "question": "Miss Phryne Fisher \n(KG)",
+          "answer": "Kerry Greenwood"
+        }
+      ]
+    }
+  ]
+}

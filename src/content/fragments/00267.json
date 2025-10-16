@@ -1,0 +1,45 @@
+{
+  "id": "00267",
+  "start_sequence": [
+    17, 23, 6, 10, 8, 19, 4, 20, 14, 21, 16, 15, 18, 24, 7, 25, 12, 22, 2, 9,
+    11, 3, 5, 13, 1
+  ],
+  "theme": "How's the weather?",
+  "entries": [
+    "sunny",
+    "showers",
+    "overcast",
+    "rain",
+    "sleet",
+    "smog",
+    "thunderstorms",
+    "light winds"
+  ],
+  "tiles": [
+    "su",
+    "nny",
+    "sh",
+    "ow",
+    "ers",
+    "ov",
+    "er",
+    "ca",
+    "st",
+    "ra",
+    "in",
+    "sl",
+    "eet",
+    "sm",
+    "og",
+    "th",
+    "un",
+    "de",
+    "rs",
+    "tor",
+    "ms",
+    "lig",
+    "htw",
+    "in",
+    "ds"
+  ]
+}

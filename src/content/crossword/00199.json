@@ -1,0 +1,67 @@
+{
+  "id": "00199",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "C", "O", "N", "C", "H", "#", "#"],
+    ["#", "T", "O", "U", "G", "H", "I", "E", "#"],
+    ["B", "R", "I", "S", "V", "E", "G", "A", "S"],
+    ["A", "U", "N", "T", "#", "T", "H", "R", "U"],
+    ["D", "E", "C", "#", "#", "#", "F", "B", "I"],
+    ["E", "D", "I", "T", "#", "G", "L", "U", "T"],
+    ["R", "A", "D", "E", "L", "A", "I", "D", "E"],
+    ["#", "T", "E", "C", "A", "T", "E", "S", "#"],
+    ["#", "#", "S", "H", "Y", "E", "R", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, 4, 5, "#", "#"],
+    ["#", 6, 0, 0, 0, 0, 0, 7, "#"],
+    [8, 0, 0, 0, 0, 0, 0, 0, 9],
+    [10, 0, 0, 0, "#", 11, 0, 0, 0],
+    [12, 0, 0, "#", "#", "#", 13, 0, 0],
+    [14, 0, 0, 15, "#", 16, 0, 0, 0],
+    [17, 0, 0, 0, 18, 0, 0, 0, 0],
+    ["#", 19, 0, 0, 0, 0, 0, 0, "#"],
+    ["#", "#", 20, 0, 0, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "A Tale of Two Cities",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Aligns"],
+      [2, "Eject"],
+      [3, "Melbourne building with a triennial exhibition"],
+      [4, "Faker or Baker"],
+      [5, "One rising quickly to success (4-5)"],
+      [6, "\"I agree!\", slangily (4,3)"],
+      [7, "AirPods, e.g."],
+      [8, "U.S. Justice Ruth ___ Ginsburg"],
+      [9, "Set of related software"],
+      [15, "High or low follower"],
+      [16, "Scandal suffix"],
+      [18, "\"___ it on me!\""]
+    ],
+    "Across": [
+      [1, "Large spiral shell"],
+      [6, "Difficult problem, like a question on a test"],
+      [8, "Nickname for Queensland's capital"],
+      [10, "May, to Peter Parker"],
+      [11, "Drive-___"],
+      [12, "Boxing Day Test Mo."],
+      [13, "Employer of Fox Mulder and Dana Scully"],
+      [14, "Word after File and before View"],
+      [16, "Overabundance"],
+      [17, "Nickname for South Australia's capital"],
+      [19, "Some Mexican beers"],
+      [20, "More introverted"]
+    ]
+  }
+}

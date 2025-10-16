@@ -1,0 +1,141 @@
+{
+  "id": "00239",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "From Love to Game",
+      "color": "blue",
+      "description": "May as well use tennis' weird scoring system for something!",
+      "questions": [
+        {
+          "question": "Which US city’s name is a combination of two Greek words - one for love and one for brother?",
+          "answer": "Philadelphia (Love: phileo and brother: adelphos)"
+        },
+        {
+          "question": "The quote “In the future everyone will be world-famous for 15 minutes” is often misattributed to which artist?",
+          "answer": "Andy Warhol"
+        },
+        {
+          "question": "In the film _Back to the Future_, Marty McFly travels 30 years back in time to what year?",
+          "answer": "1955"
+        },
+        {
+          "question": "The average length of human gestation is 40 weeks, but which animal has the longest gestation period of any living mammal, totalling 22 months?",
+          "answer": "Elephant (African)"
+        },
+        {
+          "question": "What game has sold over 300m copies since its initial release in 2011, making it one of the best-selling video games of all time?",
+          "answer": "Minecraft"
+        }
+      ]
+    },
+    {
+      "name": "Let’s Get Musical",
+      "color": "pink",
+      "description": "One, two, a one two three four five!",
+      "questions": [
+        {
+          "question": "Thanks to a 2021 collaboration that remixed four of his songs, which artist is the first and currently only act to score a top 10 UK single in six different decades?",
+          "answer": "Elton John (2021 collab is ‘Cold Heart [Pnau remix]’ with Dua Lipa)"
+        },
+        {
+          "question": "Which city is recognised by Guinness World Records as having the world’s largest jazz festival?",
+          "answer": "Montreal"
+        },
+        {
+          "question": "Which of the following is not a musical instrument - stylophone, lagerphone, or optophone?",
+          "answer": "Optophone (An optophone is a device that converts printed text into sounds, enabling visually impaired individuals to read)"
+        },
+        {
+          "question": "Containing more tracks than a single but fewer than an album, what does the term EP stand for?",
+          "answer": "Extended play"
+        },
+        {
+          "question": "Which Australian pub rock band, fronted by vocalist Amy Taylor, takes their name from a recreational drug also known as “poppers”?",
+          "answer": "Amyl and the Sniffers"
+        }
+      ]
+    },
+    {
+      "name": "Pivotal Pivots",
+      "color": "purple",
+      "description": "Given the clue, can you name these brands and companies that started selling something different from what they’re known for today?",
+      "questions": [
+        {
+          "question": "Started in 1930 in the USA as a wallpaper cleaning compound, now known as a popular children’s toy.",
+          "answer": "Play-Doh"
+        },
+        {
+          "question": "Started in 1865 in Finland as a paper mill, now known for mobile phones.",
+          "answer": "Nokia"
+        },
+        {
+          "question": "Started in 1837 in the USA as a stationery and fancy goods emporium, now known for jewellery.",
+          "answer": "Tiffany & Co."
+        },
+        {
+          "question": "Started in 1938 in South Korea exporting dried fish, now known for consumer electronics.",
+          "answer": "Samsung"
+        },
+        {
+          "question": "Started in 1837 in France making horse harnesses, now known for luxury accessories.",
+          "answer": "Hermès"
+        }
+      ]
+    },
+    {
+      "name": "It Happened in 1968",
+      "color": "yellow",
+      "description": "One of the peak years of political unrest.",
+      "questions": [
+        {
+          "question": "Who did James Earl Ray assassinate at the Lorraine Hotel in Memphis, Tennessee, on April 4?",
+          "answer": "Martin Luther King Jr."
+        },
+        {
+          "question": "When he was sworn in as Australian Prime Minister on January 10, John Gorton became the first and to this day only politician to do so while serving in what legislative body?",
+          "answer": "The Australian Senate"
+        },
+        {
+          "question": "What two-word term is given to the four-month period in 1968 when the Czechoslovakian government attempted to democratise the nation and reduce the control of the USSR?",
+          "answer": "Prague Spring"
+        },
+        {
+          "question": "Aussie Peter Norman stood on the podium with Tommie Smith and John Carlos during their iconic Black Power salute at the Summer Olympics. Which city hosted these games?",
+          "answer": "Mexico City"
+        },
+        {
+          "question": "Which of the following events did not occur in 1968 – the Tet Offensive in Vietnam, the first inauguration of US President Richard Nixon, or the “Bloody Monday” student protests in Paris?",
+          "answer": "The first inauguration of US President Richard Nixon (it happened in January 1969)"
+        }
+      ]
+    },
+    {
+      "name": "Make by Model",
+      "color": "beige",
+      "description": "Can you name the car make by model?",
+      "questions": [
+        {
+          "question": "Pathfinder",
+          "answer": "Nissan"
+        },
+        {
+          "question": "Countryman",
+          "answer": "MINI"
+        },
+        {
+          "question": "Amarok",
+          "answer": "Volkswagen"
+        },
+        {
+          "question": "Jimny",
+          "answer": "Suzuki"
+        },
+        {
+          "question": "Firebird",
+          "answer": "Pontiac (General Motors)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00236",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Leisure",
+      "color": "beige",
+      "description": "For those working during this time of the year, we salute you!",
+      "questions": [
+        {
+          "question": "The athleisure brand Lululemon was founded in which country?",
+          "answer": "Canada"
+        },
+        {
+          "question": "G, O, HO and N are popular scales used in what hobby?",
+          "answer": "Model trains"
+        },
+        {
+          "question": "Birdwatchers are also known by what term starting with the letter T?",
+          "answer": "Twitchers"
+        },
+        {
+          "question": "What literary genre, named after the place you’d likely purchase the novel, is defined as a style of fiction that’s typically fairly long, fast-paced and easy to read?",
+          "answer": "Airport novel"
+        },
+        {
+          "question": "The dimensions of a pickleball court are the same as the one used to play which Olympic sport?",
+          "answer": "Badminton (doubles)"
+        }
+      ]
+    },
+    {
+      "name": "Sydney to Hobart",
+      "color": "blue",
+      "description": "You’ll sail through these questions.",
+      "questions": [
+        {
+          "question": "Which pioneering Australian aviator, known as “The Angel of the Outback”, will lend her name to Sydney’s new international airport?",
+          "answer": "Nancy-Bird Walton"
+        },
+        {
+          "question": "Put the following Canberra historical events in order of occurrence: Lake Burley Griffin is filled in, Old Parliament House was opened, Australian National University was established.",
+          "answer": "Old Parliament House was opened (1927), Australian National University was established (1946), Lake Burley Griffin is filled in (1964)"
+        },
+        {
+          "question": "Mount Kosciuszko was named due to its perceived resemblance to the Kościuszko Mound in which European city?",
+          "answer": "Kraków, Poland"
+        },
+        {
+          "question": "What is the largest island in the Bass Strait?",
+          "answer": "Flinders Island"
+        },
+        {
+          "question": "Hobart is located on the estuary of which river?",
+          "answer": "River Derwent"
+        }
+      ]
+    },
+    {
+      "name": "Words of the Year",
+      "color": "purple",
+      "description": "Can you name the word shortlisted for Macquarie Dictionary’s 2024 Word of the Year from its definition?",
+      "questions": [
+        {
+          "question": "“Supposed deterioration of a person’s mental or intellectual state, especially viewed as a result of overconsumption of material considered to be trivial or unchallenging.”\n\n[5 + 3 letters]",
+          "answer": "Brain rot (Oxford’s Word of the Year 2024)"
+        },
+        {
+          "question": "“The act of improving one’s physical attractiveness as much as possible, especially as undertaken by young men.”\n\n[12 letters]",
+          "answer": "Looksmaxxing"
+        },
+        {
+          "question": "“A subgenre of fantasy fiction which explores relationships between humans and supernatural characters, especially characterised by explicit depiction of sexual relationships.”\n\n[5 + 4 letters]",
+          "answer": "Fairy porn"
+        },
+        {
+          "question": "“The act of undertaking a long-haul flight with no electronic entertainment, devices or reading material, such as film, music, games, laptops, books, etc.”\n\n[10 letters]",
+          "answer": "Rawdogging"
+        },
+        {
+          "question": "“The gradual deterioration of a service or product brought about by a reduction in the quality of service provided, especially of an online platform, and as a consequence of profit-seeking.”\n\n[16 letters]",
+          "answer": "Enshittification (Macquarie’s Word of the Year 2024)"
+        }
+      ]
+    },
+    {
+      "name": "Great Aussie Summer",
+      "color": "yellow",
+      "description": "We’ll slip an extra shrimp on the barbie for ya.",
+      "questions": [
+        {
+          "question": "What beach is the home of Australia’s first official lifesaving club, founded in 1907?",
+          "answer": "Bondi Beach"
+        },
+        {
+          "question": "Honey Gold, Calypso and Kensington Pride are all cultivars of what fruit?",
+          "answer": "Mango"
+        },
+        {
+          "question": "Who is the current captain of the Australia women’s national cricket team?",
+          "answer": "Alyssa Healy"
+        },
+        {
+          "question": "What Australian ice cream is known as a Cookie Crumble in New Zealand?",
+          "answer": "Golden Gaytime"
+        },
+        {
+          "question": "The first Big Day Out held in Sydney in 1992 was headlined by Violent Femmes, but which American three-piece band were second on the billing? ",
+          "answer": "Nirvana"
+        }
+      ]
+    },
+    {
+      "name": "Crossword Clued Cocktails",
+      "color": "orange",
+      "description": "Can you name the famous cocktail from a crossword-style clue?",
+      "questions": [
+        {
+          "question": "Borough of New York City.",
+          "answer": "Manhattan"
+        },
+        {
+          "question": "Nickname of the first Tudor Queen.",
+          "answer": "Bloody Mary"
+        },
+        {
+          "question": "Small T-shaped tool used for boring holes.",
+          "answer": "Gimlet"
+        },
+        {
+          "question": "Behind the times.",
+          "answer": "Old fashioned"
+        },
+        {
+          "question": "Where you might find Gromit or Robin.",
+          "answer": "Sidecar"
+        }
+      ]
+    }
+  ]
+}

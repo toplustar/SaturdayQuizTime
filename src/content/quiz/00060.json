@@ -1,0 +1,141 @@
+{
+  "id": "00060",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Video Games",
+      "color": "red",
+      "description": "Bringing you this quiz with a ping rate of zero.",
+      "questions": [
+        {
+          "question": "When fired, which colour shell targets the race leader in the Nintendo Mario Kart series - green, red or blue?",
+          "answer": "Blue (Spiny shell)"
+        },
+        {
+          "question": "Angelina Jolie and Alicia Vikander have both portrayed what video game character in live-action films?",
+          "answer": "Lara Croft (Tomb Raider)"
+        },
+        {
+          "question": "Inky, Blinky, Pinky and Clyde are characters from what video game?",
+          "answer": "Pac-Man"
+        },
+        {
+          "question": "What does the video game acronym RPG stand for?",
+          "answer": "Role-Playing Game"
+        },
+        {
+          "question": "Grand Theft Auto and Red Dead are series published by what video game publisher?",
+          "answer": "Rockstar Games"
+        }
+      ]
+    },
+    {
+      "name": "Pirates",
+      "description": "A poor score here and your household could see a mutiny.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The Pirates of the Caribbean ride opened at Disneyland in what decade?",
+          "answer": "1960s (1967)"
+        },
+        {
+          "question": "What actor portrays Captain Hook in the 1991 film Hook?",
+          "answer": "Dustin Hoffman"
+        },
+        {
+          "question": "What sport do the Pittsburgh Pirates play?",
+          "answer": "Major League Baseball"
+        },
+        {
+          "question": "In the Gilbert & Sullivan comic opera The Pirates of Penzance, where is Penzance?",
+          "answer": "Cornwall, England"
+        },
+        {
+          "question": "Long John Silver is the main antagonist in what 1883 novel?",
+          "answer": "Treasure Island (Robert Louis Stevenson)"
+        }
+      ]
+    },
+    {
+      "name": "Who Am I?",
+      "description": "Can you name these famous people based on the following clues?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "I was born in London, England. My mother is a Zimbabwean princess of the Shona tribe. I starred in the film Mission Impossible 2 and the television series Westworld.",
+          "answer": "Thandiwe Newton"
+        },
+        {
+          "answer": "Lil Wayne",
+          "question": "I am an American rapper. My surname is Carter. My first solo album was titled The Block Is Hot. My singles include Lollipop and A Milli."
+        },
+        {
+          "question": "I am an English actor born in 1951. I starred in Dr. Quinn, Medicine Woman. I was the Bond girl in Live and Let Die. I appeared in Wedding Crashers.",
+          "answer": "Jane Seymour"
+        },
+        {
+          "question": "I was born in Port Lincoln, South Australia. I am an Australian rules football player. I have played for Carlton and Adelaide. I will retire at the end of the 2021 season having played 350 games.",
+          "answer": "Eddie Betts"
+        },
+        {
+          "question": "I am an English noblewoman. I am the great granddaughter of Henry VII. For nine days I was the monarch of England. I was beheaded in the Tower of London.",
+          "answer": "Lady Jane Grey"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Venues",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Where in Scotland would you find the Old Course, the supposed 'home of golf'?",
+          "answer": "St Andrews"
+        },
+        {
+          "question": "The Bird's Nest is the nickname of what country's national stadium?",
+          "answer": "China"
+        },
+        {
+          "question": "What major horse race takes place at Churchill Downs?",
+          "answer": "Kentucky Derby"
+        },
+        {
+          "question": "What sport is played at Arthur Ashe Stadium?",
+          "answer": "Tennis"
+        },
+        {
+          "question": "Located on the west coast of Tasmania, Queenstown Oval is infamous due to what feature?",
+          "answer": "Gravel playing surface"
+        }
+      ],
+      "description": "Time to go around the grounds."
+    },
+    {
+      "name": "We Are Family",
+      "description": "Quickfire time. Can you name the fictional family based on names of its members?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Morticia, Gomez, Wednesday, Pugsley, Lurch",
+          "answer": "Addams Family (The Addams Family)"
+        },
+        {
+          "question": "Peter, Lois, Meg, Chris, Stewie, Brian",
+          "answer": "Griffin Family (Family Guy)"
+        },
+        {
+          "question": "Vito, Carmela, Sonny, Fredo, Michael, Connie",
+          "answer": "Corleone Family  (The Godfather)"
+        },
+        {
+          "question": "Jane, Elizabeth, Mary, Catherine, Lydia",
+          "answer": "Bennet Family (Pride and Prejudice)"
+        },
+        {
+          "question": "George, Lucille, Gob, Michael, Lindsay, Buster",
+          "answer": "Bluth Family (Arrested Development)"
+        }
+      ]
+    }
+  ]
+}

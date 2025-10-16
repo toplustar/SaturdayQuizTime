@@ -1,0 +1,142 @@
+{
+  "id": "00024",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Radio",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The first full-time radio station in Australia commenced broadcasting in which decade?",
+          "answer": "1920s (2SB, now known as ABC Radio Sydney)"
+        },
+        {
+          "question": "What does the \"FM\" in FM radio stand for?",
+          "answer": "Frequency Modulation"
+        },
+        {
+          "question": "What is the last name of \"HG\" of the Australian radio comedy duo Roy and HG?",
+          "answer": "Nelson"
+        },
+        {
+          "question": "Which duo's comedy and music was the basis of a BBC radio series and then later an American television series?",
+          "answer": "Flight of the Conchords"
+        },
+        {
+          "question": "Which song's music video was the first music video shown on MTV, airing at midnight on 1st August 1981?",
+          "answer": "Video Killed The Radio Star (The Buggles)"
+        }
+      ],
+      "description": "Let's get on the same wavelength."
+    },
+    {
+      "description": "It’s a whale of a time exploring the deep blue.",
+      "name": "Under The Sea",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What Victorian coastal city is known as a nursery for the Southern Right Whale?",
+          "answer": "Warrnambool"
+        },
+        {
+          "question": "True or false, the Marine Iguana is the only marine lizard species in the world.",
+          "answer": "True"
+        },
+        {
+          "question": "A fissure on the seafloor from which geothermally heated water discharges is known as what?",
+          "answer": "A Hydrothermal Vent"
+        },
+        {
+          "question": "What sea mammal is often dubbed the ‘Unicorn of the Sea’?",
+          "answer": "Narwhal"
+        },
+        {
+          "question": "The deepest oceanic trench is 36,037 ft deep. What is it called?",
+          "answer": "The Mariana Trench (Challenger Deep)"
+        }
+      ],
+      "guest": "Guest category from Megan, Edithvale"
+    },
+    {
+      "name": "Individual Sports",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "American track and field athlete who won four gold medals at the 1936 Olympic Games",
+          "answer": "Jesse Owens"
+        },
+        {
+          "question": "Professional skateboarder who completed the first documented \"900\" skateboarding trick",
+          "answer": "Tony Hawk"
+        },
+        {
+          "question": "Romanian gymnast who received the first perfect 10 score at the 1976 Olympic Games",
+          "answer": "Nadia Comaneci"
+        },
+        {
+          "question": "MMA fighter who was the first female to be inducted into the UFC Hall of Fame",
+          "answer": "Ronda Rousey"
+        },
+        {
+          "question": "Formula 1 driver who has equalled Michael Schumacher's record of 7 world championship titles",
+          "answer": "Lewis Hamilton"
+        }
+      ],
+      "description": "These athletes didn't need help from anyone else - well except their whole team and support staff."
+    },
+    {
+      "description": "Get the popcorn out - cinema is back.",
+      "name": "At The Movies",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which film is currently the highest grossing film of 2020 according to the US box office?",
+          "answer": "Bad Boys For Life"
+        },
+        {
+          "question": "Who connects the films The Talented Mr. Ripley, Almost Famous and Charlie Wilson's War?",
+          "answer": "Phillip Seymour Hoffman"
+        },
+        {
+          "question": "Which two Oscar Best Picture film's titles are compound words that share the same second syllable?",
+          "answer": "Spotlight and Moonlight"
+        },
+        {
+          "question": "Which Australian actress starred in the 2020 Christopher Nolan film Tenet?",
+          "answer": "Elizabeth Debicki"
+        },
+        {
+          "question": "Chadwick Boseman achieved international fame for portraying which superhero?",
+          "answer": "Black Panther"
+        }
+      ]
+    },
+    {
+      "name": "Third Ranked",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "USA",
+          "answer": "Chicago"
+        },
+        {
+          "question": "Germany",
+          "answer": "Munich"
+        },
+        {
+          "question": "Japan",
+          "answer": "Osaka"
+        },
+        {
+          "question": "Spain",
+          "answer": "Valencia"
+        },
+        {
+          "question": "India",
+          "answer": "Bangalore"
+        }
+      ],
+      "description": "Can you name the third most populous cities (by urban area) in the following countries?"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00199",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Night Sky",
+      "color": "purple",
+      "description": "Keeping you in the dark, just like daylight savings ending.",
+      "questions": [
+        {
+          "question": "Known from the phrase \"Once in a blue moon\", what is a blue moon?",
+          "answer": "A second full moon in a calendar month"
+        },
+        {
+          "question": "The Starry Night is a famous painting from which artist?",
+          "answer": "Vincent van Gogh"
+        },
+        {
+          "question": "What scientific name is given to the “Southern Lights”?",
+          "answer": "Aurora Australis"
+        },
+        {
+          "question": "Approximately how many individual stars can be seen at night with the naked eye - 3,000, 30,000 or 300,000?",
+          "answer": "3,000"
+        },
+        {
+          "question": "In Star Wars, what astronomical unit of distance does Han Solo use to describe the speed of The Millennium Falcon?",
+          "answer": "Parsec"
+        }
+      ]
+    },
+    {
+      "name": "Podcasts",
+      "color": "red",
+      "description": "Answer these wherever you get your podcasts!",
+      "questions": [
+        {
+          "question": "Zara McDonald and Michelle Andrews host what pop culture podcast with the tagline “for smart people who love dumb stuff “?",
+          "answer": "Shameless"
+        },
+        {
+          "question": "Which long-running American radio series and popular podcast was the first to win a Pulitzer Prize for Audio Reporting in 2020?",
+          "answer": "This American Life "
+        },
+        {
+          "question": "After canning their $20 million podcast deal, Spotify executive Bill Simmons labelled which celebrity couple as a pair of “grifters”? ",
+          "answer": "Prince Harry and Meghan Markle"
+        },
+        {
+          "question": "On the advice of the Office of the New South Wales Director of Public Prosecutions, which podcast was temporarily taken off air in Australia in 2019 for fear of influencing the jury in the trial of Chris Dawson?",
+          "answer": "The Teacher’s Pet"
+        },
+        {
+          "question": "No Such Thing As A Fish is a podcast featuring researchers from which British TV quiz show?",
+          "answer": "QI"
+        }
+      ]
+    },
+    {
+      "name": "Viral voices",
+      "color": "orange",
+      "description": "Fill in the blanks to complete these classic viral video quotes.",
+      "questions": [
+        {
+          "question": "A man standing in a park: “Left my scooter outside a dairy, ___ ______”",
+          "answer": "Nek minnit"
+        },
+        {
+          "question": "A candidate for New York Governor at a political debate: “The ____ is too damn high!”",
+          "answer": "Rent"
+        },
+        {
+          "question": "A man being arrested outside a restaurant: “What is the charge? Eating a meal? A _________ Chinese meal?”",
+          "answer": "Succulent"
+        },
+        {
+          "question": "A young man with a blanket over his head: “Leave _______ alone!”",
+          "answer": "Britney"
+        },
+        {
+          "question": "A little boy’s response to being asked if he likes his zombie face paint: “I like _______!”",
+          "answer": "Turtles"
+        }
+      ]
+    },
+    {
+      "name": "Australian Fiction",
+      "color": "yellow",
+      "description": "These questions are all made up.",
+      "questions": [
+        {
+          "question": "Who portrays federal agent Aaron Falk in the film adaptations of Jane Harper’s novels “The Dry” and “Force of Nature”?",
+          "answer": "Eric Bana"
+        },
+        {
+          "question": "Which author known for the novel “My Brilliant Career” now lends her name to an Australian literary award?",
+          "answer": "Miles Franklin"
+        },
+        {
+          "question": "Trent Dalton’s “Boy Swallows Universe” is set in which Australian capital city?",
+          "answer": "Brisbane"
+        },
+        {
+          "question": "What is the first name of the titular character in Melina Marchetta’s “Looking for Alibrandi” - Josephine, Pia or Carmen?",
+          "answer": "Josephine (Josie)"
+        },
+        {
+          "question": "In 2001, Peter Carey was awarded the Booker Prize for his fictionalised autobiography of which notorious Australian?",
+          "answer": "Ned Kelly (”The True History of the Kelly Gang”)"
+        }
+      ]
+    },
+    {
+      "name": "Musical by Songs",
+      "color": "pink",
+      "description": "Can you name the musical from three of its songs?",
+      "questions": [
+        {
+          "question": "A Spoonful Of Sugar, Chim Chim Cher-ee, Let’s Go Fly A Kite",
+          "answer": "Mary Poppins"
+        },
+        {
+          "question": "My Shot, Non-Stop, Satisfied",
+          "answer": "Hamilton"
+        },
+        {
+          "question": "Funny Honey, When You’re Good To Mama, Cell Block Tango",
+          "answer": "Chicago"
+        },
+        {
+          "question": "It’s The Hard Knock Life, Tomorrow, I Think I’m Gonna Like It Here",
+          "answer": "Annie"
+        },
+        {
+          "question": "Naughty, When I Grow Up, Revolting Children",
+          "answer": "Matilda the Musical"
+        }
+      ]
+    }
+  ]
+}

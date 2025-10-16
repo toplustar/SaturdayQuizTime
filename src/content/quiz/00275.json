@@ -1,0 +1,142 @@
+{
+  "id": "00275",
+  "color": "pink",
+  "shoutouts": "Happy Saturday Morning Quiz/Coffee date Jesse!",
+  "categories": [
+    {
+      "name": "Felines",
+      "description": "Cats? Lions? We got ‘em all and then some.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Leo the Lion is the roaring mascot for which Hollywood film studio?",
+          "answer": "Metro-Goldwyn-Mayer Studios, Inc. (known as MGM, now Amazon MGM)"
+        },
+        {
+          "question": "What do cats use their whiskers for?",
+          "answer": "Aid vision / navigate environment"
+        },
+        {
+          "question": "First launched in 1932, Tiger Beer is from which country?",
+          "answer": "Singapore"
+        },
+        {
+          "question": "What is the name of the black panther who befriends Mowgli in *The Jungle Book*?",
+          "answer": "Bagheera"
+        },
+        {
+          "question": "Which member of The Spice Girls was known for wearing leopard-print outfits?",
+          "answer": "Mel B aka Scary Spice"
+        }
+      ]
+    },
+    {
+      "name": "Sea Level",
+      "description": "It ain’t that deep… or is it?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which sea did Moses part in the Bible?",
+          "answer": "The Red Sea"
+        },
+        {
+          "question": "Which two states border the Great Australian Bight?",
+          "answer": " Western Australia and South Australia"
+        },
+        {
+          "question": "What kind of sea creatures become dangerously intelligent thanks to genetic experiments in 1999's *Deep Blue Sea*?",
+          "answer": "(Mako) Sharks"
+        },
+        {
+          "question": "What waterway connects the Caribbean Sea to the Pacific?",
+          "answer": "Panama Canal"
+        },
+        {
+          "question": "Having a distinctive bluish tint compared to its surroundings, where would you find the Sea of Tranquility?",
+          "answer": "On the Moon"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "description": "You voted on Instagram to bring it back! (If you voted against it, we're sorry.)",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The human liver is typically found on which side of the body: left or right?",
+          "answer": "Right"
+        },
+        {
+          "question": "Who dies last in Shakespeare’s play: Romeo or Juliet?",
+          "answer": "Juliet (after first faking her death)"
+        },
+        {
+          "question": "Which national icon is older: the Statue of Liberty or the Eiffel Tower?",
+          "answer": "The Statue of Liberty (completed 1884 then officially unveiled in 1886; Eiffel Tower completed 1889)"
+        },
+        {
+          "question": "Which language is the name “Labrador” derived from: French or Portuguese?",
+          "answer": "Portuguese (named for explorer João Fernandes Lavrador)"
+        },
+        {
+          "question": "Which Australian coin featured a frilled-neck lizard: the 1 cent or 2 cent piece?",
+          "answer": "2 cent (the 1 cent had a feathertail glider)"
+        }
+      ]
+    },
+    {
+      "name": "Future Past",
+      "description": "Tech is old now, but you’re older.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Founded in 1995 and later acquired by Yahoo!, what early search engine’s name can translate to “high view”?",
+          "answer": "AltaVista"
+        },
+        {
+          "question": "*Mindmaze* was a trivia computer game included as part of what Windows encyclopedia software?",
+          "answer": "Encarta"
+        },
+        {
+          "question": "What service did Netflix provide when it first launched in 1998?",
+          "answer": "DVD rental (by mail)"
+        },
+        {
+          "question": "Which model of iPod was the first to use the Click Wheel for navigation: Classic, mini or nano?",
+          "answer": "iPod mini (2004)"
+        },
+        {
+          "question": "A 2015 photo of a dress sparked a widespread online debate about whether it was blue and black or what other pair of colours?",
+          "answer": "White and gold"
+        }
+      ]
+    },
+    {
+      "name": "Main Character Energy",
+      "description": "Can you name the pop culture hit from its main character (the protagonist)?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Lara Croft (video game)",
+          "answer": "Tomb Raider"
+        },
+        {
+          "question": "Elizabeth Bennet (novel)",
+          "answer": "Pride and Prejudice"
+        },
+        {
+          "question": "Axel Foley (film)",
+          "answer": "Beverly Hills Cop"
+        },
+        {
+          "question": "Elphaba Thropp (musical)",
+          "answer": "Wicked"
+        },
+        {
+          "question": "Philip J. Fry (TV show)",
+          "answer": "Futurama"
+        }
+      ]
+    }
+  ]
+}

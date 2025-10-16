@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Delivered to you every Saturday",
+    "subheading": "We text or email you a link to the latest edition every Saturday at 8am.",
+    "cover": {
+      "light": "~/assets/img/content/homepage-features/feature-1.png",
+      "dark": "~/assets/img/content/homepage-features/feature-1-dark.png",
+      "alt": "A screenshot of a text message with a link to the quiz."
+    }
+  },
+  {
+    "title": "Quizzes, crosswords, puzzles, and more",
+    "subheading": "Every edition includes our signature 25 question quiz as well as extra puzzles and games, including a crossword that rivals that one from The Big Apple.",
+    "cover": {
+      "light": "~/assets/img/content/homepage-features/feature-2.png",
+      "dark": "~/assets/img/content/homepage-features/feature-2-dark.png",
+      "alt": "A screenshot of a quiz question."
+    }
+  },
+  {
+    "title": "Track scores and compete with others",
+    "subheading": "Feature on our weekly leaderboard for a hit of smugness. Or set up your own private leaderboard to see who’s the smartest in your friendship group.",
+    "cover": {
+      "light": "~/assets/img/content/homepage-features/feature-3.png",
+      "dark": "~/assets/img/content/homepage-features/feature-3-dark.png",
+      "alt": "A screenshot of a leaderboard."
+    }
+  }
+]

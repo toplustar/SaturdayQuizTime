@@ -1,0 +1,50 @@
+{
+  "id": "00233",
+  "axis": {
+    "top": "Scores more points",
+    "bottom": "Scores fewer points"
+  },
+  "startingOrder": [8, 7, 4, 1, 2, 5, 6, 3],
+  "items": [
+    {
+      "position": 1,
+      "name": "Play all seven tiles in Scrabble",
+      "value": "50 points"
+    },
+    {
+      "position": 2,
+      "name": "1st place in a Mario Kart 8",
+      "value": "15 points"
+    },
+    {
+      "position": 3,
+      "name": "Bullseye in archery",
+      "value": "10 points"
+    },
+    {
+      "position": 4,
+      "name": "Black ball in snooker",
+      "value": "7 points"
+    },
+    {
+      "position": 5,
+      "name": "Touchdown in American Football",
+      "value": "6 points"
+    },
+    {
+      "position": 6,
+      "name": "Try in Rugby Union",
+      "value": "5 points"
+    },
+    {
+      "position": 7,
+      "name": "Largest Army in Catan",
+      "value": "2 points"
+    },
+    {
+      "position": 8,
+      "name": "Free throw in basketball",
+      "value": "1 point"
+    }
+  ]
+}

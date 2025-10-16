@@ -1,0 +1,142 @@
+{
+  "id": "00038",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Comedy",
+      "description": "Getting some early laughs in before The Melbourne International Comedy Festival.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What are the first names of the Australian comedy duo Lano and Woodley?",
+          "answer": "Frank (Woodley) and Colin (Lano)"
+        },
+        {
+          "question": "Who is the creator and star of the television show Fleabag?",
+          "answer": "Phoebe Waller-Bridge"
+        },
+        {
+          "question": "Which Australian comedian performed the show Nanette which went on to become an award-winning Netflix special?",
+          "answer": "Hannah Gadsby"
+        },
+        {
+          "question": "In the television show Seinfeld the character George Costanza was originally based on who?",
+          "answer": "Larry David"
+        },
+        {
+          "question": "What is the name of the university theatre club whose alumni include Rowan Atkinson, Emma Thompson, John Oliver and Olivia Colman?",
+          "answer": "Cambridge Footlights"
+        }
+      ]
+    },
+    {
+      "name": "One Hit Wonders",
+      "description": "Their star didn't burn for very long, but it did burn bright.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What NSW country town shares a name with the singer of Mambo No 5?",
+          "answer": "Bega"
+        },
+        {
+          "question": "Which artist sang the 1989 hit song Black Velvet?",
+          "answer": "Alannah Myles"
+        },
+        {
+          "question": "In order, name the drinks mentioned in the song Tubthumping by Chumbawamba.",
+          "answer": "Whisky, Vodka, Lager, Cider (He drinks a Whisky drink, he drinks a Vodka drink, he drinks a Lager drink, he drinks a Cider drink)"
+        },
+        {
+          "question": "Who wrote, directed and starred in That Thing You Do!, a movie about a fictional one hit wonder?",
+          "answer": "Tom Hanks"
+        },
+        {
+          "question": "Which one hit wonder was nominated for a Best Original Song Oscar in 1982?",
+          "answer": "Eye of the Tiger, Survivor (theme for the film Rocky III)"
+        }
+      ],
+      "guest": "Guest round from Josh, Mornington"
+    },
+    {
+      "name": "Fruits & Vegetables",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Heirloom, Beefsteak and Roma are all varietals of what?",
+          "answer": "Tomato"
+        },
+        {
+          "question": "Is rhubarb a fruit or vegetable?",
+          "answer": "Vegetable"
+        },
+        {
+          "question": "The leek is the national emblem of what European country?",
+          "answer": "Wales"
+        },
+        {
+          "question": "What vegetable idiom refers to two people who are very close or similar to each other?",
+          "answer": "Two peas in a pod"
+        },
+        {
+          "question": "What country is the world's largest producer of bananas, averaging around 29 million tons per year?",
+          "answer": "India"
+        }
+      ],
+      "description": "Because no great category ever starts with a salad."
+    },
+    {
+      "name": "Astrology",
+      "description": "For the people out there who believe in absolute nonsense.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The word horoscope is derived from what language?",
+          "answer": "Greek (ōra and scopos meaning \"time\" and \"observer\")"
+        },
+        {
+          "question": "If you were born today, March 20, what would your star sign be in Western astrology?",
+          "answer": "Pisces"
+        },
+        {
+          "question": "According to tabloid reporting, which actress used Buddhist astrology to pick her wedding date in August 2014?",
+          "answer": "Angelina Jolie"
+        },
+        {
+          "question": "What is the name of the so-called '13th Zodiac'?",
+          "answer": "Ophiuchus (a contstellation that is not widely accepted as a star sign)"
+        },
+        {
+          "question": "What country's flag portrays the stars as seen on 15 November 1889, the day this country became a republic?",
+          "answer": "Brazil"
+        }
+      ]
+    },
+    {
+      "name": "Make by Model",
+      "description": "Quickfire time: can you name the car make by model?",
+      "questions": [
+        {
+          "question": "Camaro",
+          "answer": "Chevrolet"
+        },
+        {
+          "question": "Swift",
+          "answer": "Suzuki"
+        },
+        {
+          "question": "Sonata",
+          "answer": "Hyundai"
+        },
+        {
+          "question": "Discovery",
+          "answer": "Land Rover"
+        },
+        {
+          "question": "DB5",
+          "answer": "Aston Martin"
+        }
+      ],
+      "color": "beige"
+    }
+  ]
+}

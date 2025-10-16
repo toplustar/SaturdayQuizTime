@@ -1,0 +1,141 @@
+{
+  "id": "00121",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Running",
+      "description": "Run Nedd, run!",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Nedd Brockmann finished his run from Cottesloe Beach in Perth to Bondi Beach in Sydney this week after running for how many days?",
+          "answer": "47"
+        },
+        {
+          "question": "According to the 2011 Beyoncé song, who run the world?",
+          "answer": "Girls"
+        },
+        {
+          "question": "A running back is a position in what sport?",
+          "answer": "American football "
+        },
+        {
+          "question": "What does Forrest say to reporters who ask him why he is running in the 1994 film Forrest Gump?",
+          "answer": "“I just felt like running.”"
+        },
+        {
+          "question": "Medial tibial stress syndrome is a common running injury better known by what name?",
+          "answer": "Shin splints"
+        }
+      ]
+    },
+    {
+      "name": "Useless Trivia",
+      "description": "Stuff you shouldn’t know.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Did Neil Armstrong take the first step on the moon with his left or right foot?",
+          "answer": "Left"
+        },
+        {
+          "question": "In a standard deck of playing cards what do the queens hold in their hands?",
+          "answer": "Flowers"
+        },
+        {
+          "question": "In the tingling sensation known under the acronym ASMR, what does the M stand for?",
+          "answer": "Meridian (Autonomous Sensory Meridian Response)"
+        },
+        {
+          "question": "What is peculiar about the door at 10 Downing Street? ",
+          "answer": "It cannot be opened from the outside"
+        },
+        {
+          "question": "What are aeroplane tires inflated with?",
+          "answer": "Nitrogen"
+        }
+      ]
+    },
+    {
+      "name": "Around the World",
+      "description": "We’ve travelled to the corners of the globe so you don’t have to.\n",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which country has the highest number of islands - Sweden, Indonesia or Canada? ",
+          "answer": "Sweden (250,000+ islands, only 1,000 inhabited)"
+        },
+        {
+          "question": "What is the only country to feature in the NATO phonetic alphabet?",
+          "answer": "India"
+        },
+        {
+          "question": "Name the two Australian cities with a population of over 100,000 that contain a double vowel in their name. (e.g. aa, ee, ii, oo, uu)",
+          "answer": "Geelong & Toowoomba"
+        },
+        {
+          "question": "Which world capital city is also known by the nickname  “the city of a thousand minarets”?",
+          "answer": "Cairo, Egypt"
+        },
+        {
+          "question": "If you left the west coast of Tasmania by boat and travelled directly west without altering course, what would be the first country you reach?",
+          "answer": "Argentina"
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "description": "Some good, some not so good.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Jack Ruby is best known as the man who killed who?",
+          "answer": "Lee Harvey Oswald"
+        },
+        {
+          "question": "Which Spanish conquistador is best known for conquering the Aztecs and claiming Mexico on behalf of Spain?",
+          "answer": "Hernán Cortés"
+        },
+        {
+          "question": "As of October 2022 who is Australia’s Minister for Foreign Affairs?",
+          "answer": "Penny Wong"
+        },
+        {
+          "question": "“Midnights, the stories of 13 sleepless nights scattered throughout my life, will be out October 21” was a caption posted across social media by which artist?",
+          "answer": "Taylor Swift"
+        },
+        {
+          "question": "Which actress is known for portraying the characters Delia Deetz, Kate McCallister and Moira Rose?",
+          "answer": "Catherine O’Hara"
+        }
+      ]
+    },
+    {
+      "name": "Working Titles",
+      "description": "Quickfire time: can you name the novel based on the Author’s working title? ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Atticus, 1957",
+          "answer": "To Kill a Mockingbird, Harper Lee"
+        },
+        {
+          "question": "The Year 1805, 1869",
+          "answer": "War and Peace, Leo Tolstoy "
+        },
+        {
+          "question": "First Impressions, 1813",
+          "answer": "Pride and Prejudice, Jane Austen "
+        },
+        {
+          "question": "Tomorrow Is Another Day, 1936 ",
+          "answer": "Gone with the Wind, Margaret Mitchell "
+        },
+        {
+          "question": "Offred, 1985",
+          "answer": "The Handmaid's Tale, Margaret Attwood"
+        }
+      ]
+    }
+  ]
+}

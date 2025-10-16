@@ -1,0 +1,141 @@
+{
+  "id": "00108",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "The Big Chill",
+      "description": "Let the cold snap party continue. ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In law enforcement, what is an unsolved criminal investigation which remains open pending the discovery of new evidence called?",
+          "answer": "Cold case"
+        },
+        {
+          "question": "In which Australian mountain range was Australia's lowest ever recorded temperature?",
+          "answer": "Snowy Mountains "
+        },
+        {
+          "question": "The rhinovirus is the predominant cause of which viral infectious disease?",
+          "answer": "Common cold"
+        },
+        {
+          "question": "Is 1983's The Big Chill a song, a film or a book?",
+          "answer": "Film"
+        },
+        {
+          "question": "American wrestler Steve Austin is better known by what ring name?",
+          "answer": "Stone Cold"
+        }
+      ]
+    },
+    {
+      "name": "Waves",
+      "description": "Heat waves and pandemic waves - we got you covered.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What word beginning with the letter A measures the height of a sound wave?",
+          "answer": "Amplitude"
+        },
+        {
+          "question": "The famous Banzai Pipeline surfing location is located on which island in Hawaii?",
+          "answer": "Oahu"
+        },
+        {
+          "question": "80s new wave pioneers New Order formed after the demise of what band? ",
+          "answer": "Joy Division"
+        },
+        {
+          "question": "What spectator phenomenon was popularised worldwide after the 1986 FIFA World Cup?",
+          "answer": "Mexican wave"
+        },
+        {
+          "question": "The Great Wave off Kanagawa is a woodblock print by which Japanese artist?",
+          "answer": "Hokusai"
+        }
+      ]
+    },
+    {
+      "name": "Two Truths One Lie",
+      "description": "Given three facts, can you find the lie? ",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "A) Ghana is east of Cameroon.\nB) Niger is north of Nigeria.\nC) Kenya is south of Ethiopia.",
+          "answer": "A) Ghana is east of Cameroon (Ghana is west of Cameroon)"
+        },
+        {
+          "question": "A) Led Zeppelin formed in the 1960s.\nB) Fleetwood Mac formed in the 1970s.\nC) Metallica formed in the 1980s.",
+          "answer": "B) Fleetwood Mac formed in the 1970s (they formed in the 1960s)"
+        },
+        {
+          "question": "In poker...\nA) Straight flush beats four of a kind.\nB) Four of a kind beats a full house.\nC) Straight beats a flush.",
+          "answer": "C) Straight beats a flush (a flush beats a straight)"
+        },
+        {
+          "question": "A) Crossiants originated in Austria\nB) Vindaloo originated in Portugal\nC) Cheesecake originated in the USA",
+          "answer": "C) Cheesecake originated in the USA (cheesecake originated in Ancient Greece)"
+        },
+        {
+          "question": "A) The glabella is the space between the eyebrows.\nB) The lunula is the midline groove that runs from the top of the upper lip to the nose.\nC) The pinna is the visible part of the ear that resides outside the head.",
+          "answer": "B) The lunula is the midline groove that runs from the top of the upper lip to the nose. (this is called the philtrum; the lunula is the half-moon shape at the base of your fingernail)"
+        }
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "A predecessor of chemistry, alchemy was a practice that partly aimed at turning base metals into what?",
+          "answer": "Gold"
+        },
+        {
+          "question": "Which particle in an atom has a positive charge?",
+          "answer": "Proton"
+        },
+        {
+          "question": "On the periodic table of elements, what do the elements Americium, Einsteinium and Nobelium have in common?",
+          "answer": "They are synethetic "
+        },
+        {
+          "question": "\"Burning\" is a chemical process known by what other name?",
+          "answer": "Combustion"
+        },
+        {
+          "question": "What is water in its gaseous state called?",
+          "answer": "Steam"
+        }
+      ],
+      "description": "Not the complex psychological interaction between people, just the science kind."
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Quickfire time: can you name the country where you would find these mythical creatures?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Banshee",
+          "answer": "Ireland"
+        },
+        {
+          "question": "Bunyip",
+          "answer": "Australia"
+        },
+        {
+          "question": "Kraken",
+          "answer": "Norway (or Iceland)"
+        },
+        {
+          "question": "Centaur",
+          "answer": "Greece"
+        },
+        {
+          "question": "Kappa",
+          "answer": "Japan"
+        }
+      ]
+    }
+  ]
+}

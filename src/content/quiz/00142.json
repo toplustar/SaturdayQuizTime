@@ -1,0 +1,141 @@
+{
+  "id": "00142",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "It’s Golden",
+      "description": "For those enjoying the golden plains or golden beaches this weekend.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What actor makes a cameo appearance as Austin Powers in the 2002 film Goldmember?",
+          "answer": "Tom Cruise"
+        },
+        {
+          "question": "Streets Gaytime ice cream was first released in 1959, but the famous Golden version did not arrive until what decade?",
+          "answer": "1970s (1970)"
+        },
+        {
+          "question": "During the show’s seven-year run, actresses from The Golden Girls consumed over 100 servings of what dessert?",
+          "answer": "Cheesecake"
+        },
+        {
+          "question": "Which king in Greek mythology is remembered for his ability to turn everything he touched into gold?",
+          "answer": "King Midas"
+        },
+        {
+          "question": "What is considered more precious than speech in the saying, “Speech is silver, but ______ is golden”?",
+          "answer": "Silence"
+        }
+      ]
+    },
+    {
+      "name": "Trailblazers",
+      "description": "Can you name these famous women based on their successes?",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Youngest-ever cricketer to represent Australia at international and Test level, and the first person to have played for Australia in both cricket and football (soccer) World Cups.",
+          "answer": "Ellyse Perry"
+        },
+        {
+          "question": "An American aviation pioneer, she was the first female to make a solo flight across the Atlantic Ocean. Her international fame paved the way for other women in commercial flight.",
+          "answer": "Amelia Earhart"
+        },
+        {
+          "question": "American poet and activist known for works that address Black identity, feminism and marginalisation. She gained international fame when she read her poem “The Hill We Climb” at the 2021 inauguration of U.S. President Joe Biden.",
+          "answer": "Amanda Gorman"
+        },
+        {
+          "question": "English mathematician and writer who wrote the first algorithm intended to be carried out by a general-purpose computer. As a result, she is often regarded as the world’s first computer programmer.",
+          "answer": "Ada Lovelace"
+        },
+        {
+          "question": "Founding editor of the highly popular Australian women's magazine Cleo and the first woman to serve as Editor-in-Chief of a major metropolitan newspaper.",
+          "answer": "Ita Buttrose"
+        }
+      ]
+    },
+    {
+      "name": "I Before E Whenever It Wants To Be",
+      "description": "Given the definition, can you name the words that don’t follow the rule *“I is before E except after C”*?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Adequate for the purpose; enough to meet a particular need or requirement.",
+          "answer": "Sufficient"
+        },
+        {
+          "question": "A person who is responsible for providing assistance, guidance, and information to guests or residents in a building or hotel.",
+          "answer": "Concierge"
+        },
+        {
+          "question": "A set of animals or plants, members of which have similar characteristics to each other and which can breed with each other.",
+          "answer": "Species"
+        },
+        {
+          "question": "Free time or time when one is not working or occupied with business, duties, or other obligations.",
+          "answer": "Leisure"
+        },
+        {
+          "question": "Made in imitation of something genuine or valuable with the intention to deceive or defraud.",
+          "answer": "Counterfeit"
+        }
+      ]
+    },
+    {
+      "name": "Anatomy",
+      "description": "It's what’s inside that counts.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "An adult will typically have a total of how many teeth?",
+          "answer": "32 (8 incisors, 4 canines, 8 premolars, and 12 molars - including 4 wisdom teeth)"
+        },
+        {
+          "question": "Where is the smallest bone located in the human body?",
+          "answer": "Ear (The stapes bone)"
+        },
+        {
+          "question": "In radiology, what does the letter R stand for in the acronym MRI?",
+          "answer": "Resonance (Magnetic Resonance Imaging)"
+        },
+        {
+          "question": "Which part of the human respiratory system is commonly referred to as the windpipe?",
+          "answer": "The trachea"
+        },
+        {
+          "question": "In The Wizard of Oz, which character is seeking a brain?",
+          "answer": "Scarecrow"
+        }
+      ]
+    },
+    {
+      "name": "Best Pictures",
+      "description": "Can you name the Oscar Best Picture winning films by their cast?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Catherine Zeta-Jones, Renée Zellweger, Richard Gere",
+          "answer": "Chicago (2002)"
+        },
+        {
+          "question": "Mahershala Ali, Naomie Harris, Janelle Monáe",
+          "answer": "Moonlight (2016)"
+        },
+        {
+          "question": "Natalie Wood, Richard Beymer, Rita Moreno",
+          "answer": "West Side Story (1961)"
+        },
+        {
+          "question": "Clint Eastwood, Gene Hackman, Morgan Freeman",
+          "answer": "Unforgiven (1992)"
+        },
+        {
+          "question": "Shirley MacLaine, Debra Winger, Jack Nicholson",
+          "answer": "Terms of Endearment (1983)"
+        }
+      ]
+    }
+  ]
+}

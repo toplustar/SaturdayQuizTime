@@ -1,0 +1,52 @@
+---
+import type { Select } from "~/lib/core/content";
+import ReplayManager from "~/lib/quiz/components/replay_manager.vue";
+import { AU_LOCALE } from "~/lib/core/constants";
+import { SELECT_DATA } from "../data";
+
+interface Props {
+  edition: string;
+  date: Date;
+  select: Select;
+  has_replay_query_param: boolean;
+}
+
+const { edition, date, select, has_replay_query_param } = Astro.props;
+
+const formatted_date = new Intl.DateTimeFormat(AU_LOCALE, {
+  year: "numeric",
+  month: "long",
+  timeZone: "Australia/Melbourne",
+}).format(date);
+---
+
+<div
+  data-select-quiz
+  class="mt-10 rounded-t-3xl bg-accent p-4 pb-32 text-accent-contrast lg:rounded-b-3xl lg:py-8"
+  style="--accent-color: var(--color-theme-select);"
+>
+  <div class="text-center">
+    <div class="mt-5">
+      <h2 class="font-subheading uppercase">
+        {SELECT_DATA.title}&nbsp;&nbsp;•&nbsp;&nbsp;{formatted_date}
+      </h2>
+      <h1
+        class="mt-12 text-balance break-words text-center font-heading text-6xl leading-[0.8] md:text-7xl lg:text-9xl"
+      >
+        {select.title}
+      </h1>
+    </div>
+    <h3 class="mt-6 text-balance font-subheading text-lg leading-none">
+      {select.description}
+    </h3>
+  </div>
+  <div class="mx-auto mt-12 h-12 w-full max-w-60">
+    <ReplayManager {edition} {has_replay_query_param} client:only="vue">
+      <div
+        slot="fallback"
+        class="h-full w-full animate-pulse rounded bg-accent-contrast/20"
+      >
+      </div>
+    </ReplayManager>
+  </div>
+</div>

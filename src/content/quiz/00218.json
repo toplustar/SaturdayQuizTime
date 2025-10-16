@@ -1,0 +1,141 @@
+{
+  "id": "00218",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "The Natural World",
+      "color": "green",
+      "description": "The great outdoors.",
+      "questions": [
+        {
+          "question": "What type of animal lives in a holt?",
+          "answer": "Otter"
+        },
+        {
+          "question": "Also the faunal emblem of Queensland, which iconic Australian animal does not have an official collective noun?",
+          "answer": "Koala"
+        },
+        {
+          "question": "Bark from what tree was used as a pain relieving precursor to aspirin? ",
+          "answer": "Willow (Salix)"
+        },
+        {
+          "question": "What word beginning with the letter C is given to a large depression formed when a volcano erupts and collapses?",
+          "answer": "Caldera"
+        },
+        {
+          "question": "Silkworms mostly eat the leaves of what plant?",
+          "answer": "Mulberry (Morus plant)"
+        }
+      ]
+    },
+    {
+      "name": "Institutions ",
+      "color": "purple",
+      "description": "Time to get organised.",
+      "questions": [
+        {
+          "question": "The main site of which organisation houses the Large Hadron Collider?",
+          "answer": "CERN (European Council for Nuclear Research)"
+        },
+        {
+          "question": "The insect repellent Aerogard, the polymer banknote and the Hendra virus vaccine all exist due to work undertaken by researchers working for which national Australian science agency?",
+          "answer": "CSIRO (Commonwealth Scientific and Industrial Research Organisation)"
+        },
+        {
+          "question": "The Dharma Initiative is a fictional research organisation in which long-running TV series that debuted in 2004?",
+          "answer": "Lost"
+        },
+        {
+          "question": "Australia's first banking institution, the Bank of New South Wales, is now known by what name?",
+          "answer": "Westpac"
+        },
+        {
+          "question": "Which Ivy League university was the first one to be founded in North America?",
+          "answer": "Harvard University "
+        }
+      ]
+    },
+    {
+      "name": "Which is Taller?",
+      "color": "pink",
+      "description": "Size matters. We’ll give you two items, can you tell us which is taller?",
+      "questions": [
+        {
+          "question": "The Sydney Harbour Bridge or a light tower at the Melbourne Cricket Ground?",
+          "answer": "The Sydney Harbour Bridge at 134m (vs light tower at the Melbourne Cricket Ground at 75m)"
+        },
+        {
+          "question": "The Burj Khalifa (world's tallest building) or Angel Falls (world's highest waterfall)?",
+          "answer": "Angel Falls at 979m (vs Burj Khalifa at 828m)"
+        },
+        {
+          "question": "Elizabeth Tower (Big Ben) or the Roman Colosseum?",
+          "answer": "Elizabeth Tower at 96m (vs Colosseum at 48m)"
+        },
+        {
+          "question": "The Taj Mahal or the world’s tallest known tree, a California coastal redwood?",
+          "answer": "The world’s tallest known tree, a California coastal redwood at 115m (vs Taj Mahal at 73m)"
+        },
+        {
+          "question": "The tallest giraffe ever recorded or a 1960s London double-decker bus?",
+          "answer": "The tallest giraffe ever recorded at 5.8m (vs 1960s London double-decker bus at 4.9m)"
+        }
+      ]
+    },
+    {
+      "name": "Assassinations",
+      "color": "yellow",
+      "description": "Somewhere out there was a bullet with their name on it.",
+      "questions": [
+        {
+          "question": "In 336 BCE, Philip II of Macedon was assassinated by one of his own bodyguards. Which historical figure, then just 20 years old, succeeded him on the throne?",
+          "answer": "Alexander the Great"
+        },
+        {
+          "question": "One of the key events in the lead-up to World War I was the assassination of Archduke Franz Ferdinand in which European city - Skopje, Sarajevo or Sofia?",
+          "answer": "Sarajevo"
+        },
+        {
+          "question": "In a 1965 interview, when asked how he might die, which future assassination victim quipped “We’ll either go in a plane crash or we’ll be popped off by some loony”?",
+          "answer": "John Lennon"
+        },
+        {
+          "question": "Worn by Jackie Kennedy the day her husband President John F. Kennedy was assassinated was a pink suit made in line with a design of which French fashion house?",
+          "answer": "Chanel"
+        },
+        {
+          "question": "The most recent assassination of a sitting head of state was that of the President of which Caribbean nation who was shot dead in residence in 2021?",
+          "answer": "Haiti"
+        }
+      ]
+    },
+    {
+      "name": "Beauty Brands",
+      "color": "olive",
+      "description": "Can you name the female celebrity behind these skincare brands?",
+      "questions": [
+        {
+          "question": "Fenty Beauty",
+          "answer": "Rihanna"
+        },
+        {
+          "question": "Flower Beauty",
+          "answer": "Drew Barrymore"
+        },
+        {
+          "question": "r.e.m beauty",
+          "answer": "Ariana Grande"
+        },
+        {
+          "question": "Honest Beauty",
+          "answer": "Jessica Alba"
+        },
+        {
+          "question": "Rare Beauty",
+          "answer": "Selena Gomez"
+        }
+      ]
+    }
+  ]
+}

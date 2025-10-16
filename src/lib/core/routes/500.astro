@@ -1,0 +1,56 @@
+---
+import { link } from "astro-typed-links/link";
+import CopyRequestId from "~/lib/core/components/copy_request_id.vue";
+import ErrorPage from "~/lib/core/components/error_page.astro";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { errors_data, ProjectError } from "~/lib/core/errors";
+
+interface Props {
+  error: unknown;
+}
+
+const e = Astro.props.error;
+const error =
+  e instanceof ProjectError
+    ? e
+    : new ProjectError(errors_data.unknown_error(), { cause: e });
+
+const { request_id } = Astro.locals.baselime;
+---
+
+<Layout title={error.title}>
+  <ErrorPage
+    title={error.title}
+    description={error.message}
+    links={[
+      {
+        href: link("/[page]/", { params: { page: "contact" } }),
+        title: "Contact support",
+        description:
+          "Do you keep getting this error? Contact us and make sure to provide the Request ID above.",
+      },
+      {
+        href: link("/"),
+        title: "Home",
+        description:
+          "Don't know where to go from here? The home page is always a safe bet.",
+      },
+    ]}
+  >
+    <div class="mt-4 flex justify-center">
+      <div>
+        <p class="ml-3">Request ID</p>
+        <div class="mt-1 grid grid-cols-1 gap-x-1 gap-y-2 sm:flex sm:flex-row">
+          <div
+            class="flex items-center rounded-full bg-background-alt px-3 py-1 font-mono text-lg sm:pt-1"
+          >
+            <span class="overflow-hidden text-ellipsis whitespace-nowrap">
+              {request_id}
+            </span>
+          </div>
+          <CopyRequestId {request_id} client:load />
+        </div>
+      </div>
+    </div>
+  </ErrorPage>
+</Layout>

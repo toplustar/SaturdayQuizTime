@@ -1,0 +1,141 @@
+{
+  "id": "00084",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Farm Life",
+      "description": "From paddock to table.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What is a female pig called?",
+          "answer": "Sow"
+        },
+        {
+          "question": "What is the name of the fictional cattle station that was the main setting for the TV drama McLeod's Daughters?",
+          "answer": "Drovers Run"
+        },
+        {
+          "question": "What term do farmers use to describe land that has intentionally been left unplanted for a season or more?",
+          "answer": "Fallow"
+        },
+        {
+          "question": "What are young women and men who undertake apprenticeships at Australian sheep or cattle stations colloquially known as?",
+          "answer": "Jillaroo / Jackaroo"
+        },
+        {
+          "question": "What does a plough do?",
+          "answer": "Loosens / turns the soil for sowing seeds or planting"
+        }
+      ]
+    },
+    {
+      "name": "Exercise",
+      "description": "Doing the quiz does count as a workout.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What does it mean to pump iron?",
+          "answer": "Lift weights / do body-building exercises"
+        },
+        {
+          "question": "Iyengar, Bikram and Kundalini are all forms of what?",
+          "answer": "Yoga"
+        },
+        {
+          "question": "What actress released a series of extremely successful home exercise videos in the 1980s?",
+          "answer": "Jane Fonda"
+        },
+        {
+          "question": "In CrossFit, what is a WOD?",
+          "answer": "Workout of the Day"
+        },
+        {
+          "question": "Is jogging an aerobic or anaerobic form of exercise?",
+          "answer": "Aerobic"
+        }
+      ]
+    },
+    {
+      "name": "The Military ",
+      "description": "You and whose army. ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In the Australian army, which rank is higher - Captain, Major or Colonel?",
+          "answer": "Colonel"
+        },
+        {
+          "question": "The T-14 Armata, K2 Black Panther and M1 Abrams are all types of what military vehicle?",
+          "answer": "Tank"
+        },
+        {
+          "question": "What is the minimum age at which one can officially join the Australian Defence Force?",
+          "answer": "17"
+        },
+        {
+          "question": "A katana is a sword most associated with what kind of warrior?",
+          "answer": "Samurai"
+        },
+        {
+          "question": "To the nearest hundred billion, what is the USA's military budget for 2022?",
+          "answer": "$800 billion ($777.7 billion)"
+        }
+      ]
+    },
+    {
+      "name": "Apex Predators",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In what area on earth might you see a polar bear?",
+          "answer": "North Pole / Arctic Circle"
+        },
+        {
+          "question": "The killer whale is part of what oceanic family?",
+          "answer": "Dolphins"
+        },
+        {
+          "question": "What apex predator is endemic to Indonesia's Lesser Sunda Islands?",
+          "answer": "Komodo dragon"
+        },
+        {
+          "question": "In the Harry Potter series, the mascot for Hufflepuff house is what apex predator? ",
+          "answer": "Badger"
+        },
+        {
+          "question": "In 2016 the Australian Gold & Silver Exchange released a series of five silver coins depicting animals that reign at the top of the food chain in Australia. Name at least 3 of the them.",
+          "answer": "Wedge tailed eagle, Dingo, Great white shark, Tasmanian devil and Saltwater crocodile"
+        }
+      ],
+      "description": "Going straight to the top of the food chain."
+    },
+    {
+      "name": "Famous Parents",
+      "description": "Quickfire time! Can you name the famous mother or father of the following people?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Father of Emilio Estevez",
+          "answer": "Martin Sheen"
+        },
+        {
+          "question": "Mother of Mamie Gummer",
+          "answer": "Meryl Streep"
+        },
+        {
+          "question": "Mother of Carrie Fisher",
+          "answer": "Debbie Reynolds"
+        },
+        {
+          "question": "Mother of Kate Hudson",
+          "answer": "Goldie Hawn"
+        },
+        {
+          "question": "Father of Rashida Jones ",
+          "answer": "Quincy Jones"
+        }
+      ]
+    }
+  ]
+}

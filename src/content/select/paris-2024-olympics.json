@@ -1,0 +1,169 @@
+{
+  "id": "paris-2024-olympics",
+  "title": "Paris 2024 Olympics",
+  "description": "Head to the French capital for our Olympics-themed quiz.",
+  "categories": [
+    {
+      "name": "Australian Olympic Team",
+      "description": "Aussie Aussie Aussie, oui oui oui!",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Name one of the two flag-bearers for Australia in the Paris Olympics opening ceremony.",
+          "answer": "Jess Fox or Eddie Ockenden"
+        },
+        {
+          "question": "Which Australian NBA player will make history in 2024 by becoming Australia’s first five-time Indigenous Olympian?",
+          "answer": "Patty Mills"
+        },
+        {
+          "question": "The 2024 Australian Olympic Team has the highest percentage of women in Australian Olympic history with 55.6%. How many women were there in the 1924 Australian team?",
+          "answer": "0 / None"
+        },
+        {
+          "question": "Of the 460 selected athletes, how many members of the Australian team are making their Olympic debut in 2024 - 131, 231 or 331?",
+          "answer": "231"
+        },
+        {
+          "question": "On the Australian Olympic Committee’s website, AOC mascot Boxing Kangaroo lists his singular hobby as “Cheering on Team AUS” and his motto as “have a _what_”?",
+          "answer": "Go"
+        }
+      ]
+    },
+    {
+      "name": "“B”ring on Paris 2024",
+      "description": "You’ve got to “B” the best - every answer starts with B.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Set up in the mouth of the Olympic Village and ready to churn out more than 2,000 baguettes daily is what French word for a bakery?",
+          "answer": "Boulangerie"
+        },
+        {
+          "question": "With the iconic Eiffel Tower serving as a backdrop, a temporary outdoor arena has been built in Paris’ Champ-de-Mars gardens to stage what event?",
+          "answer": "Beach Volleyball"
+        },
+        {
+          "question": "The 2024 Olympic football competition will be held at a stadium built in which city, the capital of a famous wine region?",
+          "answer": "Bordeaux"
+        },
+        {
+          "question": "Referring to her prowess on a particular apparatus, 2024 Australian Olympic gymnast Emma Nedov has been nicknamed the _what_ Queen?",
+          "answer": "Beam"
+        },
+        {
+          "question": "Breakdancing will make its debut as an Olympic sport in 2024, with male competitors commonly known as breakdancers, breakers or what other gendered term mentioned in the title of a 1999 Bomfunk MC’s song?",
+          "answer": "B-Boys"
+        }
+      ]
+    },
+    {
+      "name": "Facts & Figures",
+      "description": "We’ll give you two options, you just need to pick the right (or left?) one.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Total number of sports -  32 or 48?",
+          "answer": "32"
+        },
+        {
+          "question": "Distance for all rowing events - 1,000m or 2,000m?",
+          "answer": "2,000m"
+        },
+        {
+          "question": "Number of athletes - 5,500 or 10,500?",
+          "answer": "10,500"
+        },
+        {
+          "question": "Number of players on a handball team - 5 or 7?",
+          "answer": "7"
+        },
+        {
+          "question": "Kilograms of tuna expected to be eaten by the Australian Olympic team - 1,600kg or 3,200kg?",
+          "answer": "3,200kg"
+        }
+      ]
+    },
+    {
+      "name": "Olympians & Their Sports",
+      "description": "Name the sport in which each of these notable athletes will represent their country at the 2024 Paris Games.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "American Simone Biles, returning to the Olympics in Paris after she dealt with a case of the “twisties” in Tokyo.",
+          "answer": "(Artistic) Gymnastics"
+        },
+        {
+          "question": "Aussie Shane Rose, who at 51 years of age is the oldest athlete representing Australia in Paris.",
+          "answer": "Equestrian"
+        },
+        {
+          "question": "Italian Gianmarco Tamberi, who agreed to share a gold medal in Tokyo and has become known for sporting a “half beard”.",
+          "answer": "Athletics (High Jump)"
+        },
+        {
+          "question": "P.V. Sindhu, the first Indian woman to win two Olympic medals and credited for putting her country’s prowess in this racquet sport on the map.",
+          "answer": "Badminton"
+        },
+        {
+          "question": "Zheng Haohao, the youngest Olympian in Paris and the youngest Chinese athlete ever to compete at the Games.",
+          "answer": "(Park) Skateboarding"
+        }
+      ]
+    },
+    {
+      "name": "2024 Paralympic Games",
+      "description": "The Paralympic motto: Spirit in Motion.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The first of its kind to have a physical disability, the mascot for the 2024 Paralympics wears a prosthetic for which of its limbs?",
+          "answer": "(Right) Leg (Prosthetic Running Blade)"
+        },
+        {
+          "question": "The 2024 Paralympic Opening Ceremony is due to take place at the Place de la Concorde and which famous Parisian Avenue?",
+          "answer": "Champs-Elysées"
+        },
+        {
+          "question": "Played with a ball containing sewn-in rattles, each team in the Paralympic sport of Blind Football consists of one goalkeeper and how many outfield players?",
+          "answer": "4"
+        },
+        {
+          "question": "The Paralympic movement began when a neurologist, Sir Ludwig Guttman, organised a competition for veterans of which armed conflict?",
+          "answer": "WWII / Second World War"
+        },
+        {
+          "question": "The four Paralympic sports that include “wheelchair” in their titles are events in basketball, rugby, tennis and which other sport?",
+          "answer": "Fencing"
+        }
+      ]
+    },
+    {
+      "name": "Play by the Rules",
+      "description": "Can you name the Olympic event based on its odd rule?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "You must be bold, high and confident during take-off. If not, judges can deduct between 0.5 and 2 points.",
+          "answer": "Diving"
+        },
+        {
+          "question": "You must clip your toe nails, the referee will check them before the start of play.",
+          "answer": "Water Polo"
+        },
+        {
+          "question": "You must be clean shaven, no beards or moustaches allowed.",
+          "answer": "Boxing"
+        },
+        {
+          "question": "If you do not sign your scorecard at the end of play, you’ll be disqualified.",
+          "answer": "Golf"
+        },
+        {
+          "question": "You must have a cloth handkerchief with you during the whole match.",
+          "answer": "Wrestling"
+        }
+      ]
+    }
+  ]
+}

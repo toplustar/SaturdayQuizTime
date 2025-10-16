@@ -1,0 +1,48 @@
+{
+  "id": "00250",
+  "start_sequence": [
+    25, 19, 8, 23, 20, 10, 12, 1, 3, 15, 17, 21, 14, 9, 4, 18, 6, 2, 5, 7, 22,
+    13, 16, 11, 24
+  ],
+  "theme": "____+board",
+  "entries": [
+    "Star",
+    "Dash",
+    "Bill",
+    "Mother",
+    "Clip",
+    "Checker",
+    "Card",
+    "Score",
+    "Switch",
+    "Surf",
+    "Over"
+  ],
+  "tiles": [
+    "st",
+    "ar",
+    "da",
+    "sh",
+    "bi",
+    "ll",
+    "mo",
+    "th",
+    "er",
+    "cl",
+    "ip",
+    "che",
+    "ck",
+    "er",
+    "ca",
+    "rd",
+    "sc",
+    "ore",
+    "sw",
+    "it",
+    "ch",
+    "su",
+    "rf",
+    "ov",
+    "er"
+  ]
+}

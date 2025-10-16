@@ -1,0 +1,55 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "D", "A", "W", "#", "#"],
+    ["#", "S", "O", "N", "I", "C", "#"],
+    ["A", "C", "R", "O", "N", "Y", "M"],
+    ["M", "O", "O", "#", "L", "C", "O"],
+    ["P", "O", "T", "H", "O", "L", "E"],
+    ["#", "P", "H", "A", "S", "E", "#"],
+    ["#", "#", "Y", "R", "S", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Liam Dempsey",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, "#", "#"],
+    ["#", 4, 0, 0, 0, 5, "#"],
+    [6, 0, 0, 0, 0, 0, 7],
+    [8, 0, 0, "#", 9, 0, 0],
+    [10, 0, 0, 11, 0, 0, 0],
+    ["#", 12, 0, 0, 0, 0, "#"],
+    ["#", "#", 13, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "7x7 #1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Friend of The Wiggles"],
+      [2, "\"I'll take that as ___\" (1,2)"],
+      [3, "Competitive ratio (3,4)"],
+      [4, "Ice cream unit"],
+      [5, "Participate in the Great Ocean Road Race"],
+      [6, "Australian finance company initialism (not a 6-Across!)"],
+      [7, "*The Simpsons* bartender"],
+      [11, "Guffaw syllable"]
+    ],
+    "Across": [
+      [1, "Aussie Rules footballer Majak"],
+      [4, "Screwdriver, pen, cane and sunglasses, in *Doctor Who*"],
+      [6, "ANZAC or DFAT"],
+      [8, "Paddock call"],
+      [9, "Defunct esports league ran by ESL Australia"],
+      [10, "Driving hazard"],
+      [12, "You'll grow out of it"],
+      [13, "Calendar spans: Abbr."]
+    ]
+  },
+  "id": "00259"
+}

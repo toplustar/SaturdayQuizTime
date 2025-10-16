@@ -1,0 +1,81 @@
+{
+  "id": "00254",
+  "copyright": "2025",
+  "solution": [
+    ["U", "P", "P", "E", "R", "#", "#"],
+    ["S", "A", "U", "S", "A", "G", "E"],
+    ["E", "M", "P", "T", "I", "E", "R"],
+    ["#", "#", "#", "#", "D", "N", "A"],
+    ["#", "H", "O", "U", "S", "E", "#"],
+    ["T", "A", "N", "#", "#", "#", "#"],
+    ["A", "T", "E", "I", "N", "T", "O"],
+    ["D", "E", "A", "D", "S", "E", "A"],
+    ["#", "#", "L", "O", "W", "E", "R"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#"],
+    [6, 0, 0, 0, 0, 7, 8],
+    [9, 0, 0, 0, 0, 0, 0],
+    ["#", "#", "#", "#", 10, 0, 0],
+    ["#", 11, 12, 0, 0, 0, "#"],
+    [13, 0, 0, "#", "#", "#", "#"],
+    [14, 0, 0, 15, 16, 17, 18],
+    [19, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 20, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "May Week One",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Word after single or multi"],
+      [
+        2,
+        "Character portrayed by Morgana O’Reilly in season three of *The White Lotus*"
+      ],
+      [3, "Nickname for former cricketer Michael Clarke"],
+      [4, "Informal suffix for \"best\" or \"most\""],
+      [5, "Strikes"],
+      [7, "Actor Wilder or Hackman"],
+      [8, "Monarchs sometimes have one named after them"],
+      [
+        11,
+        "\"Fear leads to anger, anger leads to ___\", quote from *Star Wars*"
+      ],
+      [12, "Basketballer Shaquille"],
+      [13, "Smidge"],
+      [15, "Wedding words (1,2)"],
+      [16, "State with yellow and black number plates"],
+      [17, "Make preparations for, with \"up\""],
+      [18, "Sculling accessory"]
+    ],
+    "Across": [
+      [
+        1,
+        "With 11-Across, where 40 seats will be contested in the 2025 Australian federal election"
+      ],
+      [6, "Democracy ___"],
+      [9, "Less genuine, as a promise"],
+      [10, "\"It's in my ___!\" (\"It's ingrained in me!\")"],
+      [11, "See 1-Across and 20-Across"],
+      [
+        13,
+        "___ Track, popular running route around Melbourne's Botanical Gardens"
+      ],
+      [14, "Took some of, as savings (3,4)"],
+      [19, "Lowest point on Earth (4,3)"],
+      [
+        20,
+        "With 11-Across, where 150 seats will be contested in the 2025 Australian federal election"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+---
+import Hero from "~/lib/quiz/components/hero.astro";
+import PremiumLogin from "~/lib/quiz/components/premium_login.astro";
+import Category from "~/lib/quiz/components/category.astro";
+import Question from "~/lib/quiz/components/question.astro";
+import ScoreTracker from "~/lib/quiz/components/score_tracker.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { events_data } from "~/lib/tracking/mixpanel_events";
+import { load_editions, type QuizCategory } from "~/lib/core/content";
+import LimitedContent from "~/lib/quiz/components/limited_content.astro";
+import Score from "~/lib/quiz/components/score.vue";
+import NewPuzzle from "~/lib/quiz/components/new_puzzle.astro";
+import SelectHighlight from "~/lib/quiz/components/select_highlight.astro";
+import PuzzlesGrid from "~/lib/quiz/components/puzzles_grid.astro";
+import MerchTile from "~/lib/quiz/components/merch_tile.astro";
+import PaywallPopup from "~/lib/quiz/components/paywall_popup.vue";
+import { md_to_html } from "~/lib/core/markdown";
+import { getEntry } from "astro:content";
+import InstagramIcon from "~icons/sqt/instagram";
+import ScoreFallback from "~/lib/quiz/components/score_fallback.astro";
+import Leaderboard from "~/lib/quiz/components/leaderboard.astro";
+import PremiumLinks from "~/lib/quiz/components/premium_links.astro";
+import { get_quiz_leaderboard } from "~/lib/quiz/usecases/get_quiz_leaderboard";
+import { get_quiz_paywall } from "~/lib/quiz/usecases/get_quiz_paywall";
+import { get_quiz_questions_averages } from "~/lib/quiz/usecases/get_quiz_questions_averages";
+import { get_user_quiz_scores } from "~/lib/quiz/usecases/get_user_quiz_scores";
+import InitQuizStore from "~/lib/quiz/components/init_quiz_store.astro";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import { protected_date_route } from "~/lib/auth/usecases/protected_date_route";
+import { link } from "astro-typed-links/link";
+
+const editions = await load_editions();
+
+const edition = editions.find((e) => e.id === Astro.params.id);
+
+if (!edition) {
+  return new Response(null, { status: 404 });
+}
+
+protected_date_route(Astro, edition);
+
+const quiz = await edition.getQuiz();
+const questions_length = quiz.categories.map((e) => e.questions).flat().length;
+
+const [
+  edition_leaderboard_data,
+  averages,
+  { quiz_score, previous_quiz_score },
+  paywall,
+] = await Promise.all([
+  get_quiz_leaderboard(Astro.locals, edition.id),
+  get_quiz_questions_averages(Astro.locals, edition.id),
+  get_user_quiz_scores(Astro.locals, edition.id),
+  get_quiz_paywall(
+    Astro.locals,
+    edition.id,
+    Astro.url.searchParams.has("welcome")
+  ),
+]);
+
+if (Astro.url.searchParams.has("welcome")) {
+  Astro.locals.mixpanel.track(
+    events_data.welcome_quiz({ edition: edition.id })
+  );
+}
+
+const submitted = quiz_score?.submitted ?? false;
+const is_premium = Astro.locals.auth.user.role === "premium";
+const is_premium_link = Astro.url.searchParams.has("premium");
+
+const categories: Array<QuizCategory & { custom?: boolean }> = [
+  ...(paywall?.active ? quiz.categories.slice(0, 2) : quiz.categories),
+];
+
+const custom_quiz_id = Astro.url.searchParams.get("custom_quiz");
+
+if (custom_quiz_id && custom_quiz_id !== "") {
+  const custom_quiz = await getEntry("custom-quiz-questions", custom_quiz_id);
+  if (custom_quiz) {
+    const custom_quiz_edition = await getEntry(custom_quiz.data.edition);
+    if (custom_quiz_edition.data.edition === edition.id) {
+      categories.push(
+        ...custom_quiz.data.categories.map((cat) => ({
+          ...cat,
+          custom: true,
+        }))
+      );
+    }
+  }
+}
+
+const questions: Array<boolean | null> =
+  quiz_score?.questions.map((q) => (q === 1 ? true : q === 0 ? false : null)) ??
+  // create temp questions all null
+  Array.from({ length: questions_length }, () => null);
+const replay = Astro.url.searchParams.has("replay");
+
+const select = await edition.select?.();
+
+const latest_module = (() => {
+  const obj = Object.fromEntries(
+    puzzles_server_modules.map((m) => [m.client.name, Infinity])
+  ) as {
+    [K in (typeof puzzles_server_modules)[number] as K["client"]["name"]]: number;
+  };
+
+  // Traverse the data array in reverse (from oldest to newest)
+  for (let i = editions.length - 1; i >= 0; i--) {
+    const item = editions[i];
+
+    // Check each module in the order provided
+    for (const module of puzzles_server_modules) {
+      if (
+        item[module.client.name] &&
+        !Number.isFinite(obj[module.client.name])
+      ) {
+        obj[module.client.name] = i;
+      }
+    }
+  }
+
+  const [name, index] = Object.entries(obj).sort((a, b) => a[1] - b[1])[0];
+
+  return {
+    ...puzzles_server_modules.find((m) => m.client.name === name)!,
+    edition_id: editions[index].id,
+  };
+})();
+---
+
+<Layout
+  title={`Quiz #${edition.id}`}
+  description={quiz.title}
+  image={link("/editions/[id]/og.png", { params: { id: edition.id } })}
+>
+  <InitQuizStore
+    {questions}
+    id={edition.id}
+    {submitted}
+    {replay}
+    select={false}
+  />
+  <main>
+    <div class="bg-background font-body font-medium">
+      <div class="max-w-6xl lg:mx-auto lg:px-5">
+        {is_premium_link && !is_premium && <PremiumLogin />}
+        <Hero edition={edition.id} {quiz} has_replay_query_param={replay} />
+        <ScoreTracker edition={edition.id} client:visible>
+          {
+            categories.map((category, i) => (
+              <Category {category}>
+                {category.questions.map((question, j) => {
+                  const index = i * 5 + j;
+                  return (
+                    <Question
+                      {question}
+                      {index}
+                      custom={category.custom ?? false}
+                      average={averages[index] ?? -1}
+                    />
+                  );
+                })}
+              </Category>
+            ))
+          }
+          {paywall?.active && <LimitedContent edition={edition.id} />}
+        </ScoreTracker>
+        <div class="grid grid-cols-1 lg:grid-cols-2 lg:gap-4">
+          <Leaderboard
+            title="Leaderboards"
+            best_scores={edition_leaderboard_data.best_scores}
+            random_scores={edition_leaderboard_data.random_scores}
+            edition={edition.id}
+            show_personal_leaderboard={true}
+            {is_premium}
+            server:defer
+          />
+          <div class="contents flex-col gap-4 lg:flex">
+            <Score
+              color={quiz.color}
+              today_average={edition_leaderboard_data.average_score}
+              last_week_score={previous_quiz_score?.score ?? null}
+              {is_premium}
+              title={quiz.title}
+              id={edition.id}
+              client:only="vue"
+            >
+              <ScoreFallback slot="fallback" />
+            </Score>
+            <PremiumLinks {is_premium} />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-4"
+        >
+          {
+            select ? (
+              <SelectHighlight {select} />
+            ) : (
+              <NewPuzzle {edition} {latest_module} />
+            )
+          }
+          <PuzzlesGrid
+            {edition}
+            show_select={!select}
+            excluded_puzzles={[
+              "crypticcrossword",
+              ...(select ? [] : [latest_module.client.name]),
+            ]}
+          />
+        </div>
+        <div
+          class="relative z-10 -mt-6 rounded-t-3xl bg-background px-4 py-12 lg:mt-16"
+        >
+          <div
+            class:list={[
+              "grid grid-cols-1 gap-8",
+              quiz.shoutouts ? "lg:grid-cols-4" : "md:grid-cols-3",
+            ]}
+          >
+            {
+              quiz.shoutouts && (
+                <div class="text-center">
+                  <h2 class="font-heading text-2xl">Shout-Outs</h2>
+                  <p class="mt-2" set:html={md_to_html(quiz.shoutouts)} />
+                </div>
+              )
+            }
+
+            <MerchTile />
+
+            <div class="text-center">
+              <h2 class="font-heading text-2xl">Don't have a clue?</h2>
+              <p class="mt-2 text-balance">
+                Follow us on Instagram for a subtle (not so subtle) clue each
+                week.
+              </p>
+              <div class="mt-2 lg:mt-5">
+                <a
+                  href="https://www.instagram.com/satquiztime"
+                  target="_blank"
+                  class="button button-primary mt-auto"
+                >
+                  <InstagramIcon class="mr-1 inline-block h-4 w-4" />
+                  <span>Follow @satquiztime</span>
+                </a>
+              </div>
+            </div>
+            <div class="text-center">
+              <h2 class="font-heading text-2xl">Got feedback?</h2>
+              <p class="mt-2">
+                Send feedback, ideas etc to hello@saturdayquiztime.com.au.
+              </p>
+              <div class="mt-2 lg:mt-5">
+                <a
+                  href="mailto:hello@saturdayquiztime.com.au"
+                  target="_blank"
+                  class="button button-primary mt-auto"
+                >
+                  Send email
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        {
+          !quiz.shoutouts && (
+            <div class="grid grid-cols-1 lg:hidden">
+              <div class="z-10 -mt-6 h-10 rounded-t-3xl bg-background" />
+            </div>
+          )
+        }
+        {
+          !is_premium_link && paywall?.show_popup && (
+            <PaywallPopup {paywall} client:idle />
+          )
+        }
+      </div>
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,45 @@
+{
+  "id": "00243",
+  "start_sequence": [
+    17, 8, 12, 19, 4, 13, 18, 25, 7, 23, 14, 24, 16, 10, 20, 11, 5, 3, 21, 1, 6,
+    15, 2, 22, 9
+  ],
+  "theme": "It’s Up In The Air",
+  "entries": [
+    "Satellite",
+    "Bird",
+    "Helicopter",
+    "Hot Air Balloon",
+    "Kite",
+    "Drone",
+    "Blimp",
+    "Cloud"
+  ],
+  "tiles": [
+    "bi",
+    "rd",
+    "sa",
+    "te",
+    "ll",
+    "ite",
+    "he",
+    "li",
+    "co",
+    "pt",
+    "er",
+    "ho",
+    "ta",
+    "irb",
+    "al",
+    "lo",
+    "on",
+    "ki",
+    "te",
+    "dr",
+    "one",
+    "bl",
+    "imp",
+    "clo",
+    "ud"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "00259",
+  "axis": {
+    "top": "Taller Mountain",
+    "bottom": "Shorter Mountain"
+  },
+  "startingOrder": [3, 5, 1, 6, 7, 4, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Everest (Asia)",
+      "value": "8,849 m"
+    },
+    {
+      "position": 2,
+      "name": "Aconcagua (S. America)",
+      "value": "6,961 m"
+    },
+    {
+      "position": 3,
+      "name": "Denali (N. America)",
+      "value": "6,194 m"
+    },
+    {
+      "position": 4,
+      "name": "Kilimanjaro (Africa)",
+      "value": "5,895 m"
+    },
+    {
+      "position": 6,
+      "name": "Vinson Massif (Antarctica)",
+      "value": "4,892 m"
+    },
+    {
+      "position": 5,
+      "name": "Elbrus (Europe)",
+      "value": "5,642 m"
+    },
+    {
+      "position": 7,
+      "name": "Kosciuszko (Australia)",
+      "value": "2,228 m"
+    }
+  ]
+}

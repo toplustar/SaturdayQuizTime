@@ -1,0 +1,142 @@
+{
+  "id": "00028",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Australian Music",
+      "description": "From Spicks and Specks to RocKwiz.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Who is the vocalist and multi-instrumentalist behind Tame Impala?",
+          "answer": "Kevin Parker"
+        },
+        {
+          "question": "\"Tell me why\" is the title of both an album and a memoir released in 2019 by which artist?",
+          "answer": "Archie Roach"
+        },
+        {
+          "question": "What is pop icon Kylie Minogue's highest selling single of all time?",
+          "answer": "Can't get you out of my head"
+        },
+        {
+          "question": "George, Savage Garden and Powderfinger all hail from which Australian city?",
+          "answer": "Brisbane"
+        },
+        {
+          "question": "Who is AC/DC’s longest serving lead singer?",
+          "answer": "Brian Johnson"
+        }
+      ],
+      "guest": "Guest category from Sean, Seddon"
+    },
+    {
+      "name": "Archaeology ",
+      "description": "If you don't do well here you might dig yourself into a hole.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "By what name is fictional archaeologist Dr. Henry Walton Jones, Jr. better known as?",
+          "answer": "Indiana Jones"
+        },
+        {
+          "question": "Roughly how many sculptures of soldiers in the Terracotta Army have been excavated so far? 4000, 6000 or 8000?",
+          "answer": "8000"
+        },
+        {
+          "question": "Carbon-14 is used by archaeologists to do what?",
+          "answer": "Determine how old an artefact is"
+        },
+        {
+          "question": "Where are you if you're looking at at an excavated moʻai?",
+          "answer": "Easter Island"
+        },
+        {
+          "question": "In what century was Machu Picchu built?",
+          "answer": "15th (1400s)"
+        }
+      ]
+    },
+    {
+      "name": "Money",
+      "description": "What makes the world go round.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Which band had a hit song that opened with a rhythmic sequence of sound effects including coins, a cash register and tearing paper?",
+          "answer": "Pink Floyd (Money)"
+        },
+        {
+          "question": "Australia was the first country in the world to issue banknotes made of what material?",
+          "answer": "Polymer (plastic)"
+        },
+        {
+          "question": "Tokyo, Berlin, Rio, Denver, Helsinki, Oslo, Nairobi and Moscow are characters from what Netflix show?",
+          "answer": "Money Heist (La Casa De Papel)"
+        },
+        {
+          "question": "What does a numismatist collect?",
+          "answer": "Coins"
+        },
+        {
+          "question": "What is the place where money is manufactured called?",
+          "answer": "A mint"
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "description": "Time to get the Bunsen burner out.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which two elements on the periodic table contain the letter X?",
+          "answer": "Oxygen and Xenon"
+        },
+        {
+          "question": "What work of scientific literature by Charles Darwin explores the theory of evolution by natural selection?",
+          "answer": "On the Origin of Species"
+        },
+        {
+          "question": "Which atmospheric layer is closest to the Earth's surface?",
+          "answer": "Troposphere"
+        },
+        {
+          "question": "At what temperature are Fahrenheit and Celsius equal to each other?",
+          "answer": "Minus 40"
+        },
+        {
+          "question": "Name the planets in our solar system in order from the sun.",
+          "answer": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune"
+        }
+      ]
+    },
+    {
+      "name": "Film Quotes",
+      "description": "Quickfire time. Can you name the film based on the following famous quote?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "I love the smell of napalm in the morning.",
+          "answer": "Apocalypse Now (1979)"
+        },
+        {
+          "question": "Get busy living or get busy dying.",
+          "answer": "The Shawshank Redemption (1994)"
+        },
+        {
+          "question": "I wish I knew how to quit you.",
+          "answer": "Brokeback Mountain (2005)"
+        },
+        {
+          "question": "I'll have what she's having.",
+          "answer": "When Harry Met Sally (1989)"
+        },
+        {
+          "question": "Florals? For spring? Groundbreaking.",
+          "answer": "The Devil Wears Prada (2006)"
+        }
+      ]
+    }
+  ]
+}

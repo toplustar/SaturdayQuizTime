@@ -1,0 +1,169 @@
+{
+  "id": "90s-bands",
+  "title": "90s Bands",
+  "description": "With the news of Oasis getting back together, we thought we’d take a trip back to the 1990s when bands, not solo artists, ruled the world.",
+  "categories": [
+    {
+      "name": "Don’t Look Back in Anger",
+      "description": "Let’s forget about dial-up internet and the Y2K bug and remember the music.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In 1994, Oasis had their first public blow-up. At the end of an awful set in Los Angeles, Liam Gallagher smacked brother Noel on the head with what instrument?",
+          "answer": "A tambourine"
+        },
+        {
+          "question": "Idiot Nation is the name of which rock band’s official fan club?",
+          "answer": "Green Day"
+        },
+        {
+          "question": "Which hit 90s song sampled a 1965 orchestral version of a Rolling Stones song, resulting in the band relinquishing all royalties and songwriting credits to Mick Jagger and Keith Richards?",
+          "answer": "Bittersweet Symphony (The Verve - In 2019 the rights were handed back to The Verve’s Richard Ashcroft)"
+        },
+        {
+          "question": "Kim Gordon was the vocalist and bass guitarist of which 90s band - Bikini Kill, Sonic Youth or Elastica?",
+          "answer": "Sonic Youth"
+        },
+        {
+          "question": "Name the “Big Four” grunge bands that came out of Seattle in the 1990s.",
+          "answer": "Nirvana, Pearl Jam, Alice in Chains and Soundgarden"
+        }
+      ]
+    },
+    {
+      "name": "Name that Band",
+      "description": "We’ll give you a bit of history. You tell us the name of the band.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Hailing from Tulsa, Oklahoma, this 90s band of brothers have sold over 16 million records. You may have seen a photo of them recently on a meme t-shirt with the word “Nirvana” underneath.",
+          "answer": "Hanson"
+        },
+        {
+          "question": "Formed in Brisbane in 1993 by core members Quan Yeamans and Ben Ely, their name was an appropriate moniker to describe their mashup of rock, punk, and electro sounds.",
+          "answer": "Regurgitator"
+        },
+        {
+          "question": "This band’s name might make you think they’re no good but this outfit led by Shirley Manson’s distinctive deep voice blazed their way to consistent critical acclaim and seven Grammy nominations.",
+          "answer": "Garbage"
+        },
+        {
+          "question": "This holy British girl group known for the hit “Never Ever” share their name with an Australian drama series.",
+          "answer": "All Saints"
+        },
+        {
+          "question": "This punk trio was formed in California in 1992. The number in their name was added later due to potential legal action. Fans speculate that it represents the number of times Al Pacino says the F word in the film _Scarface_.",
+          "answer": "Blink-182"
+        }
+      ]
+    },
+    {
+      "name": "Iconic Albums",
+      "description": " We’ll give you three songs from a 90s album; you tell us the name of the album.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Paranoid Android, Exit Music (for a film), Karma Police (1997)",
+          "answer": "OK Computer (Radiohead)"
+        },
+        {
+          "question": "The Day You Come, Passenger, Don’t Wanna Be Left Out (1998)",
+          "answer": "Internationalist (Powderfinger)"
+        },
+        {
+          "question": "Fall At Your Feet, It’s Only Natural, Weather With You (1991)",
+          "answer": "Woodface (Crowded House)"
+        },
+        {
+          "question": "Pretty Fly (for a White Guy), The Kids Aren’t Alright, Why Don’t You Get a Job (1998)",
+          "answer": "Americana (The Offspring)"
+        },
+        {
+          "question": "Only Shallow, When You Sleep, Sometimes (1991)",
+          "answer": "Loveless (My Bloody Valentine)"
+        }
+      ]
+    },
+    {
+      "name": "Boys & Girls",
+      "description": "You didn’t need to play an instrument to be in a successful band back in the 90s.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Which group won more Grammy Awards - Destiny’s Child or TLC?",
+          "answer": "TLC (4)"
+        },
+        {
+          "question": "The unprecedented hype and success of The Sprice Girls’ debut album ‘Spice’ led to comparisons with The Beatles and the press labelling the hysteria as what phenomenon?",
+          "answer": "Spicemania"
+        },
+        {
+          "question": "Which R&B group originally went by the name Unique Attraction?",
+          "answer": "Boyz II Men"
+        },
+        {
+          "question": "Which two members of the Backstreet Boys are cousins?",
+          "answer": "Brian Littrell and Kevin Richardson"
+        },
+        {
+          "question": "Name the two 90s boy bands that would later spawn the solo careers of Justin Timberlake and Robbie Williams.",
+          "answer": "*NSYNC (Justin Timberlake) and Take That (Robbie Williams) "
+        }
+      ]
+    },
+    {
+      "name": "The Next Line",
+      "description": "Can you name the next line of these 90s songs?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Load up on guns, bring your friends\nIt's fun to lose and to pretend\nShe's over-bored and self-assured\n…",
+          "answer": "Oh no, I know a dirty word\n\n(Nirvana - Smells Like Teen Spirit)"
+        },
+        {
+          "question": "You and me, we used to be together\nEvery day together, always\nI really feel that I'm losin' my best friend\n…",
+          "answer": "I can't believe this could be the end\n\n(No Doubt - Don’t Speak)"
+        },
+        {
+          "question": "Psychic spies from China try to steal your mind's elation\nAnd little girls from Sweden dream of silver screen quotation\n…",
+          "answer": "And if you want these kind of dreams it's Californication\n\n(Red Hot Chili Peppers - Californication)"
+        },
+        {
+          "question": "It's twelve o'clock, and it's a wonderful day\nI know you hate me, but I'll ask anyway\nWon't you come with me to a place in a little town?\n…",
+          "answer": "The only way to get there's to go straight down\n\n(Silverchair - Tomorrow)"
+        },
+        {
+          "question": "She came from Greece, she had a thirst for knowledge\nShe studied sculpture at St. Martin's college\nThat's where I\nCaught her eye\nShe told me that her Dad was loaded\n…",
+          "answer": "I said \"In that case I'll have rum and coca-cola.”\n\n(Pulp - Common People)"
+        }
+      ]
+    },
+    {
+      "name": "Frontpeople",
+      "description": "Can you name the 90s band that these singers were the frontman/frontwoman of?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Damon Albarn",
+          "answer": "Blur (and Gorillaz)"
+        },
+        {
+          "question": "Courtney Love",
+          "answer": "Hole"
+        },
+        {
+          "question": "Billy Corgan",
+          "answer": "The Smashing Pumpkins"
+        },
+        {
+          "question": "Dolores O’Riordan",
+          "answer": "The Cranberries"
+        },
+        {
+          "question": "Jay Whalley",
+          "answer": "Frenzal Rhomb"
+        }
+      ]
+    }
+  ]
+}

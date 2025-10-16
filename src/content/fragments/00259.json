@@ -1,0 +1,46 @@
+{
+  "id": "00259",
+  "start_sequence": [
+    4, 22, 15, 9, 24, 17, 19, 11, 23, 13, 6, 2, 5, 16, 3, 10, 8, 12, 14, 21, 18,
+    25, 1, 7, 20
+  ],
+  "theme": "It Ain’t Easy Being Green",
+  "entries": [
+    "brunswick",
+    "bottle",
+    "kelly",
+    "emerald",
+    "british racing",
+    "mint",
+    "sage",
+    "lime",
+    "jade"
+  ],
+  "tiles": [
+    "br",
+    "un",
+    "sw",
+    "ick",
+    "bo",
+    "le",
+    "kel",
+    "tt",
+    "ly",
+    "em",
+    "era",
+    "ld",
+    "bri",
+    "tis",
+    "hra",
+    "ci",
+    "ng",
+    "mi",
+    "nt",
+    "sa",
+    "ge",
+    "li",
+    "me",
+    "ja",
+    "de"
+  ]
+}

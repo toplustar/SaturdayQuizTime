@@ -1,0 +1,27 @@
+---
+// TODO: should probably not import things from statistics
+import TopCard from "~/lib/statistics/components/partials/top_card.astro";
+import ShareInviteLink from "./share_invite_link.vue";
+import { link } from "astro-typed-links/link";
+
+interface Props {
+  share_key: string;
+}
+
+const { share_key } = Astro.props;
+
+const url =
+  Astro.url.origin +
+  link("/leaderboards/join/", {
+    searchParams: new URLSearchParams({ share_key }),
+  });
+---
+
+<TopCard title="Invite friends">
+  <p class="mb-3">
+    Or not friends. When you add them, they’ll be able to see their scores on
+    your leaderboards, and vice versa. Only people you’ve added can see your
+    scores.
+  </p>
+  <ShareInviteLink {url} client:load />
+</TopCard>

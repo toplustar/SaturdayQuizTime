@@ -1,0 +1,169 @@
+{
+  "id": "2024-pop-culture",
+  "title": "2024 Pop Culture",
+  "description": "We look back on some of the best moments of 2024 in entertainment.\n\nWe’re sorry, sport is not included.",
+  "categories": [
+    {
+      "name": "Winners & Grinners",
+      "description": "100% of the time they win all the time.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which Australian artist took out both Album of the Year and Best Solo Artist at the 2024 ARIA Awards?",
+          "answer": "Troye Sivan"
+        },
+        {
+          "question": "Sharing their name with a Pixar character, whose performance of the song \"The Code\" won the 2024 Eurovision Song Contest for Switzerland?",
+          "answer": "Nemo"
+        },
+        {
+          "question": "Developed by Team Asobi and announced as 2024’s Game of the Year, Astro Bot is a platform game published for which specific console?",
+          "answer": "PlayStation 5/PS5"
+        },
+        {
+          "question": "Following six astronauts over 24 hours on a space station, what is the title of the 2024 Booker Prize-winning novel by Samantha Harvey?",
+          "answer": "Orbital"
+        },
+        {
+          "question": "Match these three Australian reality TV stars; Nat Thaipun, Mercedes Knox and Feras Basal, to the shows they won in 2024; Survivor, Love Island and MasterChef.",
+          "answer": "Nat Thaipun: MasterChef\nFeras Basal: Survivor\nMercedes Knox: Love Island"
+        }
+      ]
+    },
+    {
+      "name": "Merged Movies",
+      "description": "Hollywood may have not only saved money, but these films may have also been bigger hits. Can you name the two 2024 films we’ve merged into a single plot for each question?\n\nWe’ll give you the initials for the film titles, but we’ve left out any numbers used in sequel names.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "A retired meteorologist and reckless social-media superstar are forced to re-enter the Colosseum after the powerful emperors of Rome conquer their home.\n\n(T + G)",
+          "answer": "Twisters and Gladiator II"
+        },
+        {
+          "question": "Tech billionaire Slater King invites a cocktail server to join him and his friends for a dream vacation on a deserted island where they build relationships with the native animals and develop a parental bond with an orphaned gosling.\n\n(BT + TWR)",
+          "answer": "Blink Twice and The Wild Robot"
+        },
+        {
+          "question": "In a dystopian future America, a team of military-embedded journalists rap in their native Irish, leading a movement to save their mother tongue.\n\n(CW + K)",
+          "answer": "Civil War and Kneecap"
+        },
+        {
+          "question": "A fading celebrity takes a black-market drug that temporarily turns her into a teenager. As she tries to adapt to puberty, her old emotions try to accept the possibility of being replaced.\n\n(TS + IO)",
+          "answer": "The Substance and Inside Out 2"
+        },
+        {
+          "question": "A sex worker from Brooklyn gets her chance at a Cinderella story when she meets and marries a variant of Wolverine. Together, they save the universe from extinction.\n\n(A + D&W)",
+          "answer": "Anora and Deadpool & Wolverine"
+        }
+      ]
+    },
+    {
+      "name": "Flops & Failures",
+      "description": "Look, they all gave it a crack, but sometimes it just doesn’t work out.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "When arrested for driving while intoxicated in June, singer Justin Timberlake was reported to say, “This is going to ruin the *what*”?",
+          "answer": "Tour"
+        },
+        {
+          "question": "In what city was the unlicensed Willy Wonka Experience that went viral in February for all the wrong reasons?",
+          "answer": "Glasgow"
+        },
+        {
+          "question": "What was the name of Katy Perry’s July single, for which she received criticism and generally negative reviews?",
+          "answer": "Woman's World"
+        },
+        {
+          "question": "Which actor known for _Waterworld_ and _Field of Dreams_ sank millions of his own money to make _Horizon: An American Saga_ before it flopped at the box office?",
+          "answer": "Kevin Costner"
+        },
+        {
+          "question": "Which luxury company’s 30-second rebrand ad debuting on November 19 received criticism for not showing their product and for looking more like a “haute couture fashion shoot on the lunar surface drenched in LSD”?",
+          "answer": "Jaguar"
+        }
+      ]
+    },
+    {
+      "name": "Song Sums",
+      "description": "We've got some calculations for you to do. Can you name the 2024 song from the following sums?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Quote from the film _The Sixth Sense_\n+ dissing Drake\n= ?",
+          "answer": "Not Like Us\n\n(Kendrick Lamar)"
+        },
+        {
+          "question": "Closeted woman\n+ making excuses\n+ parting wish\n= ?",
+          "answer": "Good Luck, Babe!\n\n(Chappell Roan)"
+        },
+        {
+          "question": "Double shot of whiskey\n+ party downtown\n+ violin solo in chorus\n= ?",
+          "answer": "A Bar Song (Tipsy)\n\n(Shaboozey)"
+        },
+        {
+          "question": "Hoedown\n+ parking a lexus\n- Texas\n= ?",
+          "answer": "TEXAS HOLD ‘EM\n\n(Beyonce)"
+        },
+        {
+          "question": "The “magic word”\nx 3\n= ?",
+          "answer": "Please Please Please\n\n(Sabrina Carpenter)"
+        }
+      ]
+    },
+    {
+      "name": "Memes & Moments",
+      "description": "Let’s take a trip down meme-ory lane.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Off the back of her newfound fame, Haliey Welch, aka Hawk Tuah Girl, launched a podcast with what title?",
+          "answer": "Talk Tuah"
+        },
+        {
+          "question": "Finish the lyrics of this viral song by TikToker @girl_on_couch: ‘I’m looking for a man in finance, trust fund…’",
+          "answer": "6’ 5”, blue eyes"
+        },
+        {
+          "question": "What type of animal is viral sensation Moo Deng?",
+          "answer": "Pygmy Hippopotamus"
+        },
+        {
+          "question": "According to journalist Tracy Gilchrist, people were “holding space” for the lyrics of what song?",
+          "answer": "Defying Gravity (from Wicked)"
+        },
+        {
+          "question": "Jeremy Allen White, Josh O’Connor, and Barry Keoghan were just some of the men dubbed the Hot *what* Boyfriends online in 2024?",
+          "answer": "Rodent"
+        }
+      ]
+    },
+    {
+      "name": "What’s In An Episode Name",
+      "description": "Can you name the television show that aired or streamed in 2024 based on the names of its episodes?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Just for Laughs\nThe Roast of Deborah Vance\nPar for the Course\n\n(Stan/HBO Max)",
+          "answer": "Hacks"
+        },
+        {
+          "question": "Servants of Two Masters\nLadies of the Willow World\nCrimson Sky\n\n(Disney+/Hulu)",
+          "answer": "Shogun"
+        },
+        {
+          "question": "A Hard Man To Find\nLa Dolce Vita\nNarcissus\n\n(Netflix)",
+          "answer": "Ripley"
+        },
+        {
+          "question": "A Shiksa Walks Into a Temple\nThe Ick\nWAGS\n\n(Netflix)",
+          "answer": "Nobody Wants This"
+        },
+        {
+          "question": "Identity Theft\nA Stranger Comes to Town\nPenny for Your Thoughts\n\n(Apple TV+)",
+          "answer": "Slow Horses"
+        }
+      ]
+    }
+  ]
+}

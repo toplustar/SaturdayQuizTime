@@ -1,0 +1,36 @@
+{
+  "id": "00276",
+  "movies": [
+    {
+      "title": "The Mummy",
+      "year": 1999
+    },
+    {
+      "title": "The Whale",
+      "year": 2022
+    },
+    {
+      "title": "The Grand Budapest Hotel",
+      "year": 2014
+    },
+    {
+      "title": "The Prince of Egypt",
+      "year": 1998
+    }
+  ],
+  "tiles": [
+    "Plague of Locusts",
+    "Librarian",
+    "Released In 1999",
+    "Brendan Fraser",
+    "Hong Chau",
+    "Released in 2022",
+    "Best Makeup/Hair Oscar",
+    "Elaborate Baked Goods",
+    "Set In Fictional Country",
+    "Ralph Fiennes",
+    "Bible Story Adaptation",
+    "Animated"
+  ],
+  "start_sequence": "b-cd-ab-a-bc-c-d-a-b-c-d-da"
+}

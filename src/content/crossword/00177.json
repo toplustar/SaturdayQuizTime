@@ -1,0 +1,71 @@
+{
+  "id": "00177",
+  "copyright": "2023",
+  "solution": [
+    ["O", "H", "N", "O", "#", "T", "R", "A", "M"],
+    ["W", "O", "O", "P", "#", "W", "O", "O", "P"],
+    ["N", "O", "T", "E", "B", "O", "O", "K", "S"],
+    ["S", "P", "I", "N", "O", "F", "F", "#", "#"],
+    ["#", "#", "#", "E", "G", "O", "#", "#", "#"],
+    ["#", "#", "S", "N", "A", "R", "L", "A", "T"],
+    ["L", "O", "U", "D", "N", "O", "I", "S", "E"],
+    ["A", "C", "N", "E", "#", "N", "A", "M", "E"],
+    ["P", "T", "S", "D", "#", "E", "R", "R", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8],
+    [9, 0, 0, 0, "#", 10, 0, 0, 0],
+    [11, 0, 0, 0, 12, 0, 0, 0, 0],
+    [13, 0, 0, 0, 0, 0, 0, "#", "#"],
+    ["#", "#", "#", 14, 0, 0, "#", "#", "#"],
+    ["#", "#", 15, 0, 0, 0, 16, 17, 18],
+    [19, 20, 0, 0, 0, 0, 0, 0, 0],
+    [21, 0, 0, 0, "#", 22, 0, 0, 0],
+    [23, 0, 0, 0, "#", 24, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Out in the Sticks",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Fesses (up)"],
+      [2, "Goal, for The Opals"],
+      [3, "Response when wrongfully accused (3,1)"],
+      [4, "Questions you just can't say no to? (4,5)"],
+      [5, "Happy hour offering, perhaps (3,3,3)"],
+      [6, "Fiddler's domain"],
+      [7, "Often said with a thumbs up"],
+      [8, "Ppl. in the People's House"],
+      [12, "*Upper Middle ___*, comedy series starring Annie Maynard"],
+      [15, "Gold Coast AFL players"],
+      [16, "When doubled, a 1997 Jim Carrey film"],
+      [17, "Spine-tingling acronym"],
+      [18, "Spaces for driving?"],
+      [19, "Stopwatch function"],
+      [20, "Month after Sep"]
+    ],
+    "Across": [
+      [1, "\"This isn't good\" (2,2)"],
+      [5, "Melbourne icon"],
+      [9, "With 10-Across, out in the sticks"],
+      [10, "See 9-Across"],
+      [11, "Jotters"],
+      [13, "Angel or Frasier (4-3)"],
+      [14, "It can be fed or crushed"],
+      [15, "Threaten, canine-style (5,2)"],
+      [19, "It can cause tinnitus (4,5)"],
+      [21, "Proactiv target"],
+      [22, "\"Horse with no ___\", song by folk rock band America"],
+      [23, "Condition that can be worsened by triggers, for short"],
+      [24, "Pours juice into a bowl of cereal, say"]
+    ]
+  }
+}

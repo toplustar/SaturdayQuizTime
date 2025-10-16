@@ -1,0 +1,141 @@
+{
+  "id": "00254",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "It's Time To Vote",
+      "color": "green",
+      "description": "The power is yours.",
+      "questions": [
+        {
+          "question": "The campaign slogan “Vote for Pedro” is from what 2004 cult film?",
+          "answer": "Napoleon Dynamite"
+        },
+        {
+          "question": "Mark Carney led his party to victory this week in which country’s federal election?",
+          "answer": "Canada"
+        },
+        {
+          "question": "Cardinals are no longer eligible to vote for the next Pope in a papal conclave once they reach what age?",
+          "answer": "80 years old"
+        },
+        {
+          "question": "A rare advantage in *Australian Survivor*, an 'Ultimate Vote' grants its holder the sole vote at tribal council, provided everyone else does what?",
+          "answer": "Votes against them"
+        },
+        {
+          "question": "In each round of the Eurovision Song Contest, individual countries are able to give a maximum of how many points to a single entry?",
+          "answer": "12 (Douze!)"
+        }
+      ]
+    },
+    {
+      "name": "Sausages",
+      "color": "olive",
+      "description": "Asking the meaty questions.",
+      "questions": [
+        {
+          "question": "According to a controversial 2018 suggestion made by Bunnings to community groups hosting a sausage sizzle, should onions go under the sausage or on top?",
+          "answer": "Under"
+        },
+        {
+          "question": "The word “Wiener” in the original German means “from/in the style of” which city?",
+          "answer": "Vienna"
+        },
+        {
+          "question": "A sausage dog named Valerie was recently rescued after more than 500 days of running wild on which Australian island?",
+          "answer": "Kangaroo Island"
+        },
+        {
+          "question": "How many hot dogs (with buns) were consumed in a 10-minute period by the winner of the men's 2024 Nathan’s Famous Hot Dog Eating Contest: 36, 45, or 58?",
+          "answer": "58"
+        },
+        {
+          "question": "Signifying a modern man in touch with his emotions, what does the late 20th-century colloquial acronym SNAG stand for?",
+          "answer": "Sensitive New Age Guy"
+        }
+      ]
+    },
+    {
+      "name": "Seats Me!",
+      "color": "blue",
+      "description": "Name these things you can sit on or in. To help, we’ll give you the letter it starts with.",
+      "questions": [
+        {
+          "question": "A traditional Japanese mattress that can be rolled or folded into a sofa. (F)",
+          "answer": "Futon"
+        },
+        {
+          "question": "A brand of recliner containing two hyphens. (L)",
+          "answer": "La-Z-Boy"
+        },
+        {
+          "question": "A long bench in a church. (P)",
+          "answer": "Pew"
+        },
+        {
+          "question": "A seat seen in automobiles with a rounded or moulded back, to hold one person. (B)",
+          "answer": "Bucket"
+        },
+        {
+          "question": "A secondary seat for a passenger behind the driver on a motorcycle (also the term for the passenger who rides on it). (P)",
+          "answer": "Pillion"
+        }
+      ]
+    },
+    {
+      "name": "Trumpeters",
+      "color": "gold",
+      "description": "No spam. Just people who play the trumpet.",
+      "questions": [
+        {
+          "question": "Complete the title of Miles Davis’ 1959 masterpiece album with a colour: *Kind of _____*?",
+          "answer": "Blue"
+        },
+        {
+          "question": "Aussie cricketer Jason Gillespie was given what nickname in honour of a legendary jazz trumpeter, whose surname he shares? ",
+          "answer": "Dizzy"
+        },
+        {
+          "question": "Celebrated Australian trumpeter James Morrison made his international debut aged 16 at which major jazz festival in California?",
+          "answer": "Monterey"
+        },
+        {
+          "question": "Harry James Angus, former trumpet player for Melbourne band The Cat Empire, wrote the theme song for which AFL team?",
+          "answer": "Greater Western Sydney Giants"
+        },
+        {
+          "question": "Which late actor’s final film role was as a troubled trumpet player in the 2020 film *Ma Rainey’s Black Bottom?*",
+          "answer": "Chadwick Boseman"
+        }
+      ]
+    },
+    {
+      "name": "2PP (Two Picture Preferred)",
+      "color": "pink",
+      "description": "We give you two very similar movies released the same year; you tell us which had a higher worldwide box office (according to Box Office Mojo).",
+      "questions": [
+        {
+          "question": "*A Bug’s Life* or *Antz* (1998)?",
+          "answer": "A Bug’s Life ($363.3 million to Antz’ $171.8 million)"
+        },
+        {
+          "question": "*Deep Impact* or *Armageddon* (1998)?",
+          "answer": "Armageddon ($553.7 million to Deep Impact’s $349.5 million)"
+        },
+        {
+          "question": "*Con Air* or *Air Force One* (1997)?",
+          "answer": "Air Force One ($315.2 million to Con Air’s $224 million)"
+        },
+        {
+          "question": "*Mirror Mirror* or *Snow White and the Huntsman* (2012)?",
+          "answer": "Snow White and the Huntsman ($396.6 million to Mirror Mirror’s $183 million)"
+        },
+        {
+          "question": "*The Equalizer* or *John Wick* (2014)?",
+          "answer": "The Equalizer ($192.3 million to John Wick’s $86.1 million)"
+        }
+      ]
+    }
+  ]
+}

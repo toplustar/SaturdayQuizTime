@@ -1,0 +1,42 @@
+---
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+
+const features = await getCollection("homepage-features");
+---
+
+<div
+  class="relative z-10 rounded-t-3xl bg-theme-purple px-4 py-12 text-utility-black lg:rounded-t-[3rem] lg:pb-0"
+>
+  <h2 class="text-center font-heading text-4xl lg:text-6xl">
+    The best way to start the weekend
+  </h2>
+  <ul class="mt-10 grid gap-4 lg:grid-cols-3">
+    {
+      features.map((feature) => (
+        <li class="rounded-3xl bg-background p-4 text-foreground lg:rounded-b-none lg:pb-24">
+          <div class="overflow-hidden rounded-2xl">
+            <Image
+              class="dark:hidden"
+              src={feature.data.cover.light}
+              alt={feature.data.cover.alt}
+            />
+            <Image
+              class="hidden dark:block"
+              src={feature.data.cover.dark}
+              alt={feature.data.cover.alt}
+            />
+          </div>
+          <div class="mt-4 px-4 text-center">
+            <h3 class="text-balance font-heading text-2xl lg:text-4xl">
+              {feature.data.title}
+            </h3>
+            <p class="lg:leading-1 mt-2.5 text-base leading-[0.9] lg:text-lg">
+              {feature.data.subheading}
+            </p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</div>

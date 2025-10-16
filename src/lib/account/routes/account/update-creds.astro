@@ -1,0 +1,21 @@
+---
+import AuthForm from "~/lib/auth/components/auth_form.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+
+protected_route(Astro, ["premium", "trial"]);
+---
+
+<Layout title="Update your phone number">
+  <main class="py-16">
+    <div class="p-2 sm:mx-auto sm:w-full sm:max-w-md sm:p-0">
+      <AuthForm
+        mode="update_creds"
+        default_tab={Astro.url.searchParams.get("type") === "email"
+          ? "email"
+          : "phone"}
+        client:load
+      />
+    </div>
+  </main>
+</Layout>

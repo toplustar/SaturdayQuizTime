@@ -1,0 +1,45 @@
+{
+  "id": "00266",
+  "start_sequence": [
+    23, 8, 24, 3, 17, 1, 18, 16, 7, 15, 9, 2, 14, 25, 19, 22, 11, 10, 21, 12,
+    13, 5, 20, 6, 4
+  ],
+  "theme": "Big Units",
+  "entries": [
+    "gallon",
+    "terabyte",
+    "nautical mile",
+    "megahertz",
+    "parsec",
+    "tonne",
+    "hectare",
+    "mole"
+  ],
+  "tiles": [
+    "ga",
+    "ll",
+    "on",
+    "te",
+    "ra",
+    "by",
+    "te",
+    "nau",
+    "tic",
+    "alm",
+    "ile",
+    "me",
+    "ga",
+    "he",
+    "rtz",
+    "pa",
+    "rs",
+    "ec",
+    "ton",
+    "ne",
+    "he",
+    "ct",
+    "are",
+    "mo",
+    "le"
+  ]
+}

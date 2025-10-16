@@ -1,0 +1,36 @@
+{
+  "id": "00268",
+  "movies": [
+    {
+      "title": "Slumdog Millionaire",
+      "year": 2008
+    },
+    {
+      "title": "The Running Man",
+      "year": 1987
+    },
+    {
+      "title": "The Matrix",
+      "year": 1999
+    },
+    {
+      "title": "Trainspotting",
+      "year": 1996
+    }
+  ],
+  "tiles": [
+    "Danny Boyle",
+    "Set in India",
+    "Freida Pinto",
+    "Game Show",
+    "Arnold Schwarzenegger",
+    "Released in 1980s",
+    "Dystopia",
+    "Hugo Weaving",
+    "Red pill",
+    "Released in 1990s",
+    "Edinburgh",
+    "Ewan McGregor"
+  ],
+  "start_sequence": "b-c-a-bc-d-c-da-d-ab-b-a-cd"
+}

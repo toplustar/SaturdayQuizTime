@@ -1,0 +1,141 @@
+{
+  "id": "00181",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Leaks",
+      "color": "red",
+      "description": "Let’s spill the tea.",
+      "questions": [
+        {
+          "question": "Rockstar Games were forced to publish the trailer for what long-awaited video game instalment after it was leaked online?",
+          "answer": "Grand Theft Auto 6 (GTA VI)"
+        },
+        {
+          "question": "What country lends its name to over 11 million leaked documents that were published in April 2016?",
+          "answer": "Panama (The Panama Papers)"
+        },
+        {
+          "question": "What country granted WikiLeaks founder Julian Assange asylum in 2012?",
+          "answer": "Ecuador"
+        },
+        {
+          "question": "The first case to involve an artist suing a file sharing company, what metal band sued Napster after a demo of their song “I Disappear” was leaked?",
+          "answer": "Metallica"
+        },
+        {
+          "question": "Coined by Tom Clancy, a “canary trap” is a method for exposing an information leak by doing what?",
+          "answer": "By giving different versions to several suspects and seeing which version gets leaked."
+        }
+      ]
+    },
+    {
+      "name": "What’s Cooking?",
+      "color": "olive",
+      "description": "It’s time to preheat this quiz to 180 degrees celsius.",
+      "questions": [
+        {
+          "question": "Canadian chef and internet personality Matty Matheson ironically portrays handyman Neil Fak on what television show?",
+          "answer": "The Bear"
+        },
+        {
+          "question": "Sous vide is a method of cooking in which food is placed in what?",
+          "answer": "A plastic bag/pouch (submerged in water)"
+        },
+        {
+          "question": "What popular brand of hot sauce was first produced in the 1940s in a town in Thailand?",
+          "answer": "Sriracha"
+        },
+        {
+          "question": "Commonly seen on food packaging labels, what do the initials GMO stand for?",
+          "answer": "Genetically modified organism"
+        },
+        {
+          "question": "A small variety of what vegetable becomes a gherkin after it’s been pickled?",
+          "answer": "Cucumber"
+        }
+      ]
+    },
+    {
+      "name": "Words in Countries",
+      "color": "blue",
+      "description": "Given the set of clues, can you name the countries and the words contained within them?",
+      "questions": [
+        {
+          "question": "Remove the first letter from a country in Europe to get a feeling of physical suffering.",
+          "answer": "Spain → Pain"
+        },
+        {
+          "question": "Remove the last letter from a country in Asia to get a body part found on the head.",
+          "answer": "China → Chin"
+        },
+        {
+          "question": "Remove the first letter from a country in Africa to get the mononymous name of an Irish singer.",
+          "answer": "Kenya → Enya"
+        },
+        {
+          "question": "Remove the last letter from a country in South America to get a word that can mean “for each”.",
+          "answer": "Peru → Per"
+        },
+        {
+          "question": "Remove the first letter from a country in Europe to get Alice Spring’s location relative to any capital city on Australia’s mainland.",
+          "answer": "Finland → Inland"
+        }
+      ]
+    },
+    {
+      "name": "Give Me Some Space",
+      "color": "purple",
+      "description": "Get your spacesuits on, we’re leaving Earth.",
+      "questions": [
+        {
+          "question": "Which is larger, the width of Australia or the diameter of the Moon?",
+          "answer": "Width of Australia (approx. 4,000km vs 3,400km)"
+        },
+        {
+          "question": "Conscious of using too much water, astronauts don’t do laundry in space – what happens to dirty clothes instead?",
+          "answer": "They are ejected and burn up on re-entry to Earth’s atmosphere"
+        },
+        {
+          "question": "Ahead of her 1983 space flight, NASA suggested sending astronaut Sally Ride with 100 what in her kit for the week-long trip?",
+          "answer": "Tampons"
+        },
+        {
+          "question": "In March 1781, what was the first planet discovered with the use of a telescope?",
+          "answer": "Uranus"
+        },
+        {
+          "question": "In 1979 debris from the abandoned space station Skylab fell from orbit and dropped into which ocean?",
+          "answer": "The Indian Ocean"
+        }
+      ]
+    },
+    {
+      "name": "So Good They Married Thrice",
+      "color": "pink",
+      "description": "Can you name the celebrities from the three people they’ve married?",
+      "questions": [
+        {
+          "question": "Jonny Lee Miller, Billy Bob Thornton, Brad Pitt",
+          "answer": "Angelina Jolie"
+        },
+        {
+          "question": "Mimi Rogers, Nicole Kidman, Katie Holmes",
+          "answer": "Tom Cruise"
+        },
+        {
+          "question": "Ryan Reynolds, Romain Dauriac, Colin Jost",
+          "answer": "Scarlett Johansson"
+        },
+        {
+          "question": "Alana Collins, Rachel Hunter, Penny Lancaster",
+          "answer": "Rod Stewart"
+        },
+        {
+          "question": "James Dougherty, Joe DiMaggio, Arthur Miller",
+          "answer": "Marilyn Monroe"
+        }
+      ]
+    }
+  ]
+}

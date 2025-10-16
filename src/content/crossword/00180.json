@@ -1,0 +1,45 @@
+{
+  "id": "00180",
+  "copyright": "© 2023",
+  "solution": [
+    ["B", "F", "F", "S", "#"],
+    ["L", "E", "A", "P", "S"],
+    ["U", "L", "U", "R", "U"],
+    ["E", "L", "L", "E", "N"],
+    ["S", "A", "T", "E", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#"],
+    [5, 0, 0, 0, 6],
+    [7, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0],
+    [9, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Landmarks",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 5,
+    "height": 5
+  },
+  "clues": {
+    "Down": [
+      [1, "AFL team nickname that's also a music genre"],
+      [2, "Bloke"],
+      [3, "Crack in the Earth's crust"],
+      [4, "Shopping binge"],
+      [6, "The Star Wars planet Tatooine has two of them"]
+    ],
+    "Across": [
+      [1, "Close pals, for short"],
+      [5, "\"___ And Bounds\", Paul Kelly song"],
+      [7, "Landmark that's sacred to the local Anangu people"],
+      [8, "Actress Pompeo or Burstyn"],
+      [9, "Fills"]
+    ]
+  }
+}

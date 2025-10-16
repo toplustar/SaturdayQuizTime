@@ -1,0 +1,22 @@
+---
+import { login_path } from "~/lib/auth/usecases/login_path";
+---
+
+<div
+  class="mx-4 flex items-center justify-center rounded-3xl bg-foreground px-4 py-28 text-center text-background"
+>
+  <div>
+    <h2 class="m-0 font-heading text-4xl">
+      Sign in to continue with premium access
+    </h2>
+    <p class="mt-2 text-balance text-lg">
+      You are currently signed out of your premium account.
+    </p>
+    <a
+      href={login_path(Astro.url)}
+      class="button button-primary-inverted mx-auto mt-4 inline-block text-lg"
+    >
+      Sign back in to premium
+    </a>
+  </div>
+</div>

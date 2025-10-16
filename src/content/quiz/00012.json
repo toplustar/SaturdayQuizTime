@@ -1,0 +1,142 @@
+{
+  "id": "00012",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Famous People",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What is the name of Joe Biden's running mate in the 2020 US Presidential Election?",
+          "answer": "Kamala Harris"
+        },
+        {
+          "question": "Which real life person was known by the nickname Scarface?",
+          "answer": "Al Capone"
+        },
+        {
+          "question": "Who was the first person to win an Academy Award for portraying an Academy Award winner?",
+          "answer": "Cate Blanchett (portraying Katharine Hepburn in The Aviator)"
+        },
+        {
+          "question": "Name one of the two people featured on the Australian ten-dollar note",
+          "answer": "Banjo Patterson or Mary Gilmore"
+        },
+        {
+          "question": "Which Australian actor delivered a formal, televised apology to Aboriginal people in 2000 when the then-Prime Minister wouldn't?",
+          "answer": "John Howard"
+        }
+      ],
+      "description": "Featuring some people you may know and some people you may not know.\n"
+    },
+    {
+      "name": "Languages",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "*Cerveza* means beer in which language?",
+          "answer": "Spanish"
+        },
+        {
+          "question": "Where does English rank in the world's top languages spoken by number of native speakers?",
+          "answer": "3rd (1st - Mandarin, 2nd - Spanish)"
+        },
+        {
+          "question": "Polish and Slovene are examples of languages from what language family?",
+          "answer": "Slavic"
+        },
+        {
+          "question": "In Auslan, what letter is represented by placing one fist on top of your other fist?",
+          "answer": "G"
+        },
+        {
+          "question": "From which language do the words algebra, sugar, and zero originate?",
+          "answer": "Arabic"
+        }
+      ],
+      "description": "Polyglots, this is your time to shine.\n"
+    },
+    {
+      "name": "Sport & Games",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Which card game is played by four players in two competing partnerships, with partners sitting opposite each other around a table and includes the formats *Rubber* and *Duplicate*?",
+          "answer": "Bridge"
+        },
+        {
+          "question": "Name one of the two Australian women who have most recently won a world surfing title",
+          "answer": "Stephanie Gilmore or Tyler Wright"
+        },
+        {
+          "question": "In what game might you say “Do you want to trade a resource card? I'll give you lumber for grain.”?",
+          "answer": "Settlers of Catan"
+        },
+        {
+          "question": "Which athlete is credited with saying “You miss 100% of the shots you don't take.”?",
+          "answer": "Wayne Gretzky"
+        },
+        {
+          "question": "What are the names of the three female suspects in the original version of Cluedo?",
+          "answer": "Mrs. White, Miss Scarlet and Mrs. Peacock"
+        }
+      ],
+      "description": "The category that pleases both sports and non-sports fans is back.\n"
+    },
+    {
+      "name": "Rivalries",
+      "color": "red",
+      "questions": [
+        {
+          "question": "*The Battle of Britpop* was a chart battle contested between which two bands?",
+          "answer": "Oasis and Blur"
+        },
+        {
+          "question": "What are the names of the rival gangs featured in the musical West Side Story?",
+          "answer": "The Jets and The Sharks"
+        },
+        {
+          "question": "Which two companies were founded by brothers Rudolf and Adolf Dassler, after a feud following World War II ended with them going their separate ways?",
+          "answer": "Adidas and Puma"
+        },
+        {
+          "question": "The decades long rivalry between which two queens ended with a beheading at Fotheringhay Castle in 1587?",
+          "answer": "Queen Elizabeth I and Mary Queen of Scots"
+        },
+        {
+          "question": "Which wordless comic strip published in Mad magazine, featured two rival agents involved in stereotypical and comical espionage activities?",
+          "answer": "Spy vs Spy"
+        }
+      ],
+      "description": "Bringing out the best and worst in people since the dawn of time."
+    },
+    {
+      "name": "Home Sweet Home ",
+      "description": "Quickfire time: Can you name the country based on the residence of the President / Prime Minister?\t",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The Blue House",
+          "answer": "South Korea"
+        },
+        {
+          "question": "The Lodge",
+          "answer": "Australia"
+        },
+        {
+          "question": "Quirinal Palace",
+          "answer": "Italy"
+        },
+        {
+          "question": "24 Sussex Drive",
+          "answer": "Canada"
+        },
+        {
+          "question": "The Hofburg",
+          "answer": "Austria"
+        }
+      ],
+      "guest": "Guest category from Sam, fiancé of Liam, father of Nigel, lord of the Cocktail"
+    }
+  ]
+}

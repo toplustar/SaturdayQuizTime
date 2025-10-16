@@ -1,0 +1,141 @@
+{
+  "id": "00150",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Fashion",
+      "description": "This category is already out of style.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In fashion, what do Anna Wintour, Dua Lipa, Michaela Coel, Penélope Cruz, and Roger Federer have in common?",
+          "answer": "They were all co-chairs at the 2023 Met Gala"
+        },
+        {
+          "question": "Juicy Couture is best known for what luxury staple in the 2000s?",
+          "answer": " Velour tracksuits"
+        },
+        {
+          "question": "What French fashion designer created the futuristic costumes for the 1997 film The Fifth Element?",
+          "answer": "Jean Paul Gaultier"
+        },
+        {
+          "question": "Diane von Fürstenberg is known for her designs of what kind of dress?",
+          "answer": "Wrap dress"
+        },
+        {
+          "question": "What colour is the stitching on Doc Martens boots?",
+          "answer": "Yellow"
+        }
+      ]
+    },
+    {
+      "name": "Species",
+      "description": "We had millions to choose from. ",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What is the world’s largest land carnivore?",
+          "answer": "The Polar Bear"
+        },
+        {
+          "question": "What species was relocated from Melbourne’s Royal Botanical Gardens to nearby Yarra Bend Park in 2003?",
+          "answer": "Flying fox (Grey-headed flying fox)"
+        },
+        {
+          "question": "In Charles Darwin’s work “On the Origin of Species”, Darwin introduced the scientific theory that populations evolve through what process?",
+          "answer": "Natural selection (Theory of evolution or Darwinism)"
+        },
+        {
+          "question": "What common pet was first domesticated in the Andes Mountains region of South America?",
+          "answer": "Guinea Pig"
+        },
+        {
+          "question": "Male Superb Fairywren birds have what colour head and cheeks?",
+          "answer": "Blue"
+        }
+      ]
+    },
+    {
+      "name": "Statistics",
+      "description": "You can believe anything if it’s in a pie chart.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In basketball, a triple-double is most commonly achieved when a player has double-digit figures in what three categories?",
+          "answer": "Points, assists and rebounds"
+        },
+        {
+          "question": "What word represents the value that occurs most frequently in a given data set - mean, median or mode?",
+          "answer": "Mode"
+        },
+        {
+          "question": "What statistic published quarterly by the Australian Bureau of Statistics measures household inflation?",
+          "answer": "Consumer Price Index (CPI)"
+        },
+        {
+          "question": "As of May 2023, what song with over 3.5 billion plays is the most streamed song on Spotify?",
+          "answer": "Blinding Lights (The Weeknd)"
+        },
+        {
+          "question": "Name one of the two countries with a population of over 1 million that have a lower population density than Australia.",
+          "answer": "Namibia or Mongolia"
+        }
+      ]
+    },
+    {
+      "name": "Emotions",
+      "description": "These questions will get you right in the feels.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "According to the idiom, what colour would you associate with envy?",
+          "answer": "Green"
+        },
+        {
+          "question": "In the 2015 Pixar film Inside Out, the main character is named for what emotion? ",
+          "answer": "Joy"
+        },
+        {
+          "question": "Which of the following bands are recognised as a significant act in the emo music genre - Bullet for My Valentine, My Bloody Valentine or My Chemical Romance?",
+          "answer": "My Chemical Romance"
+        },
+        {
+          "question": "What chemical released in the brain affects pleasure, reward and motivation?",
+          "answer": "Dopamine"
+        },
+        {
+          "question": "What feeling does the Danish word hygge (pronounced hue-gah) loosely translate to?",
+          "answer": "Cosiness and warmth"
+        }
+      ]
+    },
+    {
+      "name": "Acronyms",
+      "description": "Can you name what the letter in each acronym stands for? ",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "B in SCUBA",
+          "answer": "Breathing (self-contained underwater breathing apparatus)"
+        },
+        {
+          "question": "R in CD-ROM",
+          "answer": "Read (compact disc read-only memory)"
+        },
+        {
+          "question": "L in LASER",
+          "answer": "Light (light amplification by stimulated emission of radiation)"
+        },
+        {
+          "question": "T in ATM",
+          "answer": "Teller (automated teller machine)"
+        },
+        {
+          "question": "P in JPEG",
+          "answer": "Photographic (Joint Photographic Experts Group)"
+        }
+      ]
+    }
+  ]
+}

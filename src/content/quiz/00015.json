@@ -1,0 +1,141 @@
+{
+  "id": "00015",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Cars",
+      "color": "red",
+      "description": "Good cars get you from Point A to Point B. Great cars just get you into trouble.",
+      "questions": [
+        {
+          "question": "What is both the name of a Jeep model and a brand of jeans?",
+          "answer": "Wrangler"
+        },
+        {
+          "question": "What car did O.J. Simpson famously drive during a 1994 chase with the LAPD?",
+          "answer": "Ford Bronco"
+        },
+        {
+          "question": "Which car logo features a raging bull?",
+          "answer": "Lamborghini"
+        },
+        {
+          "question": "The first speeding ticket was issued in 1896. How fast was the driver in question going - 8mph, 12mph or 15 mph?",
+          "answer": "8mph (the limit was 2mph)"
+        },
+        {
+          "question": "Which car was the highest selling in Australia in 2019 with 47,759 new units sold?",
+          "answer": "Toyota Hilux"
+        }
+      ]
+    },
+    {
+      "name": "Politics",
+      "description": "The world of politics has been pretty quiet recently so hopefully this will refresh your memory.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Abraham Lincoln was the first US President representing which American political party?",
+          "answer": "The Republican Party"
+        },
+        {
+          "question": "How many African countries currently have females serving as Prime Minster or President?",
+          "answer": "2 (Sahle-Work Zewde, President of Ethiopia and Rose Christiane Ossouka Raponda, Prime Minister of Gabon)"
+        },
+        {
+          "question": "Before entering politics Vladimir Putin was a colonel of which organisation?",
+          "answer": "The KGB"
+        },
+        {
+          "question": "Neville Bonner became the first Indigenous Australian to sit in the Australian Parliament in which decade?",
+          "answer": "1970s (1971)"
+        },
+        {
+          "question": "What term (named after a Renaissance diplomat and writer) is used to describe someone who is cunning, scheming, and unscrupulous, especially in politics?",
+          "answer": "Machiavellian"
+        }
+      ]
+    },
+    {
+      "name": "Cartoons",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which food gave cartoon character Popeye superhuman strength when he consumed it?",
+          "answer": "Spinach"
+        },
+        {
+          "question": "Which weekly magazine featuring journalism and fiction writing is also known for its humorous single panel cartoons?",
+          "answer": "The New Yorker"
+        },
+        {
+          "question": "In South Park, Randy Marsh has held many jobs but is most well-known for what occupation?",
+          "answer": "Geologist"
+        },
+        {
+          "question": "To assist in catching the Road Runner, Wile E Coyote purchases most of his gadgets and traps from what fictional company?",
+          "answer": "Acme"
+        },
+        {
+          "question": "Based on data from over 600 Simpsons episodes, which character after Homer, Marge, Bart and Lisa have spoken the most number of lines?",
+          "answer": "Mr. Burns"
+        }
+      ],
+      "description": "The only problem with cartoons is that they lack depth."
+    },
+    {
+      "name": "Food & Drink",
+      "color": "gold",
+      "description": "This classic category is back, everyone needs to eat and drink so should see high participation numbers with this one.",
+      "questions": [
+        {
+          "question": "What dish's Catalán name means 'frying pan' in English?",
+          "answer": "Paella"
+        },
+        {
+          "question": "What does the very hungry caterpillar eat first?",
+          "answer": "Red apple"
+        },
+        {
+          "question": "What drink does 50 Cent say we'll sip like it's your birthday in the song In Da Club?",
+          "answer": "Bacardi"
+        },
+        {
+          "question": "What chocolate bar was named after its inventor's family horse?",
+          "answer": "Snickers"
+        },
+        {
+          "question": "Earl Grey tea is blended with oil extracted from what fruit?",
+          "answer": "Bergamot Orange"
+        }
+      ]
+    },
+    {
+      "name": "Founders",
+      "description": "Quickfire time: can you name the company from its founders?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Larry Page and Sergey Brin",
+          "answer": "Google"
+        },
+        {
+          "question": "Sara Blakely",
+          "answer": "Spanx"
+        },
+        {
+          "question": "Phil Knight and Bill Bowerman",
+          "answer": "Nike"
+        },
+        {
+          "question": "Janine Allis",
+          "answer": "Boost Juice"
+        },
+        {
+          "question": "Ben Cohen and Jerry Greenfield",
+          "answer": "Ben & Jerry's"
+        }
+      ]
+    }
+  ]
+}

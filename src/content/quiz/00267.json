@@ -1,0 +1,141 @@
+{
+  "id": "00267",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Extra Extra",
+      "description": "Some questions about the very recent past – aka The News.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which singer-songwriter had the highest-voted song by a solo artist in triple j and Double J’s Hottest 100 of Australian Songs on July 26?",
+          "answer": "Missy Higgins (with “Scar” at #4)"
+        },
+        {
+          "question": "A recent viral photo depicted what trendy collectible toy among tributes left on the grave of anticapitalist philosopher Karl Marx?",
+          "answer": "A Labubu"
+        },
+        {
+          "question": "280 citizens from which low-lying Pacific nation were selected from a ballot drawn on 25 July and given the chance to permanently migrate to Australia as climate refugees?",
+          "answer": "Tuvalu"
+        },
+        {
+          "question": "Last weekend, the Tour de France was won by Slovenian star Tadej Pogačar, who has now claimed the overall victory in the race  how many times?",
+          "answer": "4"
+        },
+        {
+          "question": "The fourth Fantastic Four film in 20 years landed in cinemas last week. Name two of the three stars who have played Johnny Storm aka the Human Torch in a live-action Marvel film since 2005.",
+          "answer": "Two of: Chris Evans (2005, 2007, and 2024); Michael B. Jordan (2015); and Joseph Quinn (2025)"
+        }
+      ]
+    },
+    {
+      "name": "Who’s This Clown?",
+      "description": "The first week of August is International Clown Week. You have been warned.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which late actor played pioneering clown doctor Patch Adams in a commercially successful but critically panned 1998 biopic?",
+          "answer": "Robin Williams"
+        },
+        {
+          "question": "Clownfish have a symbiotic relationship with what kind of tentacled creature?",
+          "answer": "Sea anemones"
+        },
+        {
+          "question": "The face-painted fans of goth rap duo Insane Clown Posse are known by what nickname: the Bozo Army, the Juggalos, or the Hooligans?",
+          "answer": "Juggalos (Juggalettes for women)"
+        },
+        {
+          "question": "Which Shakespearean protagonist, upon finding the skull of his father’s dead court jester, delivers a monologue that begins “Alas, poor Yorick”?",
+          "answer": "Hamlet"
+        },
+        {
+          "question": "To the nearest 10, how many people (not necessarily clowns) set a Guinness World Record for cramming into a small car (a classic Mini) in 2014?",
+          "answer": "30 (To be exact, 27)"
+        }
+      ]
+    },
+    {
+      "name": "Open Inventory",
+      "description": "In which video game title or series will you find these useful items?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "With good timing, the Triple Green Shell can brutally knock out your competition in this bestselling racing series.",
+          "answer": "Mario Kart "
+        },
+        {
+          "question": "Throw an Ender Pearl in this mega-pixelated mega-hit game and you’ll teleport to wherever it lands.",
+          "answer": "Minecraft"
+        },
+        {
+          "question": "In this 26-year-old franchise beloved for its pop-punk and ska soundtracks, every level has a Secret Tape to find.",
+          "answer": "Tony Hawk’s Pro Skater"
+        },
+        {
+          "question": "Caps from old bottles of Nuka-Cola act as currency in these post-apocalyptic open-world games (and now TV show).",
+          "answer": "Fallout"
+        },
+        {
+          "question": "In recent instalments of this iconic series, players exploring the open world might eat a Hylian Shroom raw for a health boost or cook it in dozens of recipes.",
+          "answer": "The Legend of Zelda"
+        }
+      ]
+    },
+    {
+      "name": "All Yellow",
+      "description": "Get a natural glow.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Playing a key role in the first *Jurassic Park* film, what typically deep-yellow gemstone is made of fossilised tree resin?",
+          "answer": "Amber"
+        },
+        {
+          "question": "Canaries were habitually taken down mine shafts as an early warning system for what hazard?",
+          "answer": "Carbon monoxide and other gas leaks (Some mines kept special devices called canary resuscitators onsite to help their little pals out after they fainted)"
+        },
+        {
+          "question": "Which spice, the world's most expensive by weight, shares its name with the yellow-orange hue it creates in food and textiles?",
+          "answer": "Saffron"
+        },
+        {
+          "question": "What is the two-letter chemical symbol for gold?",
+          "answer": "Au"
+        },
+        {
+          "question": "What term starting with P refers to a horse bred to have a white-blonde mane and tail and a golden or pale yellow coat?",
+          "answer": "Palomino"
+        }
+      ]
+    },
+    {
+      "name": "What’s Missing?",
+      "description": "Can you name the item or person that is missing in each set?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Animals featured on circulating Australian coins:\nEchidna, platypus, kangaroo, emu...",
+          "answer": "Lyrebird (on the 10c coin)"
+        },
+        {
+          "question": "Train stations in the original UK version of Monopoly:\nKing's Cross, Marylebone, Fenchurch St...",
+          "answer": "Liverpool St."
+        },
+        {
+          "question": "Main ingredients used to make beer:\nWater, hops, yeast...",
+          "answer": "Malt / Malted Grains (most commonly barley)"
+        },
+        {
+          "question": "Instruments in a traditional string quartet:\nViolins, cello...",
+          "answer": "Viola "
+        },
+        {
+          "question": "US Presidents on Mount Rushmore:\nAbraham Lincoln, George Washington, Thomas Jefferson...",
+          "answer": "Theodore Roosevelt"
+        }
+      ]
+    }
+  ]
+}

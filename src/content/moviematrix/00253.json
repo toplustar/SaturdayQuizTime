@@ -1,0 +1,36 @@
+{
+  "id": "00253",
+  "start_sequence": "a-c-ab-c-b-da-b-d-bc-cd-a-d",
+  "movies": [
+    {
+      "title": "Encanto",
+      "year": 2021
+    },
+    {
+      "title": "Les Miserables",
+      "year": 2012
+    },
+    {
+      "title": "L.A. Confidential",
+      "year": 1997
+    },
+    {
+      "title": "The Motorcycle Diaries",
+      "year": 2004
+    }
+  ],
+  "tiles": [
+    "Set in South America",
+    "Magical House",
+    "Animated ",
+    "Musical",
+    "Anne Hathaway",
+    "Set in 19th Century",
+    "Russell Crowe ",
+    "Guy Pearce",
+    "LAPD",
+    "Set in 1950s",
+    "Road trip",
+    "Che Guevara"
+  ]
+}

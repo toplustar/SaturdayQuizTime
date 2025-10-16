@@ -1,0 +1,141 @@
+{
+  "id": "00054",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Birthdays",
+      "description": "It's our 1st birthday! Today marks one year since our first quiz was sent out.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Marilyn Monroe famously sang Happy Birthday, Mr. President to what US president?",
+          "answer": "John F. Kennedy"
+        },
+        {
+          "question": "What is a Golden Birthday?",
+          "answer": "A birthday that takes place when you reach the age that corresponds to the day you were born on"
+        },
+        {
+          "question": "Members of which Christian denomination don't celebrate birthdays?",
+          "answer": "Jehovah's Witnesses"
+        },
+        {
+          "question": "What is commonly accepted as the birthstone for the month of July?",
+          "answer": "Ruby"
+        },
+        {
+          "question": "Dol or doljanchi is a tradition that celebrates the first birthday of a baby in what culture?",
+          "answer": "Korean"
+        }
+      ]
+    },
+    {
+      "name": "First Peoples",
+      "description": "Celebrating National NAIDOC week.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What is the theme of this year's 2021 NAIDOC week?",
+          "answer": "Heal Country!"
+        },
+        {
+          "question": "According to the 2016 census, how many people live on the Torres Strait Islands - 4514, 5237 or 5894?",
+          "answer": "4514"
+        },
+        {
+          "question": "Meanjin is the First Nations place name for what capital city?",
+          "answer": "Brisbane"
+        },
+        {
+          "question": "Nova Maree Peris was the first Indigenous Australian to win an Olympic gold medal competing in what sport?",
+          "answer": "Field hockey"
+        },
+        {
+          "question": "Preacher, author and inventor David Unaipon is commemorated on what Australian bank note?",
+          "answer": "$50"
+        }
+      ]
+    },
+    {
+      "name": "Popstars",
+      "description": "This category goes out to Cheryl who wanted more Britney and less physics.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "King of Pop is a 2008 compilation album of songs by what artist?",
+          "answer": "Michael Jackson"
+        },
+        {
+          "question": "Britney Spears made her feature film debut in what 2002 film?",
+          "answer": "Crossroads"
+        },
+        {
+          "question": "Drivers License, Deja Vu and Good 4 U are 2021 singles by what singer?",
+          "answer": "Olivia Rodrigo"
+        },
+        {
+          "question": "How many times has Jessica Mauboy performed at Eurovision?",
+          "answer": "Twice (in 2014 as an interval act and in 2018 as a contestant)"
+        },
+        {
+          "question": "Ricky Martin got his start singing in what Puerto-Rican boy band?",
+          "answer": "Menudo"
+        }
+      ]
+    },
+    {
+      "name": "Out to Sea",
+      "description": "Nothing beats the good old dockside.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What does the common ship prefix H.M.S. stand for?",
+          "answer": "His or Her Majesty's Ship / Service"
+        },
+        {
+          "question": "Including the U.S.A how many countries have won the The America's Cup?",
+          "answer": "4 - U.S.A, Australia, New Zealand and Switzerland"
+        },
+        {
+          "question": "What is the name of the fictional submarine belonging to Captain Nemo featured in Twenty Thousand Leagues Under the Sea?",
+          "answer": "Nautilus"
+        },
+        {
+          "question": "In which city would you find the biggest port in the world based on cargo throughput?",
+          "answer": "Shanghai, China"
+        },
+        {
+          "question": "What is the traditional English name for the flags flown to identify a pirate ship?",
+          "answer": "Jolly Roger"
+        }
+      ]
+    },
+    {
+      "name": "Sequels",
+      "description": "Quickfire time. Can you name the movie sequel based on the name of the first film?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The Fast & The Furious",
+          "answer": "2 Fast 2 Furious"
+        },
+        {
+          "question": "Batman Begins",
+          "answer": "The Dark Knight"
+        },
+        {
+          "question": "Before Sunrise",
+          "answer": "Before Sunset"
+        },
+        {
+          "question": "Rise of the Planet of the Apes",
+          "answer": "Dawn of the Planet of the Apes"
+        },
+        {
+          "question": "Magic Mike",
+          "answer": "Magic Mike XXL"
+        }
+      ]
+    }
+  ]
+}

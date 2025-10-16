@@ -1,0 +1,169 @@
+{
+  "id": "rom-coms",
+  "title": "Rom Coms",
+  "description": "Love breaks free. Love expands to new territories. Painfully, perhaps even dangerously. Love, uh, finds a way.",
+  "categories": [
+    {
+      "name": "The Originals",
+      "color": "beige",
+      "description": "Humans. Making fun of love since the dawn of time.",
+      "questions": [
+        {
+          "question": "Which big cat species is the titular Baby in the 1938 film *Bringing Up Baby* starring Katharine Hepburn and Cary Grant?",
+          "answer": "Leopard"
+        },
+        {
+          "question": "Which Shakespearean romantic comedy begins with a shipwreck on the coast of Illyria?",
+          "answer": "Twelfth Night"
+        },
+        {
+          "question": "Audrey Hepburn won her only acting Academy Award for her role opposite Gregory Peck in which 1953 film?",
+          "answer": "Roman Holiday"
+        },
+        {
+          "question": "“A Trivial Comedy for Serious People” is the subtitle for which 1895 Oscar Wilde play?",
+          "answer": "The Importance of Being Earnest"
+        },
+        {
+          "question": "What 1778 play by Pierre Beaumarchais was later turned into an opera by Wolfgang Amadeus Mozart?",
+          "answer": "The Marriage of Figaro"
+        }
+      ]
+    },
+    {
+      "name": "Meet Cutes",
+      "color": "purple",
+      "description": "We’ll describe how two actors meet for the first time on screen. You tell us the name of the movie.",
+      "questions": [
+        {
+          "question": "Jennifer Lopez gets her heel stuck in a manhole cover as a large rubbish bin rolls down the hill straight towards her. At the last minute, Matthew McConaughey pushes her out of the way.\n\n(2001)",
+          "answer": "The Wedding Planner"
+        },
+        {
+          "question": "Eddie Murphy breaks off his arranged marriage and moves to Queens, New York City, where he works at a McDonald’s knock-off called McDowell’s and introduces himself to Shari Headley when offering to take out her garbage.\n\n(1988)",
+          "answer": "Coming to America"
+        },
+        {
+          "question": "While Christmas shopping at Bloomingdale’s, John Cusack and Kate Beckinsale both reach for the same pair of black cashmere gloves and argue about who gets to keep them.\n\n(2001)",
+          "answer": "Serendipity "
+        },
+        {
+          "question": "Will Smith spots Eva Mendes across a bar, and on his way to talk to her, a pushy man tries to hit on her, leading her to politely reject him. Will Smith pretends to be her boyfriend to end the interaction.\n\n(2005)",
+          "answer": "Hitch "
+        },
+        {
+          "question": "After eloping with a fortune-seeking pilot, Claudette Colbert boards a Greyhound bus to escape her father’s wrath and is forced to share a seat with fellow passenger Clark Gable.\n\n(1934)",
+          "answer": "It Happened One Night"
+        }
+      ]
+    },
+    {
+      "name": "The Golden Age",
+      "color": "gold",
+      "description": "From the 1990s to the late 2000s, before Marvel stole all the A-listers.",
+      "questions": [
+        {
+          "question": "In *How Stella Got Her Groove Back*, the titular Stella travels to which tropical location?",
+          "answer": "Jamaica (Montego Bay)"
+        },
+        {
+          "question": "Known for her meticulously designed sets, who wrote and directed *Something’s Gotta Give*, *The Holiday*, and *It’s Complicated*?",
+          "answer": "Nancy Meyers"
+        },
+        {
+          "question": "In a letter written to Tom Hanks’ Sam after he appears on a radio show, where and when does Meg Ryan’s Annie suggest to meet?",
+          "answer": "On top of the Empire State Building on Valentine's Day"
+        },
+        {
+          "question": "In *Four Weddings and a Funeral*, which well known British person does Kristin Scott Thomas’ Fiona end up with? ",
+          "answer": "King Charles (then Prince Charles)"
+        },
+        {
+          "question": "In *How To Lose A Guy In 10 Days*, what kind of plant does Kate Hudson’s Andie Anderson give Matthew McConaughey’s Benjamin Barry to symbolise their love? ",
+          "answer": "A fern "
+        }
+      ]
+    },
+    {
+      "name": "Love Lines",
+      "color": "red",
+      "description": "Which films feature these declarations of love?",
+      "questions": [
+        {
+          "question": "“I came here tonight because when you realise you want to spend the rest of your life with somebody, you want the rest of your life to start as soon as possible.”\n\n(1989)",
+          "answer": "When Harry Met Sally"
+        },
+        {
+          "question": "“But mostly I hate the way I don't hate you. Not even close, not even a little bit, not even at all.”\n\n(1999)",
+          "answer": "10 Things I Hate About You"
+        },
+        {
+          "question": "“Don't forget… I'm also just a girl, standing in front of a boy, asking him to love her.”\n\n(1999)",
+          "answer": "Notting Hill "
+        },
+        {
+          "question": "“What I'm trying to say, very inarticulately, is that, um, in fact, perhaps despite appearances, I like you, very much. Just as you are.”\n\n(2001)",
+          "answer": "Bridget Jones’s Diary "
+        },
+        {
+          "question": "“I wanted it to be you. I wanted it to be you so badly.”\n\n(1998)",
+          "answer": "You’ve Got Mail"
+        }
+      ]
+    },
+    {
+      "name": "Revival Years",
+      "color": "olive",
+      "description": "After a dry spell, the streaming era has seen the rom-com come back into favour.",
+      "questions": [
+        {
+          "question": "*Crazy Rich Asians* takes place predominantly in which Asian city?",
+          "answer": "Singapore"
+        },
+        {
+          "question": "Which Natasha Bedingfield song features prominently in *Anyone But You*, starring Sydney Sweeney and Glen Powell?",
+          "answer": "Unwritten"
+        },
+        {
+          "question": "Partly co-written by Ali Wong and Randall Park, what 2019 film did Wong call their version of *When Harry Met Sally?* ",
+          "answer": "Always Be My Maybe"
+        },
+        {
+          "question": "Taylor Zakhar Perez and Nicholas Galitzine play love interests in what 2023 film based on a novel with the same name?",
+          "answer": "Red, White & Royal Blue"
+        },
+        {
+          "question": "Based on their real-life relationship, which Pakistani-American stand-up comedian co-wrote the 2017 film _The Big Sick_ with his wife?",
+          "answer": "Kumail Nanjiani (Married to Emily V. Gordon)"
+        }
+      ]
+    },
+    {
+      "name": "Love Interests",
+      "color": "pink",
+      "description": "Can you name the title of the film from its leading love-interest stars?",
+      "questions": [
+        {
+          "question": "Nia Vardalos + John Corbett\n\n(2002)",
+          "answer": "My Big Fat Greek Wedding"
+        },
+        {
+          "question": "Billy Eichner + Luke Macfarlane\n\n(2022)",
+          "answer": "Bros"
+        },
+        {
+          "question": "Sandra Bullock + Ryan Reynolds \n\n(2009)",
+          "answer": "The Proposal "
+        },
+        {
+          "question": "Drew Barrymore + Adam Sandler\n\n(1998)",
+          "answer": "The Wedding Singer"
+        },
+        {
+          "question": "Cher + Nicolas Cage\n\n(1987)",
+          "answer": "Moonstruck"
+        }
+      ]
+    }
+  ]
+}

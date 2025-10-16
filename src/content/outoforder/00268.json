@@ -1,0 +1,46 @@
+{
+  "id": "00268",
+  "axis": {
+    "top": "More Pieces in a Standard Set",
+    "bottom": "Fewer Pieces in a Standard Set"
+  },
+  "startingOrder": [2, 1, 5, 6, 7, 3, 4],
+  "items": [
+    {
+      "position": 4,
+      "name": "Chess pieces",
+      "value": "32"
+    },
+    {
+      "position": 7,
+      "name": "Yahtzee dice",
+      "value": "5"
+    },
+    {
+      "position": 5,
+      "name": "Dominoes",
+      "value": "28"
+    },
+    {
+      "position": 1,
+      "name": "Mahjong Tiles",
+      "value": "144"
+    },
+    {
+      "position": 3,
+      "name": "Playing Cards",
+      "value": "52 (plus jokers)"
+    },
+    {
+      "position": 6,
+      "name": "Snooker balls",
+      "value": "22"
+    },
+    {
+      "position": 2,
+      "name": "Tarot Cards (Rider-Waite format)",
+      "value": "78"
+    }
+  ],
+  "disclaimer": "Not counting the board, if applicable."
+}

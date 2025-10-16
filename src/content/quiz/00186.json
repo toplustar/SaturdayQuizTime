@@ -1,0 +1,141 @@
+{
+  "id": "00186",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "History Repeats",
+      "color": "gold",
+      "description": "We’ve seen this before.",
+      "questions": [
+        {
+          "question": "How many sets of father-son U.S. presidents have there been?",
+          "answer": "2 (John Adams & John Quincy Adams; George HW Bush & George W Bush)"
+        },
+        {
+          "question": "What pandemic swept the world roughly 100 years before the 2020 COVID pandemic?",
+          "answer": "Influenza (Spanish flu)"
+        },
+        {
+          "question": "Napoleon and Hitler both famously invaded but failed to conquer what country?",
+          "answer": "Russia (USSR)"
+        },
+        {
+          "question": "What two wives of Henry VIII were accused of adultery and beheaded?",
+          "answer": "Anne Boleyn and Catherine Howard"
+        },
+        {
+          "question": "Tsutomu Yamaguchi is famous for being the only known survivor of what two events?",
+          "answer": "The bombings of Hiroshima and Nagasaki"
+        }
+      ]
+    },
+    {
+      "name": "Y though?",
+      "color": "beige",
+      "description": "Sometimes, you just have to ask yourself why.",
+      "questions": [
+        {
+          "question": "Both starting with the letter Y and originating in Chinese philosophy, what are the two complementary forces thought to maintain harmony in the universe?",
+          "answer": "Yin and yang"
+        },
+        {
+          "question": "Also the name of a Major League Baseball team, what word represents the letter Y in the NATO alphabet?",
+          "answer": "Yankee"
+        },
+        {
+          "question": "Name three of the five African countries with the letter Y in its name.",
+          "answer": "Egypt, Ivory Coast, Kenya, Libya or Seychelles"
+        },
+        {
+          "question": "In French, which two-word phrase is used to pronounce the name of the letter ‘Y’?",
+          "answer": "\"ee grec” (i grec, meaning “Greek I”)"
+        },
+        {
+          "question": "The chemical elements of Yttrium and Ytterbium are both named after a city in which European country?",
+          "answer": "Sweden"
+        }
+      ]
+    },
+    {
+      "name": "What’s in a Lyric? ",
+      "color": "pink",
+      "description": "For the lyrical geniuses out there.",
+      "questions": [
+        {
+          "question": "In The Rolling Stones’ song Paint It Black, what colour is the door?",
+          "answer": "Red"
+        },
+        {
+          "question": "What song, whose title is featured in the lyrics of Queen’s Bohemian Rhapsody, knocked Bohemian Rhapsody from the number one spot on the U.K. singles chart in 1976?",
+          "answer": "Mamma Mia (ABBA)"
+        },
+        {
+          "question": "In Natalie Imbruglia’s hit song Torn, what does she describe as being torn? (Apart from herself)",
+          "answer": "The perfect sky"
+        },
+        {
+          "question": "In the song Teenage Dirtbag by Wheatus, frontman Brendon B. Brown asks the subject to listen to what band with them?",
+          "answer": "Iron Maiden"
+        },
+        {
+          "question": "Name at at least two of the four houses mentioned in the opening lines of Tina Turner’s Nutbush City Limits.",
+          "answer": "Church house, gin house, school house or outhouse"
+        }
+      ]
+    },
+    {
+      "name": "Novel Ts",
+      "color": "purple",
+      "description": "All answers are books and start with the letter T.",
+      "questions": [
+        {
+          "question": "What is the name of the second book in J.R.R. Tolkien's Lord of the Rings trilogy?",
+          "answer": "The Two Towers"
+        },
+        {
+          "question": "50 Shades of Gray started out as fan fiction of what 2005 Young Adult novel?",
+          "answer": "Twilight (Stephenie Meyer)"
+        },
+        {
+          "question": "Go Set a Watchman is the 2015 sequel to what 1960 American classic novel?",
+          "answer": "To Kill a Mockingbird (Harper Lee)"
+        },
+        {
+          "question": "Matt Damon plays the title character in the 1999 movie adaptation of what 1955 psychological thriller written by Patricia Highsmith?",
+          "answer": "The Talented Mr Ripley"
+        },
+        {
+          "question": "The nameless narrator of what HG Wells novel finds himself in the year 802701?",
+          "answer": "The Time Machine"
+        }
+      ]
+    },
+    {
+      "name": "City by Films",
+      "color": "red",
+      "description": "We’ll give you three films. Can you name the city they’re all set in?",
+      "questions": [
+        {
+          "question": "Scarface (1983), Ace Ventura: Pet Detective (1994), Moonlight (2016)",
+          "answer": "Miami, USA"
+        },
+        {
+          "question": "Two Hands (1999), Looking for Alibrandi (2000), Mission: Impossible 2 (2000)",
+          "answer": "Sydney, Australia"
+        },
+        {
+          "question": "Goodbye Lenin (2003), The Bourne Supremacy (2004), Atomic Blonde (2017)",
+          "answer": "Berlin, Germany"
+        },
+        {
+          "question": "The Blues Brothers (1980), High Fidelity (2000), Judas and the Black Messiah (2021)",
+          "answer": "Chicago, USA"
+        },
+        {
+          "question": "Summertime (1955), Casanova (2005), The Tourist (2010)",
+          "answer": "Venice, Italy"
+        }
+      ]
+    }
+  ]
+}

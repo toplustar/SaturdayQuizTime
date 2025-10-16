@@ -1,0 +1,141 @@
+{
+  "id": "00065",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Demons vs Bulldogs",
+      "description": "The dog is in the details.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What fictional character has been portrayed in live-action films by Ron Pearlman and David Harbour?",
+          "answer": "Hellboy"
+        },
+        {
+          "question": "Which 20th century leader had the nickname British Bulldog?",
+          "answer": "Winston Churchill"
+        },
+        {
+          "question": "In what trilogy of fantasy novels do characters including Lyra Belacqua, Marisa Coulter and Lord Asriel have daemons—a visible version of the soul that takes on an animal form?",
+          "answer": "His Dark Materials (Philip Pullman)"
+        },
+        {
+          "question": "What dog group do bulldogs belong to - Toy, Gundogs or Non-sporting?",
+          "answer": "Non-sporting"
+        },
+        {
+          "question": "Associated with the planet Venus, what name has been absorbed into Christianity as a name for the devil?",
+          "answer": "Lucifer"
+        }
+      ]
+    },
+    {
+      "name": "All Things Grand",
+      "description": "We had to include one question on the footy.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The Grand Canyon is located in which U.S. state?",
+          "answer": "Arizona"
+        },
+        {
+          "question": "What key feature differentiates a grand piano from an upright piano?",
+          "answer": "Strings are strung horizontally as opposed to vertically"
+        },
+        {
+          "question": "The Grand Tour is a television series that was conceived in the wake of the departure of hosts from what British show?",
+          "answer": "Top Gear"
+        },
+        {
+          "question": "The Grand Canal in China starts in Beijing in the north and ends in what city in the south?",
+          "answer": "Hangzhou"
+        },
+        {
+          "question": "Name the coaches and captains of the teams competing in the 2021 AFL Grand Final",
+          "answer": "Simon Goodwin and Max Gawn (Melbourne), Luke Beveridge and Marcus Bontempelli (Western Bulldogs)"
+        }
+      ]
+    },
+    {
+      "name": "Kings & Queens",
+      "color": "purple",
+      "description": "A round for us peasants.",
+      "questions": [
+        {
+          "question": "Who was the first undisputed Queen regnant to rule England after the Norman conquest?",
+          "answer": "Mary I / Mary Tudor (Bloody Mary)"
+        },
+        {
+          "question": "Which tennis star won the \"Battle of the Sexes\" tennis match against Bobby Riggs?",
+          "answer": "Billie Jean King"
+        },
+        {
+          "question": "In what decade was the last Holden Kingswood produced?",
+          "answer": "1980s"
+        },
+        {
+          "question": "What was Martin Luther King Jr.'s job in addition to being a leader in the American civil rights movement?",
+          "answer": "Pastor / Baptist minister"
+        },
+        {
+          "question": "In the 2013 film Frozen, Princess Elsa becomes the queen of what kingdom?",
+          "answer": "Arendelle"
+        }
+      ]
+    },
+    {
+      "name": "Earthquakes",
+      "description": "Shaking things up a bit here.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which town in Victoria was the epicentre of the earthquake that occured on the 22nd September 2021?",
+          "answer": "Mansfield"
+        },
+        {
+          "question": "What is the name given to the tectonic boundary between the Pacific Plate and the North American Plate?",
+          "answer": "San Andreas Fault"
+        },
+        {
+          "question": "A person who studies earthquakes is known as a what?",
+          "answer": "Seismologist"
+        },
+        {
+          "question": "The 1960 Valdivia earthquake was the most powerful earthquake ever recorded, reaching what magnitude - 8.5, 9.5 or 10.5?",
+          "answer": "9.5"
+        },
+        {
+          "question": "What is considered the authoritative magnitude scale for ranking earthquakes by size?",
+          "answer": "Moment magnitude scale"
+        }
+      ]
+    },
+    {
+      "name": "Top Hits",
+      "description": "Quickfire time. Can you name the artist based on their top streamed songs on Spotify?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Someone Like You and Rolling in the Deep",
+          "answer": "Adele"
+        },
+        {
+          "question": "The Less I Know The Better and Feels Like We Only Go Backwards",
+          "answer": "Tame Impala"
+        },
+        {
+          "question": "Work It and Get Ur Freak On",
+          "answer": "Missy Elliot"
+        },
+        {
+          "question": "Psycho Killer and This Must Be The Place",
+          "answer": "Talking Heads"
+        },
+        {
+          "question": "Wouldn't It Be Nice and Good Vibrations",
+          "answer": "The Beach Boys"
+        }
+      ]
+    }
+  ]
+}

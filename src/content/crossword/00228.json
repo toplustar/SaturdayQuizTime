@@ -1,0 +1,58 @@
+{
+  "id": "00228",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "#", "L", "I", "A", "M"],
+    ["#", "#", "P", "E", "T", "R", "A"],
+    ["#", "C", "O", "O", "B", "E", "R"],
+    ["I", "R", "L", "#", "A", "S", "K"],
+    ["M", "I", "L", "A", "N", "O", "#"],
+    ["A", "M", "E", "N", "D", "#", "#"],
+    ["C", "E", "N", "A", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4],
+    ["#", "#", 5, 0, 0, 0, 0],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, "#", 8, 0, 0],
+    [9, 0, 0, 10, 0, 0, "#"],
+    [11, 0, 0, 0, 0, "#", "#"],
+    [12, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "NOVW1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Sayer with the hit \"You Make Me Feel Like Dancing\""],
+      [2, "Thick fibres running along the outer thigh, familiarly (2,4)"],
+      [3, "Response to \"Am not!\" (3,2)"],
+      [4, "Catch, in Aussie Rules"],
+      [5, "Trigger of seasonal sneezes"],
+      [6, "True follower"],
+      [7, "Colourful Apple product first released in 1998"],
+      [10, "Tennis player Ivanović"]
+    ],
+    "Across": [
+      [
+        1,
+        "Boys name that's found in the last four letters of another boys name"
+      ],
+      [5, "Landmark also known as the \"Rose City\""],
+      [6, "___ Pedy, South Australia"],
+      [7, "Offline, on social media"],
+      [8, "Big request?"],
+      [9, "Major city northwest of Firenze"],
+      [11, "Revise"],
+      [12, "Wrestler John of *Peacemaker*"]
+    ]
+  }
+}

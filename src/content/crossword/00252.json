@@ -1,0 +1,88 @@
+{
+  "id": "00252",
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "T", "A", "I", "#", "T", "L", "C", "#", "#"],
+    ["#", "B", "O", "R", "N", "#", "H", "A", "H", "A", "#"],
+    ["D", "E", "P", "O", "T", "#", "E", "B", "O", "N", "Y"],
+    ["P", "A", "U", "S", "E", "#", "B", "O", "O", "N", "E"],
+    ["S", "U", "P", "E", "R", "M", "A", "R", "K", "E", "T"],
+    ["#", "#", "#", "#", "P", "O", "D", "#", "#", "#", "#"],
+    ["H", "O", "T", "C", "R", "O", "S", "S", "B", "U", "N"],
+    ["A", "W", "A", "R", "E", "#", "E", "L", "I", "T", "E"],
+    ["M", "E", "R", "I", "T", "#", "E", "A", "T", "A", "T"],
+    ["#", "D", "O", "M", "E", "#", "D", "I", "E", "S", "#"],
+    ["#", "#", "T", "E", "D", "#", "S", "N", "S", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, "#", 4, 5, 6, "#", "#"],
+    ["#", 7, 0, 0, 0, "#", 8, 0, 0, 9, "#"],
+    [10, 0, 0, 0, 0, "#", 11, 0, 0, 0, 12],
+    [13, 0, 0, 0, 0, "#", 14, 0, 0, 0, 0],
+    [15, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0],
+    ["#", "#", "#", "#", 17, 0, 0, "#", "#", "#", "#"],
+    [18, 19, 20, 21, 0, 0, 0, 22, 23, 24, 25],
+    [26, 0, 0, 0, 0, "#", 27, 0, 0, 0, 0],
+    [28, 0, 0, 0, 0, "#", 29, 0, 0, 0, 0],
+    ["#", 30, 0, 0, 0, "#", 31, 0, 0, 0, "#"],
+    ["#", "#", 32, 0, 0, "#", 33, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "One a penny, Two a penny",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "Replenish (3-2)"],
+      [2, "What Jesus did on Easter Sunday"],
+      [3, "Translated \"Grab a tinny from the esky\" for a Yank, perhaps"],
+      [4, "Nick Cave's bandmates (3,3,5)"],
+      [5, "The L in ALP"],
+      [6, "Hot ___ (Bachelor's handbag)"],
+      [7, "Actor Bridges"],
+      [9, "Second or fourth wife of Henry VIII"],
+      [10, "Cinematographers, initially"],
+      [12, "\"Are we there ___?\""],
+      [16, "Sound heard in a herd"],
+      [18, "Prosciutto, e.g"],
+      [19, "Was in debt"],
+      [20, "Divination deck"],
+      [21, "Punishment's partner"],
+      [22, "Dead, as a dragon"],
+      [23, "Takes the bait"],
+      [24, "Apple Isle inst. of higher learning"],
+      [25, "Court divider"]
+    ],
+    "Across": [
+      [1, "___ chi"],
+      [4, "Group composed of T-Boz, Left Eye, and Chilli"],
+      [7, "Nee"],
+      [8, "\"Very funny!\""],
+      [10, "One end of the line"],
+      [11, "Ivory's counterpart"],
+      [13, "What pressing the space bar might do"],
+      [
+        14,
+        "Benson ___, artist who performed a Freddie Mercury tribute at Coachella"
+      ],
+      [15, "Place where you can check yourself out?"],
+      [17, "Pea holder"],
+      [18, "Easter treat depicted in this puzzle's grid (3,5,3)"],
+      [26, "In the loop"],
+      [27, "Upper crust"],
+      [28, "Be deserving of"],
+      [29, "Annoy (3,2)"],
+      [30, "Rounded roof"],
+      [31, "What Jesus does on Good Friday"],
+      [32, "Big ___ or Little ___"],
+      [33, "Shellac alternative, intially"]
+    ]
+  }
+}

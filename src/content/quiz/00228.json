@@ -1,0 +1,141 @@
+{
+  "id": "00228",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Elections",
+      "color": "yellow",
+      "description": "It’s time to vote.",
+      "questions": [
+        {
+          "question": "“It’s Time” was a successful political campaign run under which former Australian Prime Minister?",
+          "answer": "Gough Whitlam"
+        },
+        {
+          "question": "The 2000 United States presidential election between Al Gore and George W Bush was so close it required a re-count in which state?",
+          "answer": "Florida"
+        },
+        {
+          "question": "In the Catholic Church, what name is given to a gathering of the College of Cardinals to elect a new pope? ",
+          "answer": "Papal conclave"
+        },
+        {
+          "question": "Making history in 2024, two women (Claudia Sheinbaum and Xóchitl Gálvez) were the leading contenders in the presidential elections in which country?",
+          "answer": "Mexico"
+        },
+        {
+          "question": "In the lower houses of the legislature of India, Canada and the United Kingdom, what voting system, whose name comes from horse racing, is used?",
+          "answer": "First past the post (first-preference plurality)"
+        }
+      ]
+    },
+    {
+      "name": "African Athletes",
+      "color": "orange",
+      "description": "Top-tier sportspeople from Timbuktu to Tanzania.",
+      "questions": [
+        {
+          "question": "Which African country, the continent’s northernmost, is home to two-time Wimbledon finalist Ons Jabeur?",
+          "answer": "Tunisia"
+        },
+        {
+          "question": "Supporters of Liverpool FC have given what player the nickname The Egyptian King?",
+          "answer": "Mohamed Salah"
+        },
+        {
+          "question": "To the nearest minute, Kelvin Kiptum’s world record run in the 2023 Chicago Marathon was at an average of how many minutes per kilometre?",
+          "answer": "3 minutes (2:52)"
+        },
+        {
+          "question": "At which NBA team did Hakeem “The Dream” Olajuwon spend the majority of his professional career - Houston Rockets,  Detroit Pistons, or Phoenix Suns? ",
+          "answer": "Houston Rockets"
+        },
+        {
+          "question": "George Weah is the only African Ballon d’Or and FIFA World Player of the Year and the first African professional footballer to become what?",
+          "answer": "Head of State (Serving as president of Liberia)"
+        }
+      ]
+    },
+    {
+      "name": "Nov-ember Words",
+      "color": "green",
+      "description": "All answers contain the letters N-O-V (in that order!).\n\ne.g. supernova",
+      "questions": [
+        {
+          "question": "The action or process of new ideas or methods.",
+          "answer": "Innovation"
+        },
+        {
+          "question": "Italian adventurer from Venice known for his often complicated and elaborate affairs with women.",
+          "answer": "Casanova (Giacomo)"
+        },
+        {
+          "question": "A word that may come before “delight” or “dream” in a real estate ad.",
+          "answer": "Renovator's"
+        },
+        {
+          "question": "The amount of money taken by a business in a particular period.",
+          "answer": "Turnover"
+        },
+        {
+          "question": "A thick, clear liquid that helps bones to move smoothly in the joints.",
+          "answer": "Synovia (synovial fluid)"
+        }
+      ]
+    },
+    {
+      "name": "Book Series",
+      "color": "purple",
+      "description": "Why read one book when you can read ten?",
+      "questions": [
+        {
+          "question": "Boasting 766 pages, the longest book in the Harry Potter series has what title?",
+          "answer": "Harry Potter and the Order of the Phoenix"
+        },
+        {
+          "question": "In the Millennium Series by Stieg Larsson, what does Millennium refer to - an alias for a computer hacker, a left-wing magazine, or a family owned industrial conglomerate?",
+          "answer": "Left-wing magazine"
+        },
+        {
+          "question": "Often referred to in the abbreviated form ACOTAR is what fantasy romance series by Sarah J. Maas?",
+          "answer": "A Court Of Thorns and Roses"
+        },
+        {
+          "question": "Focusing on female characters, what is the companion series to Roger Hargreaves’ _Mr. Men_ books?",
+          "answer": "Little Miss"
+        },
+        {
+          "question": "The famous spy James Bond was first introduced in what 1953 novel by Ian Fleming?",
+          "answer": "Casino Royale"
+        }
+      ]
+    },
+    {
+      "name": "Literal Logos",
+      "color": "beige",
+      "description": "Can you name the well-known global brand from a literal description of its logo?",
+      "questions": [
+        {
+          "question": "A letter ‘d’ made to look like a music note stylised with a 3D effect.",
+          "answer": "TikTok"
+        },
+        {
+          "question": "A black and yellow diamond, with the yellow portion linking the five points of the Southern Cross.",
+          "answer": "Commonwealth Bank"
+        },
+        {
+          "question": "A silver three-pointed star surrounded by a silver ring.",
+          "answer": "Mercedes-Benz"
+        },
+        {
+          "question": "A silhouette of mountains in front of a  purple, blue and orange sky.",
+          "answer": "Patagonia"
+        },
+        {
+          "question": "Two bold interlaced Cs that mirror each other.",
+          "answer": "Chanel"
+        }
+      ]
+    }
+  ]
+}

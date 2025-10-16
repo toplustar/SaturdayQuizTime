@@ -1,0 +1,46 @@
+{
+  "id": "00265",
+  "start_sequence": [
+    17, 8, 12, 22, 25, 11, 15, 4, 13, 6, 19, 21, 14, 16, 18, 10, 2, 5, 23, 9, 1,
+    20, 24, 7, 3
+  ],
+  "theme": "Much Hairdo About Nothing",
+  "entries": [
+    "afro",
+    "buzz cut",
+    "cornrows",
+    "mullet",
+    "perm",
+    "ponytail",
+    "quiff",
+    "topknot",
+    "pompadour"
+  ],
+  "tiles": [
+    "af",
+    "ro",
+    "bu",
+    "zzc",
+    "ut",
+    "co",
+    "rn",
+    "ro",
+    "ws",
+    "mu",
+    "ll",
+    "et",
+    "pe",
+    "rm",
+    "pon",
+    "yta",
+    "il",
+    "qu",
+    "iff",
+    "to",
+    "pkn",
+    "ot",
+    "pom",
+    "pad",
+    "our"
+  ]
+}

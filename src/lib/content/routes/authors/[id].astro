@@ -1,0 +1,82 @@
+---
+import { type CollectionEntry, getEntry, render } from "astro:content";
+import Layout from "~/lib/core/layouts/basic.astro";
+import InstagramIcon from "~icons/sqt/instagram";
+import GlobeIcon from "~icons/sqt/globe";
+import Image from "astro/components/Image.astro";
+
+const { id } = Astro.params;
+
+if (!id) {
+  return new Response(null, { status: 404 });
+}
+
+const author: CollectionEntry<"authors"> | undefined = await getEntry(
+  "authors",
+  id
+);
+
+if (!author) {
+  return new Response(null, { status: 404 });
+}
+
+const { Content } = await render(author);
+const metadata = author.data;
+
+// Check if there's actual content (not just whitespace)
+const has_content = author.body && author.body.trim().length > 0;
+
+// Check if there are any social links
+const has_social_links = metadata.website || metadata.instagram;
+---
+
+<Layout title={metadata.name}>
+  <main class="min-h-screen p-2">
+    <div
+      class="mx-auto mt-12 flex max-w-2xl flex-col justify-center rounded-3xl bg-theme-yellow px-4 py-8 text-accent-contrast"
+    >
+      <div
+        class="mx-auto flex max-w-xl flex-grow flex-col items-center justify-center gap-4 px-4 text-center"
+      >
+        {
+          metadata.image && (
+            <div>
+              <Image
+                src={metadata.image}
+                alt={metadata.name}
+                class="mx-auto size-20 rounded-full border-4 border-accent-contrast object-cover"
+                loading="eager"
+              />
+            </div>
+          )
+        }
+        <h1 class="font-heading text-3xl lg:text-7xl">{metadata.name}</h1>
+      </div>
+
+      {
+        has_content && (
+          <div class="mt-4 text-balance text-center">
+            <Content />
+          </div>
+        )
+      }
+
+      {
+        has_social_links && (
+          <div class="mt-8 flex justify-center gap-2">
+            {metadata.website && (
+              <a href={metadata.website!}>
+                <GlobeIcon />
+              </a>
+            )}
+            {metadata.instagram && (
+              <a href={`https://instagram.com/${metadata.instagram!}`}>
+                <InstagramIcon />
+              </a>
+            )}
+          </div>
+        )
+      }
+    </div>
+  </main>
+</Layout>

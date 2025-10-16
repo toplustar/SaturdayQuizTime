@@ -1,0 +1,62 @@
+---
+import ScoresCard, { type Score } from "./scores_card.astro";
+
+import PremiumUserLeaderboard from "~/lib/quiz/components/leaderboard_premium_user_edition.astro";
+
+interface Props {
+  title: string;
+  best_scores: Array<Score>;
+  random_scores: Array<Score>;
+  edition: string;
+  is_premium: boolean;
+  show_personal_leaderboard: boolean;
+}
+
+const {
+  title,
+  best_scores,
+  random_scores,
+  edition,
+  is_premium,
+  show_personal_leaderboard,
+} = Astro.props;
+---
+
+<div
+  class="order-3 -mt-6 rounded-t-3xl bg-background p-4 pb-12 text-foreground lg:order-none lg:mt-0 lg:rounded-b-3xl lg:bg-background-alt lg:pb-4"
+>
+  <div class="-mx-4 overflow-hidden">
+    <h2
+      class="m-0 px-4 text-center font-heading text-4xl font-medium leading-none"
+    >
+      {title}
+    </h2>
+    {
+      is_premium && show_personal_leaderboard ? (
+        <PremiumUserLeaderboard id={edition} />
+      ) : null
+    }
+    {
+      random_scores.length > 0 ? (
+        <>
+          <div class="mt-5 flex snap-x snap-mandatory gap-2 overflow-x-auto px-4 md:grid md:grid-cols-2 md:gap-2">
+            <ScoresCard
+              title="Top Scores"
+              class="scroll-ml-4"
+              scores={best_scores}
+            />
+            <ScoresCard
+              title="Random Scores"
+              class="scroll-mr-4"
+              scores={random_scores}
+            />
+          </div>
+
+          <slot name="footer" />
+        </>
+      ) : (
+        <div class="mt-5 text-center text-base">No submitted score yet!</div>
+      )
+    }
+  </div>
+</div>

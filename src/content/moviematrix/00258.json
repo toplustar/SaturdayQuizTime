@@ -1,0 +1,36 @@
+{
+  "id": "00258",
+  "start_sequence": "a-b-cd-c-da-b-d-ab-a-d-c-bc",
+  "movies": [
+    {
+      "title": "Robin Hood: Men In Tights",
+      "year": 1993
+    },
+    {
+      "title": "True Lies",
+      "year": 1994
+    },
+    {
+      "title": "Knives Out",
+      "year": 2019
+    },
+    {
+      "title": "Not Another Teen Movie",
+      "year": 2001
+    }
+  ],
+  "tiles": [
+    "Parody",
+    "Archery tournament",
+    "Mel Brooks",
+    "Released in 1990s",
+    "Arnold Schwarzenegger",
+    "Spies",
+    "Jamie Lee Curtis",
+    "Mansion",
+    "Murder Mystery",
+    "Chris Evans",
+    "High School",
+    "Released 2000s"
+  ]
+}

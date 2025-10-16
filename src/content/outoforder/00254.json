@@ -1,0 +1,45 @@
+{
+  "id": "00254",
+  "axis": {
+    "top": "First released earlier",
+    "bottom": "First released later"
+  },
+  "startingOrder": [4, 1, 2, 5, 7, 3, 6],
+  "items": [
+    {
+      "position": 1,
+      "name": "Sony Walkman",
+      "value": "1979"
+    },
+    {
+      "position": 3,
+      "name": "Nintendo 64",
+      "value": "1996"
+    },
+    {
+      "position": 7,
+      "name": "Apple iPhone",
+      "value": "2007"
+    },
+    {
+      "position": 2,
+      "name": "Game Boy",
+      "value": "1989"
+    },
+    {
+      "position": 5,
+      "name": "Nokia 3310",
+      "value": "2000"
+    },
+    {
+      "position": 4,
+      "name": "Blackberry",
+      "value": "1999"
+    },
+    {
+      "position": 6,
+      "name": "Microsoft Xbox",
+      "value": "2001"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+---
+import { type Completion } from "~/lib/edition/usecases/get_edition_completion";
+import CheckIcon from "~icons/sqt/check";
+import LockIcon from "~icons/sqt/lock";
+import { link } from "astro-typed-links/link";
+import { resolve_icon, type Icon } from "~/lib/core/ui";
+
+export interface Link {
+  name: string;
+  href: string;
+  highlight?: string;
+  icon: Icon;
+  title: string;
+  description: string;
+  completed: Completion;
+  locked: boolean;
+}
+
+interface Props {
+  link: Link;
+  size: "sm" | "md";
+}
+
+const {
+  link: { locked, href, icon, completed, title, description, highlight },
+  size,
+} = Astro.props;
+---
+
+<li class:list={[size === "md" && "col-span-2"]}>
+  <div
+    class:list={[
+      "relative flex items-center justify-between gap-2.5 rounded-2xl bg-background p-4 text-foreground",
+      {
+        sm: "h-full flex-col",
+        md: "flex-row-reverse",
+      }[size],
+    ]}
+  >
+    {
+      highlight && (
+        <div class="absolute right-2 top-2 z-10 rounded-full bg-accent px-2 py-1 font-subheading text-xs uppercase text-utility-black">
+          {highlight}
+        </div>
+      )
+    }
+    <div class="relative">
+      <div
+        class:list={[
+          "mx-auto size-20 rounded-full dark:bg-background-alt dark:p-2",
+          (completed || locked) && "opacity-30",
+        ]}
+        set:html={resolve_icon(icon)}
+      />
+      {
+        completed && (
+          <div class="absolute inset-0 flex items-center justify-center">
+            {completed === true ? (
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-utility-black">
+                <CheckIcon class="inline-block h-8 w-8" />
+              </div>
+            ) : (
+              <div class="relative p-2">
+                <svg
+                  viewBox="-11 -11 173 173"
+                  version="1.1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="size-full -rotate-90"
+                >
+                  <circle
+                    r="75.5"
+                    cx="75.5"
+                    cy="75.5"
+                    fill="transparent"
+                    stroke-width="22"
+                    stroke-dasharray="474px"
+                    stroke-dashoffset="0"
+                    class="stroke-accent-contrast"
+                  />
+                  <circle
+                    r="75.5"
+                    cx="75.5"
+                    cy="75.5"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                    stroke-dashoffset={`${474 * (1 - completed.amount / completed.total)}px`}
+                    fill="transparent"
+                    stroke-dasharray="474px"
+                    class="stroke-accent"
+                  />
+                </svg>
+                <span class="absolute inset-0 flex items-center justify-center">
+                  <span class="font-body text-2xl font-bold text-accent-contrast-overlay">
+                    {`${completed.amount}/${completed.total}`}
+                  </span>
+                </span>
+              </div>
+            )}
+          </div>
+        )
+      }
+      {
+        locked && (
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-utility-black">
+              <LockIcon class="inline-block h-8 w-8" />
+            </div>
+          </div>
+        )
+      }
+    </div>
+    <div
+      class:list={[
+        "flex-1 text-foreground",
+        {
+          sm: "text-center",
+          md: "text-left",
+        }[size],
+      ]}
+    >
+      <div>
+        {
+          href.indexOf("select") > -1 && (
+            <h3 class="mb-1 font-subheading text-sm uppercase">Selects</h3>
+          )
+        }
+        <h2
+          class:list={[
+            "mr-1 inline-block text-balance font-heading font-medium leading-[0.8]",
+            size === "md" && "text-2xl lg:text-2xl",
+            size === "sm" && "text-lg lg:text-xl",
+          ]}
+        >
+          <a href={locked ? link("/premium/") : href}>
+            {title}
+            <span class="absolute inset-0"></span>
+          </a>
+        </h2>
+        <p
+          class:list={[
+            "mt-1 text-balance font-body leading-none",
+            {
+              sm: "text-balance text-center text-sm",
+              md: "text-base",
+            }[size],
+          ]}
+        >
+          {description}
+        </p>
+      </div>
+    </div>
+  </div>
+</li>

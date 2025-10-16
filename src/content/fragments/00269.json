@@ -1,0 +1,43 @@
+{
+  "id": "00269",
+  "start_sequence": [
+    16, 7, 4, 24, 1, 15, 22, 12, 2, 18, 5, 9, 19, 11, 20, 21, 3, 13, 17, 23, 6,
+    10, 25, 8, 14
+  ],
+  "theme": "Things with Strings",
+  "entries": [
+    "guitar",
+    "tennis racquet",
+    "marionette",
+    "crossbow",
+    "programming",
+    "shoes"
+  ],
+  "tiles": [
+    "gu",
+    "it",
+    "ar",
+    "te",
+    "nn",
+    "isr",
+    "ac",
+    "qu",
+    "et",
+    "ma",
+    "ri",
+    "on",
+    "et",
+    "te",
+    "cr",
+    "os",
+    "sb",
+    "ow",
+    "pr",
+    "og",
+    "ra",
+    "mm",
+    "ing",
+    "sho",
+    "es"
+  ]
+}

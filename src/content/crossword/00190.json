@@ -1,0 +1,76 @@
+{
+  "id": "00190",
+  "solution": [
+    ["B", "F", "F", "S", "#", "S", "W", "A", "M"],
+    ["A", "R", "I", "A", "#", "A", "H", "A", "S"],
+    ["T", "A", "S", "W", "E", "G", "I", "A", "N"],
+    ["H", "U", "H", "#", "C", "A", "T", "S", "#"],
+    ["#", "#", "T", "H", "O", "S", "E", "#", "#"],
+    ["#", "R", "A", "I", "L", "#", "I", "P", "A"],
+    ["T", "U", "C", "K", "E", "R", "B", "O", "X"],
+    ["A", "L", "O", "E", "#", "A", "I", "M", "E"],
+    ["N", "E", "S", "S", "#", "T", "S", "P", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8],
+    [9, 0, 0, 0, "#", 10, 0, 0, 0],
+    [11, 0, 0, 0, 12, 0, 0, 0, 0],
+    [13, 0, 0, "#", 14, 0, 0, 0, "#"],
+    ["#", "#", 15, 16, 0, 0, 0, "#", "#"],
+    ["#", 17, 0, 0, 0, "#", 18, 19, 20],
+    [21, 0, 0, 0, 0, 22, 0, 0, 0],
+    [23, 0, 0, 0, "#", 24, 0, 0, 0],
+    [25, 0, 0, 0, "#", 26, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Type of bomb"],
+      [2, "French : madame :: German : ___"],
+      [3, "Dish believed to have originated in Baja California, Mexico (4,5)"],
+      [4, "Witnessed"],
+      [5, "Stories that can be read backwards?"],
+      [6, "Bin chicken (5,4)"],
+      [7, "Some batteries"],
+      [8, "___ Messenger, 2000s IM platform"],
+      [12, "Place for French lessons"],
+      [16, "Tasmania's Three Capes and The Overland Track, for two"],
+      [17, "___ of thumb"],
+      [19, "Circumstance's partner"],
+      [20, "Gimli and Thor swing them"],
+      [21, "Colour whose letters also form the end of eight country names"],
+      [22, "Scabbers or Remy, e.g."]
+    ],
+    "Across": [
+      [1, "Pals 4eva"],
+      [5, "Competed in Lorne's Pier to Pub race, say"],
+      [9, "Solo at the Sydney Opera House"],
+      [10, "Cries of discovery"],
+      [11, "Apple Isle resident, slangily"],
+      [13, "\"Wait, what?\""],
+      [14, "Jazz musicians"],
+      [15, "The ones over there"],
+      [17, "Prop for a skateboarder"],
+      [
+        18,
+        "Beer style with \"Imperial\" and \"New England\" varieties, for short"
+      ],
+      [21, "There's one five miles from Gundagai"],
+      [23, "Succulent remedy?"],
+      [24, "Je t'___"],
+      [25, "Loch ___ Monster"],
+      [26, "Baker's amts"]
+    ]
+  },
+  "copyright": "2024",
+  "author": "Eliesha Rae",
+  "title": "Down South"
+}

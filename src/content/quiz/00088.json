@@ -1,0 +1,141 @@
+{
+  "id": "00088",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Autumn",
+      "description": "All the leaves are brown and the sky is grey.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What do Americans call autumn?",
+          "answer": "Fall"
+        },
+        {
+          "question": "In horticulture and botany, what is the term used to describe trees and shrubs that shed leaves in autumn?",
+          "answer": "Deciduous"
+        },
+        {
+          "question": "What is Labour Day called in Tasmania?",
+          "answer": "Eight Hours Day"
+        },
+        {
+          "question": "What 2009 romantic comedy-drama film ends with the main character Tom meeting a new potential love interest named Autumn?",
+          "answer": "500 Days of Summer"
+        },
+        {
+          "question": "Due to Covid, where is Sydney's Mardi Gras parade taking place in 2022?",
+          "answer": "Sydney Cricket Ground"
+        }
+      ]
+    },
+    {
+      "name": "NSW & Queensland",
+      "description": "Sending our love to all our subscribers affected by the floods.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Which Australian sporting legend gave a local pharmacist a ride to work on a jet ski?",
+          "answer": "Mick Fanning"
+        },
+        {
+          "question": "Barka is the indigenous name for which Australian river?",
+          "answer": "Darling River (In Barkindji language, Barka means river)"
+        },
+        {
+          "question": "The State of Origin rugby teams NSW Blues and Queensland Maroons are also both referred to by what unbecoming pest-themed nicknames?",
+          "answer": "Cockroaches (NSW) and Cane Toads (Queensland)"
+        },
+        {
+          "question": "What ghost town in regional Queensland is the eponym of an Australian satirical news website that purports to be \"Australia's oldest newspaper\"?",
+          "answer": "Betoota (The Betoota Advocate)"
+        },
+        {
+          "question": "What do the Xs in XXXX beer represent?",
+          "answer": "Beer quality or strength"
+        }
+      ]
+    },
+    {
+      "description": "We thought it was time to bring this category back again.",
+      "name": "50/50",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Which is further away from sea level - the top of Mount Everest or the deepest point of the Mariana Trench?",
+          "answer": "The deepest point of the Mariana Trench (11,003m deep)"
+        },
+        {
+          "question": "Which bones are found in the feet - metacarpals or metatarsals?",
+          "answer": "Metatarsals"
+        },
+        {
+          "question": "Which has more air pressure - a bottle of champagne or a car tyre?",
+          "answer": "A bottle of champagne (3 times the amount of a car tyre)"
+        },
+        {
+          "question": "Which came first - the colour orange or the fruit orange?",
+          "answer": "The fruit orange"
+        },
+        {
+          "question": "What is the main plot of the Itchy & Scratchy show - Itchy killing Scratchy or Scratchy killing Itchy?",
+          "answer": "Itchy killing Scratchy"
+        }
+      ]
+    },
+    {
+      "name": "Sports on Wheels",
+      "color": "blue",
+      "description": "Taking 'don't reinvent the wheel' literally.",
+      "questions": [
+        {
+          "question": "The three Grand Tours of cycling are located in what three countries?",
+          "answer": "France (Tour de France), Italy (Giro d'Italia) and Spain (Vuelta a Espana)"
+        },
+        {
+          "question": "What illegal move in basketball is allowed in wheelchair basketball?",
+          "answer": "Double dribble"
+        },
+        {
+          "question": "Since 2020 the Dakar Rally has been held in what country?",
+          "answer": "Saudi Arabia"
+        },
+        {
+          "question": "The 1976-77 droughts in southern California aligned with the rise of what sport?",
+          "answer": "Skateboarding (swimming pools were emptied in an effort to save water)"
+        },
+        {
+          "question": "What film starring Elliot Page and Drew Barrymore focuses on a roller derby team?",
+          "answer": "Whip It"
+        }
+      ]
+    },
+    {
+      "name": "First Name Basis",
+      "description": "Quickfire time: can you name the first names of the following famous duos?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Mulder & Scully",
+          "answer": "Fox & Dana"
+        },
+        {
+          "question": "Simon & Garfunkel",
+          "answer": "Paul & Art"
+        },
+        {
+          "question": "Montague & Capulet",
+          "answer": "Romeo & Juliet"
+        },
+        {
+          "question": "Jekyll & Hyde",
+          "answer": "Dr. Henry & Edward"
+        },
+        {
+          "question": "French & Saunders",
+          "answer": "Dawn & Jennifer"
+        }
+      ]
+    }
+  ]
+}

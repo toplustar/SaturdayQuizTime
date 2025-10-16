@@ -1,0 +1,141 @@
+{
+  "id": "00085",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "The Winter Olympics",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Australia's first gold medal of the 2022 Olympic Games was won in which event?",
+          "answer": "Freestyle skiing / Women's moguls (won by Jakara Anthony)"
+        },
+        {
+          "question": "With hosting the 2022 Winter Olympics, Beijing has become the first city to do what?",
+          "answer": "Host both Summer and Winter Olympic Games"
+        },
+        {
+          "question": "The biathlon is a winter sport that combines what two sports?",
+          "answer": "Cross-country skiing and rifle shooting"
+        },
+        {
+          "question": "Which three-time Olympic gold medalist in half-pipe snowboarding had the longstanding nickname \"The Flying Tomato\"?",
+          "answer": "Shaun White"
+        },
+        {
+          "question": "How many fallen competitors did Steven Bradbury overtake on the final lap in the 1000m speed skating event to win Australia's first Winter Olympic gold medal?",
+          "answer": "4"
+        }
+      ],
+      "description": "Now with 100% artificial snow."
+    },
+    {
+      "name": "Valentine's",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In Roman mythology, who is the god of desire, erotic love, attraction and affection?",
+          "answer": "Cupid"
+        },
+        {
+          "question": "The band My Bloody Valentine's 1991 album Loveless is often credited as what music genre's defining release?",
+          "answer": "Shoegaze"
+        },
+        {
+          "question": "What confectionary company first sold heart shaped boxes of chocolates on Valentine's Day in the late 19th century?",
+          "answer": "Cadbury"
+        },
+        {
+          "question": "In the Eastern Orthodox Church St Valentine is celebrated in what month?",
+          "answer": "July"
+        },
+        {
+          "question": "William Shakespeare mentions Valentine’s Day in which of his plays?",
+          "answer": "Hamlet"
+        }
+      ],
+      "description": "We forgot about the Winter Olympics but not about Valentine's day."
+    },
+    {
+      "name": "Social Media",
+      "description": "It is the best of times. It is the worst of times.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Often seen on the subreddit r/IAmA, what does the acronym AMA stand for?",
+          "answer": "Ask Me Anything"
+        },
+        {
+          "question": "In 2015 the internet couldn't decide if what item of clothing was white and gold or black and blue?",
+          "answer": "A dress"
+        },
+        {
+          "question": "Which of the following people was not in Ellen Degeneres' famous 2014 Oscar selfie - Brad Pitt, Julia Roberts, or Anne Hathaway?",
+          "answer": "Anne Hathaway"
+        },
+        {
+          "question": "Buzz, Friend Connect and + are all defunct social media platforms created by what company?",
+          "answer": "Google"
+        },
+        {
+          "question": "Why did the government of Nigeria officially ban twitter between 5 June 2021 to 13 January 2022?",
+          "answer": "Twitter deleted tweets made by, and temporarily suspended, the Nigerian president Muhammadu Buhari"
+        }
+      ]
+    },
+    {
+      "name": "Human Behaviour",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Who founded psychoanalysis?",
+          "answer": "Sigmund Freud"
+        },
+        {
+          "question": "In 1971, a two-week simulation of a prison environment was held at what American university?",
+          "answer": "Stanford (The Stanford prison experiment)"
+        },
+        {
+          "question": "What psychological term is used to describe a subconscious error in thinking that leads you to misinterpret information from the world around you?",
+          "answer": "Cognitive bias"
+        },
+        {
+          "question": "Inspired by the assassination of Dr. Martin Luther King Jr. in 1968, schoolteacher Jane Elliot ran a class exercise about discrimination and prejudice by dividing her class into two groups based on what characteristic?",
+          "answer": "Eye colour (blues eyes / brown eyes)"
+        },
+        {
+          "question": "Borderline, Narcissistic and Histrionic are all types of what?",
+          "answer": "Personality disorders"
+        }
+      ],
+      "description": "All about why we keep doing stupid things really."
+    },
+    {
+      "name": "Author by Books",
+      "description": "Quickfire time! Can you name the author based on their novels?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Mrs Dalloway, To the Lighthouse & The Waves",
+          "answer": "Virginia Woolf"
+        },
+        {
+          "question": "The Stand, The Shining & Carrie",
+          "answer": "Stephen King"
+        },
+        {
+          "question": "Conversations with Friends, Normal People & Beautiful World, Where Are you",
+          "answer": "Sally Rooney"
+        },
+        {
+          "question": "Kafka on the Shore, Norwegian Wood & The Wind-Up Bird Chronicle",
+          "answer": "Haruki Murakami"
+        },
+        {
+          "question": "Big Little Lies, Nine Perfect Strangers & Truly Madly Guilty",
+          "answer": "Liane Moriarty"
+        }
+      ]
+    }
+  ]
+}

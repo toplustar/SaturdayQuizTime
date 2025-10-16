@@ -1,0 +1,36 @@
+{
+  "id": "00267",
+  "movies": [
+    {
+      "title": "Don't Worry Darling",
+      "year": 2022
+    },
+    {
+      "title": "Ted",
+      "year": 2012
+    },
+    {
+      "title": "The Lego Movie",
+      "year": 2014
+    },
+    {
+      "title": "House of Gucci",
+      "year": 2021
+    }
+  ],
+  "tiles": [
+    "Pop star in cast",
+    "Florence Pugh",
+    "Idyllic suburbia",
+    "Directed by cast member",
+    "Mark Wahlberg",
+    "3-letter title",
+    "Talking toy",
+    "Construction worker",
+    "Chris Pratt",
+    "Brand in title",
+    "Italy",
+    "Ridley Scott"
+  ],
+  "start_sequence": "d-b-c-cd-ab-c-a-d-bc-a-b-da"
+}

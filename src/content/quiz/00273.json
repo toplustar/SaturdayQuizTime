@@ -1,0 +1,141 @@
+{
+  "id": "00273",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Remember This?",
+      "description": "Oi, Australia, let's take a trip down memory lane.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "ABC comedy series *The Aunty Jack Show* aired a late-night special episode on February 28, 1975 to introduce what feature to Australian TV?",
+          "answer": "Colour"
+        },
+        {
+          "question": "In 1983, Bob Hawke famously said “Any boss who sacks anyone for not turning up today is a bum!” while celebrating an Australian team's victory in what sporting event?",
+          "answer": "The America’s Cup yacht race (won by the *Australia II*)"
+        },
+        {
+          "question": "In May 2000, around 250,000 people marched across which Australian landmark in support of Reconciliation?",
+          "answer": "The Sydney Harbour Bridge (for the Bridge Walk For Reconciliation)"
+        },
+        {
+          "question": "The east coast of Australia saw cancelled flights, road closures, and public transport shutdowns in late September 2009 as a result of what meteorological event?",
+          "answer": "A dust storm"
+        },
+        {
+          "question": "In an Australian kebab shop – as immortalised in federal senate Hansard in 2016 – what does HSP stand for?",
+          "answer": "Halal Snack Pack"
+        }
+      ]
+    },
+    {
+      "name": "Pony Club",
+      "description": "Now that’s a horse of a different colour.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "From which Northern hemisphere country does the Shetland pony originate?",
+          "answer": "Scotland (UK)"
+        },
+        {
+          "question": "Ginuwine’s classic 90s track “Pony” re-entered the charts in 2012 and 2015 thanks to the first two films in which series?",
+          "answer": "Magic Mike"
+        },
+        {
+          "question": "The “pony car”, a sporty four-seater style with a long hood, became popular following the 1964 release of which classic model?",
+          "answer": "The Ford Mustang"
+        },
+        {
+          "question": "What is the name of claymation icon Gumby’s sidekick, a red-orange pony?",
+          "answer": "Pokey"
+        },
+        {
+          "question": "Later adapted into a 1983 film by Francis Ford Coppola, which 1967 novel features a character called Ponyboy Curtis?",
+          "answer": "The Outsiders"
+        }
+      ]
+    },
+    {
+      "name": "Small Screen Small Towns",
+      "description": "We describe a show (and give you the title's initial/s); you tell us the eponymous setting.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In a Washington state mill town, strange events transpire following the murder of a teen beauty queen. (TP)",
+          "answer": "Twin Peaks"
+        },
+        {
+          "question": "Four foul-mouthed fourth-graders deal with constant chaos in their Colorado town. (SP)",
+          "answer": "South Park"
+        },
+        {
+          "question": "A spoilt, wealthy family lose almost everything and must adapt to life in a small town they own. (SC)",
+          "answer": "Schitt’s Creek"
+        },
+        {
+          "question": "A classic comics franchise turned increasingly unhinged Netflix teen drama, sharing a cast member with the first show in this category. (R)",
+          "answer": "Riverdale"
+        },
+        {
+          "question": "A by-the-book cop tries to solve a series of murders in her wife’s quirky Tasmanian hometown. (D)",
+          "answer": "Deadloch"
+        }
+      ]
+    },
+    {
+      "name": "What’s Your Type?",
+      "description": "This round is key.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "The em dash (—) has recently developed a reputation as a notorious “tell” of what?",
+          "answer": "Text compiled by ChatGPT or other large language model/“AI”"
+        },
+        {
+          "question": "True or false: you can type the word *typewriter* using only the top row of letters on a standard English keyboard.",
+          "answer": "True"
+        },
+        {
+          "question": "The interrobang is a glyph that combines both the characters and meanings of which two punctuation marks?",
+          "answer": "Question mark and exclamation mark (‽)"
+        },
+        {
+          "question": "Which of the following is not a sans-serif typeface: Futura, Helvetica or Garamond?",
+          "answer": "Garamond"
+        },
+        {
+          "question": "What name derived from the ancient Greek for \"leave out\" is used to describe the three consecutive dots indicating skipped words or a sentence trailing off?",
+          "answer": "Ellipses (ellipsis)"
+        }
+      ]
+    },
+    {
+      "name": "Phobias",
+      "description": "What are you so afraid of? We’ll give you a phobia – you tell us what its sufferers fear.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Acrophobia",
+          "answer": "Heights"
+        },
+        {
+          "question": "Haemophobia",
+          "answer": "Blood"
+        },
+        {
+          "question": "Nyctophobia",
+          "answer": "The dark/night"
+        },
+        {
+          "question": "Entomophobia",
+          "answer": "Insects"
+        },
+        {
+          "question": "Triskaidekaphobia",
+          "answer": "The number 13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "00206",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "P", "A", "T", "#", "#"],
+    ["#", "C", "O", "B", "R", "A", "#"],
+    ["C", "H", "I", "C", "A", "G", "O"],
+    ["P", "O", "T", "#", "D", "A", "N"],
+    ["A", "M", "I", "R", "I", "T", "E"],
+    ["#", "P", "E", "N", "N", "E", "#"],
+    ["#", "#", "R", "A", "G", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", 1, 2, 3, "#", "#"],
+    ["#", 4, 0, 0, 0, 5, "#"],
+    [6, 0, 0, 0, 0, 0, 7],
+    [8, 0, 0, "#", 9, 0, 0],
+    [10, 0, 0, 11, 0, 0, 0],
+    ["#", 12, 0, 0, 0, 0, "#"],
+    ["#", "#", 13, 0, 0, "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Honey, I Love Ya!",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [
+        1,
+        "Sidney who was the first black person to win the Academy Award for Best Actor "
+      ],
+      [2, "Broadcaster of Q+A"],
+      [3, "Type of post"],
+      [4, "Chocolate bar that's a monster chew"],
+      [5, "Banded volcanic rock"],
+      [6, "Many a bean counter, for short"],
+      [7, "Song by U2 or Metallica"],
+      [11, "Messenger ___, single-stranded molecule"]
+    ],
+    "Across": [
+      [1, "Postman with a black and white cat"],
+      [4, "Type of snake that is not native to Australia"],
+      [6, "A city, a play, a band, a musical and a film"],
+      [8, "Weed"],
+      [9, "Ackroyd or Andrews"],
+      [10, "\"Don't you agree?\", in internet slang"],
+      [12, "Pasta for arrabbiata"],
+      [13, "Word before doll or time"]
+    ]
+  }
+}

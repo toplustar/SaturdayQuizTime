@@ -1,0 +1,141 @@
+{
+  "id": "00253",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Counting Cardinals",
+      "color": "red",
+      "description": "A conclave, of sorts.",
+      "questions": [
+        {
+          "question": "Cardinal numbers represent the count of items (e.g., one, two, three). What is the term for numbers that indicate position (e.g. first, second, third)?",
+          "answer": "Ordinal"
+        },
+        {
+          "question": "Said over 50 times in the 2024 film *Conclave*, what honorary title beginning with the letter E is used when addressing a Cardinal of the Catholic Church?",
+          "answer": "Eminence (His Eminence; Your Eminence)"
+        },
+        {
+          "question": "First founded in Chicago in 1898, American football team the Cardinals are now based out of which US state?",
+          "answer": "Arizona"
+        },
+        {
+          "question": "Played by Claudia Cardinale, Princess Dala is the original owner of the world's largest diamond before it is stolen in which 1963 caper film?",
+          "answer": "The Pink Panther"
+        },
+        {
+          "question": "The spelling of which cardinal sin begins with the symbols of two cardinal directions?",
+          "answer": "Envy (E = east & n = north)"
+        }
+      ]
+    },
+    {
+      "name": "Cash is King",
+      "color": "beige",
+      "description": "Another day, another dollar.",
+      "questions": [
+        {
+          "question": "Since 1969, the face of an Australian 50-cent coin has how many sides?",
+          "answer": "12 (It was an oval shape beforehand)"
+        },
+        {
+          "question": "What is the official currency of South Korea?",
+          "answer": "Won"
+        },
+        {
+          "question": "What unfinished building structure appears on the reverse of the United States one-dollar bill?",
+          "answer": "Pyramid (With the Eye of Providence floating above it)"
+        },
+        {
+          "question": "Which present-day currency originates from the use of silver coins in the year 775?",
+          "answer": "British pound sterling (GBP)"
+        },
+        {
+          "question": "In a standard game of Monopoly, how many different denominations of Monopoly Money are available?",
+          "answer": "7 ($1, $5, $10, $20, $50, $100, and $500)"
+        }
+      ]
+    },
+    {
+      "name": "Eponymous Equipment",
+      "color": "yellow",
+      "description": "Fill in the blanks with the missing name usually included in the names of the following pieces of equipment.",
+      "questions": [
+        {
+          "question": "Used for heating, sterilisation and combustion in a laboratory or science classroom:\n\n______ Burner",
+          "answer": "Bunsen (Robert Bunsen)"
+        },
+        {
+          "question": "Shallow transparent lidded dish that biologists use to hold growth medium:\n\n_____ Dish",
+          "answer": "Petri (Julius Richard Petri)"
+        },
+        {
+          "question": "An instrument for detecting and measuring the level of radioactivity:\n\n______ Counter",
+          "answer": "Geiger (Hans Geiger with Walther Müller)"
+        },
+        {
+          "question": "Torture device dating back to antiquity, also known as the breaking or execution wheel:\n\n_________ Wheel",
+          "answer": "Catherine / (St.) Catherine’s (Catherine of Alexandria)"
+        },
+        {
+          "question": "Device designed to demonstrate the Earth’s rotation:\n\n________ Pendulum",
+          "answer": "Foucault / Foucault’s (Léon Foucault)"
+        }
+      ]
+    },
+    {
+      "name": "The “Sub” Category",
+      "color": "olive",
+      "description": "Hear for a sublime time not a long time.",
+      "questions": [
+        {
+          "question": "What was the name of the submersible operated by OceanGate that imploded during its descent on June 18, 2023?",
+          "answer": "The Titan Submersible (previously Cyclops 2)"
+        },
+        {
+          "question": "According to the International Football Association Board (IFAB) Laws of the Game, what is the maximum number of standard substitutions each team is permitted to use in a game of soccer?",
+          "answer": "Five (Increased from three in 2021)"
+        },
+        {
+          "question": "Name one of the two lead actresses who star in the 2024 horror film *The Substance*.",
+          "answer": "Demi Moore or Margaret Qualley"
+        },
+        {
+          "question": "What country, located in Sub-Saharan Africa, is home to the most pyramids in the world?",
+          "answer": "Sudan"
+        },
+        {
+          "question": "“Subluxation” is a medical term for what kind of injury?",
+          "answer": "A partial dislocation or misalignment of a joint"
+        }
+      ]
+    },
+    {
+      "name": "What Kind of Artist?",
+      "color": "purple",
+      "description": "We’ll give you an artist. You tell us the artistic discipline they’re most famous for.",
+      "questions": [
+        {
+          "question": "Frida Kahlo",
+          "answer": "Painting"
+        },
+        {
+          "question": "Annie Leibovitz",
+          "answer": "Photography"
+        },
+        {
+          "question": "Auguste Rodin",
+          "answer": "Sculpture"
+        },
+        {
+          "question": "Dame Nellie Melba",
+          "answer": "Opera"
+        },
+        {
+          "question": "Mikhail Baryshnikov",
+          "answer": "Dance"
+        }
+      ]
+    }
+  ]
+}

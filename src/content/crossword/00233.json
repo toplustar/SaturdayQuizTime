@@ -1,0 +1,53 @@
+{
+  "id": "00233",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "#", "B", "B", "L", "#"],
+    ["#", "#", "S", "A", "R", "A", "H"],
+    ["#", "M", "I", "N", "I", "M", "E"],
+    ["M", "I", "L", "K", "B", "A", "R"],
+    ["A", "N", "I", "S", "E", "S", "#"],
+    ["T", "A", "C", "O", "S", "#", "#"],
+    ["#", "J", "A", "N", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, "#"],
+    ["#", "#", 4, 0, 0, 0, 5],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, 0, 0, "#", "#"],
+    ["#", 10, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "7x7 December",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Trusts (5,2)"],
+      [2, "Pays off"],
+      [3, "Tibetan monks"],
+      [4, "Mineral used to make glass"],
+      [5, "2013 film where Scarlett Johansson voices an AI assistant"],
+      [6, "Singer Nicki"],
+      [7, "Word with for or door"]
+    ],
+    "Across": [
+      [1, "Org. featuring Hurricanes and Thunder"],
+      [4, "Abo of *Today*"],
+      [6, "Clone character in the *Austin Powers* films (4-2)"],
+      [7, "70s and 80s suburban icon (4,3)"],
+      [8, "Herbs with liquorice flavoured seeds"],
+      [9, "Vessels for al pastor"],
+      [10, "Mo. with two federal public holidays"]
+    ]
+  }
+}

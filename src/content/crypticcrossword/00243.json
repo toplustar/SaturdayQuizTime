@@ -1,0 +1,545 @@
+{
+  "id": "00243",
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, ":", 5, ":", 6],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [7, ":", ":", "#", 8, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", "#", "#", ":"],
+    ["#", 9, ":", ":", ":", ":", ":", ":", 10, ":", ":"],
+    [11, "#", ":", "#", "#", "#", "#", "#", ":", "#", ":"],
+    [12, ":", ":", ":", 13, ":", 14, ":", ":", ":", "#"],
+    [":", "#", "#", "#", ":", "#", ":", "#", ":", "#", 15],
+    [16, ":", 17, ":", ":", ":", ":", "#", 18, ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [19, ":", ":", ":", ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 9.11",
+  "empty": ":",
+  "title": "",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "4,3,4",
+        "number": 1,
+        "clue": "Weary of duke changing labour system"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Start to wipe satisfactory pan"
+      },
+      {
+        "enumeration": "7",
+        "number": 8,
+        "clue": "Follow in the footsteps of Aussie icon turned Teal"
+      },
+      {
+        "enumeration": "4,6",
+        "number": 9,
+        "clue": "Group of tired old cliches"
+      },
+      {
+        "enumeration": "10",
+        "number": 12,
+        "clue": "Sue drove around with leaders of New Zealand for meeting"
+      },
+      {
+        "enumeration": "7",
+        "number": 16,
+        "clue": "Messi running after incomplete new rival"
+      },
+      {
+        "enumeration": "3",
+        "number": 18,
+        "clue": "Awfully funny, side-splitting character in <i>Sister Act</i>"
+      },
+      {
+        "enumeration": "2,3,6",
+        "number": 19,
+        "clue": "Revamp Kent home with art for sale"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "4",
+        "number": 1,
+        "clue": "Flying creatures in <i>Wicked</i> escaping from trap?"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Peacekeepers confused now after Korean borders up in the air"
+      },
+      {
+        "enumeration": "5",
+        "number": 3,
+        "clue": "Dared to be different? Worry…"
+      },
+      {
+        "enumeration": "5",
+        "number": 4,
+        "clue": "…you missed end of the early days"
+      },
+      {
+        "enumeration": "3",
+        "number": 5,
+        "clue": "Time is central to <i>Severance</i>"
+      },
+      {
+        "enumeration": "6",
+        "number": 6,
+        "clue": "Intensely critical about Len's dancing"
+      },
+      {
+        "enumeration": "7",
+        "number": 10,
+        "clue": "Small place developing ink for satellite"
+      },
+      {
+        "enumeration": "6",
+        "number": 11,
+        "clue": "Get big bucks from this B Corp when Ron's on board?"
+      },
+      {
+        "enumeration": "5",
+        "number": 13,
+        "clue": "Follow insiders' tense duel"
+      },
+      {
+        "enumeration": "5",
+        "number": 14,
+        "clue": "View model wearing plastic?"
+      },
+      {
+        "enumeration": "4",
+        "number": 15,
+        "clue": "It might be Green bringing up hundreds"
+      },
+      {
+        "enumeration": "3",
+        "number": 17,
+        "clue": "Runner meant to make regular sacrifices"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "author": "Chris Black",
+  "solution": [
+    [
+      {
+        "value": "F",
+        "cell": 1
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": 2
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": 3
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "Y",
+        "cell": 4
+      },
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 5
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "K",
+        "cell": 6
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "W",
+        "cell": 7
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": 8
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "C",
+        "cell": 9
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 10
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "B",
+        "cell": 11
+      },
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "Y",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": 12
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 13
+      },
+      {
+        "value": "Z",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": 14
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 15
+      }
+    ],
+    [
+      {
+        "value": "N",
+        "cell": 16
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": 17
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": 18
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": 19
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ]
+  ]
+}

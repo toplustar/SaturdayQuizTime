@@ -1,0 +1,45 @@
+{
+  "id": "00235",
+  "start_sequence": [
+    13, 18, 5, 25, 2, 3, 9, 7, 15, 6, 24, 23, 10, 21, 19, 17, 1, 4, 22, 16, 20,
+    11, 8, 14, 12
+  ],
+  "theme": "Iconic Toys",
+  "entries": [
+    "rubiks cube",
+    "lego",
+    "tamagotchi",
+    "hot wheels",
+    "gameboy",
+    "barbie",
+    "etch a sketch",
+    "slinky"
+  ],
+  "tiles": [
+    "ru",
+    "bi",
+    "ksc",
+    "ube",
+    "go",
+    "ta",
+    "mag",
+    "le",
+    "otc",
+    "hi",
+    "ho",
+    "tw",
+    "hee",
+    "ls",
+    "ga",
+    "meb",
+    "oy",
+    "bar",
+    "bie",
+    "etc",
+    "has",
+    "ket",
+    "ch",
+    "sli",
+    "nky"
+  ]
+}

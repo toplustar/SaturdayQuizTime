@@ -1,0 +1,141 @@
+{
+  "id": "00036",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "It's Only Natural",
+      "description": "Ice will melt, water will boil.",
+      "color": "green",
+      "questions": [
+        {
+          "question": " Echidnas and platypuses are classified as what type of mammal?",
+          "answer": "Monotremes"
+        },
+        {
+          "question": "Igneous rocks are generally associated with which natural phenomenon?",
+          "answer": "Volcanic Eruption"
+        },
+        {
+          "question": "How many legs does a lobster have?",
+          "answer": "10"
+        },
+        {
+          "question": "Lemurs are animals native to which country?",
+          "answer": "Madagascar"
+        },
+        {
+          "question": "There are three basic bands of climate in the world - tropical, polar and which other?",
+          "answer": "Temperate"
+        }
+      ]
+    },
+    {
+      "name": "At The Movies",
+      "description": "Brought to you by Dave and Margaret (not really sorry).",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In the comedy film Friday, which actor / rapper says the famous quote \"Bye, Felicia\"?",
+          "answer": "Ice Cube"
+        },
+        {
+          "question": "Name at least 5 of the actresses who portray the team members in the 2018 heist film Ocean's 8",
+          "answer": "Sandra Bullock, Cate Blanchett, Anne Hathaway, Mindy Kaling, Sarah Paulson, Awkwafina, Rihanna or Helena Bonham Carter"
+        },
+        {
+          "question": "Who connects the films The Thin Red Line, Chicago, Gangs of New York, and The Aviator?",
+          "answer": "John C. Reilly"
+        },
+        {
+          "question": "In Star Wars, which species live on the forest moon of Endor?",
+          "answer": "Ewoks"
+        },
+        {
+          "question": "What was the last film to win both the Academy Award for Best Actress and Best Actor?",
+          "answer": "As Good As It Gets (Jack Nicholson and Helen Hunt)"
+        }
+      ]
+    },
+    {
+      "name": "Around the World",
+      "color": "blue",
+      "description": "Can you name the following cities based on excerpts from travel guides?",
+      "questions": [
+        {
+          "question": "With a unique, youthful atmosphere, a world-class classical music scene as well as a pulsating night life increasingly appreciated among European youth and, last but not least, an exceptionally rich offering of natural thermal baths, this is one of Europe’s most delightful and enjoyable cities.",
+          "answer": "Budapest, Hungary"
+        },
+        {
+          "answer": "Marrakech, Morocco",
+          "question": "One of the country’s four imperial cities, lying near the foothills of the snow-capped Atlas Mountains. It is a few hours from the foot of the Sahara Desert and comprises an old fortified city packed with vendors and their stalls. Its location and contrasting landscape has made it an enviable destination in Africa."
+        },
+        {
+          "answer": "Queenstown, New Zealand",
+          "question": "Situated in one of the most beautiful regions and offering year round attractions, this scenic town sits on the edge of Lake Wakatipu and is surrounded by the Southern Alps. The most remarkable sight is the Remarkables, which is a saw-toothed range of mountains on the opposite side of the lake from the town."
+        },
+        {
+          "answer": "Santiago, Chile",
+          "question": "This city’s central location makes it a convenient base point to further explore the country. Due to its proximity to both mountains and the Pacific Ocean, it is possible to ski in the nearby Andes and later be on the beach, all in the same day. This city is finally shrugging off the conservative mantle it wore during and after the brutal Pinochet era that ended in 1990."
+        },
+        {
+          "answer": "Hanoi, Vietnam",
+          "question": "This city is a fascinating blend of East and West, known for its centuries-old architecture and a rich culture with Southeast Asian, Chinese and French influences. At its heart of this city is the chaotic Old Quarter, where the narrow streets are roughly arranged by trade."
+        }
+      ]
+    },
+    {
+      "name": "The Roaring Twenties",
+      "description": "Going head to head against *The Pandemic Twenties* we're living in now.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Who is the author of The Great Gatsby, released in 1925?",
+          "answer": "F. Scott Fitzgerald"
+        },
+        {
+          "answer": "Speakeasy",
+          "question": "What is the name given to an illicit establishment that sold alcoholic beverages during the Prohibition era?"
+        },
+        {
+          "answer": "Ford Model T",
+          "question": "In May 1927 the 15 millionth unit of what car was sold?"
+        },
+        {
+          "answer": "Flapper",
+          "question": "What was the name given to young women in the 1920s who wore short skirts, bobbed their hair, listened to jazz and flaunted their disdain for what was then considered acceptable behaviour?"
+        },
+        {
+          "answer": "Donald Bradman",
+          "question": "Following scores of 18 and 1 against England, who was dropped from the team after their test cricket debut in 1928?"
+        }
+      ]
+    },
+    {
+      "name": "Acronyms",
+      "description": "Quickfire time: what do these well-known acronyms stand for?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "INTERPOL",
+          "answer": "International Criminal Police Organization"
+        },
+        {
+          "question": "EFTPOS",
+          "answer": "Electronic Funds Transfer at Point Of Sale"
+        },
+        {
+          "question": "ASIO",
+          "answer": "Australian Security Intelligence Organisation"
+        },
+        {
+          "question": "NATO",
+          "answer": "North Atlantic Treaty Organization"
+        },
+        {
+          "question": "SCUBA",
+          "answer": "Self-Contained Underwater Breathing Apparatus"
+        }
+      ]
+    }
+  ]
+}

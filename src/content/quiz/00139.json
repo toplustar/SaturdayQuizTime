@@ -1,0 +1,145 @@
+{
+  "id": "00139",
+  "color": "blue",
+  "shoutouts": "We recently lost Keely, a friend of Saturday Quiz, to bowel cancer. We are glad that the quiz was something she enjoyed. We welcome readers to donate to her fundraiser in her honour via the link below:\n[Keely's positive party.](https://www.mycause.com.au/p/303377/keelys-positive-party?fbclid=IwAR1RYNJ4XHNBv-IQpl4RwJE28VyvMeS9kHh-fFMkFGEFobaeDeXNgGl8CX4&mibextid=Zxz2cZ)",
+  "categories": [
+    {
+      "name": "Pride",
+      "description": "Celebrating Sydney WorldPride 2023.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In 1969, a series of protests by the LGBTQ+ community kickstarted the gay liberation movement after police raided what New York City venue?",
+          "answer": "Stonewall Inn"
+        },
+        {
+          "question": "In the 1890s, which Irish poet and playwright was famously imprisoned for homosexuality?",
+          "answer": "Oscar Wilde"
+        },
+        {
+          "question": "Who was the first sitting Australian prime minister to attend the Mardi Gras parade?",
+          "answer": "Malcolm Turnbull (2016 - Anthony Albanese will be the first to march in the parade)"
+        },
+        {
+          "question": "Which American actress was the first transgender person to be on the cover of Time magazine, be nominated for a Primetime Emmy and have a wax work in Madame Tussauds?",
+          "answer": "Laverne Cox"
+        },
+        {
+          "question": "What 2022 American film was one of the first gay romantic comedies by a major studio and featured an openly LGBTQ+ principal cast?",
+          "answer": "Bros"
+        }
+      ],
+      "guest": "Guest category from Leigh"
+    },
+    {
+      "name": "Science & Tech",
+      "description": "As decided by a last minute Instagram poll.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In electronics, what does ‘DC’ stand for?",
+          "answer": "Direct current"
+        },
+        {
+          "question": "What film franchise features bioengineered humanoid robots called replicants?",
+          "answer": "Blade Runner"
+        },
+        {
+          "question": "In February 2023, Susan Wojcicki  resigned as CEO after nine years at what social media platform?",
+          "answer": "YouTube"
+        },
+        {
+          "question": "What type of non-magnetic compass is widely used for navigation on modern ships and submarines?",
+          "answer": "Gyrocompass"
+        },
+        {
+          "question": "At its most basic, steel is made by mixing iron with what?",
+          "answer": "Carbon"
+        }
+      ]
+    },
+    {
+      "name": "Minimal Pairs",
+      "description": "Name the word pairs when given their definitions. Hint: there is only one letter difference between them. ",
+      "color": "red",
+      "questions": [
+        {
+          "question": "A state of depression or despondency / To brush and clean the coat of a horse, dog, or other animal",
+          "answer": "Gloom / Groom"
+        },
+        {
+          "question": "A round object used in games / To weep or cry noisily",
+          "answer": "Ball / Bawl "
+        },
+        {
+          "question": "A piece of wax, lead, or other material with an individual design stamped into it / Great energy or enthusiasm in pursuit of a cause or an objective",
+          "answer": "Seal / Zeal"
+        },
+        {
+          "question": "A fixed bunk on a ship, train, or other means of transport / The emergence of a baby or other young from the body of its mother",
+          "answer": "Berth / Birth"
+        },
+        {
+          "question": "A single ring or division of a chain / An enclosed area of ice for skating, ice hockey, or curling",
+          "answer": "Link / Rink"
+        }
+      ],
+      "guest": "For example, an answer could be \"desk / disk\""
+    },
+    {
+      "name": "Next Line Nineties ",
+      "description": "Can you name the next line of these pop hits from the 1990s?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "And through it all\nShe offers me protection\nA lot of love and affection",
+          "answer": "Whether I'm right or wrong (Robbie Williams - Angels)"
+        },
+        {
+          "question": "Today is gonna be the day that they're gonna throw it back to you\nAnd by now, you should've somehow realised what you gotta do",
+          "answer": "I don't believe that anybody feels the way I do about you now (Oasis - Wonderwall)"
+        },
+        {
+          "question": "So tell me what you want, what you really, really want\nI wanna, (ha) I wanna, (ha) I wanna, (ha) I wanna, (ha)",
+          "answer": "I wanna really, really, really wanna zigazig ah (Spice Girls - Wannabe)"
+        },
+        {
+          "question": "No, I don't want no scrub\nA scrub is a guy that can't get no love from me\nHangin' out the passenger side\nOf his best friend's ride",
+          "answer": "Trying to holla at me (TLC - Scrubs)"
+        },
+        {
+          "question": "I'm all out of faith\nThis is how I feel\nI'm cold and I am shamed",
+          "answer": "Lying naked on the floor (Natalie Imbruglia - Torn)"
+        }
+      ],
+      "guest": "For Keely, our inspiration and the best reader of the quiz, from your Saturday Quiz family"
+    },
+    {
+      "name": "Preceded & Succeeded",
+      "description": "Quickfire time: can you name the world leader when given who they were preceded and succeeded by? ",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Kevin Rudd, \n⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻,\nKevin Rudd",
+          "answer": "Julia Gillard (Australia)"
+        },
+        {
+          "question": "George H. W. Bush,\n⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻,\nGeorge W. Bush",
+          "answer": "Bill Clinton (USA)"
+        },
+        {
+          "question": "Bill English,\n⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻,\nChris Hipkins",
+          "answer": "Jacinda Ardern (New Zealand)"
+        },
+        {
+          "question": "Jiang Zemin, \n⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻,\nXi Jinping",
+          "answer": "Hu Jintao (People’s Republic of China)"
+        },
+        {
+          "question": "Margaret Thatcher,\n⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻⎻,\nTony Blair",
+          "answer": "John Major (United Kingdom)"
+        }
+      ]
+    }
+  ]
+}

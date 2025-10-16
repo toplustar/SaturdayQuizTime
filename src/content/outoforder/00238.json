@@ -1,0 +1,50 @@
+{
+  "id": "00238",
+  "axis": {
+    "top": "Born Earlier",
+    "bottom": "Born Later"
+  },
+  "startingOrder": [5, 7, 4, 2, 8, 3, 1, 6],
+  "items": [
+    {
+      "position": 1,
+      "name": "Marilyn Monroe",
+      "value": "1926"
+    },
+    {
+      "position": 2,
+      "name": "Brigitte Bardot",
+      "value": "1934"
+    },
+    {
+      "position": 7,
+      "name": "Kim Kardashian",
+      "value": "1980"
+    },
+    {
+      "position": 4,
+      "name": "Farrah Fawcett",
+      "value": "1947"
+    },
+    {
+      "position": 6,
+      "name": "Amy Adams",
+      "value": "1974"
+    },
+    {
+      "position": 8,
+      "name": "Lindsay Lohan",
+      "value": "1986"
+    },
+    {
+      "position": 3,
+      "name": "Tina Turner",
+      "value": "1939"
+    },
+    {
+      "position": 5,
+      "name": "Lucy Liu",
+      "value": "1968"
+    }
+  ]
+}

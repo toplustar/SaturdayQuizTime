@@ -1,0 +1,45 @@
+{
+  "id": "00234",
+  "axis": {
+    "top": "Longer time as leader/head of state",
+    "bottom": "Shorter time as leader/head of state"
+  },
+  "startingOrder": [2, 4, 7, 3, 6, 1, 5],
+  "items": [
+    {
+      "position": 1,
+      "name": "Fidel Castro",
+      "value": "49 years 8 days"
+    },
+    {
+      "position": 6,
+      "name": "Harold Holt",
+      "value": "11 months 7 days"
+    },
+    {
+      "position": 2,
+      "name": "Benito Mussolini",
+      "value": "20 years 267 days"
+    },
+    {
+      "position": 5,
+      "name": "Jacinda Ardern",
+      "value": "5 years 91 days"
+    },
+    {
+      "position": 3,
+      "name": "Indira Gandhi",
+      "value": "15 years 350 days"
+    },
+    {
+      "position": 7,
+      "name": "Liz Truss",
+      "value": "44 days"
+    },
+    {
+      "position": 4,
+      "name": "Franklin D. Roosevelt",
+      "value": "12 years 39 days"
+    }
+  ]
+}

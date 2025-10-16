@@ -1,0 +1,45 @@
+{
+  "id": "00248",
+  "start_sequence": [
+    19, 21, 5, 8, 24, 4, 9, 1, 3, 13, 16, 18, 12, 17, 20, 25, 7, 15, 10, 22, 6,
+    23, 11, 2, 14
+  ],
+  "theme": "Disney Villains",
+  "entries": [
+    "Jafar",
+    "Ursula",
+    "Cruella de Vil",
+    "Scar",
+    "Hans",
+    "Maleficent",
+    "Gaston",
+    "Yzma"
+  ],
+  "tiles": [
+    "ja",
+    "far",
+    "su",
+    "la",
+    "ur",
+    "ue",
+    "ll",
+    "ad",
+    "ev",
+    "il",
+    "sc",
+    "ar",
+    "ha",
+    "ns",
+    "cr",
+    "ma",
+    "le",
+    "fi",
+    "ce",
+    "nt",
+    "ga",
+    "st",
+    "on",
+    "yz",
+    "ma"
+  ]
+}

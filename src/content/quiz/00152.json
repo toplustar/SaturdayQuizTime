@@ -1,0 +1,142 @@
+{
+  "id": "00152",
+  "color": "pink",
+  "shoutouts": "Happy Birthday Jack, hope you're feeling smarter than older today!!",
+  "categories": [
+    {
+      "name": "Fast and Furious",
+      "description": "We’re taking this quiz a quarter mile at a time.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In The Fast and the Furious film series, drag racers frequently compete for what non-cash prize?",
+          "answer": "Pink slips (Car registration)"
+        },
+        {
+          "question": "What former parts and service division of Chrysler is used as a nickname by car enthusiasts when referring to original Chrysler brands such as Plymouth, Dodge or DeSoto?",
+          "answer": "Mopar"
+        },
+        {
+          "question": "Match the car models Mustang, Corvette and Mercedes Benz to the musicians who have songs with these car models in their titles: Janis Joplin, Prince and Wilson Pickett.",
+          "answer": "Mustang - Wilson Pickett (Mustang Sally)\nCorvette - Prince (Little Red Corvette)\nMercedes Benz - Janis Joplin (Mercedes Benz)"
+        },
+        {
+          "question": "Which popular Holden model produced between 1974 and 1980 was commonly referred to as a “Shaggin Wagon”?",
+          "answer": "Sandman"
+        },
+        {
+          "question": "What weapon is featured on the Maserati logo?",
+          "answer": "Trident"
+        }
+      ]
+    },
+    {
+      "name": "Around the World",
+      "description": "Jules Verne needed eighty days; we only need one.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which two letters start the most US state names? (8 each)",
+          "answer": "M and N (Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota)"
+        },
+        {
+          "question": "In what European city would you associate the football clubs referred to as “AC” and “Inter”?",
+          "answer": "Milan (AC Milan and Internazionale Milan)"
+        },
+        {
+          "question": "What is the most populous city in South America?",
+          "answer": "São Paulo, Brazil"
+        },
+        {
+          "question": "Name at least two of the four countries that form the Horn of Africa.",
+          "answer": "Djibouti, Eritrea, Ethiopia or Somalia"
+        },
+        {
+          "question": "Which cuisine, named after the Chinese province it originated in, is known for its liberal use of garlic and chilli peppers?",
+          "answer": "Sichuan (Szechuan)"
+        }
+      ]
+    },
+    {
+      "name": "Photography",
+      "description": "Time to focus.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is a simple camera without a lens but with a tiny aperture called?",
+          "answer": "Pinhole camera"
+        },
+        {
+          "question": "The world's first photograph made with a camera was taken in what century?",
+          "answer": "1800s (1826)"
+        },
+        {
+          "question": "Clarendon, Gingham and Nashville are all types of what?",
+          "answer": "Instagram filters"
+        },
+        {
+          "question": "Microsoft Windows XP’s default wallpaper of a green hill and blue sky with white clouds was taken in what famous wine region?",
+          "answer": "Napa Valley"
+        },
+        {
+          "question": "What film company is referenced in the lyrics of Outkast’s song Hey Ya?",
+          "answer": "Polaroid"
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "description": "Healthy or not, you gotta love 'em.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What colour is the packaging for Smith’s Chicken flavoured chips? ",
+          "answer": "Green "
+        },
+        {
+          "question": "What snack was invented by a Swiss biscuit-maker who wanted to make something for his Pisces wife?",
+          "answer": "Goldfish "
+        },
+        {
+          "question": "What do Americans call scroggin? ",
+          "answer": "Trail mix"
+        },
+        {
+          "question": "Zea mays everta is the scientific name for what snack?",
+          "answer": "Popcorn "
+        },
+        {
+          "question": "Which of the following is not a flavour in the Tim Tam Deluxe range - Dark Choc Raspberry Tart, Velvet Truffle Temptation or Decadent Triple Choc?",
+          "answer": "Velvet Truffle Temptation"
+        }
+      ]
+    },
+    {
+      "name": "We Are Family",
+      "description": "Can you name the fictional TV family based on the names of its members?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Logan, Connor, Kendall, Roman, Shiv",
+          "answer": "The Roy Family (Succession)"
+        },
+        {
+          "question": "Johnny, Moira, David, Alexis",
+          "answer": "The Rose Family (Schitt’s Creek)"
+        },
+        {
+          "question": "Junior, Livia, Tony, Carmela, Meadow, AJ",
+          "answer": "The Soprano Family (The Sopranos)"
+        },
+        {
+          "question": "Philip, Vivian, Carlton, Hilary, Ashley, Geoffrey",
+          "answer": "The Banks Family (The Fresh Prince of Bel-Air)"
+        },
+        {
+          "question": "Tony, Pete, Linda, Bronson",
+          "answer": "The Twist Family (Round the Twist)"
+        }
+      ]
+    }
+  ]
+}

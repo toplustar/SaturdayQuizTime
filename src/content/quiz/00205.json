@@ -1,0 +1,141 @@
+{
+  "id": "00205",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Cans not Cannes",
+      "color": "gold",
+      "description": "Give the people the festival they really want.",
+      "questions": [
+        {
+          "question": "What was the first Australian state or territory to offer a refund for people depositing bottles or cans for recycling?",
+          "answer": "South Australia (Introduced in 1975)"
+        },
+        {
+          "question": "It is generally advised to not eat canned tuna everyday for long periods, due to it containing low levels of what element?",
+          "answer": "Mercury"
+        },
+        {
+          "question": "The name of which canned alcoholic drink was changed to ‘Hard Rated’ following regulator concerns that the original name was appealing to minors?",
+          "answer": "Hard Solo"
+        },
+        {
+          "question": "In 1989, which Australian cricketer consumed 52 cans of beer on a Qantas flight to London?",
+          "answer": "David Boon"
+        },
+        {
+          "question": "Released in 2023, Taco, Peri-Peri and Caramelised Onion are all new flavours included in which range of canned food products?",
+          "answer": "Heinz Beanz baked beans"
+        }
+      ]
+    },
+    {
+      "name": "Soundtracks",
+      "color": "red",
+      "description": "Why write a score when you can just use bangers instead.",
+      "questions": [
+        {
+          "question": "The Pharrell Williams hit song “Happy” was written for which 2013 animated film?",
+          "answer": "Despicable Me 2"
+        },
+        {
+          "question": "Which of the following artists has not released a theme song for a James Bond film - Tina Turner, Sheryl Crow or Whitney Houston?",
+          "answer": "Whitney Houston"
+        },
+        {
+          "question": "The Weeknd’s “Earned It” and Ellie Goulding’s “Love Me Like You Do” were original singles from the successful soundtrack album of what critically panned 2015 film?",
+          "answer": "Fifty Shades of Grey"
+        },
+        {
+          "question": "Which eccentric director used his own vinyl records, complete with all the pops and cracks, for one of his film’s soundtracks so that “people’s experience would be the same as [his]”?",
+          "answer": "Quentin Tarantino (For the Django Unchained sountrack)"
+        },
+        {
+          "question": "Filmi music is a genre used in the soundtracks of films from which industry?",
+          "answer": "Bollywood"
+        }
+      ]
+    },
+    {
+      "name": "Common Ground",
+      "color": "purple",
+      "description": "We'll give you two clues. The last word of the first clue's answer is the first word of the second clue's answer.\n\ne.g. “Dry ICE Cream”",
+      "questions": [
+        {
+          "question": "Tech billionaire from South Africa AND an Australian pink confectionery made of semi-soft fondant.",
+          "answer": "Elon MUSK Sticks"
+        },
+        {
+          "question": "A 1998 song by country singer Faith Hill AND a 1999 song by the band Sixpence None the Richer.",
+          "answer": "This KISS Me"
+        },
+        {
+          "question": "A movement highlighting consumerism and media culture that peaked in the 1960s AND a member of one of the biggest selling music duos of the 1960s.",
+          "answer": "Pop ART Garfunkel"
+        },
+        {
+          "question": "A metaphor for wealth at birth AND a metaphor for being given no opportunity to act or think for oneself.",
+          "answer": "Silver SPOON fed"
+        },
+        {
+          "question": "A 1991 film starring Keanu Reeves and Patrick Swayze AND a situation in tennis in which the receiving player can win a game.",
+          "answer": "Point BREAK Point"
+        }
+      ]
+    },
+    {
+      "name": "The 1800s",
+      "color": "yellow",
+      "description": "The century that inspired Australia’s toll free number.",
+      "questions": [
+        {
+          "question": "Which 1815 battle is considered the end of the Napoleonic Wars?",
+          "answer": "The Battle of Waterloo"
+        },
+        {
+          "question": "In 1810 which South American country was the first to declare its independence from Spain? ",
+          "answer": "Argentina"
+        },
+        {
+          "question": "Born in 1861, opera singer Helen Porter Mitchell was better known by what name?",
+          "answer": "Dame Nellie Melba"
+        },
+        {
+          "question": "Described as ‘the greatest engineering feat carried out in nineteenth-century Australia’, The Overland Telegraph line activated a communication wire between which two capital cities?",
+          "answer": "Darwin and Adelaide"
+        },
+        {
+          "question": "The 19th-century term “Pedestrianism” refers to what - a major spectator sport involving contestants walking on a dust track, a fashion trend of practical clothing for long walks or a social movement against the use of horses in pedestrian areas?",
+          "answer": "A major spectator sport involving contestants walking on a dust track."
+        }
+      ]
+    },
+    {
+      "name": "Biggest Animals",
+      "color": "green",
+      "description": "Can you name the biggest animals of the following groups?\n\n(Yes, we will also accept the answer in the brackets)",
+      "questions": [
+        {
+          "question": "Mammals",
+          "answer": "Blue Whale (Whale)"
+        },
+        {
+          "question": "Reptiles",
+          "answer": "Saltwater Crocodile (Crocodile)"
+        },
+        {
+          "question": "Fish",
+          "answer": "Whale Shark (Shark)"
+        },
+        {
+          "question": "Birds",
+          "answer": "Common Ostrich (Ostrich)"
+        },
+        {
+          "question": "Amphibians",
+          "answer": "Chinese Giant Salamander (Salamander)"
+        }
+      ]
+    }
+  ]
+}

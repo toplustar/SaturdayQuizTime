@@ -1,0 +1,36 @@
+{
+  "id": "00255",
+  "start_sequence": "d-c-bc-b-cd-ab-a-d-b-c-da-a",
+  "movies": [
+    {
+      "title": "Sliding Doors",
+      "year": 1998
+    },
+    {
+      "title": "The Wedding Singer",
+      "year": 1998
+    },
+    {
+      "title": "Call Me By Your Name",
+      "year": 2017
+    },
+    {
+      "title": "The Talented Mr. Ripley",
+      "year": 1999
+    }
+  ],
+  "tiles": [
+    "Gwyneth Paltrow",
+    "London Underground",
+    "Parallel storylines",
+    "Released in 1998",
+    "Adam Sandler",
+    "Drew Barrymore",
+    "Set in 1980s",
+    "Five-word title",
+    "Timothée Chalamet",
+    "Italy",
+    "Identity theft",
+    "Jude Law"
+  ]
+}

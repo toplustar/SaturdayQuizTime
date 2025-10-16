@@ -1,0 +1,141 @@
+{
+  "id": "00180",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "It’s Elemental",
+      "color": "green",
+      "description": "Minus the science",
+      "questions": [
+        {
+          "question": "What is the superhero persona of billionaire businessman Anthony Edward Stark?",
+          "answer": "Iron Man"
+        },
+        {
+          "question": "What does cc stand for in email terminology?",
+          "answer": "Carbon copy"
+        },
+        {
+          "question": "Georges Claude is credited with installing the first what outside a hairdresser in Paris in 1912?",
+          "answer": "Neon sign"
+        },
+        {
+          "question": "What NBC sitcom set in Miami ran from 1985 to 1992?",
+          "answer": "Golden Girls"
+        },
+        {
+          "question": "What locale based moniker was used to refer to a collection of music publishers and songwriters in NYC that dominated the popular music of the US in the late 19th and early 20th centuries?",
+          "answer": "Tin Pan Alley"
+        }
+      ]
+    },
+    {
+      "name": "Comms",
+      "color": "blue",
+      "description": "You talkin’ to me?",
+      "questions": [
+        {
+          "question": "What does SMS stand for? ",
+          "answer": "Short Message/Messaging Service"
+        },
+        {
+          "question": "Waggle dance is a term used to describe a form of communication used by what animals?",
+          "answer": "Bees (honey bees)"
+        },
+        {
+          "question": "What global event was a major driving force for the widespread introduction of television in Australia?",
+          "answer": "1956 Melbourne Olympics"
+        },
+        {
+          "question": "What was the first 24-hour cable news channel?",
+          "answer": "CNN"
+        },
+        {
+          "question": "In what year was the first hashtag used on Twitter?",
+          "answer": "2007"
+        }
+      ]
+    },
+    {
+      "name": "The Four Seasons",
+      "color": "yellow",
+      "description": "Four seasons in one day! Each answer contains the name of a season.",
+      "questions": [
+        {
+          "question": "Rolled appetisers commonly found in Chinese and Southeast Asian cuisines.",
+          "answer": "Spring rolls"
+        },
+        {
+          "question": "A song by Megan Thee Stallion featuring Nicki Minaj and Ty Dolla $ign whose title has become a staple in Gen Z slang.",
+          "answer": "Hot Girl Summer"
+        },
+        {
+          "question": "A castle in the television series Game of Thrones that is the stronghold of House Stark and considered the capital of the North.",
+          "answer": "Winterfell"
+        },
+        {
+          "question": "A popular jazz standard based on the French song \"Les Feuilles mortes\", with famous versions including recordings by Bing Crosby and Nat King Cole.",
+          "answer": "Autumn Leaves"
+        },
+        {
+          "question": "A 1968 film starring Peter O’Toole and Katharine Hepburn that centres on the political and personal turmoil among the royal family of Henry II of England.",
+          "answer": "The Lion In Winter"
+        }
+      ]
+    },
+    {
+      "name": "Women Leaders",
+      "color": "red",
+      "description": "Who run the world?",
+      "questions": [
+        {
+          "question": "Dr Catriona Wallace and Jane Lu are both panellists on what reality television show?",
+          "answer": "Shark Tank"
+        },
+        {
+          "question": "In which two films since 2000 has Meryl Streep portrayed the head of a media organisation?",
+          "answer": "The Devil Wears Prada (2006) and The Post (2017)"
+        },
+        {
+          "question": "In 2019, who was controversially named by Forbes as the world’s youngest self-made billionaire at age 21?",
+          "answer": "Kylie Jenner"
+        },
+        {
+          "question": "Indra Nooyi is the former CEO of what American multinational company - Mars, PepsiCo or Disney?",
+          "answer": "PepsiCo"
+        },
+        {
+          "question": "Australian billionaire technology entrepreneur Melanie Perkins is the CEO and co-founder of what online graphic design platform?",
+          "answer": "Canva"
+        }
+      ]
+    },
+    {
+      "name": "A Night at the Opera",
+      "color": "purple",
+      "description": "Quickfire time: can you name the composer of these operas?",
+      "questions": [
+        {
+          "question": "The Magic Flute and The Marriage of Figaro",
+          "answer": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "question": "La traviata and Rigoletto",
+          "answer": "Giuseppe Verdi"
+        },
+        {
+          "question": "The Valkyrie and Tannhäuser",
+          "answer": "Richard Wagner"
+        },
+        {
+          "question": "Carmen and The Pearl Fishers",
+          "answer": "Georges Bizet"
+        },
+        {
+          "question": "La bohème and Madam Butterfly",
+          "answer": "Giacomo Puccini"
+        }
+      ]
+    }
+  ]
+}

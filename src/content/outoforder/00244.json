@@ -1,0 +1,51 @@
+{
+  "id": "00244",
+  "axis": {
+    "top": "More expensive property",
+    "bottom": "Less expensive property"
+  },
+  "startingOrder": [3, 1, 2, 8, 6, 7, 5, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Mayfair",
+      "value": "£400"
+    },
+    {
+      "position": 2,
+      "name": "Oxford Street",
+      "value": "£300"
+    },
+    {
+      "position": 3,
+      "name": "Piccadilly",
+      "value": "£280"
+    },
+    {
+      "position": 4,
+      "name": "Trafalgar Square",
+      "value": "£240"
+    },
+    {
+      "position": 7,
+      "name": "Whitehall",
+      "value": "£140"
+    },
+    {
+      "position": 6,
+      "name": "Electric Company",
+      "value": "£150"
+    },
+    {
+      "position": 5,
+      "name": "Kings Cross Station",
+      "value": "£200"
+    },
+    {
+      "position": 8,
+      "name": "Old Kent Road",
+      "value": "£60"
+    }
+  ],
+  "disclaimer": "On the standard British version of Monopoly."
+}

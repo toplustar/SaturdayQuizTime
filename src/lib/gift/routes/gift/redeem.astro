@@ -1,0 +1,49 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import RedeemForm from "~/lib/gift/components/redeem_form.vue";
+import { login_path } from "~/lib/auth/usecases/login_path";
+import { subscribe_path } from "~/lib/auth/usecases/subscribe_path";
+
+const { url, locals } = Astro;
+const { user } = locals.auth;
+---
+
+<Layout title="Redeem gift subscription">
+  <main class="pb-16 pt-8">
+    <div class="p-2 sm:mx-auto sm:w-full sm:max-w-md sm:p-0 md:max-w-xl">
+      <h1 class="m-0 mt-4 text-center font-heading text-4xl sm:text-6xl">
+        Let's redeem your gift subscription!
+      </h1>
+      <div class="mt-5 text-balance text-center text-base">
+        Your Saturdays will never be the same again.
+      </div>
+      {
+        user.role === "premium" ? (
+          <div class="mt-8 rounded-xl bg-theme-yellow p-2 text-center font-subheading text-sm text-utility-black">
+            You already have a premium account.
+          </div>
+        ) : user.role === "trial" ? (
+          <RedeemForm
+            default_code={url.searchParams.get("code") ?? undefined}
+            client:load
+          />
+        ) : (
+          <div class="mt-8 text-balance rounded-xl bg-theme-yellow p-2 text-center font-subheading text-sm text-utility-black">
+            To redeem your gift, please{" "}
+            <a href={login_path(url)} class="underline">
+              log in
+            </a>{" "}
+            using the phone number or email address where you receive our weekly
+            quiz link.
+            <br />
+            <br />
+            New user?{" "}
+            <a href={subscribe_path(url)} class="underline">
+              Register your phone number or email address first
+            </a>
+          </div>
+        )
+      }
+    </div>
+  </main>
+</Layout>

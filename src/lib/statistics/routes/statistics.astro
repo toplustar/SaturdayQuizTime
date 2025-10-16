@@ -1,0 +1,109 @@
+---
+import QuizYearProgress from "~/lib/statistics/components/quiz_year_progress.astro";
+import QuizStats from "~/lib/statistics/components/quiz_stats.astro";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import GlobalPuzzleStats from "~/lib/statistics/components/global_puzzle_stats.astro";
+import YearSelector from "~/lib/statistics/components/year_selector.astro";
+import { range } from "~/lib/core/lodash";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { get_user_statistics } from "~/lib/statistics/usecases/get_user_statistics";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import type {
+  PuzzleModuleMetadata,
+  AnyPuzzleServerModule,
+} from "~/lib/puzzles/modules/helpers";
+import { link } from "astro-typed-links/link";
+
+const PARAMETER_NAME = "year";
+
+protected_route(Astro);
+
+const all_editions = await load_editions({ sort_by_date: "asc" });
+const min_year = all_editions[0].date.getFullYear();
+const max_year = all_editions.at(-1)!.date.getFullYear();
+const years = range(min_year, max_year + 1);
+const year = Astro.url.searchParams.has(PARAMETER_NAME)
+  ? parseInt(Astro.url.searchParams.get(PARAMETER_NAME)!)
+  : max_year;
+
+if (!years.includes(year)) {
+  return Astro.redirect(link("/statistics/"));
+}
+
+const editions = all_editions.filter(
+  (e) => e.date.getFullYear() === year && e.date < new Date()
+);
+
+const { quiz_year_progress, quiz_stats, puzzles_played, puzzles_stats } =
+  await get_user_statistics(
+    Astro.locals,
+    editions.map((e) => e.id)
+  );
+
+interface DataItem<M extends AnyPuzzleServerModule> {
+  // eslint-disable-next-line @typescript-eslint/naming-convention
+  Component: Awaited<ReturnType<M["statistics"]["component"]>>["default"];
+  props: Awaited<ReturnType<M["statistics"]["retrieve"]>>["component_props"] & {
+    metadata: PuzzleModuleMetadata;
+  };
+  show: boolean;
+}
+
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
+interface Data<T extends ReadonlyArray<AnyPuzzleServerModule>>
+  extends Array<DataItem<T[number]>> {}
+
+const data: Data<typeof puzzles_server_modules> = await Promise.all(
+  puzzles_server_modules.map(async (module) => {
+    return {
+      Component: await module.statistics.component().then((m) => m.default),
+      props: {
+        ...puzzles_stats[module.client.name],
+        metadata: module.metadata,
+      },
+      show: puzzles_played[module.client.name] > 0,
+    } as const satisfies DataItem<typeof module>;
+  })
+);
+---
+
+<Layout title="Statistics">
+  <main>
+    <div class="px-4 py-8">
+      <div
+        class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between"
+      >
+        <div class="text-center md:text-left">
+          <h1 class="font-heading text-4xl">Statistics</h1>
+          <p class="mt-2 text-balance text-base">
+            Keep track of your points and flex your scores to the family group
+            chat.
+          </p>
+        </div>
+        <div class="flex shrink-0 items-center justify-between gap-2">
+          <YearSelector {years} current_year={year} />
+          <a
+            href={link("/leaderboards/")}
+            class="button button-primary-outline"
+          >
+            View Leaderboards
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <QuizStats stats={quiz_stats} />
+        <QuizYearProgress items={quiz_year_progress} />
+        <GlobalPuzzleStats {...puzzles_played} />
+      </div>
+      <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+        {
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          data.map(({ Component, props, show }: any) => (
+            <>{show && <Component {...props} />}</>
+          ))
+        }
+      </div>
+    </div>
+  </main>
+</Layout>

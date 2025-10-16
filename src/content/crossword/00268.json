@@ -1,0 +1,74 @@
+{
+  "copyright": "2025",
+  "solution": [
+    ["#", "C", "P", "R", "#", "M", "I", "D", "#"],
+    ["B", "A", "R", "O", "M", "E", "T", "E", "R"],
+    ["C", "R", "O", "C", "O", "D", "I", "L", "E"],
+    ["E", "A", "T", "#", "M", "A", "N", "I", "S"],
+    ["#", "M", "E", "S", "#", "L", "E", "G", "#"],
+    ["R", "E", "S", "T", "S", "#", "R", "H", "O"],
+    ["A", "L", "T", "E", "R", "N", "A", "T", "E"],
+    ["P", "L", "E", "A", "S", "U", "R", "E", "D"],
+    ["#", "O", "D", "D", "#", "N", "Y", "D", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    ["#", 1, 2, 3, "#", 4, 5, 6, "#"],
+    [7, 0, 0, 0, 8, 0, 0, 0, 9],
+    [10, 0, 0, 0, 0, 0, 0, 0, 0],
+    [11, 0, 0, "#", 12, 0, 0, 0, 0],
+    ["#", 13, 0, 14, "#", 15, 0, 0, "#"],
+    [16, 0, 0, 0, 17, "#", 18, 0, 19],
+    [20, 0, 0, 0, 0, 21, 0, 0, 0],
+    [22, 0, 0, 0, 0, 0, 0, 0, 0],
+    ["#", 23, 0, 0, "#", 24, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "9thj",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Koala preceder"],
+      [2, "Marched, perhaps"],
+      [3, "Hip-hop's \"___-A-Fella Records\""],
+      [4, "Gold, silver, or bronze, e.g."],
+      [5, "Tour guide?"],
+      [6, "Very happy"],
+      [7, "Ancient date abbreviation"],
+      [8, "\"Stacy's ___\", song by Fountains of  Wayne"],
+      [9, "Home for many uni students, briefly"],
+      [14, "Word before fast or after home"],
+      [16, "Make like Iggy Azalea or Urthboy, perhaps"],
+      [17, "\"r u ___?\" (\"Really?\", via SMS)"],
+      [19, "Ref. that added \"mic drop\" in 2024"],
+      [21, "What Sister Mary Clarence was not, in Sister Act"]
+    ],
+    "Across": [
+      [1, "EMT's skill"],
+      [4, "Prefix with wife or life"],
+      [7, "Meteorology tool"],
+      [10, "\"In a while ___!\""],
+      [11, "Take the cake!"],
+      [12, "\"No ___ an island\" (3,2)"],
+      [13, "Julio or Mayo, e.g."],
+      [15, "Part of a journey"],
+      [16, "Pauses"],
+      [18, "17th letter of the Greek alphabet"],
+      [
+        20,
+        "What black and white squares do on a chessboard (but not in a crossword)"
+      ],
+      [22, "Satisfied"],
+      [23, "Like many a sock when it comes out of the washing machine"],
+      [24, "1/1, in brief"]
+    ]
+  },
+  "id": "00268"
+}

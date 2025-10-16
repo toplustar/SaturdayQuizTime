@@ -1,0 +1,141 @@
+{
+  "id": "00096",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Through the Ages",
+      "description": "From BC to AD.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "According to the popular myth who fiddled while Rome burned?",
+          "answer": "Nero"
+        },
+        {
+          "question": "What was the capital of the Aztec Empire - Tetzcoco, Tlacopan or Tenochtitlan?",
+          "answer": "Tenochtitlan"
+        },
+        {
+          "question": "Whose body was exhumed from Westminster Abbey, more than two years after his death, to be ‘executed’ for treason?",
+          "answer": "Oliver Cromwell"
+        },
+        {
+          "question": "What Australian town is famous for being the site of the final siege and capture of Ned Kelly and his gang in 1880?",
+          "answer": "Glenrowan, Victoria"
+        },
+        {
+          "question": "The world's first \"IVF baby\" Louise Joy Brown was born in what decade?",
+          "answer": "1970s (1978)"
+        }
+      ]
+    },
+    {
+      "name": "Period Dramas",
+      "color": "purple",
+      "description": "If it doesn't star Kiera Knightley is it really a period drama?",
+      "questions": [
+        {
+          "question": "The 1993 film The Age of Innocence and the 2000 film The House of Mirth are both adaptations of novels written by what Gilded Age author?",
+          "answer": "Edith Wharton"
+        },
+        {
+          "question": "The Netflix show Peaky Blinders is set in what city?",
+          "answer": "Birmingham, England"
+        },
+        {
+          "question": "What is the name of the family in Downton Abbey?",
+          "answer": "The Crawleys"
+        },
+        {
+          "question": "The Durrells is a British series set on what Greek island? ",
+          "answer": "Corfu"
+        },
+        {
+          "question": "Gwyneth Paltrow, Kate Beckinsale and Anya Taylor-Joy have all portrayed what Jane Austen character?",
+          "answer": "Emma Woodhouse"
+        }
+      ]
+    },
+    {
+      "name": "Dynamic Duos",
+      "description": "For every great character there's a greater sidekick.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What colour hats and shirts do the video game characters Mario and Luigi wear?",
+          "answer": "Red and green, respectively"
+        },
+        {
+          "question": "Wild West outlaws Robert LeRoy Parker and Harry Longabaugh were better known by what names?",
+          "answer": "Butch Cassidy and Sundance Kid"
+        },
+        {
+          "question": "A 2002 survey commissioned by the J.M. Smucker Company found that the average American consumed 1,500 of what kind of sandwich before graduating from high school?",
+          "answer": "Peanut butter & jelly"
+        },
+        {
+          "question": "In 1940 what character was the first to use the alias Robin in the Batman comic books?",
+          "answer": "Dick Grayson"
+        },
+        {
+          "question": "Since 1980 Annie Lennox and Dave Stewart have performed as a pop duo under what name?",
+          "answer": "Eurythmics"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Records",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What are the only two AFL teams to win three consecutive premierships in a row since 2000?",
+          "answer": "Brisbane Lions (2001, 2002, 2003) and Hawthorn Hawks (2013, 2014, 2015)"
+        },
+        {
+          "question": "What was the final scoreline of the 5th set in the 11 hour long Wimbledon match between John Isner and Nicolas Mahut?",
+          "answer": "70-68"
+        },
+        {
+          "question": "Which gymnast holds the record for most career medals at the World Artistic Gymnastics Championships with 25 medals?",
+          "answer": "Simone Biles"
+        },
+        {
+          "question": "Which English Premier League club finished the 2003-2004 season undefeated, earning the nickname \"The Invincibles\"?",
+          "answer": "Arsenal"
+        },
+        {
+          "question": "In 2022 Fallon Sherrock became became the first woman to reach the last 16 of a major tournament in what sport?",
+          "answer": "Darts"
+        }
+      ],
+      "description": "For those who like to impress their friends at the pub."
+    },
+    {
+      "name": "Baby Names",
+      "description": "Quickfire time: can you name the term for the baby name of the following animals?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Deer",
+          "answer": "Fawn"
+        },
+        {
+          "question": "Swan",
+          "answer": "Cygnet"
+        },
+        {
+          "question": "Camel",
+          "answer": "Calf"
+        },
+        {
+          "question": "Goose",
+          "answer": "Gosling"
+        },
+        {
+          "question": "Frog",
+          "answer": "Tadpole / polliwog"
+        }
+      ]
+    }
+  ]
+}

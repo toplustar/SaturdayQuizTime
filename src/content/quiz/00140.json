@@ -1,0 +1,141 @@
+{
+  "id": "00140",
+  "color": "red",
+  "categories": [
+    {
+      "name": "The Sun & The Moon ",
+      "description": "Sometimes you can see both at the same time!",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What annual independent film festival takes place at a ski resort in Utah, USA?",
+          "answer": "Sundance Film Festival"
+        },
+        {
+          "question": "The majority of the Sun’s mass consists of what atomic element?",
+          "answer": "Hydrogen "
+        },
+        {
+          "question": "In ancient Greek mythology, who is the personification of the Moon?",
+          "answer": "Selene"
+        },
+        {
+          "question": "What percentage of gravity does the Moon have compared to Earth - one sixtieth, one sixteenth or one sixth?",
+          "answer": "One sixth (About 17 percent)"
+        },
+        {
+          "question": "Pocketful of Sunshine is a 2008 song by what English singer-songwriter?",
+          "answer": "Natasha Bedingfield"
+        }
+      ]
+    },
+    {
+      "name": "Performing Arts",
+      "description": "If you perform to no one, is it still a performance?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In 1983, illusionist David Copperfield made what landmark vanish on live television?",
+          "answer": "The Statue of Liberty"
+        },
+        {
+          "question": "What is a puppet controlled from above using wires or strings called? ",
+          "answer": "Marionette"
+        },
+        {
+          "question": "Bip the Clown was the stage persona of what French mime artist?",
+          "answer": "Marcel Marceau"
+        },
+        {
+          "question": "What Australian event is the largest arts festival in the southern hemisphere?",
+          "answer": "Adelaide Fringe"
+        },
+        {
+          "question": "Jordan Peele, Tina Fey and Steve Carell were all alumni of what improvisational comedy troupe?",
+          "answer": "The Second City "
+        }
+      ]
+    },
+    {
+      "name": "Tourist Attractions",
+      "description": "Can you name the tourist attraction from its marketing copy?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "A masterpiece of architecture, the \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ is one of the world’s most famous buildings. You can take a photo on the steps, explore its majestic exterior and splendid interior on daily tours, and enjoy performances held under its iconic white sails.",
+          "answer": "Sydney Opera House, Australia"
+        },
+        {
+          "question": "A reminder of the former border crossing, the Cold War and the partition of Berlin - the barrier, the flag and the sandbags are all based on the original site – and are a popular subject for photos. It’s no wonder that \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ is one of the sights you should see in Berlin.",
+          "answer": "Checkpoint Charlie, Germany"
+        },
+        {
+          "question": "Located in the Sierra Nevada region, \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ is best known for its waterfalls. Still, within its nearly 1,200 square miles, you can find deep valleys, grand meadows, ancient giant sequoias, a vast wilderness area, and much more.",
+          "answer": "Yosemite National Park, USA"
+        },
+        {
+          "question": "Visit \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_, and you can experience a very diverse natural landscape, varying from long sandy beaches to thousand-year-old lime karst. \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ covers nearly 1900 islets of different sizes, some very large such as Thien Cung Cave or Surprise Cave, and others as small as a few meters wide.",
+          "answer": "Ha Long Bay, Vietnam"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ is a treasure trove of archaeological wonders, containing dozens of tombs filled with art and hieroglyphics. See King Tutankhamun’s tomb—the most renowned attraction in the area —then tour the temples of the sons of Ramses II and Amenhotep III and others to marvel at the centuries-old art and artefacts.",
+          "answer": "The Valley of the Kings, Egypt"
+        }
+      ]
+    },
+    {
+      "name": "Sport & Games",
+      "description": "Don’t hate the player, hate the quiz.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In February 2023, LeBron James became the NBA’s top points scorer, surpassing which former player?",
+          "answer": "Kareem Abdul-Jabbar"
+        },
+        {
+          "question": "What word featured in a title of a Queen song is also a variant of dodgeball played in a fenced ‘pit?",
+          "answer": "Gaga (Radio Gaga)"
+        },
+        {
+          "question": "What does a player do in soccer when performing a ‘nutmeg’?",
+          "answer": "Kicks the ball through an opponent's legs"
+        },
+        {
+          "question": "What sport would you associate with Australian athlete Minjee Lee?",
+          "answer": "Golf"
+        },
+        {
+          "question": "In Yahtzee, what is a Yahtzee?",
+          "answer": "When all five dice have the same number"
+        }
+      ]
+    },
+    {
+      "name": "Better Known As",
+      "description": "Quickfire time: by what name are the following trios collectively known?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Blondie, Angel Eyes, and Tuco",
+          "answer": "The Good, the Bad, and the Ugly"
+        },
+        {
+          "question": "Athos, Porthos, and Aramis",
+          "answer": "The Three Musketeers"
+        },
+        {
+          "question": "Beyoncé Knowles, Kelly Rowland, and Michelle Williams",
+          "answer": "Destiny’s Child"
+        },
+        {
+          "question": "Prue Halliwell, Piper Halliwell, and Phoebe Halliwell",
+          "answer": "The Charmed Ones (Charmed)"
+        },
+        {
+          "question": "Melchior, Caspar, and Balthazar",
+          "answer": "The Three Wise Men"
+        }
+      ]
+    }
+  ]
+}

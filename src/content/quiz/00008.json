@@ -1,0 +1,142 @@
+{
+  "id": "00008",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "The 90s",
+      "description": "The only virus we were worried about was Y2K, Facebook didn't exist yet and to watch new movies you had to rent them on VHS. #takemeback",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The name of the cafe frequented by the characters in the TV show *Friends* is a pun on the name of what New York City landmark?",
+          "answer": "Central Park (the name of the cafe was *Central Perk*)"
+        },
+        {
+          "question": "In what year did Geri Halliwell aka Ginger Spice leave the Spice Girls?",
+          "answer": "1998"
+        },
+        {
+          "question": "The first Pokémon games to be released outside of Japan were named after what two colours?",
+          "answer": "Red and Blue"
+        },
+        {
+          "question": "Excluding the Chicago Bulls, name one of the other basketball teams to win an NBA championship in the 1990s",
+          "answer": "Detroit Pistons (1990), Houston Rockets (1994-95) or San Antonio Spurs (1999)"
+        },
+        {
+          "question": "In the 1994 Disney animated film *The Lion King*, what kind of animal is the first to appear on screen?",
+          "answer": "Rhinoceros"
+        }
+      ]
+    },
+    {
+      "name": "Buon Appetito",
+      "description": "You may not be basking on a beach in Capri this year, but you can still get a taste of the Italian Summer with this category.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "From which body part does the pasta *orecchiette* derive its name?",
+          "answer": "The ear (it translates to little ears)"
+        },
+        {
+          "question": "Which ingredient is mistakenly thought to top the marinara pizza?",
+          "answer": "Seafood"
+        },
+        {
+          "question": "What type of cheese is traditionally used when making the very trendy *cacio e pepe*?",
+          "answer": "Pecorino (Romano)"
+        },
+        {
+          "question": "The dessert *cannoli* originates from which Italian region?",
+          "answer": "Sicily"
+        },
+        {
+          "question": "What are the three types of alcohol used to make a Negroni?",
+          "answer": "Campari, Vermouth and Gin"
+        }
+      ],
+      "guest": "Catia, Ivanhoe"
+    },
+    {
+      "name": "The Next Line",
+      "color": "beige",
+      "description": "Can you name the next line of the song based on the following lyrics?",
+      "questions": [
+        {
+          "question": "Just a small town girl\nLivin' in a lonely world",
+          "answer": "She took the midnight train goin' anywhere\n(Journey - Don't Stop Believin')"
+        },
+        {
+          "question": "Yesterday\nLove was such an easy game to play",
+          "answer": "Now I need a place to hide away\nOh, I believe in yesterday\n(The Beatles - Yesterday)"
+        },
+        {
+          "question": "His palms are sweaty, knees weak, arms are heavy",
+          "answer": "There's vomit on his sweater already, mom's spaghetti\n(Eminem - Lose Yourself)"
+        },
+        {
+          "question": "When the night has come\nAnd the land is dark",
+          "answer": "And the moon is the only light we'll see\n(Ben E. King - Stand By Me)"
+        },
+        {
+          "question": "And no, I don't want no scrub\nA scrub is a guy that cant get no love from me",
+          "answer": "Hanging out the passenger side\nOf his best-friend's ride\nTrying to holler at me\n(TLC - No Scrubs)"
+        }
+      ]
+    },
+    {
+      "name": "Villains",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "“Perfectly balanced, as all things should be” - is a quote from which Marvel Cinematic Universe villain?",
+          "answer": "Thanos"
+        },
+        {
+          "question": "In the show *Killing Eve*, Eve is tasked with hunting down the psychopathic assassin who goes by what name?",
+          "answer": "Villanelle"
+        },
+        {
+          "question": "What is the name of the improved Terminator model and the main antagonist in *Terminator 2: Judgement Day*?",
+          "answer": "T-1000"
+        },
+        {
+          "question": "The Death Eaters first appeared as a group in which Harry Potter novel?",
+          "answer": "Harry Potter and the Goblet of Fire"
+        },
+        {
+          "question": "Which actress portrayed Nurse Ratched in the 1975 film *One Flew Over The Cuckoo's Nest*?",
+          "answer": "Louise Fletcher"
+        }
+      ],
+      "description": "Everyone loves a good villain. Some you may know personally, but we're just going to quiz you on the fictional ones."
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Country of origin is back! Can you name the country from the following currencies?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Rand",
+          "answer": "South Africa"
+        },
+        {
+          "question": "Yen",
+          "answer": "Japan"
+        },
+        {
+          "question": "Ringgit",
+          "answer": "Malaysia"
+        },
+        {
+          "question": "Leu",
+          "answer": "Romania"
+        },
+        {
+          "question": "Real",
+          "answer": "Brazil"
+        }
+      ]
+    }
+  ]
+}

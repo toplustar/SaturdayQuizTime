@@ -1,0 +1,36 @@
+{
+  "id": "00270",
+  "start_sequence": "b-d-ab-a-a-cd-b-c-da-c-d-bc",
+  "movies": [
+    {
+      "title": "Vertigo",
+      "year": 1958
+    },
+    {
+      "title": "Singin’ in the Rain",
+      "year": 1952
+    },
+    {
+      "title": "All the President’s Men",
+      "year": 1976
+    },
+    {
+      "title": "Zodiac",
+      "year": 2018
+    }
+  ],
+  "tiles": [
+    "San Francisco",
+    "Alfred Hitchcock",
+    "First Dolly Zoom",
+    "Released in 1950s",
+    "Debbie Reynolds",
+    "Old Hollywood",
+    "Four-Word Title",
+    "Robert Redford",
+    "Political Corruption",
+    "Journalists",
+    "Serial Killer",
+    "Robert Downey Jr."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00261",
+  "axis": {
+    "top": "Longer time span",
+    "bottom": "Shorter time span"
+  },
+  "items": [
+    {
+      "position": 1,
+      "name": "Eon",
+      "value": "100+ million years"
+    },
+    {
+      "position": 2,
+      "name": "Era",
+      "value": "10+ million years"
+    },
+    {
+      "position": 3,
+      "name": "Period",
+      "value": "1+ million years"
+    },
+    {
+      "position": 4,
+      "name": "Epoch",
+      "value": "100,000+ years"
+    },
+    {
+      "position": 5,
+      "name": "Age",
+      "value": "1,000+ years"
+    }
+  ],
+  "disclaimer": "Based on divisions of geologic time.",
+  "startingOrder": [2, 1, 5, 3, 4]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00259",
+  "start_sequence": "da-d-c-ab-c-bc-a-d-a-b-cd-b",
+  "movies": [
+    {
+      "title": "King Kong",
+      "year": 1933
+    },
+    {
+      "title": "Sleepless in Seattle",
+      "year": 1993
+    },
+    {
+      "title": "Good Morning, Vietnam",
+      "year": 1987
+    },
+    {
+      "title": "Night at the Museum",
+      "year": 2006
+    }
+  ],
+  "tiles": [
+    "Franchise debut",
+    "Released in 1930s",
+    "Giant ape",
+    "Empire State Building",
+    "Meg Ryan",
+    "Tom Hanks",
+    "Radio station",
+    "Comma in title",
+    "Saigon",
+    "Robin Williams",
+    "Security guard",
+    "Released in 2000s"
+  ]
+}

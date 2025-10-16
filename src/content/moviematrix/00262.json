@@ -1,0 +1,36 @@
+{
+  "id": "00262",
+  "start_sequence": "b-cd-ab-d-c-b-da-a-bc-c-d-a",
+  "movies": [
+    {
+      "title": "A League Of Their Own",
+      "year": 1992
+    },
+    {
+      "title": "Chicago",
+      "year": 2002
+    },
+    {
+      "title": "Never Been Kissed",
+      "year": 1999
+    },
+    {
+      "title": "Point Break",
+      "year": 1991
+    }
+  ],
+  "tiles": [
+    "Female Director",
+    "Sports Movie",
+    "1940s Setting",
+    "Musician In Cast",
+    "One-Word Title",
+    "Musical",
+    "John C. Reilly",
+    "High School",
+    "“Special” Brownie Incident",
+    "Undercover Assignment",
+    "Bromance",
+    "Bank Robbery"
+  ]
+}

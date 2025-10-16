@@ -1,0 +1,48 @@
+{
+  "id": "00249",
+  "start_sequence": [
+    15, 10, 12, 25, 21, 14, 4, 2, 7, 19, 8, 6, 20, 24, 22, 11, 5, 3, 17, 13, 18,
+    9, 16, 1, 23
+  ],
+  "theme": "It’s a verb… and a movie!",
+  "entries": [
+    "Crash",
+    "Hook",
+    "Grease",
+    "Speed",
+    "Heat",
+    "Drive",
+    "Scream",
+    "Shine",
+    "Blow",
+    "Snatch",
+    "Clue"
+  ],
+  "tiles": [
+    "cr",
+    "ho",
+    "ok",
+    "gr",
+    "ea",
+    "ash",
+    "sp",
+    "eed",
+    "he",
+    "at",
+    "dr",
+    "se",
+    "ive",
+    "sc",
+    "re",
+    "am",
+    "shi",
+    "bl",
+    "ow",
+    "sn",
+    "at",
+    "ch",
+    "ne",
+    "cl",
+    "ue"
+  ]
+}

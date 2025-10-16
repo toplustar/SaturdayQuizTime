@@ -1,0 +1,141 @@
+{
+  "id": "00003",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Television",
+      "color": "pink",
+      "description": "We've all probably spent a little bit more time in front of the television this year - this is your opportunity to make it pay off.",
+      "questions": [
+        {
+          "question": "In which fictional town is Netflix show Stranger Things primarily set?\n",
+          "answer": "Hawkins"
+        },
+        {
+          "question": "What are the first names of the four main characters in Sex & The City?",
+          "answer": "Carrie, Samantha, Charlotte & Miranda"
+        },
+        {
+          "question": "Which character said \"When you play the Game of Thrones, you win or you die. There is no middle ground.\"?",
+          "answer": "Cersei Lannister"
+        },
+        {
+          "question": "How many episodes of The Simpsons have aired to date? 639, 665 or 712?",
+          "answer": "639"
+        },
+        {
+          "question": "Which city is the title and setting for a show created by Donald Glover?",
+          "answer": "Atlanta"
+        }
+      ]
+    },
+    {
+      "name": "Animals",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In the film The Lion King, what kind of animals are Timon and Pumbaa?",
+          "answer": "Meerkat and warthog"
+        },
+        {
+          "question": "What is the sleepiest animal in the world, sleeping around 22 hours each day?",
+          "answer": "Koala"
+        },
+        {
+          "question": "The aardvark is native to what continent?",
+          "answer": "Africa"
+        },
+        {
+          "question": "A panda’s daily diet consists almost entirely of what plant?",
+          "answer": "Bamboo"
+        },
+        {
+          "question": "What is the collective noun for a group of Owls?",
+          "answer": "Parliament"
+        }
+      ],
+      "description": "All fauna no flora."
+    },
+    {
+      "name": "What Happened First",
+      "description": "Name the event that happened first. Don't let this category get to your head - at the end of the day it is a 50/50 guess.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The Great Chicago Fire or The Great Fire of London",
+          "answer": "The Great Fire of London (1666, Chicago was 1871)"
+        },
+        {
+          "question": "The release of the Sony Playstation or the release of the Nintendo 64",
+          "answer": "The release of the Sony Playstation (1994, Nintendo 64 was 1996)"
+        },
+        {
+          "question": "The Battle Of Waterloo or The Battle of Gettysburg",
+          "answer": "The Battle Of Waterloo (1815, Gettysburg was 1863)"
+        },
+        {
+          "question": "Rapper The Notorious B.I.G. was assassinated at an intersection in Los Angeles or rapper Tupac Shakur was assassinated at an intersection in Las Vegas.",
+          "answer": "Rapper Tupac Shakur was assassinated at an intersection in Las Vegas (1996, The Notorious B.I.G. was 1997)"
+        },
+        {
+          "question": "The opening of the Sydney Harbour Bridge or the opening of the Empire State Building",
+          "answer": "The opening of the Empire State Building (1931, Sydney Harbour Bridge was 1932)"
+        }
+      ]
+    },
+    {
+      "name": "Food & Drink",
+      "description": "These are two things we essentially can't live without, so we expect everyone to have a go here.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What is a Moscow Mule typically served in?",
+          "answer": "Copper mug"
+        },
+        {
+          "question": "Which of Arnott's sweet biscuits has sold the most since its introduction in 1964? ",
+          "answer": "Tim Tams"
+        },
+        {
+          "question": "What nut is used in marzipan?",
+          "answer": "Almond"
+        },
+        {
+          "question": "What liquor is made from the blue agave plant?",
+          "answer": "Tequila"
+        },
+        {
+          "question": "What scale is used to measure the spiciness of chili peppers?",
+          "answer": "Scoville"
+        }
+      ]
+    },
+    {
+      "name": "Country of Origin",
+      "description": "A new quick-fire round format you may see again. Can you name the country these cars originated from?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Volvo",
+          "answer": "Sweden"
+        },
+        {
+          "question": "Toyota",
+          "answer": "Japan"
+        },
+        {
+          "question": "Fiat",
+          "answer": "Italy"
+        },
+        {
+          "question": "Škoda",
+          "answer": "Czech Republic"
+        },
+        {
+          "question": "Hyundai",
+          "answer": "South Korea"
+        }
+      ]
+    }
+  ]
+}

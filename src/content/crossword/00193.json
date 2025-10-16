@@ -1,0 +1,45 @@
+{
+  "id": "00193",
+  "copyright": "2024",
+  "solution": [
+    ["#", "S", "A", "M", "S"],
+    ["#", "T", "R", "U", "E"],
+    ["E", "A", "G", "L", "E"],
+    ["B", "L", "U", "E", "#"],
+    ["B", "E", "E", "S", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    ["#", 1, 2, 3, 4],
+    ["#", 5, 0, 0, 0],
+    [6, 0, 0, 0, 0],
+    [7, 0, 0, 0, "#"],
+    [8, 0, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Aussie As",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 5,
+    "height": 5
+  },
+  "clues": {
+    "Down": [
+      [1, "Like old bread"],
+      [2, "Have a 7-Across, perhaps"],
+      [3, "Obstinate animals"],
+      [4, "\"Am I Ever Gonna ___ Your Face Again\""],
+      [6, "Flow back"]
+    ],
+    "Across": [
+      [1, "Kekovich and Neill, for two"],
+      [5, "With 7-Across, fair dinkum"],
+      [6, "Bird frequented spotted in Perth or Manly?"],
+      [7, "See 5-Across"],
+      [8, "Workers who produce Mānuka honey"]
+    ]
+  }
+}

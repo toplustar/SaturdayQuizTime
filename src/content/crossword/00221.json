@@ -1,0 +1,70 @@
+{
+  "id": "00221",
+  "copyright": "2024",
+  "solution": [
+    ["D", "A", "R", "T", "H", "#", "#", "#", "#"],
+    ["A", "D", "I", "E", "U", "S", "#", "#", "#"],
+    ["T", "R", "O", "L", "L", "E", "D", "#", "#"],
+    ["E", "A", "T", "#", "L", "E", "I", "S", "#"],
+    ["S", "T", "A", "R", "#", "M", "A", "T", "T"],
+    ["#", "E", "C", "O", "N", "#", "M", "O", "O"],
+    ["#", "#", "T", "O", "O", "S", "O", "O", "N"],
+    ["#", "#", "#", "S", "T", "I", "N", "G", "E"],
+    ["#", "#", "#", "#", "V", "A", "D", "E", "R"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#", "#", "#"],
+    [6, 0, 0, 0, 0, 7, "#", "#", "#"],
+    [8, 0, 0, 0, 0, 0, 9, "#", "#"],
+    [10, 0, 0, "#", 11, 0, 0, 12, "#"],
+    [13, 0, 0, 14, "#", 15, 0, 0, 16],
+    ["#", 17, 0, 0, 18, "#", 19, 0, 0],
+    ["#", "#", 20, 0, 0, 21, 0, 0, 0],
+    ["#", "#", "#", 22, 0, 0, 0, 0, 0],
+    ["#", "#", "#", "#", 23, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "I Am Your Father",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Tinder goals"],
+      [2, "Commercial cost (2,4)"],
+      [3, "Controversial 1714 law passed by British Parliament (4,3)"],
+      [4, "No. on a business card"],
+      [5, "Place for bulkheads"],
+      [7, "Appear"],
+      [9, "Girl's best friend"],
+      [12, "Moe, Curly or Larry"],
+      [14, "Common suffix for Aussie sports teams"],
+      [16, "Officeworks purchase"],
+      [18, "Rule for kids at certain times of the day, perhaps (2,2)"],
+      [21, "Name before Kate Isobelle Furler"]
+    ],
+    "Across": [
+      [
+        1,
+        "With 23-Across, iconic character voiced by the late James Earl Jones"
+      ],
+      [6, "French farewells"],
+      [8, "Posted an unhelpful comment on a TikTok, e.g."],
+      [10, "\"Let's ___!\""],
+      [11, "Some Hawaiian souvenirs"],
+      [13, "Heineken logo feature"],
+      [15, "Chef Moran"],
+      [17, "Supply-and-demand subj."],
+      [19, "Groovin' the ___, bygone regional music festival"],
+      [20, "\"If that never happens again, it will be ___ ___!\" (3,4)"],
+      [22, "Person who lacks generosity"],
+      [23, "See 1-Across"]
+    ]
+  }
+}

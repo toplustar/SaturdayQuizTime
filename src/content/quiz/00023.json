@@ -1,0 +1,142 @@
+{
+  "id": "00023",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Pop Music",
+      "description": "Hit after hit after hit.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In 1983, Michael Jackson debuted his trademark moonwalk during a performance of which song?",
+          "answer": "Billie Jean"
+        },
+        {
+          "question": "How old was Britney Spears when Hit Me Baby One More Time was released?",
+          "answer": "16"
+        },
+        {
+          "question": "Adam Levine is the lead vocalist of which pop band?",
+          "answer": "Maroon 5"
+        },
+        {
+          "question": "What were the names of the pop groups that were created in the first two seasons of the Australian TV show Popstars?",
+          "answer": "Bardot and Scandal’us"
+        },
+        {
+          "question": "What song was announced by Spotify this week as their most streamed song globally in 2020?",
+          "answer": "Blinding Lights (The Weeknd)"
+        }
+      ]
+    },
+    {
+      "name": "True Crime",
+      "description": "Morbid, we know. But you all suggested it.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which actress won an Academy Award for portraying serial killer Aileen Wuornos?",
+          "answer": "Charlize Theron"
+        },
+        {
+          "question": "The first season of the podcast Serial focused on events located in which US city?",
+          "answer": "Baltimore"
+        },
+        {
+          "question": "Which book is widely considered to be the first true-crime novel?",
+          "answer": "In Cold Blood (Truman Capote)"
+        },
+        {
+          "question": "Which American serial killer's name originated in a series of taunting letters and cards that were sent to the San Francisco Bay Area press?",
+          "answer": "Zodiac Killer"
+        },
+        {
+          "question": "The Australian film Wolf Creek's plot bore elements reminiscent of the real-life events of which serial killer?",
+          "answer": "Ivan Milat"
+        }
+      ]
+    },
+    {
+      "name": "Feline Friends",
+      "description": "For the crazy cat lady in all of us.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Most cats have how many toes in total?",
+          "answer": "18 (5 on the front paws, 4 on the back)"
+        },
+        {
+          "question": "Cat Stevens first adopted the name Yusuf Islam in what decade?",
+          "answer": "1970s"
+        },
+        {
+          "question": "Across the NRL and AFL, how many teams have feline mascots?",
+          "answer": "Five (Geelong Cats, Richmond Tigers, Brisbane Lions, Wests Tigers, Penrith Panthers)"
+        },
+        {
+          "question": "Cartoon cat Garfield is known for his love of what dish?",
+          "answer": "Lasagne"
+        },
+        {
+          "question": "The long-running musical Cats is based on the works of which poet?",
+          "answer": "T.S. Elliot"
+        }
+      ],
+      "guest": "Guest round from Liam, Windsor"
+    },
+    {
+      "name": "Art",
+      "color": "purple",
+      "description": "If only we could ask the question: what exactly is art?",
+      "questions": [
+        {
+          "question": "With which art movement was Salvador Dalí associated?",
+          "answer": "Surrealism"
+        },
+        {
+          "question": "Which Japanese artist is most well-known for her Infinity Room installations?",
+          "answer": "Yayoi Kusama"
+        },
+        {
+          "question": "La Casa Azul is a museum dedicated to the life and work of which Mexican artist?",
+          "answer": "Frida Kahlo"
+        },
+        {
+          "question": "Which American artist was noted for his technique of pouring or splashing household paint onto horizontal canvases?",
+          "answer": "Jackson Pollock"
+        },
+        {
+          "question": "Vincent Namatjira is the latest recipent of the Archibald Prize for his portrait of who?",
+          "answer": "Adam Goodes"
+        }
+      ]
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Quickfire time: can you name the country that these brands originated from?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Shell",
+          "answer": "Netherlands"
+        },
+        {
+          "question": "Rolex",
+          "answer": "United Kingdom"
+        },
+        {
+          "question": "Red Bull",
+          "answer": "Austria"
+        },
+        {
+          "question": "Samsung",
+          "answer": "South Korea"
+        },
+        {
+          "question": "Lululemon",
+          "answer": "Canada"
+        }
+      ]
+    }
+  ]
+}

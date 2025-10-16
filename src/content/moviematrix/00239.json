@@ -1,0 +1,36 @@
+{
+  "id": "00239",
+  "start_sequence": "ab-a-c-b-c-bc-da-a-d-b-cd-d",
+  "movies": [
+    {
+      "title": "Arrival ",
+      "year": 2016
+    },
+    {
+      "title": "Barbie",
+      "year": 2023
+    },
+    {
+      "title": "Star Wars: The Force Awakens",
+      "year": 2015
+    },
+    {
+      "title": "Catch Me If You Can",
+      "year": 2002
+    }
+  ],
+  "tiles": [
+    "Amy Adams",
+    "Extraterrestrials",
+    "Science Fiction ",
+    "Nominated for 8 Oscars",
+    "Greta Gerwig",
+    "Existential Crisis",
+    "Over $1bn Box Office",
+    "Space opera",
+    "Resistance Fighters",
+    "5 Word Title",
+    "Steven Spielberg",
+    "Con Man "
+  ]
+}

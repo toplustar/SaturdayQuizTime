@@ -1,0 +1,511 @@
+{
+  "id": "00252",
+  "copyright": "2025",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Chris Black",
+  "puzzle": [
+    ["#", 1, ":", 2, ":", 3, ":", 4, ":", 5, "#"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [6, ":", ":", ":", ":", ":", "#", 7, ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#", "#", "#"],
+    [8, ":", ":", ":", "#", 9, ":", ":", ":", 10, ":"],
+    ["#", ":", "#", "#", "#", ":", "#", "#", "#", ":", "#"],
+    [11, ":", ":", 12, ":", ":", "#", 13, ":", ":", ":"],
+    ["#", "#", "#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [14, 15, ":", ":", "#", 16, ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    ["#", 17, ":", ":", ":", ":", ":", ":", ":", ":", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "title": "Apr2025",
+  "showenumerations": true,
+  "version": "http://ipuz.org/v2",
+  "empty": ":",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      {
+        "number": 1,
+        "clue": "Animal blunder: caging bird with no wings",
+        "enumeration": "7"
+      },
+      {
+        "number": 2,
+        "clue": "Killer deal?",
+        "enumeration": "5"
+      },
+      {
+        "number": 3,
+        "clue": "A Latin bust's surprisingly sturdy",
+        "enumeration": "11"
+      },
+      {
+        "number": 4,
+        "clue": "Sign star of \"Lord of the Rings\", after change of heart",
+        "enumeration": "5"
+      },
+      {
+        "number": 5,
+        "clue": "Sailor turned over traitor",
+        "enumeration": "3"
+      },
+      {
+        "number": 10,
+        "clue": "Writer clearer after editing",
+        "enumeration": "2,5"
+      },
+      {
+        "number": 12,
+        "clue": "Class of actors finally graduate",
+        "enumeration": "5"
+      },
+      {
+        "number": 13,
+        "clue": "Visit Post Office and rush back",
+        "enumeration": "3,2"
+      },
+      {
+        "number": 15,
+        "clue": "Climbing fruit tree frames?",
+        "enumeration": "3"
+      }
+    ],
+    "Across": [
+      {
+        "number": 1,
+        "clue": "Shrug off last crushing defeat with six balls",
+        "enumeration": "5,4"
+      },
+      {
+        "number": 6,
+        "clue": "Assembled before quiet whistleblower starts alerting board",
+        "enumeration": "6"
+      },
+      {
+        "number": 7,
+        "clue": "PROTIP: cut crusts off bread",
+        "enumeration": "4"
+      },
+      {
+        "number": 8,
+        "clue": "Remote safari with no limits",
+        "enumeration": "4"
+      },
+      {
+        "number": 9,
+        "clue": "Provocative posters and Republican leadership invested in tariffs",
+        "enumeration": "6"
+      },
+      {
+        "number": 11,
+        "clue": "Light breakfast option: sandwiches close to home",
+        "enumeration": "6"
+      },
+      {
+        "number": 13,
+        "clue": "Court secretary goes before making agreement",
+        "enumeration": "4"
+      },
+      {
+        "number": 14,
+        "clue": "Governor-General wearing American boots",
+        "enumeration": "4"
+      },
+      {
+        "number": 16,
+        "clue": "Dirty politician you caught in hi-res, naked!",
+        "enumeration": "6"
+      },
+      {
+        "number": 17,
+        "clue": "Self-employed, Lee retired in France",
+        "enumeration": "9"
+      }
+    ]
+  },
+  "solution": [
+    [
+      "#",
+      {
+        "value": "G",
+        "cell": 1
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": 2
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 3
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": 4
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 5
+      },
+      "#"
+    ],
+    [
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "P",
+        "cell": 6
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": 7
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "A",
+        "cell": 8
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": 9
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": 10
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "B",
+        "cell": 11
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 12
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 13
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "U",
+        "cell": 14
+      },
+      {
+        "value": "G",
+        "cell": 15
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": 16
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      "#",
+      {
+        "value": "F",
+        "cell": 17
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#"
+    ]
+  ]
+}

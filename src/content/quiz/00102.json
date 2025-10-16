@@ -1,0 +1,141 @@
+{
+  "id": "00102",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Queens",
+      "description": "A jubilee then a birthday a week apart!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What month of the year was Queen Elizabeth II born in?",
+          "answer": "April (April 21)"
+        },
+        {
+          "question": "The borough of Queens in New York City shares a land border with what other borough?",
+          "answer": "Brooklyn"
+        },
+        {
+          "question": "The Queens of Wands, Cups, Swords and Pentacles appear in what kind of card deck?",
+          "answer": "Tarot"
+        },
+        {
+          "question": "Titania, Queen of the Fairies, appears in which Shakespeare play?",
+          "answer": "A Midsummer Night's Dream"
+        },
+        {
+          "question": "What does the diet of a queen bee in a hive primarily consist of? ",
+          "answer": "Royal jelly"
+        }
+      ]
+    },
+    {
+      "name": "Fashion Design",
+      "description": "I like my money right where I can see it - hanging in my closet.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What French term meaning high sewing or high dressmaking refers to custom pieces constructed by hand from start-to-finish?",
+          "answer": "Haute couture"
+        },
+        {
+          "question": "Which cities are most commonly known as the Big Four fashion capitals of the world?",
+          "answer": "New York, London, Milan and Paris"
+        },
+        {
+          "question": "Who designed Audrey Hepburn’s iconic little black dress from Breakfast at Tiffany’s?",
+          "answer": "Hubert de Givenchy"
+        },
+        {
+          "question": "Which French fashion designer popularised the New Look in the late 1940s?",
+          "answer": "Christian Dior"
+        },
+        {
+          "question": "Miu Miu is a subsidiary brand of which Italian luxury fashion house?",
+          "answer": "Prada"
+        }
+      ]
+    },
+    {
+      "name": "Things that go beep",
+      "description": "Ding ding!",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Beeps are used as a warning when a truck, bus or other large vehicle is moving in what direction?",
+          "answer": "Reverse"
+        },
+        {
+          "question": "What was the first food deliberately cooked in a microwave oven by its inventor?",
+          "answer": "Popcorn"
+        },
+        {
+          "question": "Which Australian supermarket was the first to install self-checkout machines?",
+          "answer": "Woolworths"
+        },
+        {
+          "question": "What electronic device is commonly known as a beeper (or bleeper)?",
+          "answer": "Pager"
+        },
+        {
+          "question": "How long is the standard 'snooze' time for all alarms on an iPhone?",
+          "answer": "Nine minutes"
+        }
+      ]
+    },
+    {
+      "description": "If you see the food you eat the food.",
+      "name": "Seafood",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which Australian state or territory produces the most seafood?",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "What name is given to the Japanese dish of hand pressed rice topped with a slice of raw fish?",
+          "answer": "Nigiri"
+        },
+        {
+          "question": "Traditionally what delicacy refers only to roe from wild sturgeon in the Caspian Sea and Black Sea?",
+          "answer": "Caviar"
+        },
+        {
+          "question": "What vegetable side is commonly served with fish and chips in Britain?",
+          "answer": "Mushy peas"
+        },
+        {
+          "question": "What name is given to someone who chooses to eat a vegetarian diet but also eats fish and other seafood?",
+          "answer": "Pescatarian"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Cups",
+      "description": "Quickfire time: can you name the sports the following cups are associated with?",
+      "color": "orange",
+      "questions": [
+        {
+          "answer": "Golf",
+          "question": "The Ryder Cup"
+        },
+        {
+          "question": "The America's Cup",
+          "answer": "Sailing"
+        },
+        {
+          "question": "The Stanley Cup",
+          "answer": "Ice hockey"
+        },
+        {
+          "question": "The Webb Ellis Cup",
+          "answer": "Rugby Union"
+        },
+        {
+          "question": "The FA Cup",
+          "answer": "Soccer / football"
+        }
+      ]
+    }
+  ]
+}

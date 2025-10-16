@@ -1,0 +1,40 @@
+{
+  "id": "00241",
+  "axis": {
+    "top": "Portrayed James Bond earlier",
+    "bottom": "Portrayed James Bond later"
+  },
+  "startingOrder": [4, 6, 5, 2, 1, 3],
+  "items": [
+    {
+      "position": 1,
+      "name": "Sean Connery",
+      "value": "1962"
+    },
+    {
+      "position": 2,
+      "name": "George Lazenby",
+      "value": "1969"
+    },
+    {
+      "position": 3,
+      "name": "Roger Moore",
+      "value": "1973"
+    },
+    {
+      "position": 4,
+      "name": "Timothy Dalton",
+      "value": "1987"
+    },
+    {
+      "position": 5,
+      "name": "Pierce Brosnan",
+      "value": "1995"
+    },
+    {
+      "position": 6,
+      "name": "Daniel Craig",
+      "value": "2006"
+    }
+  ]
+}

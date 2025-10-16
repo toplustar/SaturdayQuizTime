@@ -1,0 +1,141 @@
+{
+  "id": "00111",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Trivia Newton-John",
+      "description": "We'll never have another golden opportunity to use that category title. Let's get quizzical!",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Olivia Newton-John rose to worldwide stardom when she starred in the 1978 film Grease as Sandy, who joins which girl clique?",
+          "answer": "The Pink Ladies"
+        },
+        {
+          "answer": "Koala Blue",
+          "question": "What was the name of the boutique clothing line launched by Olivia Newton-John in 1988 - Kangaroo Green, Koala Blue or Emu Red?"
+        },
+        {
+          "answer": "Gene Kelly",
+          "question": "Olivia Newton-John's 1980 film Xanadu was also the final film of which legendary singer, dancer and performer?"
+        },
+        {
+          "answer": "Melbourne",
+          "question": "The Olivia Newton-John Cancer and Wellness Centre is located in which Australian capital city?"
+        },
+        {
+          "answer": "Two of a Kind (1983)",
+          "question": "Asides from Grease, what is the only other film to star both Olivia Newton-John and John Travolta in lead roles?"
+        }
+      ]
+    },
+    {
+      "name": "Genres",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "John Carpenter is generally recognised as one of the greatest masters of what film genre?",
+          "answer": "Horror"
+        },
+        {
+          "question": "What does the video game genre acronym FPS stand for?",
+          "answer": "First person shooter"
+        },
+        {
+          "question": "Which musical genre originating in the 1960s literally translates to \"new style\" or \"new trend\" in English?",
+          "answer": "Bossa nova"
+        },
+        {
+          "question": "What genre would you associate with American authors William Faulkner, Flannery O'Connor and Carson McCullers?",
+          "answer": "Southern Gothic"
+        },
+        {
+          "question": "The name of what genre originated from the types of products advertised during 1930s radio dramas?",
+          "answer": "Soap Opera"
+        }
+      ],
+      "description": "We've got all genres covered - both country and western."
+    },
+    {
+      "name": "All The World's A Stage",
+      "description": "And all the men and women merely players.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Kabuki is a classical form of dance-drama originating in what country?",
+          "answer": "Japan"
+        },
+        {
+          "question": "Which Shakesperean character says the phrase \"To be, or not to be, that is the question.\"?",
+          "answer": "Hamlet"
+        },
+        {
+          "question": "Willy Loman is the protagonist of what 1949 Arthur Miller play?",
+          "answer": "Death of a Salesman"
+        },
+        {
+          "question": "Cate Blanchett and her husband Andrew Upton were the artistic directors of what Australian theatre company from 2008-2013?",
+          "answer": "Sydney Theatre Company"
+        },
+        {
+          "question": "What phrase, named after a Russian playwright, is used to describe the dramatic principle that states that every detail in a story must contribute to the overall narrative?",
+          "answer": "Chekhov's gun"
+        }
+      ]
+    },
+    {
+      "name": "Revolutions",
+      "description": "You say you want a revolution. Well, you know, we've got some questions for you.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In cars, what abbreviation refers to how many times the engine's crankshaft makes one full rotation every minute?",
+          "answer": "RPM"
+        },
+        {
+          "question": "The Tulip Revolution of 2005 led to the overthrow of government in which Central Asian country?",
+          "answer": "Kyrgyzstan"
+        },
+        {
+          "question": "Originating during the Industrial Revolution, what term is given to a person opposed to new technology?",
+          "answer": "Luddite"
+        },
+        {
+          "question": "The Revolution was the backing band of what musician?",
+          "answer": "Prince"
+        },
+        {
+          "question": "The Storming of the Bastille was an important part of the French Revolution - what was the Bastille?",
+          "answer": "A fortress & prison"
+        }
+      ]
+    },
+    {
+      "name": "Sports Moves",
+      "description": "Quickfire time: can you name the sport associated with the following moves or techniques?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Rabona",
+          "answer": "Soccer"
+        },
+        {
+          "answer": "Baseball",
+          "question": "Screwball"
+        },
+        {
+          "question": "Kip",
+          "answer": "Gymnastics"
+        },
+        {
+          "question": "Clinch",
+          "answer": "Mixed Martial Arts (MMA)"
+        },
+        {
+          "question": "Tweener",
+          "answer": "Tennis"
+        }
+      ]
+    }
+  ]
+}

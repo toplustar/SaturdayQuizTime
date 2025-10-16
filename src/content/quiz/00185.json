@@ -1,0 +1,142 @@
+{
+  "id": "00185",
+  "color": "gold",
+  "shoutouts": "Happy birthday to Dave who turned 30 on Thursday!",
+  "categories": [
+    {
+      "name": "Twenty-Four",
+      "color": "yellow",
+      "description": "Happy New Year!",
+      "questions": [
+        {
+          "question": "What nursery rhyme does the pie brand Four'n Twenty take its name from?",
+          "answer": "Sing a Song of Sixpence"
+        },
+        {
+          "question": "What was the name of Kiefer Sutherland's character in the television series 24?",
+          "answer": "Jack Bauer"
+        },
+        {
+          "question": "The 24 Hours of Le Mans is considered one of the three races that form the unofficial Triple Crown of Motorsport. Name one of the other two.",
+          "answer": "The Indianapolis 500 or the Monaco Grand Prix"
+        },
+        {
+          "question": "What 5,000-year-old game is played on a board made up of 24 points?",
+          "answer": "Backgammon"
+        },
+        {
+          "question": "The epic Greek poems Odyssey and Iliad are divided into 24 sections, corresponding to what?",
+          "answer": "Letters of the Greek alphabet"
+        }
+      ]
+    },
+    {
+      "name": "Lean Machines",
+      "color": "beige",
+      "description": "Starting the year off by hitting the gym.",
+      "questions": [
+        {
+          "question": "What kind of weight, usually held with two hands, shares part of its name with a kitchen appliance?",
+          "answer": "Kettlebell"
+        },
+        {
+          "question": "According to its name, a GHD gym machine aims to develop what two muscle groups?",
+          "answer": "Glutes & Hamstrings (Glute Ham Developer)"
+        },
+        {
+          "question": "Also known as a cross trainer, what piece of equipment is named for the shape created by its moving parts?",
+          "answer": "Elliptical"
+        },
+        {
+          "question": "What four-syllable term, beginning with the letter E, is often applied to bikes or rowing machines capable of measuring the energy expended by the user?",
+          "answer": "Ergometer"
+        },
+        {
+          "question": "What piece of equipment was the focal point of the choreography in the music video for Ok Go’s 2005 song Here It Goes Again?",
+          "answer": "Treadmill"
+        }
+      ]
+    },
+    {
+      "name": "The Wild Wild Nest",
+      "color": "olive",
+      "description": "Birds be nestin’.",
+      "questions": [
+        {
+          "question": "Finches and thornbills build spherical nests that share their name with what structures usually found on top of religious buildings?",
+          "answer": "Dome nests"
+        },
+        {
+          "question": "What name is given to the structure on the upper part of a ship’s mast that is used as a lookout point?",
+          "answer": "Crow’s nest"
+        },
+        {
+          "question": "Megapode birds like the Brush Turkey and Malleefowl do not use body heat to incubate their eggs. What alternative method do they use to keep their eggs warm?",
+          "answer": "They build large mounds and bury their eggs in them."
+        },
+        {
+          "question": "According to an idiom, what type of nest refers to a very difficult or unpleasant situation?",
+          "answer": "(Stir up a) hornet's nest"
+        },
+        {
+          "question": "Obligate brood parasites, like the common cuckoo, do not construct their own nests. Where do they lay their eggs instead?",
+          "answer": "In the nests of other species."
+        }
+      ]
+    },
+    {
+      "name": "Medicine ",
+      "color": "green",
+      "description": "An apple a day keeps the doctor away. ",
+      "questions": [
+        {
+          "question": "Quinine is used to flavour tonic water and to treat what infectious disease? ",
+          "answer": "Malaria"
+        },
+        {
+          "question": "Place the following vaccines chronologically from when they were introduced: measles, tetanus, polio. ",
+          "answer": "Tetanus (1924), Polio (1955), Measles (1963)"
+        },
+        {
+          "question": "What is the scientific name of the substance more commonly called laughing gas? ",
+          "answer": "Nitrous oxide (dinitrogen oxide or dinitrogen monoxide)"
+        },
+        {
+          "question": "In 1978, Louise Brown became famous for being the first what - recipient of a coronary bypass, person to perform a CT scan, or human to have been born after conception by IVF?",
+          "answer": "First human to have been born after conception by IVF."
+        },
+        {
+          "question": "What does the medical term hypodermic mean?",
+          "answer": "Relating to the region immediately beneath the skin."
+        }
+      ]
+    },
+    {
+      "name": "Excuse My French",
+      "color": "purple",
+      "description": "Can you name the common French phrases from their English translation?",
+      "questions": [
+        {
+          "question": "Have a nice meal.",
+          "answer": "Bon appetit!"
+        },
+        {
+          "question": "That’s life.",
+          "answer": "C’est la vie"
+        },
+        {
+          "question": "A social misstep.",
+          "answer": "Faux pas"
+        },
+        {
+          "question": "A feeling of having seen or experienced the present situation before.",
+          "answer": "Déjà vu"
+        },
+        {
+          "question": "The very best person or thing of a particular kind.",
+          "answer": "Le crème de la crème"
+        }
+      ]
+    }
+  ]
+}

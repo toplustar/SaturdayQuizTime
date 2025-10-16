@@ -1,0 +1,141 @@
+{
+  "id": "00231",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Remember in November",
+      "color": "yellow",
+      "description": "A look at the past of this penultimate month.",
+      "questions": [
+        {
+          "question": "The Maastricht Treaty came into legal force on 1 November 1993, marking the establishment of what organisation? ",
+          "answer": "The European Union (EU)"
+        },
+        {
+          "question": "Science fiction TV series _Doctor Who_ premiered on the BBC on 23 November of what decade?",
+          "answer": "1960s (1963)"
+        },
+        {
+          "question": "When unveiling the first Australian-made Holden on 28 November 1948, Prime Minister Ben Chifley famously declared “She’s a *what”?*",
+          "answer": "Beauty"
+        },
+        {
+          "question": "With 64%, which was the only Australian state or territory to vote in favour of the Australian republic referendum on 6 November 1999?",
+          "answer": "ACT"
+        },
+        {
+          "question": "On 26 November 1922, Howard Carter and his team of excavators reached the antechamber of what famous archaeological find?",
+          "answer": "The Tomb of Tutankhamun"
+        }
+      ]
+    },
+    {
+      "name": "Hold My Beer",
+      "color": "orange",
+      "description": "Hop to it.",
+      "questions": [
+        {
+          "question": "What kind of beer vessel shares its name with the German word for stone?",
+          "answer": "Stein"
+        },
+        {
+          "question": "Which brewery is Australia’s largest still owned by a family?",
+          "answer": "Cooper’s Brewery"
+        },
+        {
+          "question": "Berliner Weisse, Gose and Lambic are all examples of what beer style? ",
+          "answer": "Sour beer"
+        },
+        {
+          "question": "What is usually added to lager to make it a shandy? ",
+          "answer": "Lemonade "
+        },
+        {
+          "question": "According to Guinness, how many minutes should it take to pull a pint of their signature stout? ",
+          "answer": "2 minutes"
+        }
+      ]
+    },
+    {
+      "name": "From the Rulebook",
+      "color": "purple",
+      "description": "Can you name the popular game from an excerpt of its rulebook?\n\nWe’ll also give you the starting letter of the game’s name.",
+      "questions": [
+        {
+          "question": "Whenever a player moves into a room they should make a “Suggestion.” (C)",
+          "answer": "Cluedo/Clue"
+        },
+        {
+          "question": "Before choosing to play a bird from your hand, consider its habitat, food requirements, and egg cost. (W)",
+          "answer": "Wingspan"
+        },
+        {
+          "question": "In order to make an initial meld, each player must place tiles on the table in one or more sets that total at least 30 points. (R)",
+          "answer": "Rummikub"
+        },
+        {
+          "question": "When the spymaster gives a clue, his or her field operatives try to figure out what it means. They can debate it amongst themselves, but the spymaster must keep a straight face. (C)",
+          "answer": "Codenames"
+        },
+        {
+          "question": "To start, any player calls out “SPLIT!” Everyone simultaneously turns their tiles and races to arrange them in their own intersecting word grid. (B)",
+          "answer": "Bananagrams"
+        }
+      ]
+    },
+    {
+      "name": "Name the Other",
+      "color": "beige",
+      "description": "There are only two possible answers here, and we’ll give you one of them. ",
+      "questions": [
+        {
+          "question": "US states starting with the letter K:\n\nKansas and …",
+          "answer": "Kentucky"
+        },
+        {
+          "question": "Volkswagen models that are also a sport:\n\nGolf and …",
+          "answer": "Polo"
+        },
+        {
+          "question": "Main hosts of Seven Network’s _Sunrise_ in 2024:\n\nNatalie Barr and …",
+          "answer": "Matt Shirvington"
+        },
+        {
+          "question": "Lead actors of the 2024 film _Wicked_:\n\nAriana Grande and …",
+          "answer": "Cynthia Erivo"
+        },
+        {
+          "question": "Moons of planet Mars:\n\nDeimos and …",
+          "answer": "Phobos"
+        }
+      ]
+    },
+    {
+      "name": "Statues & Sculptures",
+      "color": "blue",
+      "description": "Can you name the city where you’ll find the following statues and sculptures?",
+      "questions": [
+        {
+          "question": "Michelangelo’s Statue of David",
+          "answer": "Florence, Italy"
+        },
+        {
+          "question": "Christ the Redeemer",
+          "answer": "Rio de Janeiro, Brazil"
+        },
+        {
+          "question": "The Emerald Buddha",
+          "answer": "Bangkok, Thailand"
+        },
+        {
+          "question": "The USS Arizona Memorial",
+          "answer": "Honolulu, USA"
+        },
+        {
+          "question": "The Big Merino",
+          "answer": "Goulburn, Australia"
+        }
+      ]
+    }
+  ]
+}

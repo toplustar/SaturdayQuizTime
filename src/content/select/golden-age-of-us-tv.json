@@ -1,0 +1,169 @@
+{
+  "id": "golden-age-of-us-tv",
+  "title": "Golden Age of US TV",
+  "description": "From prestige to prime time. From box sets to binge-watches. From 1999 to 2023.",
+  "categories": [
+    {
+      "name": "The 2000s",
+      "description": "When television killed the cinema star.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "On *Lost*, from what city did Flight 815 take off, and where was it supposed to land?",
+          "answer": "Sydney and Los Angeles"
+        },
+        {
+          "question": "Complete the catchphrase of the Dillon Panthers on *Friday Night Lights*: “Clear eyes…”",
+          "answer": "“…full hearts, can’t lose!”"
+        },
+        {
+          "question": "The title of which acclaimed HBO series refers to the act of phone tapping?",
+          "answer": "The Wire"
+        },
+        {
+          "question": "Which character in *Scrubs* was originally meant to be an imaginary figure who was only visible to Zach Braff’s J.D.?",
+          "answer": "The Janitor"
+        },
+        {
+          "question": "In *The West Wing*, six actors were credited as regulars in all seven seasons. Name any three of them.",
+          "answer": "Three of: Martin Sheen, Allison Janney, John Spencer, Bradley Whitford, Richard Schiff, and Dulé Hill."
+        }
+      ]
+    },
+    {
+      "name": "Watercooler Moments",
+      "description": "Fill in the missing detail from these memorable scenes.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Kevin brings in a giant pot of his famous ___ only to spill it all over the office floor. (*The Office*, 2009)",
+          "answer": "Chilli (Chili)"
+        },
+        {
+          "question": "Berger dumps Carrie with the message “I'm sorry, I can't. Don't hate me.” written on a ___. \n(*Sex and the City*, 2003)",
+          "answer": "Post-It note"
+        },
+        {
+          "question": "Rejected by his estranged wife, Walt throws a ___ on the roof of their house in a burst of rage.\n(*Breaking Bad*, 2010)",
+          "answer": "Pizza (whole pizza)"
+        },
+        {
+          "question": "A Sterling Cooper party ends in bloodshed after someone takes a ___ for a joyride through the office. (*Mad Men*, 2009)",
+          "answer": "Ride-on lawnmower"
+        },
+        {
+          "question": "On a hunting trip, Logan Roy makes some of his relatives and underlings play a demeaning game called ___. \n(*Succession*, 2019)",
+          "answer": "Boar on the Floor"
+        }
+      ]
+    },
+    {
+      "name": "Hey, It’s That Guy",
+      "description": "Can you name the top-billed or recurring cast member common to these shows of the last 25 years?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "*Party Down, Parks & Recreation, Severance*",
+          "answer": "Adam Scott"
+        },
+        {
+          "question": "*Jane The Virgin, You, Wednesday*",
+          "answer": "Jenna Ortega"
+        },
+        {
+          "question": "*Orange Is The New Black, Russian Doll, Poker Face*",
+          "answer": "Natasha Lyonne"
+        },
+        {
+          "question": "*Veep, Detroiters, The Afterparty*",
+          "answer": "Sam Richardson"
+        },
+        {
+          "question": "*Hannibal, The Fall, Sex Education*",
+          "answer": "Gillian Anderson"
+        }
+      ]
+    },
+    {
+      "name": "The 2010s",
+      "description": "Peak TV. Peak trivia.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "In the second episode of *Game of Thrones*, who gives Arya Stark her sword, Needle?",
+          "answer": "Jon Snow"
+        },
+        {
+          "question": "Airing from 2012-2018, what was the first show created by Shonda Rhimes with a non-medical setting?",
+          "answer": "Scandal"
+        },
+        {
+          "question": "Which city is the main setting for the *Breaking Bad/Better Call Saul* universe?",
+          "answer": "Albuquerque, New Mexico"
+        },
+        {
+          "question": "Which HBO drama features a nihilist cult named The Guilty Remnant whose members wear white and chain-smoke cigarettes?",
+          "answer": "The Leftovers"
+        },
+        {
+          "question": "On *Mr. Robot*, which 80s and 90s star played both the titular character and protagonist Elliot’s father?",
+          "answer": "Christian Slater"
+        }
+      ]
+    },
+    {
+      "name": "Name That Tune",
+      "description": "What songs made these small-screen moments perfect? (You only need the title.)",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "This song played over the last scene of *The Sopranos*, and was also covered six times on *Glee*.",
+          "answer": "“Don’t Stop Believin'” (Journey)"
+        },
+        {
+          "question": "In a viral scene from *Brooklyn Nine-Nine* Detective Peralta gets a suspect lineup to sing this Y2K-era pop hit.",
+          "answer": "\"I Want It That Way\" (Backstreet Boys)"
+        },
+        {
+          "question": "This 80s goth-girl favourite brought Max back from the Upside-Down in *Stranger Things* season four's graveyard scene.",
+          "answer": "\"Running Up That Hill (A Deal With God)\" (Kate Bush)"
+        },
+        {
+          "question": "On *Girls*, Marnie performed an awkward cover of this Daft Punk-sampling track.",
+          "answer": "\"Stronger\" (Kanye West)"
+        },
+        {
+          "question": "The motel room shooting in *The O.C.*’s season two finale – and the *Saturday Night Live* sketch it inspired – made this track a classic.",
+          "answer": "“Hide and Seek” (Imogen Heap; no, \"Ooo whatcha say\" is not an acceptable answer, sorry)"
+        }
+      ]
+    },
+    {
+      "name": "That’s What She Said",
+      "description": "From metaphysics to memes, what shows gave us these timeless quotes? (Non-binding bonus points if you know the character who said it.)",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "\"There's always money in the banana stand.\"",
+          "answer": "Arrested Development (George Bluth Sr. and repeated by others)"
+        },
+        {
+          "question": "“I am positively bedeviled with meeetings, *et ceterah*.”",
+          "answer": "Schitt’s Creek (Moira Rose)"
+        },
+        {
+          "question": "\"In case you haven't noticed, I'm weird. I'm a weirdo. I don't 'fit in'.\"",
+          "answer": "Riverdale (Jughead Jones)"
+        },
+        {
+          "question": "“Time is a flat circle.” ",
+          "answer": "True Detective (Rust Cohle)"
+        },
+        {
+          "question": "“Listen up, fives, a ten is speaking.” ",
+          "answer": "30 Rock (Jenna Maroney)"
+        }
+      ]
+    }
+  ]
+}

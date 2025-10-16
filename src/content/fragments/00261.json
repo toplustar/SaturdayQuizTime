@@ -1,0 +1,45 @@
+{
+  "id": "00261",
+  "theme": "Soup For You",
+  "entries": [
+    "ramen",
+    "laksa",
+    "bouillabaisse",
+    "minestrone",
+    "tom yum",
+    "clam chowder",
+    "gazpacho",
+    "miso"
+  ],
+  "tiles": [
+    "ram",
+    "en",
+    "ksa",
+    "la",
+    "bou",
+    "il",
+    "lab",
+    "ai",
+    "sse",
+    "min",
+    "est",
+    "ro",
+    "ne",
+    "to",
+    "my",
+    "um",
+    "cla",
+    "mch",
+    "owd",
+    "er",
+    "ga",
+    "zpa",
+    "cho",
+    "mi",
+    "so"
+  ],
+  "start_sequence": [
+    3, 5, 8, 20, 21, 18, 9, 2, 23, 7, 22, 13, 15, 6, 10, 12, 4, 17, 14, 16, 19,
+    25, 1, 11, 24
+  ]
+}

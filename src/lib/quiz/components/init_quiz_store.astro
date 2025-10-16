@@ -1,0 +1,60 @@
+---
+import { setState } from "@it-astro:state";
+
+export interface State {
+  questions: Array<boolean | null>;
+  id: string;
+  submitted: boolean;
+  replay: boolean;
+  select: boolean;
+}
+
+type Props = State;
+
+setState("quiz-store", Astro.props satisfies State);
+---
+
+<script>
+  import {
+    use_quiz_store,
+    create_real_quiz_store,
+    replay_quiz_store,
+  } from "~/lib/quiz/client/quiz_store";
+  import { actions } from "astro:actions";
+  import type { State } from "./init_quiz_store.astro";
+  import { get_safe_state } from "~/lib/core/inox_tools";
+  import { call_action_as_beacon } from "~/lib/core/usecases/call_action_as_beacon";
+
+  const { questions, id, submitted, replay, select } =
+    get_safe_state<State>("quiz-store");
+
+  const type = select ? "select" : "quiz";
+
+  use_quiz_store().init((data) => {
+    const store =
+      replay || replay_quiz_store.exists(id)
+        ? replay_quiz_store.create(data, {
+            id,
+            questions_length: questions.length,
+          })
+        : create_real_quiz_store(data, {
+            questions,
+            id,
+            submitted,
+            update_score_answer: ({ id, data }) =>
+              call_action_as_beacon(actions.quiz.update_answer, {
+                type,
+                id,
+                data,
+              }),
+            submit_score: ({ id, data }) =>
+              actions.quiz.submit_score({
+                type,
+                id,
+                data,
+              }),
+          });
+
+    return store;
+  });
+</script>

@@ -1,0 +1,141 @@
+{
+  "id": "00167",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Moons",
+      "description": "The next moon category will be in 2037.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What term describes a second full moon in a calendar month?",
+          "answer": "Blue Moon "
+        },
+        {
+          "question": "In what decade did Australia’s first Luna Park open?",
+          "answer": "1910s (1912)"
+        },
+        {
+          "question": "What day of the week is associated with the moon?",
+          "answer": "Monday (from the Old English for Moon Day or Moon's Day)"
+        },
+        {
+          "question": "Keith Moon was the drummer for what English rock band?",
+          "answer": "The Who"
+        },
+        {
+          "question": "What type of moon would you associate with an upcoming 2023 film directed by Martin Scorsese?",
+          "answer": "Flower Moon (Killers of the Flower Moon)"
+        }
+      ]
+    },
+    {
+      "name": "Boy Bands",
+      "description": "Most of these are now Man Bands. ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "5 Seconds of Summer rose to international fame after touring with what other group?",
+          "answer": "One Direction"
+        },
+        {
+          "question": "Name three of the five brothers that made up The Jackson 5. ",
+          "answer": "Jackie, Tito, Jermaine, Marlon or Michael"
+        },
+        {
+          "question": "It's Gonna Be Me was the only song by what group to reach #1 on the US Billboard Hot 100?",
+          "answer": "*NSYNC"
+        },
+        {
+          "question": "NKOTBSB is a pop supergroup consisting of members from what two boy bands?",
+          "answer": "New Kids on the Block & Backstreet Boys"
+        },
+        {
+          "question": "What English group initially performed under the name Kick It?",
+          "answer": "Take That"
+        }
+      ]
+    },
+    {
+      "name": "Politics",
+      "description": "Questions for the people.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What date will Australians vote in a referendum regarding the Aboriginal and Torres Strait Islander Voice? ",
+          "answer": "October 14, 2023"
+        },
+        {
+          "question": "What country was the first to give all women the right to vote in parliamentary elections?",
+          "answer": "New Zealand"
+        },
+        {
+          "question": "How many Prime Ministers did the UK have in 2022?",
+          "answer": "3 (Boris Johnson, Liz Truss, Rishi Sunak)"
+        },
+        {
+          "question": "Name one of the two Commonwealth countries starting with S where the prime minister is the child of a previous prime minister.",
+          "answer": "Singapore (Lee Hsien Loong) or Samoa (Fiamē Naomi Mataʻafa)"
+        },
+        {
+          "question": "What future US president gave out bubblegum cigars as campaign swag - John F. Kennedy, Richard Nixon or Bill Clinton?",
+          "answer": "Richard Nixon"
+        }
+      ]
+    },
+    {
+      "name": "Quiz Shows",
+      "description": "Get your buzzers ready!",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Cornelia Frances and Magda Szubanski have both hosted the Australian version of what game show?",
+          "answer": "The Weakest Link"
+        },
+        {
+          "question": "What British game show involves contestants aiming to score the fewest points possible - Pointless, Less is More or Zero to Hero? ",
+          "answer": "Pointless"
+        },
+        {
+          "question": "Classic Aussie movie The Castle features a made-for-movie scene from what popular game show?",
+          "answer": "The Price is Right"
+        },
+        {
+          "question": "Englishman Charles Ingram famously cheated on Who Wants To Be A Millionaire by having his accomplices in the audience signal the correct answer by doing what?",
+          "answer": "Coughing"
+        },
+        {
+          "question": "What round of a US quiz show shares its name with a 1999 thriller film starring Ashley Judd?",
+          "answer": "Double Jeopardy"
+        }
+      ]
+    },
+    {
+      "name": "Who’s Their Daddy",
+      "description": "In honour of Father’s Day, can you name the famous dad of the following characters?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Bluey and Bingo",
+          "answer": "Bandit (Bluey)"
+        },
+        {
+          "question": "Kylo Ren",
+          "answer": "Han Solo (Star Wars)"
+        },
+        {
+          "question": "Jem and Scout",
+          "answer": "Atticus Finch (To Kill A Mockingbird)"
+        },
+        {
+          "question": "Nemo",
+          "answer": "Marlin (Finding Nemo)"
+        },
+        {
+          "question": "Hilary, Carlton, Ashley and Nicky",
+          "answer": "Phillip Banks/Uncle Phil (The Fresh Prince of Bel-Air)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "00248",
+  "axis": {
+    "top": "Longer Song",
+    "bottom": "Shorter Song"
+  },
+  "startingOrder": [6, 1, 4, 5, 3, 7, 8, 2],
+  "items": [
+    {
+      "position": 8,
+      "name": "Bohemian Rhapsody (Queen)",
+      "value": "5:54"
+    },
+    {
+      "position": 3,
+      "name": "Pyramids (Frank Ocean)",
+      "value": "9:52"
+    },
+    {
+      "position": 4,
+      "name": "Stairway to Heaven (Led Zeppelin)",
+      "value": "8:02"
+    },
+    {
+      "position": 5,
+      "name": "Blue Monday (New Order)",
+      "value": "7:30"
+    },
+    {
+      "position": 7,
+      "name": "Hotel California (The Eagles)",
+      "value": "6:31"
+    },
+    {
+      "position": 6,
+      "name": "Hey Jude (The Beatles)",
+      "value": "7:05"
+    },
+    {
+      "position": 1,
+      "name": "The End (The Doors)",
+      "value": "11:43"
+    },
+    {
+      "position": 2,
+      "name": "Sinnerman (Nina Simone)",
+      "value": "10:22"
+    }
+  ]
+}

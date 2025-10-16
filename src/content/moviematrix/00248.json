@@ -1,0 +1,36 @@
+{
+  "id": "00248",
+  "start_sequence": "bc-da-ab-c-c-b-d-d-a-b-a-cd",
+  "movies": [
+    {
+      "title": "The Big Short",
+      "year": 2015
+    },
+    {
+      "title": "The Wolf Of Wall Street",
+      "year": 2013
+    },
+    {
+      "title": "How To Lose A Guy In 10 Days",
+      "year": 2003
+    },
+    {
+      "title": "The 40-Year-Old Virgin",
+      "year": 2005
+    }
+  ],
+  "tiles": [
+    "Steve Carrell",
+    "Margot Robbie, as a cameo",
+    "2008 Financial Crisis",
+    "A Man in Finance",
+    "Leonardo DiCaprio",
+    "Margot Robbie",
+    "Matthew McConaughey",
+    "Magazine writer",
+    "Kate Hudson",
+    "Number in title",
+    "Catherine Keener",
+    "Electronics store"
+  ]
+}

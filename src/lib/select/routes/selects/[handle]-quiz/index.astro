@@ -1,0 +1,186 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions, type QuizCategory } from "~/lib/core/content";
+import Hero from "~/lib/select/components/hero.astro";
+import ScoreTracker from "~/lib/quiz/components/score_tracker.vue";
+import Category from "~/lib/quiz/components/category.astro";
+import Question from "~/lib/quiz/components/question.astro";
+import Score from "~/lib/quiz/components/score.vue";
+import PuzzlesGrid from "~/lib/quiz/components/puzzles_grid.astro";
+import InstagramIcon from "~icons/sqt/instagram";
+import ScoreFallback from "~/lib/quiz/components/score_fallback.astro";
+import Leaderboard from "~/lib/quiz/components/leaderboard.astro";
+import PremiumLinks from "~/lib/quiz/components/premium_links.astro";
+import QuizHighlight from "~/lib/select/components/quiz_highlight.astro";
+import { get_select_leaderboard } from "~/lib/select/usecases/get_select_leaderboard";
+import { get_select_questions_averages } from "~/lib/select/usecases/get_select_questions_averages";
+import { get_user_select_score } from "~/lib/select/usecases/get_user_select_score";
+import InitQuizStore from "~/lib/quiz/components/init_quiz_store.astro";
+import { protected_date_route } from "~/lib/auth/usecases/protected_date_route";
+import { link } from "astro-typed-links/link";
+
+const editions = await load_editions();
+const filtered_editions = await Promise.all(
+  editions
+    .filter((edition) => edition.select)
+    .map(async (edition) => {
+      return { edition, select: await edition.select!() };
+    })
+);
+const found = filtered_editions.find(
+  (data) => data.select.id === Astro.params.handle
+);
+
+if (!found) {
+  return new Response(null, { status: 404 });
+}
+
+const { select, edition } = found;
+
+protected_date_route(Astro, edition);
+
+const questions_length = select.categories
+  .map((e) => e.questions)
+  .flat().length;
+
+const [edition_leaderboard_data, averages, select_score] = await Promise.all([
+  get_select_leaderboard(Astro.locals, select.id),
+  get_select_questions_averages(Astro.locals, select.id),
+  get_user_select_score(Astro.locals, select.id),
+]);
+
+const title = `${select.title} Quiz`;
+
+const submitted = select_score?.submitted ?? false;
+const is_premium = Astro.locals.auth.user.role === "premium";
+const categories: Array<QuizCategory & { custom?: boolean }> = [
+  ...select.categories,
+];
+
+const questions: Array<boolean | null> =
+  select_score?.questions.map((q) =>
+    q === 1 ? true : q === 0 ? false : null
+  ) ??
+  // create temp questions all null
+  Array.from({ length: questions_length }, () => null);
+const replay = Astro.url.searchParams.has("replay");
+---
+
+<Layout
+  {title}
+  description={select.description}
+  image={link("/selects/[handle]-quiz/og.png", {
+    params: { handle: select.id },
+  })}
+>
+  <InitQuizStore
+    {questions}
+    id={select.id}
+    {submitted}
+    {replay}
+    select={true}
+  />
+  <main>
+    <div class="bg-background font-body font-medium">
+      <div class="max-w-6xl lg:mx-auto lg:px-5">
+        <Hero
+          edition={select.id}
+          date={edition.date}
+          select={select}
+          has_replay_query_param={replay}
+        />
+        <ScoreTracker edition={select.id} client:visible>
+          {
+            categories.map((category, i) => (
+              <Category {category}>
+                {category.questions.map((question, j) => {
+                  const index = i * 5 + j;
+                  return (
+                    <Question
+                      {question}
+                      {index}
+                      custom={category.custom ?? false}
+                      average={averages[index] ?? -1}
+                    />
+                  );
+                })}
+              </Category>
+            ))
+          }
+        </ScoreTracker>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 lg:gap-4">
+          <Leaderboard
+            title="Leaderboard"
+            best_scores={edition_leaderboard_data.best_scores}
+            random_scores={edition_leaderboard_data.random_scores}
+            edition={edition.id}
+            {is_premium}
+            show_personal_leaderboard={false}
+            server:defer
+          />
+          <div class="contents flex-col gap-4 lg:flex" data-select-quiz>
+            <Score
+              color="select"
+              today_average={edition_leaderboard_data.average_score}
+              last_week_score={null}
+              {is_premium}
+              title={select.title}
+              show_last_week_score={false}
+              client:only="vue"
+              id={edition.id}
+              is_select={true}
+            >
+              <ScoreFallback slot="fallback" />
+            </Score>
+            <PremiumLinks {is_premium} />
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-4"
+        >
+          <QuizHighlight {edition} />
+          <PuzzlesGrid {edition} />
+        </div>
+        <div
+          class="relative z-10 -mt-6 rounded-t-3xl bg-background px-4 py-12 lg:mt-16"
+        >
+          <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <div class="text-center">
+              <h2 class="font-heading text-2xl">Don't have a clue?</h2>
+              <p class="mt-2 text-balance">
+                Follow us on Instagram for a subtle (not so subtle) clue each
+                week.
+              </p>
+              <div class="mt-2 lg:mt-5">
+                <a
+                  href="https://www.instagram.com/satquiztime"
+                  target="_blank"
+                  class="button button-primary mt-auto"
+                >
+                  <InstagramIcon class="mr-1 inline-block h-4 w-4" />
+                  <span>Follow @satquiztime</span>
+                </a>
+              </div>
+            </div>
+            <div class="text-center">
+              <h2 class="font-heading text-2xl">Got feedback?</h2>
+              <p class="mt-2">
+                Send feedback, ideas etc to hello@saturdayquiztime.com.au.
+              </p>
+              <div class="mt-2 lg:mt-5">
+                <a
+                  href="mailto:hello@saturdayquiztime.com.au"
+                  target="_blank"
+                  class="button button-primary mt-auto"
+                >
+                  Send email
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>

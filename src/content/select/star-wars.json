@@ -1,0 +1,169 @@
+{
+  "id": "star-wars",
+  "title": "Star Wars",
+  "description": "Quiz or quiz not. There is no try.",
+  "categories": [
+    {
+      "name": "Rule of Lore",
+      "description": "Real ones know.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Who are the only two characters to appear in every single Star Wars feature film, except for *Solo* (2018)?",
+          "answer": "C-3PO and R2-D2"
+        },
+        {
+          "question": "In *The Empire Strikes Back*, what is Darth Vader's iconic and often misquoted five-word response to Luke's line \"He told me you killed him\"?",
+          "answer": "“No, I am your father”"
+        },
+        {
+          "question": "In Star Wars, year numbers are followed by BBY or ABY with these abbreviations standing for 'Before' and 'After' what event?",
+          "answer": "The Battle of Yavin (the attack on the Death Star)"
+        },
+        {
+          "question": "What is the name of a 2008 animated film and long-running TV series set between the events of *Attack of the Clones* and *Revenge of the Sith*?",
+          "answer": "The Clone Wars"
+        },
+        {
+          "question": "Comprising over 200,000 articles and considered the largest English-language repository of Star Wars knowledge is an online wiki that goes by what punny name?",
+          "answer": "Wookieepedia"
+        }
+      ]
+    },
+    {
+      "name": "Jedi Jargon",
+      "description": "What word fits these descriptions in a galaxy far, far away?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "The official title given to young apprentices within the Jedi Order.\n(P)",
+          "answer": "Padawan"
+        },
+        {
+          "question": "An agricultural business that harvests water out of the atmosphere on planets like Tatooine. (MF)",
+          "answer": "Moisture farm"
+        },
+        {
+          "question": "The microscopic, Force-sensitive life forms in every cell of every living being in the galaxy.\n(M)",
+          "answer": "Midi-chlorians"
+        },
+        {
+          "question": "Ranged plasma and particle weapons of various size, also sometimes simply referred to as guns.\n(B)",
+          "answer": "Blasters"
+        },
+        {
+          "question": "The card game in which Han won the Millennium Falcon from Lando Calrissian. (S)",
+          "answer": "Sabacc"
+        }
+      ]
+    },
+    {
+      "name": "TV Title Characters",
+      "description": "We’ll give you the actor, you tell us the Star Wars TV series in which they played the (adult) title character. ",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Ewan McGregor",
+          "answer": "Obi-Wan Kenobi"
+        },
+        {
+          "question": "Pedro Pascal",
+          "answer": "The Mandalorian (aka Din Djarin)"
+        },
+        {
+          "question": "Rosario Dawson",
+          "answer": "Ahsoka"
+        },
+        {
+          "question": "Diego Luna",
+          "answer": "Andor (aka Cassian Andor)"
+        },
+        {
+          "question": "Temuera Morrison",
+          "answer": "The Book of Boba Fett"
+        }
+      ]
+    },
+    {
+      "name": "Droids & Beings",
+      "description": "[indignant bleeping]",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Seen throughout the series and celebrated for his sass, the Second Generation Robotic Droid Series-2 is better known by what alphanumeric name?",
+          "answer": "R2-D2"
+        },
+        {
+          "question": "Poe Dameron's spherical droid companion BB-8 was named in honour of which US hip hop trio?",
+          "answer": "Beastie Boys"
+        },
+        {
+          "question": "Played by a real-life elephant wearing a costume in *A New Hope*, the bantha creature produces what colour milk?",
+          "answer": "Blue"
+        },
+        {
+          "question": "What is Baby Yoda’s actual name?",
+          "answer": "(Din) Grogu"
+        },
+        {
+          "question": "Jar-Jar Binks is what kind of alien, the native people of the planet Naboo?",
+          "answer": "Gungan"
+        }
+      ]
+    },
+    {
+      "name": "What Planet Are You On?",
+      "description": "Can you name the Star Wars planet from the following descriptions?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "The site of the Echo Base during the Galactic Civil War, this icy planet is also home to a species of predators known as wampas.\n\n(H)",
+          "answer": "Hoth"
+        },
+        {
+          "question": "This gas giant is orbited by a forest moon which was originally unnamed but is now colloquially known by the same name.\n\n(E)",
+          "answer": "Endor"
+        },
+        {
+          "question": "Collectively known as Imperial City, this urban-sprawling planet was the capital of the Galactic Republic. \n\n(C)",
+          "answer": "Coruscant"
+        },
+        {
+          "question": "This world known for its rivers of lava and harsh landscapes is where Obi-Wan tells Anakin he has the high ground.\n\n(M)",
+          "answer": "Mustafar"
+        },
+        {
+          "question": "This planet featuring numerous rocky islands is where Rey finds Luke living with some adorable porgs.\n\n(A-T)",
+          "answer": "Ahch-To"
+        }
+      ]
+    },
+    {
+      "name": "Complete the Quote",
+      "description": "Can you complete the last word of these iconic Star Wars lines?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Princess Leia:\n“Why, you stuck-up, half-witted, scruffy-looking …”",
+          "answer": "Nerf-herder"
+        },
+        {
+          "question": "Anakin Skywalker:\n“I don't like sand. It's coarse and rough and …”",
+          "answer": "Irritating"
+        },
+        {
+          "question": "Poe Dameron: “Somehow, Palpatine ...”",
+          "answer": "Returned"
+        },
+        {
+          "question": "Jyn Erso: ”Rebellions are built on …”",
+          "answer": "Hope"
+        },
+        {
+          "question": "Admiral Ackbar: ”It’s a …”",
+          "answer": "Trap"
+        }
+      ]
+    }
+  ]
+}

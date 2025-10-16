@@ -1,0 +1,141 @@
+{
+  "id": "00064",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "All Work & No Play",
+      "color": "red",
+      "questions": [
+        {
+          "question": "According to the proverb all work and no play makes who a dull boy?",
+          "answer": "Jack"
+        },
+        {
+          "question": "\"Work, work, work, work, work, work\" are the opening lyrics to a 2016 song by what singer?",
+          "answer": "Rihanna"
+        },
+        {
+          "question": "If you carry the letters QC after your name, what profession do you work in?",
+          "answer": "Legal (Queen's Counsel)"
+        },
+        {
+          "question": "In what decade did the Commonwealth Arbitration Court approve a 40-hour, five-day working week for all Australians?",
+          "answer": "1940s (1948)"
+        },
+        {
+          "question": "What does a farrier do?",
+          "answer": "Make and fit shoes for horses"
+        }
+      ],
+      "description": "Kicking off with the business end of the quiz."
+    },
+    {
+      "name": "Numbers Game",
+      "description": "Last week words, this week numbers.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "How many strikes are needed to score a perfect 300 in a game of ten-pin bowling?",
+          "answer": "12"
+        },
+        {
+          "question": "On a 24 hour digital clock, at what time does the sum of all four digits have the highest value?",
+          "answer": "19:59"
+        },
+        {
+          "question": "What number is represented as CI in Roman numerals?",
+          "answer": "101"
+        },
+        {
+          "question": "When the Australian Senate first met in 1901 there were 36 senators, 6 from each state. How many are there now?",
+          "answer": "76 (12 from each state, 2 from each territory)"
+        },
+        {
+          "question": "What is the two digit international country code used to dial the United Kingdom?",
+          "answer": "44"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "description": "After a tough quiz last week this category is back.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Who moves first in a game of Chess - black or white?",
+          "answer": "White"
+        },
+        {
+          "question": "Which way do stalactites point - up or down?",
+          "answer": "Down"
+        },
+        {
+          "question": "Which Australian city is further north - Perth or Sydney?",
+          "answer": "Perth"
+        },
+        {
+          "question": "Which album was released first - Donda by Kanye West or Ceritified Lover Boy by Drake?",
+          "answer": "Donda by Kanye West"
+        },
+        {
+          "question": "Which AFL team most recently had a player win the Brownlow medal - Melbourne Demons or Western Bulldogs?",
+          "answer": "Western Bulldogs (Adam Cooney)"
+        }
+      ]
+    },
+    {
+      "name": "Nature's Calling",
+      "description": "We'll bring the outside world to you.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Sacred, Little and Azure are all species of what bird?",
+          "answer": "Kingfisher"
+        },
+        {
+          "question": "In what part of the human body would you find the scapula?",
+          "answer": "Shoulder"
+        },
+        {
+          "question": "Aconcagua, the highest mountain in South America, is located in what country?",
+          "answer": "Argentina"
+        },
+        {
+          "question": "What is the more common name for the Chinese gooseberry?",
+          "answer": "Kiwifruit"
+        },
+        {
+          "question": "Most coastal areas in Australia experience how many high tides per day?",
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "name": "Company by Product",
+      "description": "Quickfire time: can you name the company based on the name of one of their products?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Barbie Doll",
+          "answer": "Mattel"
+        },
+        {
+          "question": "Band-aid",
+          "answer": "Johnson and Johnson"
+        },
+        {
+          "question": "Photoshop",
+          "answer": "Adobe"
+        },
+        {
+          "question": "A380 aircraft",
+          "answer": "Airbus"
+        },
+        {
+          "question": "Africa Body Spray",
+          "answer": "Lynx"
+        }
+      ]
+    }
+  ]
+}

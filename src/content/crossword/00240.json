@@ -1,0 +1,253 @@
+{
+  "id": "00240",
+  "copyright": "2025",
+  "solution": [
+    ["P", "O", "T", "S", "#", "I", "P", "H", "O", "N", "E", "#", "A", "D", "D"],
+    ["G", "O", "O", "P", "#", "S", "A", "U", "R", "U", "S", "#", "L", "E", "E"],
+    ["A", "P", "P", "O", "I", "N", "T", "M", "E", "N", "T", "#", "L", "I", "E"],
+    ["#", "#", "B", "U", "T", "T", "E", "#", "#", "#", "#", "M", "I", "S", "T"],
+    ["#", "B", "A", "S", "E", "#", "L", "I", "G", "A", "M", "E", "N", "T", "S"],
+    ["D", "Y", "N", "A", "M", "O", "#", "O", "O", "Z", "E", "S", "#", "#", "#"],
+    ["U", "R", "A", "L", "#", "P", "E", "N", "M", "A", "N", "S", "H", "I", "P"],
+    ["A", "N", "N", "#", "T", "E", "N", "#", "A", "L", "A", "#", "A", "V", "O"],
+    ["D", "E", "A", "D", "I", "N", "S", "I", "D", "E", "#", "L", "I", "A", "M"],
+    ["#", "#", "#", "U", "N", "I", "O", "N", "#", "A", "D", "O", "R", "N", "S"],
+    ["M", "O", "U", "S", "E", "T", "R", "A", "P", "#", "E", "L", "M", "S", "#"],
+    ["O", "U", "S", "T", "#", "#", "#", "#", "R", "E", "E", "C", "E", "#", "#"],
+    ["U", "T", "E", "#", "T", "E", "N", "N", "I", "S", "M", "A", "T", "C", "H"],
+    ["T", "R", "U", "#", "R", "E", "B", "O", "O", "K", "#", "T", "A", "P", "E"],
+    ["H", "O", "P", "#", "I", "L", "L", "T", "R", "Y", "#", "S", "L", "I", "M"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8, 9, 10, "#", 11, 12, 13],
+    [14, 0, 0, 0, "#", 15, 0, 0, 0, 0, 0, "#", 16, 0, 0],
+    [
+      17,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 18
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      0,
+      0,
+      "#",
+      19,
+      0,
+      0
+    ],
+    ["#", "#", 20, 0, 0, 0, 0, "#", "#", "#", "#", 21, 0, 0, 0],
+    [
+      "#",
+      22,
+      0,
+      0,
+      0,
+      "#",
+      23,
+      24,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 25
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 26
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 27
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      0
+    ],
+    [28, 0, 0, 0, 0, 29, "#", 30, 0, 0, 0, 0, "#", "#", "#"],
+    [31, 0, 0, 0, "#", 32, 33, 0, 0, 0, 0, 0, 34, 35, 36],
+    [37, 0, 0, "#", 38, 0, 0, "#", 39, 0, 0, "#", 40, 0, 0],
+    [41, 0, 0, 42, 0, 0, 0, 43, 0, 0, "#", 44, 0, 0, 0],
+    ["#", "#", "#", 45, 0, 0, 0, 0, "#", 46, 47, 0, 0, 0, 0],
+    [
+      48,
+      49,
+      50,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0,
+      51,
+      "#",
+      52,
+      0,
+      0,
+      0,
+      "#"
+    ],
+    [53, 0, 0, 0, "#", "#", "#", "#", 54, 55, 0, 0, 0, "#", "#"],
+    [56, 0, 0, "#", 57, 58, 59, 60, 0, 0, 0, 0, 0, 61, 62],
+    [63, 0, 0, "#", 64, 0, 0, 0, 0, 0, "#", 65, 0, 0, 0],
+    [66, 0, 0, "#", 67, 0, 0, 0, 0, 0, "#", 68, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Jan 15x15 2025",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "LIV's rival"],
+      [2, "Alley ___"],
+      [3, "Big dog (Fruity term that originated in burlesque theatre) (3,6)"],
+      [4, "Kind of support"],
+      [5, "\"Well! If it ___ ...\""],
+      [6, "Actor Dev who nailed an Aussie accent in *Lion*"],
+      [7, "Droning sound"],
+      [8, "Solid material found in \"video recording\""],
+      [9, "Maria was intending to become one in *The Sound of Music*"],
+      [10, "Timezone for NYC in winter"],
+      [11, "Fully committed (3,2)"],
+      [12, "Leonardo da Vinci, religiously"],
+      [13, "Lowdown, slangily"],
+      [18, "Newspaper unit"],
+      [21, "Area for crew on a ship"],
+      [22, "Australian Rose variety?"],
+      [24, "Atom with a net electrical charge"],
+      [25, "Lose it (2,3)"],
+      [26, "Rapper Iggy"],
+      [27, "Actress Suvari of *American Pie*"],
+      [28, "Group of two"],
+      [29, "Words to someone holding a package (4,2)"],
+      [33, "Belgian painter James"],
+      [34, "Genre for Mötley Crüe (4,5)"],
+      [35, "Several Russian czars"],
+      [36, "English cricketers, to Aussies"],
+      [38, "One of four on a fork"],
+      [42, "Word often seen on Australian gravel road signs"],
+      [43, "___ ___ nutshell"],
+      [44, "Early memes with captions such as \"I Can Has Cheezburger?\""],
+      [47, "Judge"],
+      [48, "Speak without sound"],
+      [49, "The one in \"Hey Jude\" lasts for more than four minutes"],
+      [50, "Burn through (3,2)"],
+      [51, "Previous conviction"],
+      [55, "USA : cooler :: Australia : ___"],
+      [57, "Lead in to -age"],
+      [
+        58,
+        "Fish with short and long finned species found in the Murray-Darling Basin"
+      ],
+      [59, "Org. featuring Bullets and Hawks"],
+      [60, "The N in NFP"],
+      [61, "Household inflation measure: Abbr."],
+      [62, "Fashion line?"]
+    ],
+    "Across": [
+      [1, "Places for lids"],
+      [5, "Galaxy alternative"],
+      [11, "Tack on"],
+      [14, "Wellness and lifestyle brand founded by Gwyneth Paltrow"],
+      [15, "Suffix meaning lizard"],
+      [
+        16,
+        "___ Lin Chin, first SBS personality to be nominated for a Gold Logie"
+      ],
+      [17, "Diary entry"],
+      [19, "Text \"I'm on my way\" when you're still at home, say"],
+      [20, "Term for isolated hill prevalent in the USA"],
+      [21, "Australian ___ (cat breed)"],
+      [22, "Extreme sports acronym"],
+      [23, "Anterior cruciate and others"],
+      [28, "Ball of fire"],
+      [30, "Exudes, as charm"],
+      [31, "River through Kazakhstan"],
+      [32, "Skill that may go extinct due to the introduction of technology"],
+      [37, "American author Patchett"],
+      [38, "Second highest level on a Spinal Tap amplifier"],
+      [39, "In the style of"],
+      [40, "Nature's butter, for short"],
+      [41, "Unable to feel any emotions, idiomatically (4,6)"],
+      [44, "One of the Hemsworths"],
+      [45, "Rugby follower"],
+      [46, "Decorates"],
+      [48, "One of the first mass-produced 3D board games (5,4)"],
+      [52, "Chinese and American, for two"],
+      [53, "Remove from power"],
+      [54, "Big name in bathroom supplies"],
+      [56, "D-Max, for one"],
+      [
+        57,
+        "Fixture that's composed of units found in 17-,23- and 48- Across (6,5)"
+      ],
+      [63, "Capote's nickname"],
+      [64, "Change holiday dates, say"],
+      [65, "Duct, e.g."],
+      [66, "Spider : crawl :: kangaroo : ___"],
+      [67, "\"Give me a shot\" (3,3)"],
+      [
+        68,
+        "Arthur \"___\" Halliday, real-life prison escapist known as the Houdini of Boggo Road"
+      ]
+    ]
+  }
+}

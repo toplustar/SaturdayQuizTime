@@ -1,0 +1,77 @@
+---
+import type { QuizCategory } from "~/lib/core/content";
+import Answer from "./answer.vue";
+import { md_to_html } from "~/lib/core/markdown";
+
+interface Props {
+  question: QuizCategory["questions"][number];
+  index: number;
+  average: number;
+  custom: boolean;
+}
+
+const { index, average, custom, question: raw_question } = Astro.props;
+const question = md_to_html(raw_question.question);
+const answer = md_to_html(raw_question.answer);
+---
+
+<div
+  class="category-question mt-10 overflow-hidden bg-background md:py-0 lg:mt-0"
+>
+  <div class="px-4">
+    <div class="pr-10">
+      <div class="pr-4">
+        <div class="items-top table w-full table-fixed">
+          <div class="table-cell w-10">
+            <span
+              class="circle-with-text question-number flex h-10 w-10 items-center justify-center rounded-full bg-accent font-heading text-2xl leading-none text-utility-black"
+            >
+              <span class="-translate-y-px">{index + 1}</span>
+            </span>
+          </div>
+          <div class="table-cell pl-4 align-middle font-body font-normal">
+            <p
+              class="question-content text-xl leading-[1.1]"
+              set:html={question}
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <Answer {index} {average} {custom} {answer} client:only="vue">
+    <div slot="fallback" class="mb-[25.5px] mt-4 flex px-4">
+      <div
+        class="size-10 shrink-0 animate-pulse rounded-full bg-background-alt"
+      >
+      </div>
+      <div
+        class="mx-4 h-10 w-full animate-pulse rounded-full bg-background-alt"
+      >
+      </div>
+      <div
+        class="size-10 shrink-0 animate-pulse rounded-full bg-background-alt"
+      >
+      </div>
+    </div>
+  </Answer>
+</div>
+
+<style scoped>
+  .question-content :global(ol) {
+    @apply ml-5 mt-2;
+    list-style: decimal;
+  }
+
+  .question-content :global(ol > li) {
+    @apply pt-2;
+  }
+
+  .question-content :global(ol > li:first-child) {
+    @apply pt-0;
+  }
+
+  .question-content :global(p) {
+    @apply break-words;
+  }
+</style>

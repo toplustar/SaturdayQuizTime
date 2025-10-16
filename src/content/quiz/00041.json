@@ -1,0 +1,141 @@
+{
+  "id": "00041",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Famous People",
+      "questions": [
+        {
+          "question": "Whose ear did Mike Tyson bite in a 1997 boxing match?",
+          "answer": "Evander Holyfield"
+        },
+        {
+          "question": "Which branch of the British Armed Forces did Prince Philip serve in?",
+          "answer": "Royal Navy"
+        },
+        {
+          "question": "What country was rapper Nicki Minaj born in?",
+          "answer": "Trinidad and Tobago"
+        },
+        {
+          "question": "What actor doesn't impress Shania Twain in the 1998 song That Don't Impress Me Much?",
+          "answer": "Brad Pitt"
+        },
+        {
+          "answer": "Xi Jinping",
+          "question": "Who is the current General Secretary of the Central Committee of the Communist Party of China?"
+        }
+      ],
+      "color": "yellow",
+      "description": "Featuring some people you may know and some people you may not know."
+    },
+    {
+      "name": "Musicals",
+      "questions": [
+        {
+          "question": "Cell Block Tango, All That Jazz and Mr. Cellophane are songs from what musical?",
+          "answer": "Chicago"
+        },
+        {
+          "question": "What musical is the highest-grossing in Broadway history?",
+          "answer": "The Lion King"
+        },
+        {
+          "question": "Finish the lyrics in this song from Grease: 'Summer lovin' had me a blast, summer lovin', happened so fast I met a girl crazy for me...'",
+          "answer": "I met a boy, cute as can be"
+        },
+        {
+          "question": "Lin-Manuel Miranda is known for writing the script, music and lyrics for what musical?",
+          "answer": "Hamilton: An American Musical"
+        },
+        {
+          "question": "Why is Jean Valjean imprisoned in Les Misérables?",
+          "answer": "For stealing a loaf of bread"
+        }
+      ],
+      "color": "pink",
+      "description": "Theatre kids, it's your time to shine."
+    },
+    {
+      "name": "Geology",
+      "description": "This category rocks.",
+      "questions": [
+        {
+          "question": "Earth's continents were once joined as a single massive supercontinent called what?",
+          "answer": "Pangaea"
+        },
+        {
+          "question": "What is Australia's national gemstone?",
+          "answer": "Opal"
+        },
+        {
+          "question": "Approximately how old is the Earth, according to the National Geographic Society? 3.26 billion years, 4.54 billion years, or 6.65 billion years?",
+          "answer": "4.54 billion years (give or take 50 million years)"
+        },
+        {
+          "question": "What does a seismologist study?",
+          "answer": "Earthquakes and seismic waves"
+        },
+        {
+          "question": "Pierce Brosnan plays a volcanologist working for the United States Geological Survey in what 1997 disaster film?",
+          "answer": "Dante's Peak"
+        }
+      ],
+      "color": "green"
+    },
+    {
+      "description": "Let's hope this category doesn't put you to sleep.",
+      "name": "Sleep",
+      "questions": [
+        {
+          "question": "What is the name of Sleeping Beauty in the 1959 Disney film of the same name?",
+          "answer": "Princess Aurora"
+        },
+        {
+          "question": "Which original member of The Wiggles was notorious for falling asleep during performances, to the point the band had to write a song about it in order to wake him up?",
+          "answer": "Jeff (Fatt)"
+        },
+        {
+          "question": "What does the sleep acronym R.E.M. stand for?",
+          "answer": "Rapid Eye Movement"
+        },
+        {
+          "question": "In 2011, the company Audible.com published an audiobook version of Go the F\\*\\*k to Sleep, narrated by who?",
+          "answer": "Samuel L. Jackson"
+        },
+        {
+          "question": "According to the title of one of their hit songs, The Beastie Boys did not sleep until they reached what destination?",
+          "answer": "Brooklyn"
+        }
+      ],
+      "color": "olive"
+    },
+    {
+      "description": "Quickfire time: can you name the city based on the following landmarks?",
+      "name": "City by Landmark ",
+      "questions": [
+        {
+          "question": "Trevi Fountain",
+          "answer": "Rome, Italy"
+        },
+        {
+          "question": "The Forbidden City",
+          "answer": "Beijing, China"
+        },
+        {
+          "question": "Table Mountain",
+          "answer": "Cape Town, South Africa"
+        },
+        {
+          "question": "Hagia Sophia",
+          "answer": "Istanbul, Turkey"
+        },
+        {
+          "question": "Gateway Arch",
+          "answer": "St. Louis, U.S.A."
+        }
+      ],
+      "color": "blue"
+    }
+  ]
+}

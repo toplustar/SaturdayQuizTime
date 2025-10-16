@@ -1,0 +1,65 @@
+{
+  "id": "00241",
+  "copyright": "2025",
+  "solution": [
+    ["A", "P", "U", "#", "A", "S", "P"],
+    ["C", "U", "P", "#", "N", "E", "O"],
+    ["B", "L", "U", "D", "G", "E", "R"],
+    ["#", "S", "N", "O", "O", "K", "#"],
+    ["B", "A", "T", "T", "L", "E", "R"],
+    ["A", "R", "I", "#", "A", "R", "O"],
+    ["Y", "S", "L", "#", "N", "S", "W"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6],
+    [7, 0, 0, "#", 8, 0, 0],
+    [9, 0, 0, 10, 0, 0, 0],
+    ["#", 11, 0, 0, 0, 0, "#"],
+    [12, 0, 0, 0, 0, 0, 13],
+    [14, 0, 0, "#", 15, 0, 0],
+    [16, 0, 0, "#", 17, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Feb CW Week 1",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [
+        1,
+        "Former name of the association that selects Test players, for short"
+      ],
+      [2, "Beam emitting stars"],
+      [3, "As far as (2,5)"],
+      [4, "Luanda resident"],
+      [5, "Who the hiders are hiding from"],
+      [6, "___ favor"],
+      [10, "Little red ___ (nickname for Singapore)"],
+      [12, "Coles, for one"],
+      [13, "Fracas"]
+    ],
+    "Across": [
+      [1, "*The Simpsons* small business owner"],
+      [4, "Snake species found in the Nile region"],
+      [7, "Word before cake or after butter"],
+      [8, "Protagonist of *The Matrix*"],
+      [9, "Lazy person"],
+      [11, "Sarah of *Succession*"],
+      [12, "Underdog"],
+      [14, "Swimmer Titmus, to her friends"],
+      [
+        15,
+        "Queer identity for one experiencing little to no romantic attraction"
+      ],
+      [16, "French fashion monogram"],
+      [17, "Australian state with the longest land border"]
+    ]
+  }
+}

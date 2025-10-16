@@ -1,0 +1,141 @@
+{
+  "id": "00006",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "History",
+      "description": "Literally anything that has happened before today. This category is wide open. ",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Name the first person (and only woman to date) to win two Nobel prizes. ",
+          "answer": "Marie Curie (in 1903 for Physics and 1911 for Chemistry)"
+        },
+        {
+          "question": "How many of King Henry VIII's six wives were beheaded?",
+          "answer": "2 (Anne Bolyen and Catherine Howard - they were cousins)"
+        },
+        {
+          "question": "In 1922, which African country was the first to declare independence from Great Britain?",
+          "answer": "Egypt"
+        },
+        {
+          "question": "Who was nominated for both Young Australian of the Year in 1990 and Australian of the Year in 1998, winning both awards?",
+          "answer": "Cathy Freeman"
+        },
+        {
+          "question": "The Tet Offensive was a military offensive conducted during which war? ",
+          "answer": "Vietnam War"
+        }
+      ]
+    },
+    {
+      "name": "Code",
+      "description": "You're currently on a website built by code, sent to you by code. Here's a category on code.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "In the 1995 James Bond film Goldeneye, what is agent Alec Trevelyan’s code number?",
+          "answer": "006"
+        },
+        {
+          "question": "DXB is the code for which International airport?",
+          "answer": "Dubai"
+        },
+        {
+          "question": "In computing, what does HTML stand for?",
+          "answer": "Hypertext Markup Language"
+        },
+        {
+          "question": "In Morse Code, what letter is represented by 3 dashes?",
+          "answer": "O"
+        },
+        {
+          "question": "CH is the two letter ISO code for what country?",
+          "answer": "Switzerland"
+        }
+      ]
+    },
+    {
+      "name": "American Films",
+      "description": "Speaking of code, crack the key behind this category and you're halfway there.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Christian Bale starred as Patrick Bateman in what comedy-horror film?",
+          "answer": "American Psycho"
+        },
+        {
+          "question": "What 1999 comedy film shares its name with a Don McLean song?",
+          "answer": "American Pie"
+        },
+        {
+          "question": "What is the name of the 1973 coming-of-age film directed by George Lucas that features a young Harrison Ford?",
+          "answer": "American Graffiti "
+        },
+        {
+          "question": "For what film did Amy Adams and Jennifer Lawrence both receive Oscar nominations (for Best Actress and Best Supporting Actress, respectively)?",
+          "answer": "American Hustle"
+        },
+        {
+          "question": "Starring Denzel Washington, which film is based on the criminal career of Frank Lucas?",
+          "answer": "American Gangster"
+        }
+      ]
+    },
+    {
+      "name": "Art",
+      "description": "When you consider the definition of art, this category is about as wide open as the history category.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "After an argument with fellow artist Paul Gaugin, Vincent van Gogh cut off one of his ears. Which one was it?",
+          "answer": "His left ear"
+        },
+        {
+          "question": "With which art movement would you associate the painters Degas, Monet and Renoir?",
+          "answer": "Impressionism"
+        },
+        {
+          "question": "What is both the name of a famous painting by Johannes Vermeer and a film starring Scarlett Johansson?",
+          "answer": "Girl with a Pearl Earring"
+        },
+        {
+          "question": "In Grant Wood's painting American Gothic, what tool is the man holding?",
+          "answer": "A pitchfork"
+        },
+        {
+          "question": "Which private museum has been called a 'subversive adult Disneyland' by its owner?",
+          "answer": "Mona – Museum of Old and New Art"
+        }
+      ]
+    },
+    {
+      "name": "Back to Reality",
+      "description": "You can take your scarves off now the art category is done. We're balancing this out with some reality TV. Can you name the reality TV show based on the description?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Contestants who are stranded on a remote island try to outlast everyone and face challenging tasks to win the grand prize money.",
+          "answer": "Survivor"
+        },
+        {
+          "question": "Eight people live together as housemates in a vacation home in Seaside Heights. They party, work in the area and compete with each other to win the grand prize.",
+          "answer": "Jersey Shore"
+        },
+        {
+          "question": "High-profile celebrity members of a blended family give an insight into their personal lives and reveal various secrets pertaining to their families and relationships.",
+          "answer": "Keeping Up With The Kardashians"
+        },
+        {
+          "question": "Contestants living in Mallorca isolated from the outside world participate in a series of tasks with a partner that they keep swapping until they meet the love of their life.",
+          "answer": "Love Island"
+        },
+        {
+          "question": "Style experts forge relationships with men and women who often have different beliefs from them, leading to moments of social commentary interspersed with style advice.",
+          "answer": "Queer Eye"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00019",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Count the Votes",
+      "description": "Don't worry - just one question for those following the US election.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "As of 8am Saturday AEDT - which four battleground states in the US election are still in play?",
+          "answer": "Georgia, North Carolina, Pennsylvania and Nevada (Arizona has been called by Associated Press and Fox News)"
+        },
+        {
+          "question": "In the film Napoleon Dynamite, what is the name of Napoleon's friend that runs for class president?",
+          "answer": "Pedro"
+        },
+        {
+          "question": "What is the name given to the procedure under Ancient Greek democracy in which any citizen could be expelled from the city by a popular vote?",
+          "answer": "Ostracism"
+        },
+        {
+          "question": "Who is famous for saying the phrase \"The tribe has spoken\" when a contestant is voted out in the US game show Survivor?",
+          "answer": "Jeff Probst"
+        },
+        {
+          "question": "What name topped a 2016 online poll for the polar research ship that eventually became RRS Sir David Attenborough?",
+          "answer": "Boaty McBoatface"
+        }
+      ]
+    },
+    {
+      "name": "Border Wars",
+      "description": "Inspired by the stand-off between Australian states this year.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which Australian state has the longest land border?",
+          "answer": "New South Wales (4,625km)"
+        },
+        {
+          "question": "What are the two countries in the African continent that border Egypt?",
+          "answer": "Sudan and Libya"
+        },
+        {
+          "question": "Which natural landmark would you find at the borders of Brazil, Argentina and Paraguay?",
+          "answer": "Iguazú Falls"
+        },
+        {
+          "question": "Russia shares its longest international land border with which country?",
+          "answer": "Kazakhstan (7,644km)"
+        },
+        {
+          "question": "Excluding San Marino - what are the three landlocked countries in Europe that begin with the letter S?",
+          "answer": "Switzerland, Slovakia and Serbia"
+        }
+      ]
+    },
+    {
+      "name": "Medicine",
+      "description": "Good for you, unless you're tasting your own.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Oncology is the branch of medicine that deals with the prevention, diagnosis, and treatment of what?",
+          "answer": "Cancer"
+        },
+        {
+          "question": "Alexander Fleming is known for discovering what substance in 1928?",
+          "answer": "Penicillin"
+        },
+        {
+          "question": "Is the common cold a bacterial or viral disease?",
+          "answer": "Viral"
+        },
+        {
+          "question": "What fictional doctor is known for his addiction to Vicodin?",
+          "answer": "Dr Gregory House"
+        },
+        {
+          "question": "What organ is removed during a cholecystectomy?",
+          "answer": "Gallbladder"
+        }
+      ]
+    },
+    {
+      "name": "Ball Sports",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What is the nickname given to the Australian national netball team?",
+          "answer": "Diamonds"
+        },
+        {
+          "question": "What is heavier - a golf ball or a tennis ball?",
+          "answer": "Tennis ball (56g to 59.4g, golf ball max weight is 45.93g)"
+        },
+        {
+          "question": "Which three teams has Lebron James won NBA championships with?",
+          "answer": "Miami Heat, Cleveland Cavaliers and LA Lakers"
+        },
+        {
+          "question": "How many teams in the current English Premier League season have names that contain the word \"united\"?",
+          "answer": "5 (Leeds, Manchester, Newcastle, Sheffield & West Ham)"
+        },
+        {
+          "question": "In snooker how many points is the pink ball worth?",
+          "answer": "6"
+        }
+      ],
+      "description": "Anything involving a spherical shaped object."
+    },
+    {
+      "name": "Internet Acronyms",
+      "description": "Quickfire time. Can you name what these internet acronyms stand for?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "SMH",
+          "answer": "Shaking My Head"
+        },
+        {
+          "question": "IIRC",
+          "answer": "If I Recall Correctly"
+        },
+        {
+          "question": "AFK",
+          "answer": "Away From Keyboard"
+        },
+        {
+          "question": "MFW",
+          "answer": "My Face When"
+        },
+        {
+          "question": "QFT",
+          "answer": "Quoted For Truth"
+        }
+      ]
+    }
+  ]
+}

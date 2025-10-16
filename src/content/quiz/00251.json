@@ -1,0 +1,141 @@
+{
+  "id": "00251",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Around the World",
+      "color": "blue",
+      "description": "We don't need 80 days, just five questions.",
+      "questions": [
+        {
+          "question": "Reassessing their trade situation following US tariffs, what Heard Island and McDonald Islands penguin species shares its name with a pasta shape?",
+          "answer": "Macaroni penguin"
+        },
+        {
+          "question": "The 2025 TV series *The Pitt* chronicles the daily lives of healthcare professionals working at a hospital in which US city?",
+          "answer": "Pittsburgh"
+        },
+        {
+          "question": "Which of the following musical instruments did not originate from the African continent - Kalimba, Djembe or Oud?",
+          "answer": "Oud (Middle Eastern)"
+        },
+        {
+          "question": "What national cocktail was created at the Long Bar in the luxurious Raffles Hotel in 1915?",
+          "answer": "Singapore Sling"
+        },
+        {
+          "question": "Name three of the six most recent countries to join NATO.",
+          "answer": "Three of: Albania, Croatia, Montenegro, North Macedonia, Finland, Sweden."
+        }
+      ]
+    },
+    {
+      "name": "Big Boats",
+      "color": "beige",
+      "description": "Batten down the hatches.",
+      "questions": [
+        {
+          "question": "Ultimately dubbed RRS Sir David Attenborough, a research vessel made headlines when a 2016 online poll resulted in what initial name being chosen?",
+          "answer": "Boaty McBoatface"
+        },
+        {
+          "question": "To the nearest 100, how many vehicles can be accommodated on The Spirit of Tasmania?",
+          "answer": "500"
+        },
+        {
+          "question": "The Ruby Princess cut short a cruise around what country before returning to Sydney due to the COVID-19 pandemic?",
+          "answer": "New Zealand"
+        },
+        {
+          "question": "The name of which sea creature found in the Atlantic and Indian oceans comes from its resemblance to an 18th-century sailing warship?",
+          "answer": "Portuguese man o' war (Also known as Indo-Pacific man o' war or bluebottle)"
+        },
+        {
+          "question": "In the 1910s, White Star Line commissioned Belfast company Harland & Wolff to build the world's three biggest luxury ocean liners. The Titanic was one; name one of the other two.",
+          "answer": "Olympic or Britannic"
+        }
+      ]
+    },
+    {
+      "name": "I Spy",
+      "color": "olive",
+      "description": "Let’s play a game. E.g. I spy with my little eye a day of the week beginning with the letter W = Wednesday",
+      "questions": [
+        {
+          "question": "I spy with my little eye a Brontë sister whose first name begins with the letter A.",
+          "answer": "Anne"
+        },
+        {
+          "question": "I spy with my little eye a European country whose name ends in the letter G.",
+          "answer": "Luxembourg"
+        },
+        {
+          "question": "I spy with my little eye an NBA team whose name is an anagram of _Parrots_.",
+          "answer": "Raptors (Toronto Raptors)"
+        },
+        {
+          "question": "I spy with my little eye a room from the first edition of Cluedo released in the UK with a name containing exactly four letters.",
+          "answer": "Hall"
+        },
+        {
+          "question": "I spy with my little eye a song on the *ABBA Gold: Greatest Hits* album with a title containing the letter Z.",
+          "answer": "Voulez-Vous"
+        }
+      ]
+    },
+    {
+      "name": "Fight! Fight! Fight!",
+      "color": "yellow",
+      "description": "Feuds and fisticuffs.",
+      "questions": [
+        {
+          "question": "Occurring in 1808, Australia's first and only military coup has what alcohol-based nickname?",
+          "answer": "The Rum Rebellion"
+        },
+        {
+          "question": "Dramatised in the Ryan Murphy series *Feud* was the long-lasting, notorious animosity between Bette Davis and which other Hollywood icon of the silver screen?",
+          "answer": "Joan Crawford"
+        },
+        {
+          "question": "Swedish furniture giant IKEA has come under fire for naming doormats and small rugs after towns in which country?",
+          "answer": "Denmark"
+        },
+        {
+          "question": "90s MTV series *Celebrity Deathmatch* depicted gory fights between famous figures using what style of animation?",
+          "answer": "Claymation (or stop-motion)"
+        },
+        {
+          "question": "Appearing in both *Mad Max: Fury Road* and *Furiosa*, what name is given to the paramilitary arm of The Citadel who serve as Immortan Joe’s soldiers?",
+          "answer": "War Boys"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Equipment",
+      "color": "green",
+      "description": "We’ll list some pieces of equipment, you tell us the sport with which they’re associated.",
+      "questions": [
+        {
+          "question": "Brush, gloves, sliders, stones",
+          "answer": "Curling"
+        },
+        {
+          "question": "Net, racquet, shuttlecock",
+          "answer": "Badminton"
+        },
+        {
+          "question": "Foil, épée, sabre",
+          "answer": "Fencing"
+        },
+        {
+          "question": "Salt, mawashi",
+          "answer": "Sumo"
+        },
+        {
+          "question": "Quaffle, bludgers, snitch",
+          "answer": "Quidditch (or quadball)"
+        }
+      ]
+    }
+  ]
+}

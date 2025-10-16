@@ -1,0 +1,141 @@
+{
+  "id": "00055",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "The Tropics",
+      "color": "green",
+      "description": "Sat Quiz HQ are lucky to be in Queensland this week, which has inspired this category.",
+      "questions": [
+        {
+          "question": "In 2020 44.4% of the world's exported pineapples came from what tropical country?",
+          "answer": "Costa Rica"
+        },
+        {
+          "question": "To the closet metre, how long was the longest crocodile ever measured?",
+          "answer": "6m (6.17m)"
+        },
+        {
+          "question": "What 1998 film starring Angela Bassett and Taye Diggs is set in Jamaica?",
+          "answer": "How Stella Got Her Groove Back"
+        },
+        {
+          "question": "What is the only place on Earth where two UNESCO World Heritage Sites meet?",
+          "answer": "Cape Tribulation (Wet Tropics Rainforest and the Great Barrier Reef)"
+        },
+        {
+          "question": "Hurricanes and typhoons are both types of what storm system?",
+          "answer": "Tropical cyclone"
+        }
+      ]
+    },
+    {
+      "name": "Law",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Viola Davis plays criminal defence attorney and law professor Annalise Keating in what tv show?",
+          "answer": "How to Get Away with Murder"
+        },
+        {
+          "question": "In what decade did the Family Law Act introduce no-fault divorce in Australia?",
+          "answer": "1970s (1975)"
+        },
+        {
+          "question": "What does Elle Woods say to her former boyfriend Warner Huntington III when he expresses disbelief she was accepted into Harvard Law School in the 2001 film Legally Blonde?",
+          "answer": "What, like it's hard?"
+        },
+        {
+          "question": "What term describes a written statement confirmed by oath or affirmation, for use as evidence in court?",
+          "answer": "Affidavit"
+        },
+        {
+          "question": "The \"eye for an eye\" principle comes from what Babylonian legal text?",
+          "answer": "Code of Hammurabi"
+        }
+      ],
+      "description": "We're happy with these questions, but we will let you be the judge of that."
+    },
+    {
+      "name": "50/50",
+      "description": "50% of the time you'll get it right every-time.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which European capital city is further north - Dublin or Moscow?",
+          "answer": "Moscow"
+        },
+        {
+          "question": "Is True Magic the name of a Hip hop album or a Melbourne Cup winning horse?",
+          "answer": "Hip hop album (Mos Def)"
+        },
+        {
+          "question": "Who has had more US number-one singles - Rihanna or Madonna?",
+          "answer": "Rihanna"
+        },
+        {
+          "question": "Which state has won more State of Origin rugby league series - Queensland or NSW?",
+          "answer": "Queensland"
+        },
+        {
+          "question": "Which is higher - the number of Home & Away episodes featuring Alf Stewart or the number of Neighbours episodes featuring Paul Robinson?",
+          "answer": "Neighbours episodes featuring Paul Robinson"
+        }
+      ]
+    },
+    {
+      "name": "Odds & Ends",
+      "description": "We all have that one annoying friend that will know all of these.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "What unconventional punctuation mark is a combination of a question mark and an exclamation mark?",
+          "answer": "Interrobang"
+        },
+        {
+          "question": "What is the name for the plastic tip on the end of shoelaces?",
+          "answer": "Aglet"
+        },
+        {
+          "question": "What is the shortest word in the English language that ends in 'ology'?",
+          "answer": "Oology (study of birds eggs)"
+        },
+        {
+          "question": "How many biscuits are there in a packet of Tim Tams?",
+          "answer": "11"
+        },
+        {
+          "question": "What is the name given to the indentation at the bottom of a wine bottle?",
+          "answer": "Punt"
+        }
+      ]
+    },
+    {
+      "name": "Awesome Foursomes",
+      "description": "Quickfire time. Can you name the items or people that belong to these groups of four?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Teenage Mutant Ninja Turtles",
+          "answer": "Michelangelo, Donatello, Raphael and Leonardo"
+        },
+        {
+          "question": "Symbols on a PlayStation controller",
+          "answer": "Cross (X), Circle, Square and Triangle"
+        },
+        {
+          "question": "Major blood groups",
+          "answer": "A, B, AB and O"
+        },
+        {
+          "question": "Sections of an Orchestra",
+          "answer": "Strings, Brass, Woodwind and Percussion"
+        },
+        {
+          "question": "Throwing events at the Olympics",
+          "answer": "Shotput, Javelin, Discus and Hammer throw"
+        }
+      ]
+    }
+  ]
+}

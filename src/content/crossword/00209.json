@@ -1,0 +1,114 @@
+{
+  "id": "00209",
+  "copyright": "2024",
+  "solution": [
+    ["#", "V", "I", "S", "I", "B", "L", "E", "#", "#"],
+    ["#", "I", "M", "O", "N", "F", "I", "R", "E", "#"],
+    ["#", "P", "I", "N", "K", "F", "L", "O", "Y", "D"],
+    ["#", "#", "T", "O", "Y", "S", "#", "D", "R", "E"],
+    ["C", "H", "A", "S", "#", "#", "B", "E", "E", "F"],
+    ["O", "U", "T", "#", "C", "D", "R", "#", "#", "#"],
+    ["D", "E", "E", "P", "P", "U", "R", "P", "L", "E"],
+    ["#", "#", "#", "M", "I", "A", "#", "R", "I", "G"],
+    ["N", "O", "T", "O", "#", "#", "D", "E", "V", "O"],
+    ["A", "T", "E", "#", "A", "D", "A", "M", "#", "#"],
+    ["S", "I", "M", "P", "L", "Y", "R", "E", "D", "#"],
+    ["#", "S", "P", "I", "K", "E", "L", "E", "E", "#"],
+    ["#", "#", "O", "N", "A", "D", "A", "T", "E", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, 4, 5, 6, 7, "#", "#"],
+    ["#", 8, 0, 0, 0, 0, 0, 0, 9, "#"],
+    ["#", 10, 0, 0, 0, 0, 0, 0, 0, 11],
+    ["#", "#", 12, 0, 0, 0, "#", 13, 0, 0],
+    [14, 15, 0, 0, "#", "#", 16, 0, 0, 0],
+    [17, 0, 0, "#", 18, 19, 0, "#", "#", "#"],
+    [20, 0, 0, 21, 0, 0, 0, 22, 23, 24],
+    ["#", "#", "#", 25, 0, 0, "#", 26, 0, 0],
+    [27, 28, 29, 0, "#", "#", 30, 0, 0, 0],
+    [31, 0, 0, "#", 32, 33, 0, 0, "#", "#"],
+    [34, 0, 0, 35, 0, 0, 0, 0, 36, "#"],
+    ["#", 37, 0, 0, 0, 0, 0, 0, 0, "#"],
+    ["#", "#", 38, 0, 0, 0, 0, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "In Colour",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 10,
+    "height": 13
+  },
+  "clues": {
+    "Down": [
+      [1, "Special area at a festival"],
+      [2, "Parrot"],
+      [3, "Palindromic speaker company"],
+      [4, "Very dark"],
+      [5, "Mates 4 lyfe"],
+      [6, "Prefix for Wayne or Bow Wow"],
+      [7, "Wear away"],
+      [9, "Lake with the Aboriginal name Kati Thanda"],
+      [11, "100%, in a text"],
+      [14, "Fish-and-chips fish option"],
+      [15, "Rose or Lilac"],
+      [16, "\"It's freezing in here!\""],
+      [18, "Household inflation fig."],
+      [19, "Singer Lipa"],
+      [21, "Where you might find Anthony Albanese: Abbr."],
+      [
+        22,
+        "Catch up with colleagues before heading into the boardroom, say (3-4)"
+      ],
+      [23, "Golf org. featuring Cam Smith"],
+      [24, "Michael Jordan had a huge one"],
+      [27, "American rapper whose name can be found in \"banana split\""],
+      [28, "Singer Redding"],
+      [29, "\"Not my ___\", line from the 2014 film *Whiplash*"],
+      [30, "Child antagonist of the 2003 Pixar film *Finding Nemo*"],
+      [32, "___-Seltzer"],
+      [33, "Like Elvis Presley's hair"],
+      [35, "Something you might pull when making a decision"],
+      [36, "___ Why, suburb in Sydney's northern beaches"]
+    ],
+    "Across": [
+      [1, "Like a light from a lighthouse, hopefully"],
+      [8, "\"No one can stop me!\" (2,2,4)"],
+      [
+        10,
+        "Colourful English band that featured inflatable flying pigs at live shows (4,5)"
+      ],
+      [12, "Barbie and Ken, for two"],
+      [13, "Headphone making Doctor"],
+      [
+        14,
+        "Comedian Licciardello, member of a satirical group whose name contains his name"
+      ],
+      [16, "Hit Netflix show starring Ali Wong and Steven Yeun"],
+      [17, "Call from a line judge"],
+      [18, "Burnable medium used for making \"mixtapes\" in the 2000s"],
+      [
+        20,
+        "Colourful English band whose signature song's lyrics chronicle a 1971 fire in Montreaux, Switzerland (4,6)"
+      ],
+      [25, "Aussie actress Wasikowska"],
+      [26, "*The War ___*, big vehicle in Mad Max"],
+      [
+        27,
+        "Southeastern city in Sicily that featured in an episode of *The White Lotus*"
+      ],
+      [30, "\"Gutted!\""],
+      [31, "Consumed"],
+      [32, "Scott the golfer or Scott the actor"],
+      [
+        34,
+        "Colourful English band whose name references the frontman's hair and his love of Manchester United (6,3)"
+      ],
+      [37, "*BlacKkKlansman* Director (5,3)"],
+      [38, "At the movies, say (2,1,4)"]
+    ]
+  }
+}

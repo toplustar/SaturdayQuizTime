@@ -1,0 +1,141 @@
+{
+  "id": "00175",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Pumpkins",
+      "description": "Get your spiced lattes ready!",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The word pumpkin appeared for the first time in what fairy tale?",
+          "answer": "Cinderella"
+        },
+        {
+          "question": "Are pumpkins botanically fruits or vegetables?",
+          "answer": "Fruits"
+        },
+        {
+          "question": "Billy Corgan is the lead singer of what post-punk band?",
+          "answer": "The Smashing Pumpkins"
+        },
+        {
+          "question": "Which of these is not an officially recognised variety of pumpkin - Autumn Gold, Baby Boo, Big Boy or Tricky Jack?",
+          "answer": "Big Boy (Big Boy is a tomato variety)"
+        },
+        {
+          "question": "What Tim Burton character is known as The Pumpkin King?",
+          "answer": "Jack Skellington"
+        }
+      ]
+    },
+    {
+      "name": "Lollies & Sweets ",
+      "description": "These questions have a high sugar content.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Caramel is made by slowly heating what substance?",
+          "answer": "Sugar"
+        },
+        {
+          "question": "The centre of a Ferrero Rocher contains a cream made from chocolate and what nut?",
+          "answer": "Hazelnut"
+        },
+        {
+          "question": "Salvador Dalí created the logo for what Spanish brand of lollipops and confectionery?",
+          "answer": "Chupa Chups"
+        },
+        {
+          "question": "What hard candy’s name derives from a slang term for mouth?",
+          "answer": "Gobstopper"
+        },
+        {
+          "question": "Are there more calories in a single Oreo or a single Tim Tam?",
+          "answer": "Tim Tam (~95 versus ~46)"
+        }
+      ]
+    },
+    {
+      "name": "Cults",
+      "description": "If you can't beat em join em.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Charles Manson told his followers that several songs from what band contained prophetic messages?",
+          "answer": "The Beatles"
+        },
+        {
+          "question": "“Blessed be the fruit” is a greeting used in what dystopian book and television show?",
+          "answer": "The Handmaid’s Tale"
+        },
+        {
+          "question": "What word beginning with the letter D is given to the controversial process of removing someone from the influence of a religious cult? ",
+          "answer": "Deprogramming"
+        },
+        {
+          "question": "What American band’s name is a portmanteau of a deceased Rolling Stones guitarist and a 1978 cult-related incident in Guyana?",
+          "answer": "The Brian Jonestown Massacre"
+        },
+        {
+          "question": "What historical figure established a cult in 6th-century BC that worshipped numbers, believed in reincarnation, and, according to legend, were prohibited from eating beans?",
+          "answer": "Pythagoras"
+        }
+      ]
+    },
+    {
+      "name": "Supernatural Creatures",
+      "description": "We’re all supernatural creatures in some way or another.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What sign of the zodiac is commonly represented as a centaur?",
+          "answer": "Sagittarius"
+        },
+        {
+          "question": "Born (and re-born) from ashes, what mythical creature symbolises life and renewal?",
+          "answer": "Phoenix"
+        },
+        {
+          "question": "A white siren (or mermaid) is featured in the logo of what worldwide chain founded in Seattle?",
+          "answer": "Starbucks"
+        },
+        {
+          "question": "Stheno and Euryale are the less famous sisters of what legend of Greek mythology?",
+          "answer": "Medusa"
+        },
+        {
+          "question": "In 565 AD, Irish monk Saint Columba is said to have made the first reported sighting of what mythical creature?",
+          "answer": "The Loch Ness Monster"
+        }
+      ]
+    },
+    {
+      "name": "Witches & Wizards",
+      "description": "We’ll give you the witch or wizard. You give us the work they appeared in.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Radagast",
+          "answer": "Lord of the Rings"
+        },
+        {
+          "question": "Prue Halliwell",
+          "answer": "Charmed"
+        },
+        {
+          "question": "Yen Sid",
+          "answer": "Fantasia"
+        },
+        {
+          "question": "Endora",
+          "answer": "Bewitched"
+        },
+        {
+          "question": "The Wayward Sisters",
+          "answer": "Macbeth"
+        }
+      ]
+    }
+  ]
+}

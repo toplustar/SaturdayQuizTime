@@ -1,0 +1,141 @@
+{
+  "id": "00249",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "The High Road",
+      "color": "olive",
+      "description": "The moral high ground is the place to be.",
+      "questions": [
+        {
+          "question": "Which Australian state or territory capital city sits highest above sea level?",
+          "answer": "Canberra (660 m above sea level)"
+        },
+        {
+          "question": "What number highway was “revisited” by Bob Dylan according to a 1965 album title?",
+          "answer": "61"
+        },
+        {
+          "question": "What is the name of the high school in the 1976 film *Grease*?",
+          "answer": "Rydell High"
+        },
+        {
+          "question": "To the nearest 5,000 hertz (Hz), what is the highest frequency humans without hearing loss can hear?",
+          "answer": "20,000 Hz"
+        },
+        {
+          "question": "The High Court of Australia is composed of how many justices?",
+          "answer": "Seven"
+        }
+      ]
+    },
+    {
+      "name": "Famous Photos",
+      "color": "purple",
+      "description": "Pics or it didn’t happen.",
+      "questions": [
+        {
+          "question": "Taken by Jeff Widener on 5 June 1989, the photo _Tank Man_, shows a man standing before a line of tanks during what historical event?",
+          "answer": "The Tiananmen Square protests"
+        },
+        {
+          "question": "The photo _Lunch Atop a Skyscraper_ features how many ironworkers sitting on a steel beam 260m in the air - 7, 9 or 11?",
+          "answer": "11"
+        },
+        {
+          "question": "Taken in California in 1998 and speculated to be the most viewed photograph in history, Charles O’Rear’s _Bliss_ was used commercially by what company?",
+          "answer": "Microsoft (Default wallpaper for Windows XP)"
+        },
+        {
+          "question": "The world’s earliest photograph was taken with the aid of a natural phenomenon known by what two-word term from the Latin for 'dark chamber'?",
+          "answer": "Camera Obscura"
+        },
+        {
+          "question": "In what order are the four Beatles crossing the road on their iconic *Abbey Road* album cover?",
+          "answer": "1st: John Lennon, 2nd: Ringo Starr, 3rd: Paul McCartney, 4th: George Harrison"
+        }
+      ]
+    },
+    {
+      "name": "TV Show by Quote",
+      "color": "pink",
+      "description": "Can you name the TV show from these quotes? We’ll also give you the year the episode containing the quote was released.",
+      "questions": [
+        {
+          "question": "“The work is mysterious and important.”\n\n(2022)",
+          "answer": "Severance"
+        },
+        {
+          "question": "“You come at the king, you best not miss.”\n\n(2002)",
+          "answer": "The Wire"
+        },
+        {
+          "question": "“A damn fine cup of coffee I've had. I can't tell you how many cups of coffee in my life and this, this is one of the best.”\n\n(1990)",
+          "answer": "Twin Peaks"
+        },
+        {
+          "question": "“This calls for BBQ shapes and a bottle of Baileys!”\n\n(2003)",
+          "answer": "Kath & Kim"
+        },
+        {
+          "question": "“Four naan, Jeremy? Four? That's insane.”\n\n(2004)",
+          "answer": "Peep Show"
+        }
+      ]
+    },
+    {
+      "name": "Forces",
+      "color": "beige",
+      "description": "They bind the galaxy together.",
+      "questions": [
+        {
+          "question": "In space travel, the G in “G-Force” stands for what word?",
+          "answer": "Gravity"
+        },
+        {
+          "question": "Originating from a pun on an iconic phrase about the “force”, Star Wars Day is celebrated on what date?",
+          "answer": "May 4 (May the Fourth be with you)"
+        },
+        {
+          "question": "The Australian Border Force primarily use what breed of dog in their detector dog program?",
+          "answer": "Labrador Retrievers"
+        },
+        {
+          "question": "What two-word term is used to describe a clause included in contracts to remove liability for unforeseeable and unavoidable events?",
+          "answer": "Force majeure"
+        },
+        {
+          "question": "The London Metropolitan police force is typically referred to by what name deriving from the location of its original headquarters?",
+          "answer": "Scotland Yard (now New Scotland Yard)"
+        }
+      ]
+    },
+    {
+      "name": "Animals from Elements",
+      "color": "green",
+      "description": "Combining the symbols of the elements in the equation, can you name the animal it results in?\n\ne.g. Carbon + Astatine = Cat (C+At)",
+      "questions": [
+        {
+          "question": "Selenium + Aluminium = ?",
+          "answer": "Seal\n(Se+Al)"
+        },
+        {
+          "question": "Lithium + Oxygen + Nitrogen = ?",
+          "answer": "Lion\n(Li+O+N)"
+        },
+        {
+          "question": "Potassium + Iodine + Tungsten + Iodine = ?",
+          "answer": "Kiwi\n(K+I+W+I)"
+        },
+        {
+          "question": "Calcium + Phosphorus + Yttrim + Barium + Radium = ?",
+          "answer": "Capybara\n(Ca+P+Y+Ba+Ra)"
+        },
+        {
+          "question": "Sulfur + Tantalum + Rutherfordium + Iodine + Sulfur + Hydrogen = ?",
+          "answer": "Starfish\n(S+Ta+Rf+I+S+H)"
+        }
+      ]
+    }
+  ]
+}

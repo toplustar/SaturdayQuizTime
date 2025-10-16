@@ -1,0 +1,55 @@
+---
+import { getEntry } from "astro:content";
+import Category from "~/lib/quiz/components/category.astro";
+import Hero from "~/lib/quiz/components/hero.astro";
+import InitQuizStore from "~/lib/quiz/components/init_quiz_store.astro";
+import Question from "~/lib/quiz/components/question.astro";
+import ScoreTracker from "~/lib/quiz/components/score_tracker.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+
+const quiz = await getEntry("custom-quiz", Astro.params.id!);
+
+if (!quiz) {
+  return new Response(null, { status: 404 });
+}
+
+const edition = "special";
+---
+
+<Layout title={`Quiz #${quiz.data.title}`} description={quiz.data.title}>
+  <InitQuizStore
+    questions={Array.from(
+      { length: quiz.data.categories.map((e) => e.questions).flat().length },
+      () => null
+    )}
+    id={edition}
+    submitted={false}
+    replay={false}
+    select={false}
+  />
+  <main>
+    <div class="bg-background font-body font-medium">
+      <div class="max-w-6xl lg:mx-auto lg:px-5">
+        <Hero
+          {edition}
+          quiz={{ ...quiz.data, date: new Date() }}
+          has_replay_query_param={false}
+        />
+        <ScoreTracker {edition} client:visible>
+          {
+            quiz.data.categories.map((category, i) => (
+              <Category {category}>
+                {category.questions.map((question, j) => {
+                  const index = i * 5 + j;
+                  return (
+                    <Question {question} {index} custom={true} average={-1} />
+                  );
+                })}
+              </Category>
+            ))
+          }
+        </ScoreTracker>
+      </div>
+    </div>
+  </main>
+</Layout>

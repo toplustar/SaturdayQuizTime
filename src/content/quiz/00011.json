@@ -1,0 +1,141 @@
+{
+  "id": "00011",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Technology",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What does a Geiger counter measure?",
+          "answer": "Radiation"
+        },
+        {
+          "question": "What system is used for goal-line technology in the English Premier League, the Decision Review System in cricket and the Challenge System in tennis?",
+          "answer": "Hawk-Eye"
+        },
+        {
+          "question": "What 2002 film's plot is based on a future technology that makes it possible for police to catch criminals before a crime is committed?",
+          "answer": "Minority Report"
+        },
+        {
+          "question": "What technology is used to record cryptocurrency transactions?",
+          "answer": "Blockchain"
+        },
+        {
+          "question": "Which science fiction writer wrote the three laws of robotics?",
+          "answer": "Isaac Asimov"
+        }
+      ],
+      "description": "Love it or hate it, technology is going to be here for a little while."
+    },
+    {
+      "name": "One Thousand",
+      "description": "We reached a milestone of 1000 subscribers this week so doing a shameless flex with this category. ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What is a salad dressing whose main ingredients include mayonnaise, ketchup, sweet pickle relish and onions?",
+          "answer": "Thousand Island dressing"
+        },
+        {
+          "question": "How do you write the number 1000 in Roman numerals?",
+          "answer": "M"
+        },
+        {
+          "question": "The Bathurst 1000 car race takes place on what mountain?",
+          "answer": "Mount Panorama"
+        },
+        {
+          "question": "The prefix *kilo* means thousand and derives from which language?",
+          "answer": "Greek"
+        },
+        {
+          "question": "Who sang the song *A Thousand Miles*, released in 2001?",
+          "answer": "Vanessa Carlton"
+        }
+      ]
+    },
+    {
+      "name": "Decades",
+      "description": "Can you name the twentieth century decade in which the following events occurred? ",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Michael Jackson's *Off The Wall* album was released - featuring the hits *Don't Stop Till You Get Enough* and *Rock With You*",
+          "answer": "1970s (1979)"
+        },
+        {
+          "question": "Coco Chanel released the perfume Chanel No 5",
+          "answer": "1920s (1921)"
+        },
+        {
+          "question": "Roger Bannister runs the first 4 minute mile",
+          "answer": "1950s (1954)"
+        },
+        {
+          "question": "*The Hobbit* by JRR Tolkien is first published",
+          "answer": "1930s (1937)"
+        },
+        {
+          "question": "The invention of the modern electrical air conditioning unit",
+          "answer": "1900s (1902)"
+        }
+      ]
+    },
+    {
+      "name": "Colours",
+      "questions": [
+        {
+          "question": "What colour is the most popular for national flags, with 75% of the world's nations using it?",
+          "answer": "Red"
+        },
+        {
+          "question": "What colour is associated with funerals and mourning in Chinese culture?",
+          "answer": "White"
+        },
+        {
+          "question": "What colour is an aircraft's black box?",
+          "answer": "Orange"
+        },
+        {
+          "question": "What character does Steve Buscemi play in the 1992 film *Reservoir Dogs*?",
+          "answer": "Mr Pink"
+        },
+        {
+          "question": "In printing what colour does K represent in CMYK?",
+          "answer": "Black"
+        }
+      ],
+      "color": "red",
+      "description": "Any colour you want, as long as it's black."
+    },
+    {
+      "name": "One Hit Wonders",
+      "description": "Quickfire time: can you name the artists of the following one hit wonders?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "99 Luftballons (1984)",
+          "answer": "Nena"
+        },
+        {
+          "question": "Stacy's Mom (2003)",
+          "answer": "Fountains of Wayne"
+        },
+        {
+          "question": "Who Let the Dogs Out (2000)",
+          "answer": "Baha Men"
+        },
+        {
+          "question": "Come On Eileen (1982)",
+          "answer": "Dexys Midnight Runners"
+        },
+        {
+          "question": "Macarena (1993)",
+          "answer": "Los del Rio"
+        }
+      ]
+    }
+  ]
+}

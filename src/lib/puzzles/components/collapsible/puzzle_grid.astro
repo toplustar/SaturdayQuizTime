@@ -1,0 +1,67 @@
+---
+import type { Lane } from "../../routes/puzzles.astro";
+import { get_user_scores } from "../../usecases/get_user_scores";
+import PuzzleCollapsible from "./puzzle_collapsible.vue";
+import PuzzleIcon from "./puzzle_icon.vue";
+import { link } from "astro-typed-links/link";
+
+const scores = await get_user_scores(Astro.locals);
+
+interface Props {
+  puzzle_lanes: Array<Lane>;
+}
+
+const { puzzle_lanes } = Astro.props;
+---
+
+<div class="mt-6 grid grid-cols-1 gap-x-2 px-2 lg:grid-cols-3">
+  {
+    puzzle_lanes.map((puzzle_lane, chunk_index) => (
+      <div class="grid h-min grid-cols-1 align-top">
+        {puzzle_lane.to_array().map(([section, group], group_index) => (
+          <>
+            {section && (
+              <h2 class="titlecase mb-12 mt-4 text-center font-heading text-lg capitalize">
+                {section}
+              </h2>
+            )}
+
+            {group.puzzles.map(({ name, meta, editions }, puzzle_index) => (
+              <PuzzleCollapsible
+                is_last_chunk={
+                  chunk_index === puzzle_lanes.length - 1 ||
+                  puzzle_lane.to_array()[group_index + 1] !== undefined
+                }
+                is_last_child={puzzle_index === group.puzzles.length - 1}
+                meta={meta}
+                client:idle
+              >
+                <div class="rounded-b-3xl bg-accent p-4 text-utility-black lg:inline-block lg:w-full lg:rounded-b-3xl lg:py-4">
+                  <ul class="mt-5 grid grid-cols-6 gap-2 md:grid-cols-10 lg:grid-cols-6">
+                    {editions.slice(0, 6).map(({ id }) => (
+                      <PuzzleIcon
+                        id={id}
+                        slug={meta.handle}
+                        is_completed={scores[name].some(
+                          (e) => id === e.edition
+                        )}
+                      />
+                    ))}
+                  </ul>
+                  <a
+                    href={link("/puzzles/archive/[name]/", {
+                      params: { name: meta.handle },
+                    })}
+                    class="m-4 mx-auto block w-32 rounded-3xl bg-utility-black p-3 text-center font-bold text-utility-white"
+                  >
+                    View All
+                  </a>
+                </div>
+              </PuzzleCollapsible>
+            ))}
+          </>
+        ))}
+      </div>
+    ))
+  }
+</div>

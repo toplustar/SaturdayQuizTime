@@ -1,0 +1,142 @@
+{
+  "id": "00119",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Photography",
+      "description": "A picture is worth 5 points in total.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "In photography, what is a darkroom used for?",
+          "answer": "Processing photographic film"
+        },
+        {
+          "question": "What software’s name is also used as a verb to refer to the digital manipulation and alteration of photographs?",
+          "answer": "Photoshop"
+        },
+        {
+          "question": "What does the aperture of a camera control?",
+          "answer": "How much light gets into the camera"
+        },
+        {
+          "question": "What American portrait photographer is known for her dramatic photos of celebrities, usually featured in magazines like Vanity Fair or Vogue?",
+          "answer": "Annie Leibovitz"
+        },
+        {
+          "question": "What did the original Polaroid Corporation manufacture before creating instant cameras?",
+          "answer": "Polarized sunglasses"
+        }
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "description": "Numbers last week, but now we’re into the real stuff.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "The mathematically incorrect phrase “2 + 2 = 5” is best known in English for its use in what dystopian novel?",
+          "answer": "Nineteen Eighty-Four"
+        },
+        {
+          "question": "“Obelus” is another name given to what mathematical symbol?",
+          "answer": "Division"
+        },
+        {
+          "question": "What 2016 film features mathematicians portrayed by Taraji P. Henson, Octavia Spencer, and Janelle Monáe?",
+          "answer": "Hidden Figures"
+        },
+        {
+          "question": "What three positive numbers give the same result when added or multiplied together?",
+          "answer": "1, 2 & 3 (1 + 2 + 3 = 6, 1 \\* 2 \\* 3 = 6)"
+        },
+        {
+          "question": "You are playing the board game Monopoly and are currently in jail. What is the probability that you will roll doubles on your next turn and escape?",
+          "answer": "1/6 chance (36 possible outcomes, 6 outcomes are doubles, so 6/36 = 1/6)"
+        }
+      ],
+      "guest": "Happy wedding day to Jo & Samuel!"
+    },
+    {
+      "name": "Individual Sport",
+      "description": "You’ve got no one else to blame but yourself.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "LIV Golf is a professional golf tour fronted by Greg Norman. What does “LIV” in the name refer to?",
+          "answer": "Roman numerals for 54 (LIV tournaments are 54 holes long)"
+        },
+        {
+          "question": "American chess grandmaster Hans Niemann recently offered to prove he is not a cheat by doing what?",
+          "answer": "Play naked"
+        },
+        {
+          "question": "To the nearest 5 minutes, what is the new Marathon world record set by Eliud Kipchoge in the 2022 Berlin Marathon?",
+          "answer": "2 hours (2:01:09)"
+        },
+        {
+          "question": "Serena Williams last won a Grand Slam in which tournament - the Australian Open, the French Open, Wimbledon or the US Open?",
+          "answer": "Australian Open (2017 - Serena defeated her sister Venus)"
+        },
+        {
+          "question": "Stephanie Gilmore and Sally Fitzgibbons compete in what sport?",
+          "answer": "Surfing"
+        }
+      ]
+    },
+    {
+      "name": "Time",
+      "description": "Here for a quiz time not a long time.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "What -ology is the study of the measurement of time?",
+          "answer": "Horology"
+        },
+        {
+          "question": "An hourglass is typically filled with what substance? ",
+          "answer": "Sand"
+        },
+        {
+          "question": "In the 1989 film Bill & Ted’s Excellent Adventure what object is used as a time machine?",
+          "answer": "Phone booth"
+        },
+        {
+          "question": "What is the name of the building in which London’s Big Ben is located?",
+          "answer": "Palace of Westminster (Houses of Parliament)"
+        },
+        {
+          "question": "Who was Time magazine’s Person of the Year in 2021?",
+          "answer": "Elon Musk "
+        }
+      ]
+    },
+    {
+      "name": "TV Shows by Character",
+      "description": "Quickfire time: can you name the television show based on the characters?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Homelander, Billy Butcher, Starlight",
+          "answer": "The Boys"
+        },
+        {
+          "question": "Galadriel, Arondir, Halbrand",
+          "answer": "The Lord of the Rings: The Rings of Power"
+        },
+        {
+          "question": "Eric Cartman, Stan Marsh, Kyle Broflovski",
+          "answer": "South Park"
+        },
+        {
+          "question": "Edina, Patsy, Saffron",
+          "answer": "Absolutely Fabulous"
+        },
+        {
+          "question": "Serena van der Woodsen, Blair Waldorf, Dan Humphrey",
+          "answer": "Gossip Girl"
+        }
+      ]
+    }
+  ]
+}

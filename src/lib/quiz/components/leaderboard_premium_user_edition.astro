@@ -1,0 +1,63 @@
+---
+// TODO: should probably not import things from statistics
+import { get_user_edition_leaderboard } from "~/lib/leaderboards/usecases/get_user_edition_leaderboard";
+import { LEADERBOARD_SECRET_KEY } from "astro:env/server";
+import { create_leaderboard_share_key } from "~/lib/leaderboards/usecases/create_leaderboard_share_key";
+import ShareInviteLink from "~/lib/leaderboards/components/share_invite_link.vue";
+import PremiumLeaderboard from "~/lib/quiz/components/premium_leaderboard.vue";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { link } from "astro-typed-links/link";
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+const { user } = protected_route(Astro, ["premium"]);
+
+const { edition_quiz_scores } = await get_user_edition_leaderboard(
+  Astro.locals,
+  id
+);
+
+const share_key = create_leaderboard_share_key(
+  Astro.locals,
+  LEADERBOARD_SECRET_KEY
+);
+
+const url =
+  Astro.url.origin +
+  link("/leaderboards/join/", {
+    searchParams: new URLSearchParams({ share_key }),
+  });
+---
+
+<div class="mt-5 flex flex-col gap-4 px-4">
+  <PremiumLeaderboard
+    client:visible
+    edition={id}
+    edition_quiz_scores={edition_quiz_scores}
+    user={{
+      id: user.id,
+      team_name: user.team_name,
+    }}
+  />
+  <div class="flex flex-col gap-2 rounded-2xl bg-background-alt p-4">
+    <h2 class="text-center font-heading text-base">
+      Add friends to your leaderboard
+    </h2>
+    <ShareInviteLink {url} compact={true} client:visible />
+    <p class="text-center text-sm">
+      When you add them, they’ll be able to see their scores on your
+      leaderboards, and vice versa. Only people you’ve added can see your
+      scores.
+    </p>
+    <p class="text-center text-sm">
+      Manage your friends on the <a
+        class="underline"
+        href={link("/leaderboards/")}>Leaderboards</a
+      >
+      page.
+    </p>
+  </div>
+</div>

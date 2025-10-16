@@ -1,0 +1,142 @@
+{
+  "id": "00112",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Ministries",
+      "description": "We've secretly appointed ourselves as Minister for Trivia.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What word precedes minister when referring to members of the opposition?",
+          "answer": "Shadow"
+        },
+        {
+          "question": "The Ministry of Sound is a famous nightclub located in which city - New York City, London or Berlin?",
+          "answer": "London"
+        },
+        {
+          "question": "Martin Luther King Jr. was a minister in what denomination of Protestant Christianity?",
+          "answer": "Baptist"
+        },
+        {
+          "question": "Who was the incumbent prime minister of the United Kingdom when Elizabeth II became queen?",
+          "answer": "Winston Churchill"
+        },
+        {
+          "question": "In the present-day timeline of Harry Potter and the Cursed Child, who is the current Minister for Magic?",
+          "answer": "Hermione Granger"
+        }
+      ]
+    },
+    {
+      "name": "What's In A Name",
+      "description": "It ain't what they call you, it's what you answer to.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "The name Tamagotchi is a portmanteau combining the Japanese words for 'watch' and what other word?",
+          "answer": "Egg"
+        },
+        {
+          "question": "The title of what 2014 film derives from the Latin for \"god from a machine\"?",
+          "answer": "Ex Machina"
+        },
+        {
+          "question": "'Canuck' is a slang term for someone from what country?",
+          "answer": "Canada"
+        },
+        {
+          "question": "Which of the following was the most popular name for girls in Australia in 1990 - Samantha, Lauren or Jessica?",
+          "answer": "Jessica"
+        },
+        {
+          "question": "What African capital's name translates to 'ants', a reference to the numerous anthills seen in the countryside around it?",
+          "answer": "Accra"
+        }
+      ]
+    },
+    {
+      "name": "Who Am I",
+      "description": "Can you name these famous people based on the following clues?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "I was born 2 March 1980 in Sydney Australia. I went from law school to acting after a hallucination experience in Africa. I have starred in three films alongside Anna Kendrick as the character Fat Amy.",
+          "answer": "Rebel Wilson"
+        },
+        {
+          "question": "I was born 14 August 1959 in Michigan USA. I had a career rivalry with Larry Bird that started in college. In November 1991, I retired from the NBA after revealing I contracted the HIV virus.",
+          "answer": "Earvin 'Magic' Johnson"
+        },
+        {
+          "question": "It is believed I was born in the year 1974. My work grew out of the Bristol underground scene in the early 1990s. My artwork is known for the use of stencils and political commentary.",
+          "answer": "Banksy"
+        },
+        {
+          "question": "I was born on 14 September 1983 in Camden, United Kingdom. I am known for my expressive contralto vocals. In 2008 I won 5 Grammy Awards - tying the records for most wins by a female artist in a single night.",
+          "answer": "Amy Winehouse"
+        },
+        {
+          "question": "I was born 6 July 1935 in Takster, China. At age 15 I assumed full political power but have lived in exile for over 60 years. In 1989 I was awarded the Nobel Peace Prize for my efforts to liberate Tibet.",
+          "answer": "Dalai Lama"
+        }
+      ]
+    },
+    {
+      "name": "Bees",
+      "description": "We're just trying to generate some buzz.",
+      "guest": "Happy birthday to Sam from Laura!",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Bees are attracted to flowers as it provides them with what two important substances?",
+          "answer": "Nectar and pollen"
+        },
+        {
+          "question": "Who said \"Float like a butterfly, sting like a bee\" in 1974?",
+          "answer": "Muhammad Ali"
+        },
+        {
+          "question": "What bee-themed English idiom means to keep talking about something again and again because you think it is very important?",
+          "answer": "Have a bee in one’s bonnet"
+        },
+        {
+          "question": "A honey bee colony typically consists of a queen, workers and what other kind of adult bee?",
+          "answer": "Drones"
+        },
+        {
+          "question": "What actor and comedian provides the voice for the honeybee Barry B. Benson in the film Bee Movie?",
+          "answer": "Jerry Seinfeld"
+        }
+      ]
+    },
+    {
+      "name": "Surgical Procedures",
+      "description": "Quickfire time: can you name the human body part that is the focus of the following surgical procedures?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Cataract extraction",
+          "answer": "Eyes"
+        },
+        {
+          "question": "Coronary bypass",
+          "answer": "Heart"
+        },
+        {
+          "question": "Cholecystectomy",
+          "answer": "Gall bladder"
+        },
+        {
+          "question": "Excisional biopsy",
+          "answer": "Skin"
+        },
+        {
+          "question": "Lobotomy",
+          "answer": "Brain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "00274",
+  "axis": {
+    "top": "More Total Weeks At #1",
+    "bottom": "Fewer Total Weeks At #1"
+  },
+  "items": [
+    {
+      "position": 1,
+      "name": "Dance Monkey (Tones & I)",
+      "value": "24"
+    },
+    {
+      "position": 4,
+      "name": "You’re The Voice (John Farnham)",
+      "value": "7"
+    },
+    {
+      "position": 2,
+      "name": "Stay (The Kid Laroi & Justin Bieber)",
+      "value": "17"
+    },
+    {
+      "position": 8,
+      "name": "Untouched (The Veronicas)",
+      "value": "0 (Has never hit #1)"
+    },
+    {
+      "position": 5,
+      "name": "Battle Scars (Guy Sebastian ft. Lupe Fiasco)",
+      "value": "6"
+    },
+    {
+      "position": 7,
+      "name": "Electric Blue (Icehouse)",
+      "value": "1"
+    },
+    {
+      "position": 3,
+      "name": "Truly, Madly, Deeply (Savage Garden)",
+      "value": "8"
+    },
+    {
+      "position": 6,
+      "name": "Can’t Get You Out Of My Head (Kylie Minogue)",
+      "value": "4"
+    }
+  ],
+  "disclaimer": "Australian singles that went to #1 on the ARIA Singles Chart",
+  "startingOrder": [5, 8, 6, 7, 1, 4, 2, 3]
+}

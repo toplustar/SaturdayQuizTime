@@ -1,0 +1,141 @@
+{
+  "id": "00081",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Chicken",
+      "description": "You can't get it on the street but you can get it here.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "What is an adult female chicken called?",
+          "answer": "Hen"
+        },
+        {
+          "question": "What is the name of the sandwich offered by KFC that use two pieces of fried chicken instead of bread?",
+          "answer": "Double Down"
+        },
+        {
+          "question": "What dish native to Jamaica normally consists of chicken dry-rubbed with a hot spice mixture?",
+          "answer": "Jerk Chicken"
+        },
+        {
+          "question": "Which country has the highest population of chickens?",
+          "answer": "China (5.14 billion chickens)"
+        },
+        {
+          "question": "What fictional fast food chain specialising in chicken featured in the television series Breaking Bad and Better Call Saul?",
+          "answer": "Los Pollos Hermanos"
+        }
+      ]
+    },
+    {
+      "name": "Medicine",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Jonas Salk invented one of the first successful vaccines for what disease?",
+          "answer": "Polio"
+        },
+        {
+          "question": "County General Hospital in Chicago, Illinois is the fictional setting of what long-running medical drama TV series?",
+          "answer": "ER"
+        },
+        {
+          "question": "A nephrologist is a physician who specialises in the care and treatment of diseases relating to which organ or organs?",
+          "answer": "Kidneys"
+        },
+        {
+          "question": "Is cholera a bacterial, viral or fungal disease?",
+          "answer": "Bacterial"
+        },
+        {
+          "question": "Ayurvedic medicine originated in and is widely practiced in what country?",
+          "answer": "India"
+        }
+      ],
+      "description": "Made for people with ATAR scores over 99."
+    },
+    {
+      "name": "Insects",
+      "description": "They make up at least 80% of all of earth's species. How much do you know?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What is the largest known group of insects?",
+          "answer": "Beetles (Coleoptera)"
+        },
+        {
+          "question": "With mating calls reaching up to 107 decibels (as loud as a chainsaw) what is the world's loudest insect?",
+          "answer": "Cicada (African cicada)"
+        },
+        {
+          "question": "What insect family is beneficial in gardens and farms due to their pest-eating capabilities?",
+          "answer": "Ladybug / Ladybird"
+        },
+        {
+          "question": "Which famous bass player is known professionally by his nickname, which he got due to his inability to sit still?",
+          "answer": "Flea (Red Hot Chili Peppers)"
+        },
+        {
+          "question": "What type of alcohol gives the Grasshopper cocktail its green colour?",
+          "answer": "Creme de Menthe"
+        }
+      ]
+    },
+    {
+      "name": "Software",
+      "description": "Some of us make them. Most of us use them. We all hate them.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Mike Cannon-Brookes and Scott Farquhar are the founders of what Australian software company?",
+          "answer": "Atlassian"
+        },
+        {
+          "question": "Which version of Microsoft Windows was released in 2001 and was the direct successor to both Windows 2000 and Windows Me ?",
+          "answer": "XP"
+        },
+        {
+          "question": "What name is given to software that is made freely available for possible modification or redistribution?",
+          "answer": "Open source"
+        },
+        {
+          "question": "What software initially used to create fully-interactive websites declined in popularity after Steve Jobs stated in 2010 that he would not approve the use of the software on Apple's iOS devices?",
+          "answer": "Flash"
+        },
+        {
+          "question": "What does the company name IBM stand for?",
+          "answer": "International Business Machines"
+        }
+      ]
+    },
+    {
+      "name": "Animated Voices",
+      "description": "Quickfire time: who is the voice behind these famous animated characters?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Woody (Toy Story)",
+          "answer": "Tom Hanks"
+        },
+        {
+          "question": "Meg Griffin (Family Guy)",
+          "answer": "Mila Kunis"
+        },
+        {
+          "question": "Rocket Raccoon (Guardians of the Galaxy)",
+          "answer": "Bradley Cooper"
+        },
+        {
+          "question": "Princess Anna (Frozen)",
+          "answer": "Kristen Bell"
+        },
+        {
+          "question": "Bandit (Bluey)",
+          "answer": "David McCormack"
+        }
+      ]
+    }
+  ]
+}

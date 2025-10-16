@@ -1,0 +1,39 @@
+<script is:inline>
+  // @ts-check
+  (() => {
+    const is_dark_mode = window.matchMedia("(prefers-color-scheme: dark)");
+    const default_theme = is_dark_mode.matches ? "dark" : "light";
+    const STORAGE_KEY = "theme";
+    const DATA_ATTR = "data-theme";
+
+    function get_theme() {
+      return window.localStorage.theme ?? default_theme;
+    }
+
+    function update_dom(theme = get_theme()) {
+      document.documentElement.setAttribute(DATA_ATTR, theme);
+    }
+
+    update_dom();
+
+    new MutationObserver(([{ oldValue }]) => {
+      const new_value =
+        document.documentElement.getAttribute(DATA_ATTR) || default_theme;
+      if (new_value !== oldValue) {
+        window.localStorage.setItem(STORAGE_KEY, new_value);
+      }
+    }).observe(document.documentElement, {
+      attributeFilter: [DATA_ATTR],
+      attributeOldValue: true,
+    });
+
+    is_dark_mode.addEventListener("change", () => get_theme());
+
+    // Listen across tabs
+    window.addEventListener("storage", (event) => {
+      if (event.key === STORAGE_KEY && event.newValue) {
+        update_dom(event.newValue);
+      }
+    });
+  })();
+</script>

@@ -1,0 +1,69 @@
+{
+  "id": "00195",
+  "copyright": "2024",
+  "solution": [
+    ["#", "#", "#", "R", "I", "D", "G", "E", "#"],
+    ["C", "A", "N", "E", "T", "O", "A", "D", "#"],
+    ["E", "L", "E", "M", "E", "N", "T", "S", "#"],
+    ["R", "E", "X", "#", "M", "O", "O", "#", "#"],
+    ["A", "S", "T", "I", "#", "T", "R", "A", "M"],
+    ["#", "#", "D", "S", "L", "#", "A", "M", "A"],
+    ["#", "P", "O", "S", "E", "I", "D", "O", "N"],
+    ["#", "C", "O", "U", "N", "T", "E", "R", "Y"],
+    ["#", "P", "R", "E", "S", "S", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4, 5, "#"],
+    [6, 7, 8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, 0, 0, 0, 0, 0, "#"],
+    [10, 0, 0, "#", 11, 0, 0, "#", "#"],
+    [12, 0, 0, 13, "#", 14, 0, 15, 16],
+    ["#", "#", 17, 0, 18, "#", 19, 0, 0],
+    ["#", 20, 0, 0, 0, 21, 0, 0, 0],
+    ["#", 22, 0, 0, 0, 0, 0, 0, 0],
+    ["#", 23, 0, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Party Favours",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Shiny Happy People\" band"],
+      [2, "Couple"],
+      [3, "Words before \"PASS GO\" (2,3)"],
+      [4, "After match \"shower\""],
+      [5, "Sheeran and Harris, for two"],
+      [6, "Michael of *Barbie*"],
+      [7, "Some hand pumped brews"],
+      [8, "Where Nudge lived in *Hey Dad..!*\" (4,4)"],
+      [13, "Debate topic"],
+      [15, "Love, in Bogotá"],
+      [16, "Heaps"],
+      [18, "Integral part of a microscope or camera"],
+      [20, "Angel dust, initially"],
+      [21, "\"___-a me, Mario!\""]
+    ],
+    "Across": [
+      [1, "Lightning ___, famous for its black opals"],
+      [6, "Amphibian introduced to Australia in the 1930s (4,4)"],
+      [9, "Helium and Lithium, for two"],
+      [10, "Regional airline based in NSW"],
+      [11, "Cattle call?"],
+      [12, "Italian wine region famous for Moscato"],
+      [14, "Melbourne PT option"],
+      [17, "Broadband inits."],
+      [19, "Reddit Q&amp;A"],
+      [20, "Greek god of the ocean"],
+      [22, "Pub lunch, slangily"],
+      [23, "Word after bench or free"]
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00190",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Super Stuff",
+      "color": "red",
+      "description": "These questions are a cut above the rest.",
+      "questions": [
+        {
+          "question": "Name one of the two teams competing in the 2024 Super Bowl.",
+          "answer": "Kansas City Chiefs or San Francisco 49ers"
+        },
+        {
+          "question": "True or false: our sun is big enough to trigger a supernova explosion.",
+          "answer": "False (In order to create a supernova, a star needs about 10 times the mass of our sun)"
+        },
+        {
+          "question": "What famous supermodel once said to a reporter, “We have this expression, Christy and I. We don't wake up for less than $10,000 a day.”?",
+          "answer": "Linda Evangelista"
+        },
+        {
+          "question": "In the 2007 film Super Bad, what one-word name did the character Fogell use for his fake ID?",
+          "answer": "McLovin"
+        },
+        {
+          "question": "What is the name of the fictional city that Superman defends?",
+          "answer": "Metropolis"
+        }
+      ]
+    },
+    {
+      "name": "Corn",
+      "color": "yellow",
+      "description": "All about this a-maize-ing crop.",
+      "questions": [
+        {
+          "question": "What Italian porridge-like dish can be made from boiled cornmeal?",
+          "answer": "Polenta"
+        },
+        {
+          "question": "Corn was first domesticated in what is now what country?",
+          "answer": "Mexico"
+        },
+        {
+          "question": "What film series that began in 1984 is based on a short story by Stephen King?",
+          "answer": "Children of the Corn"
+        },
+        {
+          "question": "Grain alcohol made from corn is traditionally the source of what whisky?",
+          "answer": "Bourbon"
+        },
+        {
+          "question": "What animal features on the box of Kellogg’s Corn Flakes in Australia?",
+          "answer": "Cockerel (chicken)"
+        }
+      ]
+    },
+    {
+      "name": "Flags",
+      "color": "blue",
+      "description": "Given a description of a flag, can you name the nation or people it represents?",
+      "questions": [
+        {
+          "question": "A white banner symbolising purity and integrity with a crimson red circle, symbolising the sun.",
+          "answer": "Japan"
+        },
+        {
+          "question": "Two juxtaposed red triangular figures symbolising bravery and the national flower, framed by blue borders and featuring white symbols of the sun and moon.",
+          "answer": "Nepal"
+        },
+        {
+          "question": "Green stripes for land, blue stripes for water, and thin black stripes for the people, adorned with a white star and a ceremonial headdress.",
+          "answer": "Torres Strait Islands"
+        },
+        {
+          "question": "Three equal vertical panels. Two are green, symbolising agriculture, and the middle one is white, symbolising peace and unity.",
+          "answer": "Nigeria"
+        },
+        {
+          "question": "A red banner with two symbols displayed in the corner - a gold hammer and sickle topped off by a red five-point star bordered in gold.",
+          "answer": "Soviet Union (USSR)"
+        }
+      ]
+    },
+    {
+      "name": "Spooks & Spies",
+      "color": "gold",
+      "description": "Get your backstory ready.",
+      "questions": [
+        {
+          "question": "Donald Glover and Maya Erskine star in a 2024 spy series inspired by what 2005 film?",
+          "answer": "Mr and Mrs Smith"
+        },
+        {
+          "question": "Singer and dancer Josephine Baker was an agent for the intelligence service of what country during WWII? ",
+          "answer": "France"
+        },
+        {
+          "question": "East Germany’s Ministry for State Security was more commonly known by what name?",
+          "answer": "The Stasi"
+        },
+        {
+          "question": "Englishmen Guy Burgess, Kim Philby, Donald Maclean, Anthony Blunt and John Cairncross were Soviet spies collectively known by what name, referring to the university where they were recruited?",
+          "answer": "The Cambridge Five"
+        },
+        {
+          "question": "In the language of espionage, what does a cobbler do?",
+          "answer": "Forges passports, visas and other identity documents "
+        }
+      ]
+    },
+    {
+      "name": "One Lit Wonders",
+      "color": "olive",
+      "description": "We’ll give you an author and the year their only novel was published. You tell us the name of that novel.",
+      "questions": [
+        {
+          "question": "Sylvia Plath (1963)",
+          "answer": "The Bell Jar"
+        },
+        {
+          "question": "Boris Pasternak (1957)",
+          "answer": "Doctor Zhivago"
+        },
+        {
+          "question": "J.D. Salinger (1951)",
+          "answer": "The Catcher in the Rye"
+        },
+        {
+          "question": "Anna Sewell (1877)",
+          "answer": "Black Beauty"
+        },
+        {
+          "question": "Margaret Mitchell (1936)",
+          "answer": "Gone With The Wind "
+        }
+      ]
+    }
+  ]
+}

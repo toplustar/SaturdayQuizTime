@@ -1,0 +1,141 @@
+{
+  "id": "00226",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Trade Off",
+      "color": "blue",
+      "description": "Battle of the blue collars.",
+      "questions": [
+        {
+          "question": "The word “chippy” is slang for what profession?",
+          "answer": "Carpenter"
+        },
+        {
+          "question": "Promoted to the position in season 1, what is Homer Simpson’s official job title at the Springfield Nuclear Power Plant?",
+          "answer": "Safety Inspector"
+        },
+        {
+          "question": "What name is given to a tradesperson responsible for cutting, installing and removing glass?",
+          "answer": "Glazier"
+        },
+        {
+          "question": "What does the letter M in CFMEU stand for - maritime, mining or manufacturing?",
+          "answer": "Maritime"
+        },
+        {
+          "question": "Evolving from the guilds of cathedral builders in the Middle Ages, what is the world’s oldest and largest fraternal organisation?",
+          "answer": "Freemasons"
+        }
+      ]
+    },
+    {
+      "name": "Today’s Pop Stars",
+      "color": "pink",
+      "description": "Bands don’t rule the world, girls do.",
+      "questions": [
+        {
+          "question": "What Japanese company is namechecked in the chorus of Sabrina Carpenter’s song _Espresso_?",
+          "answer": "Nintendo"
+        },
+        {
+          "question": "A remix version of the Charli XCX song _Guess_ features additional vocals by which American singer?",
+          "answer": "Billie Eilish"
+        },
+        {
+          "question": "Known simply as Lisa, Thai rapper and singer Lalisa Manobal is also a member of which girl group?",
+          "answer": "BLACKPINK"
+        },
+        {
+          "question": "As of October 2024, what is Taylor Swift’s most streamed song on Spotify - Anti-Hero, Blank Space or Cruel Summer?",
+          "answer": "Cruel Summer (2.5 billion streams)"
+        },
+        {
+          "question": "Feeling the pressure following her rapid commercial breakthrough and newfound fame, which American singer condemned invasive behaviour from fans in a social media post in August 2024?",
+          "answer": "Chappell Roan"
+        }
+      ]
+    },
+    {
+      "name": "Anagrammed Dish by Ingredients",
+      "color": "purple",
+      "description": "Can you name the anagramed dish based on just three of its main ingredients?",
+      "questions": [
+        {
+          "question": "White bread\n+ butter or margarine\n+ 100s and 1000s\n= Beady Friar",
+          "answer": "Fairy bread"
+        },
+        {
+          "question": "Basil\n+ cheese\n+ pine nuts\n= Poets",
+          "answer": "Pesto"
+        },
+        {
+          "question": "Cooked rice\n+ fried egg\n+ kecap manis\n= Snoring Age",
+          "answer": "Nasi Goreng"
+        },
+        {
+          "question": "Raw beef\n+ capers\n+ eggs\n= Karate Taster",
+          "answer": "Steak Tartare"
+        },
+        {
+          "question": "Zucchini\n+ eggplant\n+ tomatoes\n= Aural Toilet",
+          "answer": "Ratatouille"
+        }
+      ]
+    },
+    {
+      "name": "In With the New",
+      "color": "beige",
+      "description": "There’s something “new” about these Qs.",
+      "questions": [
+        {
+          "question": "What is Sir Isaac Newton’s third law of motion?",
+          "answer": "For every action there is an equal and opposite reaction"
+        },
+        {
+          "question": "Featuring the names of two dog breeds, the most easterly province of Canada is Newfoundland and _______?",
+          "answer": "Labrador"
+        },
+        {
+          "question": "In the ABC mini-series *Paper Giants*, Rachel Griffiths played which former editor of Australia’s New Idea Magazine?",
+          "answer": "Dulcie Boling"
+        },
+        {
+          "question": "What is the last book of the New Testament, and therefore the last book of the Christian Bible?",
+          "answer": "The Book of Revelation (or Book of the Apocalypse)"
+        },
+        {
+          "question": "Published in 1837, which author penned ‘The Emperor's New Clothes’?",
+          "answer": "Hans Christian Andersen"
+        }
+      ]
+    },
+    {
+      "name": "Red Flags",
+      "color": "red",
+      "description": "Can you name the countries that have a flag with a red background?\n\nWe’ll tell you what else is on the flag.",
+      "questions": [
+        {
+          "question": "Five yellow stars in the upper left corner.",
+          "answer": "China"
+        },
+        {
+          "question": "Five pointed yellow star.",
+          "answer": "Vietnam"
+        },
+        {
+          "question": "White star and crescent.",
+          "answer": "Türkiye"
+        },
+        {
+          "question": "Green pentagram.",
+          "answer": "Morocco"
+        },
+        {
+          "question": "Black double-headed eagle.",
+          "answer": "Albania"
+        }
+      ]
+    }
+  ]
+}

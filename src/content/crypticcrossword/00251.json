@@ -1,0 +1,372 @@
+{
+  "id": "00251",
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, ":", 2, ":", ":", ":", 3, ":", "#"],
+    [":", "#", ":", "#", "#", "#", ":", "#", 4],
+    [5, ":", ":", ":", "#", 6, ":", ":", ":"],
+    [":", "#", ":", "#", 7, "#", ":", "#", ":"],
+    [8, ":", ":", ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [9, ":", ":", ":", "#", 10, ":", ":", ":"],
+    [":", "#", ":", "#", "#", "#", ":", "#", ":"],
+    ["#", 11, ":", ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 11.38",
+  "empty": ":",
+  "title": "",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "8",
+        "number": 1,
+        "clue": "Breaks for short diversion with letters to follow"
+      },
+      {
+        "enumeration": "4",
+        "number": 5,
+        "clue": "Geek grasped by inner demons"
+      },
+      {
+        "enumeration": "4",
+        "number": 6,
+        "clue": "Greek cheese, described in letter after French starter"
+      },
+      {
+        "enumeration": "9",
+        "number": 8,
+        "clue": "First rover in Mars base reconstructed, with cause to go red"
+      },
+      {
+        "enumeration": "4",
+        "number": 9,
+        "clue": "Mountain exploded? Neat!"
+      },
+      {
+        "enumeration": "4",
+        "number": 10,
+        "clue": "In sickness, one sits out ball game"
+      },
+      {
+        "enumeration": "8",
+        "number": 11,
+        "clue": "Wearily walked and tidied edges around ruin I spare"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "8",
+        "number": 1,
+        "clue": "Gave up, dropping insured heart when provided"
+      },
+      {
+        "enumeration": "9",
+        "number": 2,
+        "clue": "Fastener used to refurbish rear cabin"
+      },
+      {
+        "enumeration": "9",
+        "number": 3,
+        "clue": "Feel heavy as? Two brisk, even lifts"
+      },
+      {
+        "enumeration": "8",
+        "number": 4,
+        "clue": "Dad's weapon may allow entry"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Sculpture, for example, in apartment"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "Sawbones",
+  "solution": [
+    [
+      {
+        "value": "R",
+        "cell": 1
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": 2
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 3
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "N",
+        "cell": 5
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "F",
+        "cell": 6
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": 7
+      },
+      "#",
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 8
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 9
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": 10
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "T",
+        "cell": 11
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "00266",
+  "axis": {
+    "top": "Higher population",
+    "bottom": "Lower population"
+  },
+  "startingOrder": [7, 1, 4, 2, 6, 3, 5],
+  "items": [
+    {
+      "position": 1,
+      "name": "Gold Coast",
+      "value": "625,087"
+    },
+    {
+      "position": 4,
+      "name": "Wollongong",
+      "value": "214,564"
+    },
+    {
+      "position": 2,
+      "name": "Hobart",
+      "value": "247,086"
+    },
+    {
+      "position": 3,
+      "name": "Townsville",
+      "value": "234,283"
+    },
+    {
+      "position": 6,
+      "name": "Darwin",
+      "value": "139,902"
+    },
+    {
+      "position": 5,
+      "name": "Bendigo",
+      "value": "167,764"
+    },
+    {
+      "position": 7,
+      "name": "Alice Springs",
+      "value": "25,912"
+    }
+  ],
+  "disclaimer": "Based on 2021 data from ABS."
+}

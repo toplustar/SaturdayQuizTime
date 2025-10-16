@@ -1,0 +1,43 @@
+{
+  "id": "00242",
+  "start_sequence": [
+    24, 8, 16, 9, 12, 22, 5, 11, 18, 7, 25, 23, 10, 13, 20, 21, 3, 6, 2, 4, 14,
+    1, 19, 17, 15
+  ],
+  "theme": "Up and Down",
+  "entries": [
+    "Elevator",
+    "Rollercoaster",
+    "Seesaw",
+    "The Sun",
+    "Temperature",
+    "Stock market"
+  ],
+  "tiles": [
+    "el",
+    "ev",
+    "at",
+    "or",
+    "ro",
+    "ll",
+    "er",
+    "co",
+    "ast",
+    "er",
+    "se",
+    "es",
+    "aw",
+    "th",
+    "es",
+    "un",
+    "tem",
+    "pe",
+    "rat",
+    "ure",
+    "st",
+    "oc",
+    "km",
+    "ar",
+    "ket"
+  ]
+}

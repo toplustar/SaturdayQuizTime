@@ -1,0 +1,36 @@
+{
+  "id": "00254",
+  "start_sequence": "c-d-b-a-cd-a-c-d-ab-b-bc-da",
+  "movies": [
+    {
+      "title": "Galaxy Quest",
+      "year": 1999
+    },
+    {
+      "title": "Dave",
+      "year": 1993
+    },
+    {
+      "title": "Election",
+      "year": 1999
+    },
+    {
+      "title": "Sense and Sensibility",
+      "year": 1995
+    }
+  ],
+  "tiles": [
+    "Alan Rickman",
+    "Aliens",
+    "Fictional TV show",
+    "Sigourney Weaver",
+    "Doppelganger",
+    "The White House",
+    "One-Word Title",
+    "High School",
+    "Reese Witherspoon",
+    "Based on a book",
+    "Regency Era",
+    "Sisters"
+  ]
+}

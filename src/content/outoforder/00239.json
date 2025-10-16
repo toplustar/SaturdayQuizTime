@@ -1,0 +1,50 @@
+{
+  "id": "00239",
+  "axis": {
+    "top": "More Grand Slam Singles Titles",
+    "bottom": "Fewer Grand Slam Singles Titles"
+  },
+  "startingOrder": [7, 5, 8, 6, 2, 1, 3, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Serena Williams",
+      "value": "23"
+    },
+    {
+      "position": 2,
+      "name": "Steffi Graff",
+      "value": "22"
+    },
+    {
+      "position": 3,
+      "name": "Roger Federer",
+      "value": "20"
+    },
+    {
+      "position": 4,
+      "name": "Martina Navratilova",
+      "value": "18"
+    },
+    {
+      "position": 6,
+      "name": "Pete Sampras",
+      "value": "14"
+    },
+    {
+      "position": 5,
+      "name": "Dylan Alcott",
+      "value": "15"
+    },
+    {
+      "position": 8,
+      "name": "Evonne Goolagong",
+      "value": "7"
+    },
+    {
+      "position": 7,
+      "name": "Björn Borg",
+      "value": "11"
+    }
+  ]
+}

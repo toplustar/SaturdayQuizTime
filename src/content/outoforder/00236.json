@@ -1,0 +1,46 @@
+{
+  "id": "00236",
+  "axis": {
+    "top": "Higher-grossing film of 2024",
+    "bottom": "Lower-grossing film of 2024"
+  },
+  "startingOrder": [3, 6, 2, 5, 1, 4],
+  "items": [
+    {
+      "position": 1,
+      "name": "Inside Out 2",
+      "value": "$1,698,765,616"
+    },
+    {
+      "position": 2,
+      "name": "Deadpool & Wolverine",
+      "value": "$1,338,073,645"
+    },
+    {
+      "position": 3,
+      "name": "Dune: Part Two",
+      "value": "$714,444,358"
+    },
+    {
+      "position": 6,
+      "name": "Twisters",
+      "value": "$370,962,265"
+    },
+    {
+      "position": 5,
+      "name": "Beetlejuice Beetlejuice",
+      "value": "$451,100,435"
+    },
+    {
+      "position": 4,
+      "name": "Wicked",
+      "value": "$586,301,620"
+    },
+    {
+      "position": 7,
+      "name": "Furiosa: A Mad Max Saga",
+      "value": "$173,775,791"
+    }
+  ],
+  "disclaimer": "Based on worldwide box office as of 27 December 2024."
+}

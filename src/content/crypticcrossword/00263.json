@@ -1,0 +1,256 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [5, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [6, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [7, ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "7",
+        "number": 1,
+        "clue": "Shilling Swedish group had article with English removed on the weekend"
+      },
+      {
+        "enumeration": "3,4",
+        "number": 5,
+        "clue": "Business class perk for kid with apartment"
+      },
+      {
+        "enumeration": "3,4",
+        "number": 6,
+        "clue": "Lubrication from a boil that half popped"
+      },
+      {
+        "enumeration": "7",
+        "number": 7,
+        "clue": "Blitzes through informally then coasts halfway"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "4,3",
+        "number": 1,
+        "clue": "Moving the French louts to abandon one’s principles"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Took a day off when upset, blue and in the middle of a decline at hospital"
+      },
+      {
+        "enumeration": "3,4",
+        "number": 3,
+        "clue": "A QUANTITY LIMITS EXPENSES!?"
+      },
+      {
+        "enumeration": "7",
+        "number": 4,
+        "clue": "Emerges from an unfinished hamper and battered chest"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "author": "Largish",
+  "solution": [
+    [
+      {
+        "value": "S",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": 2
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 3
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "L",
+        "cell": 5
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "O",
+        "cell": 6
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "T",
+        "cell": 7
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00263"
+}

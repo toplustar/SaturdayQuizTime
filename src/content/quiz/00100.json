@@ -1,0 +1,141 @@
+{
+  "id": "00100",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Switzerland",
+      "description": "The home of Sat Quiz HQ for the next few weeks.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which of the following is not an official language of Switzerland - German, French, Spanish or Italian?",
+          "answer": "Spanish (Romansch is the fourth official language)"
+        },
+        {
+          "question": "Traditionally, what is dipped into melted cheese when eating the famous Swiss dish fondue?",
+          "answer": "Bread"
+        },
+        {
+          "question": "Name the only three tennis players from Switzerland who have won Grand Slam singles titles.",
+          "answer": "Roger Federer (20), Martina Hingis (5) and Stan Wawrinka (3)"
+        },
+        {
+          "question": "What widely used sans-serif typeface is named after the Latin word for “Swiss”?",
+          "answer": "Helvetica (Helvetii)"
+        },
+        {
+          "question": "European powers agreed to permanently recognise Swiss neutrality in what century?",
+          "answer": "1800s (1815 after the Napoleanic Wars)"
+        }
+      ]
+    },
+    {
+      "name": "Champions",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Which European football club has won the UEFA Champions League a record 13 times?",
+          "answer": "Real Madrid"
+        },
+        {
+          "question": "What is the first line of the song We Are The Champions by Queen?",
+          "answer": "I've paid my dues"
+        },
+        {
+          "question": "What novel by Kurt Vonnegut shares its name with a slogan of an Australian cereal brand?",
+          "answer": "Breakfast of Champions"
+        },
+        {
+          "question": "Champ was one of Joe Biden’s two German Shepherds that moved in with him to the White House in 2020. What is the name of the other?",
+          "answer": "Major (Commander also joined in later after Champ’s death)"
+        },
+        {
+          "question": "What online team-based video game where two teams of five powerful champions face off to destroy the other's base is commonly abbreviated to LoL?",
+          "answer": "League of Legends"
+        }
+      ],
+      "description": "Don't forget every champion was once a challenger."
+    },
+    {
+      "name": "Art",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What is both an art medium in the form of a stick consisting of powdered pigment with a binder and an adjective meaning pale and light in colour?",
+          "answer": "Pastel"
+        },
+        {
+          "question": "Name three of the seven most common elements of art.",
+          "answer": "Line, shape, texture, form, space, colour and value"
+        },
+        {
+          "question": "Which Japanese contemporary artist is known for her extensive use of polka dots and for her infinity installations?",
+          "answer": "Yayoi Kusama"
+        },
+        {
+          "question": "The Louisiana Museum of Modern Art is an art museum located in what country?",
+          "answer": "Denmark"
+        },
+        {
+          "question": "Painter, sculptor and architect Domḗnikos Theotokópoulos (1541 - 1614) was more commonly known by what nickname?",
+          "answer": "El Greco"
+        }
+      ],
+      "description": "Make sure to colour inside the lines."
+    },
+    {
+      "name": "Volcanoes",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Mount Etna lies on which Mediterranean island?",
+          "answer": "Sicily"
+        },
+        {
+          "question": "What is the difference between magma and lava?",
+          "answer": "Magma is molten rock is under the Earth's crust and lava is molten rock on the Earth's surface"
+        },
+        {
+          "question": "What term is used to describe the reduction in global temperatures caused by volcanic ash and other substances following a large eruption? ",
+          "answer": "Volcanic winter"
+        },
+        {
+          "question": "Which UNESCO World Heritage site in Northern Ireland was formed by cooling lava following volcanic activity some 50 to 60 million years ago?",
+          "answer": "The Giant's Causeway"
+        },
+        {
+          "question": "Tom Hanks plays a man who, after being told he is dying of a rare disease, accepts an offer to jump into a volcano in which 1990 film?",
+          "answer": "Joe Versus the Volcano"
+        }
+      ],
+      "description": "It's time for your score to erupt."
+    },
+    {
+      "name": "Country of Origin",
+      "description": "Quickfire time: can you name the country that these airlines are headquartered in?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Ryanair",
+          "answer": "Ireland"
+        },
+        {
+          "question": "KLM",
+          "answer": "Netherlands"
+        },
+        {
+          "question": "Etihad Airways",
+          "answer": "United Arab Emirates"
+        },
+        {
+          "question": "LATAM",
+          "answer": "Chile"
+        },
+        {
+          "question": "Cathay Pacific",
+          "answer": "Hong Kong"
+        }
+      ]
+    }
+  ]
+}

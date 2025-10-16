@@ -1,0 +1,56 @@
+---
+import ShopLayout from "../../layout.astro";
+import { Image } from "astro:assets";
+import { get_products_with_quantity } from "~/lib/shop/usecases/get_products_with_quantity";
+import { format_price } from "~/lib/shop/utils/format_price";
+import { link } from "astro-typed-links/link";
+
+const products = await get_products_with_quantity();
+---
+
+<ShopLayout title="Shop">
+  <main
+    class="max-w-9xl min-h-full p-4 pb-12 font-body font-normal text-foreground lg:pb-32"
+  >
+    <div class="mt-12">
+      <h1 class="mt-0 text-center font-heading text-4xl lg:text-7xl">Shop</h1>
+      <div
+        class="mt-12 grid grid-cols-2 gap-5 lg:mx-auto lg:max-w-4xl lg:grid-cols-2 lg:gap-10"
+      >
+        {
+          products.map((product, i) => (
+            <a
+              href={link("/shop/[handle]/", {
+                params: { handle: product.data.handle },
+              })}
+              class:list={[
+                "group",
+                !product.data.available_for_sale &&
+                  "line-through opacity-50 transition-opacity hover:opacity-100",
+              ]}
+            >
+              <div class="relative aspect-square w-full overflow-hidden rounded-xl">
+                <Image
+                  src={product.data.images[0]
+                    .replace("w=2000", "w=500")
+                    .replace("h=2000", "h=500")}
+                  width={500}
+                  height={500}
+                  alt=""
+                  class="absolute inset-0 h-full w-full transition-transform will-change-transform group-hover:scale-110"
+                  loading={i <= 3 ? "eager" : "lazy"}
+                />
+              </div>
+              <div class="mt-2 text-center">
+                <h3 class="font-heading text-lg">{product.data.title}</h3>
+                <h4 class="mt-2 font-subheading">
+                  {format_price(product.data.price)}
+                </h4>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </div>
+  </main>
+</ShopLayout>

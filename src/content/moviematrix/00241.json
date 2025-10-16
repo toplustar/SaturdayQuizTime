@@ -1,0 +1,36 @@
+{
+  "id": "00241",
+  "start_sequence": "b-ab-cd-a-d-c-b-a-da-c-d-bc",
+  "movies": [
+    {
+      "title": "Seven Samurai",
+      "year": 1954
+    },
+    {
+      "title": "Rear Window",
+      "year": 1954
+    },
+    {
+      "title": "Civil War",
+      "year": 2024
+    },
+    {
+      "title": "JFK",
+      "year": 1991
+    }
+  ],
+  "tiles": [
+    "3hr+ runtime",
+    "Akira Kurosawa",
+    "Alliterative title",
+    "Released in 1954",
+    "Alfred Hitchcock",
+    "Grace Kelly",
+    "Photographer",
+    "Kirsten Dunst",
+    "Released in 2024",
+    "US President Assassination",
+    "Kevin Costner",
+    "Released in 1990s"
+  ]
+}

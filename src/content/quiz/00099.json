@@ -1,0 +1,141 @@
+{
+  "id": "00099",
+  "color": "pink",
+  "categories": [
+    {
+      "name": "Liberal",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Who was the founder of the Liberal Party of Australia?",
+          "answer": "Robert Menzies "
+        },
+        {
+          "question": "The sculpture “Liberty Enlightening the World” by Frédéric Auguste Bartholdi is more commonly known as what?",
+          "answer": "The Statue of Liberty"
+        },
+        {
+          "question": "What Scottish economist is sometimes referred to as “the father of capitalism”?",
+          "answer": "Adam Smith"
+        },
+        {
+          "question": "Who colonised the country of Liberia in the early nineteenth century?",
+          "answer": "American freed slaves (The American Colonization Society)"
+        },
+        {
+          "question": "“Liberty, Equality, Fratenity” is the national motto of France and what other country?",
+          "answer": "Haiti"
+        }
+      ],
+      "description": "That's capitalism baby."
+    },
+    {
+      "name": "Labor",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In what town was the first Queensland Labour Party founded in 1891?",
+          "answer": "Barcaldine"
+        },
+        {
+          "question": "What does Labour Day (or May Day) generally commemorate? ",
+          "answer": "8-hour work day"
+        },
+        {
+          "question": "How long is the average gestation period of the African elephant - 14 months, 18 months or 22 months?",
+          "answer": "22 months"
+        },
+        {
+          "question": "In physics, what is the S.I. unit for work?",
+          "answer": "Joule"
+        },
+        {
+          "question": "Which American company has the most employees in the world?",
+          "answer": "Walmart (2.2 million)"
+        }
+      ],
+      "description": "It's going to be a hard day's night."
+    },
+    {
+      "name": "The Greens",
+      "description": "Yes we did do green last week before we had this election theme idea.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "In what state were the Australian Greens founded?",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "What green fictional character has friends named Pokey, Prickle and Goo?",
+          "answer": "Gumby"
+        },
+        {
+          "question": "A sauce made primarily of chopped herbs, oil and vinegar is known in Italy as what?",
+          "answer": "Salsa verde"
+        },
+        {
+          "question": "The Green Bay Packers are an NFL team based in what US state?",
+          "answer": "Wisconsin"
+        },
+        {
+          "question": "Who originally performed the song It's Not Easy Bein' Green?",
+          "answer": "Kermit the Frog (Jim Henson)"
+        }
+      ]
+    },
+    {
+      "name": "Independents",
+      "color": "olive",
+      "description": "Did you know independent candidates are using the colour teal?",
+      "questions": [
+        {
+          "question": "Name one of the three members of Australia's House of Representatives that are not affiliated with any political party who are aiming to retain their seat in the 2022 election.",
+          "answer": "Helen Haines (Indi), Zali Steggall (Warringah) or Andrew Wilkie (Clark)"
+        },
+        {
+          "question": "What independent debut films directed and written by James Cameron and Quentin Tarantino kickstarted their careers?",
+          "answer": "The Terminator (James Cameron) and Reservoir Dogs (Quentin Tarantino)"
+        },
+        {
+          "question": "Which English indie rock group are often heralded as the first breakthrough internet band after their demo CDs were shared across filesharing sites and MySpace?",
+          "answer": "The Arctic Monkeys"
+        },
+        {
+          "question": "What iconic independent bookstore was founded in Paris by Sylvia Beach in 1919? ",
+          "answer": "Shakespeare and Company"
+        },
+        {
+          "question": "Order these countries by date of Declaration of Independence - South Sudan, Brazil, USA, Finland",
+          "answer": "USA (1776), Brazil (1882), Finland (1917), South Sudan (2011)"
+        }
+      ]
+    },
+    {
+      "name": "One Nation",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "The only country with three capital cities.",
+          "answer": "South Africa"
+        },
+        {
+          "question": "The only country that still has an emperor.",
+          "answer": "Japan"
+        },
+        {
+          "question": "The only country located in all four cardinal hemispheres (excluding territories).",
+          "answer": "Kiribati"
+        },
+        {
+          "question": "The only country to end in the letter H",
+          "answer": "Bangladesh"
+        },
+        {
+          "question": "The only country with a national flag that does not contain a shade of the colours red, white or blue.",
+          "answer": "Jamaica"
+        }
+      ],
+      "description": "Quickfire time: can you name the only country to fit the following criteria?"
+    }
+  ]
+}

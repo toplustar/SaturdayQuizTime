@@ -1,0 +1,342 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    ["#", 1, "#", "#", "#", 2, "#", 3, "#"],
+    [4, ":", ":", 5, ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    ["#", 6, ":", ":", 7, ":", ":", ":", ":"],
+    ["#", ":", "#", "#", ":", "#", "#", ":", "#"],
+    [8, ":", ":", 9, ":", 10, ":", ":", "#"],
+    ["#", ":", "#", ":", "#", ":", "#", ":", "#"],
+    [11, ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", ":", "#", ":", "#", "#", "#", ":", "#"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v1",
+  "origin": "",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "9",
+        "number": 4,
+        "clue": "Vote Ben, he corrected composer"
+      },
+      {
+        "enumeration": "8",
+        "number": 6,
+        "clue": "Structural trouble, city mess"
+      },
+      {
+        "enumeration": "5,3",
+        "number": 8,
+        "clue": "Playing at rattle, heart, tulip or swan?"
+      },
+      {
+        "enumeration": "9",
+        "number": 11,
+        "clue": "Fight off driver, worker revolting"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "9",
+        "number": 1,
+        "clue": "Broadsheet in more contemporary circles snaps back"
+      },
+      {
+        "enumeration": "4",
+        "number": 2,
+        "clue": "Drug drink?"
+      },
+      {
+        "enumeration": "9",
+        "number": 3,
+        "clue": "Presenting GP-incited violence"
+      },
+      {
+        "enumeration": "3",
+        "number": 5,
+        "clue": "Staves off oddly small screens"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Tic tac on the line?"
+      },
+      {
+        "enumeration": "4",
+        "number": 9,
+        "clue": "Pronoun for guy inside, thank you"
+      },
+      {
+        "enumeration": "1.1.1",
+        "number": 10,
+        "clue": "Crowns a fancy lady at sports game"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "author": "CC",
+  "solution": [
+    [
+      "#",
+      {
+        "value": "N",
+        "cell": 1
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "C",
+        "cell": 2
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": 3
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "B",
+        "cell": 4
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 5
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "K",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      "#",
+      {
+        "value": "S",
+        "cell": 6
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 7
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "L",
+        "cell": 8
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 9
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 10
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#"
+    ],
+    [
+      {
+        "value": "R",
+        "cell": 11
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#"
+    ]
+  ],
+  "id": "00268"
+}

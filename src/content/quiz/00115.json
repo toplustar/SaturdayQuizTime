@@ -1,0 +1,142 @@
+{
+  "id": "00115",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Elizabeth",
+      "color": "red",
+      "description": "G﻿od save the king.",
+      "questions": [
+        {
+          "question": "Queen Elizabeth II was the second-longest reigning monarch in history. The longest-reigning monarch was king of what country? ",
+          "answer": "France (Louis XIV reigned for 72 years)"
+        },
+        {
+          "question": "Which Australian state capital does not contain a street named Elizabeth in its CBD? ",
+          "answer": "Perth (It does have Elizabeth Quay)"
+        },
+        {
+          "question": "Excluding sequels, in what two films both starting with the letter \"P\" has Keira Knightly portrayed a character named Elizabeth?",
+          "answer": "Pirates of the Caribbean: The Curse of the Black Pearl and Pride & Prejudice"
+        },
+        {
+          "question": "What character does Elizabeth Olsen portray in the Marvel Cinematic Universe?",
+          "answer": "Wanda Maximoff / Scarlet Witch"
+        },
+        {
+          "answer": "Cleopatra (1963)",
+          "question": "Actress Elizabeth Taylor was the first actor to receive $1 million USD for a single film. What film was it?"
+        }
+      ]
+    },
+    {
+      "name": "Succession",
+      "color": "blue",
+      "description": "T﻿his was category numero uno before the Queen did her thing.",
+      "questions": [
+        {
+          "question": "Who succeeded Boris Johnson as the United Kingdom's Prime Minister?",
+          "answer": "Liz Truss"
+        },
+        {
+          "question": "In 2015 Sundar Pichai became CEO of what Fortune 500 company?",
+          "answer": "Alphabet / Google"
+        },
+        {
+          "question": "After the death of Queen Elizabeth II, who is third in line in to the British throne?",
+          "answer": "Princess Charlotte of Cambridge"
+        },
+        {
+          "question": "Who did Brian Johnson succeed as lead singer of AC/DC in 1980?",
+          "answer": "Bon Scott"
+        },
+        {
+          "question": "The third and final instalment of The Lord of the Rings trilogy is titled The Return of the King in reference to which character?",
+          "answer": "Aragorn"
+        }
+      ]
+    },
+    {
+      "name": "Board & Card Games",
+      "color": "beige",
+      "description": "T﻿hey're just analogue video games.",
+      "questions": [
+        {
+          "question": "What variant of the card game rummy features a distilled alcoholic drink in its name?",
+          "answer": "Gin Rummy"
+        },
+        {
+          "question": "The star square in the centre of a Scrabble board acts as what bonus?",
+          "answer": "Double word score"
+        },
+        {
+          "question": "In a crossword clue what does the term 'in brief' indicate?",
+          "answer": "That the answer is a shortened or abbreviated word"
+        },
+        {
+          "question": "Spider, Klondike and FreeCell are all variations on what kind of card game?",
+          "answer": "Solitaire"
+        },
+        {
+          "question": "The Spiel des Jahres is a prestigious award given to board and card games that are published in what language?",
+          "answer": "German (Spiel des Jahres means Game of the Year in English)"
+        }
+      ],
+      "guest": "Happy Birthday to Taylor - hope you get heaps of stone, wheat, clay and sheep to celebrate!"
+    },
+    {
+      "name": "Amphibians",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What continent has the highest number of amphibian species?",
+          "answer": "South America"
+        },
+        {
+          "answer": "Freshwater",
+          "question": "Do amphibians live in freshwater or saltwater?"
+        },
+        {
+          "answer": "Kermit",
+          "question": "What famous fictional frog is known as La Rana Gustavo in Spain?"
+        },
+        {
+          "answer": "Band",
+          "question": "What word can be used to describe a group of salamanders - band, bond or bind?"
+        },
+        {
+          "answer": "Tadpole",
+          "question": "What is an amphibian in the larval stage of its life cycle called?"
+        }
+      ],
+      "description": "Living on both water and land - the worst of both worlds."
+    },
+    {
+      "name": "Stadia",
+      "color": "orange",
+      "description": "Quickfire time: can you name the sport associated with the following stadiums?",
+      "questions": [
+        {
+          "question": "Arthur Ashe Stadium",
+          "answer": "T﻿ennis"
+        },
+        {
+          "question": "Wrigley Field",
+          "answer": "B﻿aseball"
+        },
+        {
+          "question": "Twickenham",
+          "answer": "Rugby (Union)"
+        },
+        {
+          "question": "Maracanã",
+          "answer": "S﻿occer"
+        },
+        {
+          "question": "Eden Gardens",
+          "answer": "Cricket"
+        }
+      ]
+    }
+  ]
+}

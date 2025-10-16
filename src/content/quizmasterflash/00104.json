@@ -1,0 +1,15 @@
+{
+  "id": "00104",
+  "coordinates": {
+    "latitude": 34.134117,
+    "longitude": -118.321495
+  },
+  "location": "Hollywood Sign, USA",
+  "clues": [
+    "I am in a country with a population of over 100 million people.",
+    "I am in the second largest city of the country. ",
+    "This city has hosted the Summer Olympics twice. ",
+    "In the 1900s many people moved here due to patents held by Thomas Edison. ",
+    "I am at a landmark that was originally an electric billboard for a real estate development in 1923."
+  ]
+}

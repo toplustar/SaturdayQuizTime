@@ -1,0 +1,71 @@
+{
+  "id": "00234",
+  "copyright": "© 2024",
+  "solution": [
+    ["U", "S", "A", "#", "A", "P", "R", "#", "#"],
+    ["S", "A", "R", "A", "L", "E", "E", "#", "#"],
+    ["B", "U", "S", "S", "E", "L", "T", "O", "N"],
+    ["#", "S", "O", "S", "#", "T", "R", "U", "E"],
+    ["N", "A", "N", "#", "#", "#", "E", "T", "D"],
+    ["T", "G", "I", "F", "#", "M", "A", "L", "#"],
+    ["H", "E", "S", "I", "T", "A", "T", "E", "D"],
+    ["#", "#", "T", "R", "A", "D", "E", "T", "O"],
+    ["#", "#", "S", "M", "S", "#", "D", "S", "T"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, "#", "#"],
+    [7, 0, 0, 8, 0, 0, 0, "#", "#"],
+    [9, 0, 0, 0, 0, 0, 0, 10, 11],
+    ["#", 12, 0, 0, "#", 13, 0, 0, 0],
+    [14, 0, 0, "#", "#", "#", 15, 0, 0],
+    [16, 0, 0, 17, "#", 18, 0, 0, "#"],
+    [19, 0, 0, 0, 20, 0, 0, 0, 21],
+    ["#", "#", 22, 0, 0, 0, 0, 0, 0],
+    ["#", "#", 23, 0, 0, "#", 24, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "SQT_9x9_006",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "PC port"],
+      [2, "Snag"],
+      [3, "Summertime menaces"],
+      [4, "Pub beverage"],
+      [5, "Bombard"],
+      [6, "Withdrew"],
+      [8, "Beast of burden"],
+      [10, "Shops"],
+      [11, "___ Kelly (1854-1880)"],
+      [14, "To the ___ degree"],
+      [17, "Not negotiable (price)"],
+      [18, "Bonkers"],
+      [20, "Isl. of kunanyi/Mount Wellington"],
+      [21, "E in Morse code"]
+    ],
+    "Across": [
+      [1, "Neighbour of Mexico"],
+      [4, "Mar's follower"],
+      [7, "Frozen dessert brand (4,3)"],
+      [9, "Coastal city 220 km south-west of Perth"],
+      [12, "Plea at sea"],
+      [13, "Answer to many binary choice trivia questions"],
+      [14, "Grandmother, informally"],
+      [15, "Airport abbrev."],
+      [16, "Pre-weekend abbreviation"],
+      [18, "Meninga who had a 28 second political career"],
+      [19, "Paused"],
+      [22, "Swap a player with (5,2)"],
+      [23, "Message with emojis"],
+      [24, "Acronym associated with clock-changing"]
+    ]
+  }
+}

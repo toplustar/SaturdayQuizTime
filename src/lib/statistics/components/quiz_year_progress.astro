@@ -1,0 +1,50 @@
+---
+import type { QuizYearProgress } from "~/lib/statistics/usecases/get_user_statistics";
+import TopCard from "./partials/top_card.astro";
+import { link } from "astro-typed-links/link";
+
+const WEEKS = 52;
+
+interface Props {
+  items: QuizYearProgress;
+}
+
+const { items } = Astro.props;
+
+const remaining = WEEKS - items.length;
+---
+
+<TopCard title="Year Progress">
+  <div
+    class="mt-6 grid grid-cols-6 gap-1 sm:grid-cols-12 md:grid-cols-6 lg:grid-cols-8"
+  >
+    {
+      items.map(({ edition, score }) => {
+        return (
+          <a
+            href={link("/editions/[id]/quiz/", { params: { id: edition } })}
+            class="flex aspect-square h-full w-full items-center justify-center rounded-full border-[3px] border-foreground font-heading text-2xl"
+            class:list={[
+              score !== null
+                ? score <= 19
+                  ? "border-foreground bg-foreground text-background"
+                  : score <= 24
+                    ? "border-theme-green bg-theme-green text-utility-black"
+                    : "border-theme-gold bg-theme-gold text-utility-black"
+                : undefined,
+            ]}
+          >
+            {score && <span class="-translate-y-px">{score}</span>}
+            <span class="sr-only">Go to edition {edition}</span>
+          </a>
+        );
+      })
+    }
+
+    {
+      Array.from({ length: remaining }).map(() => (
+        <div class="aspect-square h-full w-full rounded-full bg-foreground opacity-10" />
+      ))
+    }
+  </div>
+</TopCard>

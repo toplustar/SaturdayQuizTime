@@ -1,0 +1,36 @@
+{
+  "id": "00256",
+  "start_sequence": "b-cd-a-bc-d-a-b-d-c-c-ab-da",
+  "movies": [
+    {
+      "title": "Sinners",
+      "year": 2025
+    },
+    {
+      "title": "O Brother, Where Art Thou?",
+      "year": 2000
+    },
+    {
+      "title": "Wicked",
+      "year": 2024
+    },
+    {
+      "title": "Black Panther",
+      "year": 2018
+    }
+  ],
+  "tiles": [
+    "Michael B. Jordan",
+    "Vampires",
+    "Hailee Steinfeld",
+    "Deep South",
+    "Coen Brothers",
+    "George Clooney",
+    "Adapted Screenplay",
+    "Green Protagonist",
+    "Witches",
+    "Fictional Land",
+    "Angela Bassett",
+    "Marvel"
+  ]
+}

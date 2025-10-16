@@ -1,0 +1,1 @@
+alter table public.artmuddle_scores add column gave_up boolean not null;

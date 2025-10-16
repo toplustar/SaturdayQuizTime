@@ -1,0 +1,48 @@
+{
+  "id": "00246",
+  "start_sequence": [
+    2, 17, 21, 24, 11, 15, 23, 4, 8, 19, 18, 20, 16, 22, 7, 6, 13, 25, 3, 1, 5,
+    10, 9, 14, 12
+  ],
+  "theme": "One-Word Singers",
+  "entries": [
+    "Madonna",
+    "Cher",
+    "Shakira",
+    "Usher",
+    "Sting",
+    "Enya",
+    "Lorde",
+    "Adele",
+    "Rihanna",
+    "Seal",
+    "Nena"
+  ],
+  "tiles": [
+    "ma",
+    "don",
+    "na",
+    "ch",
+    "er",
+    "sh",
+    "ak",
+    "ira",
+    "us",
+    "her",
+    "st",
+    "ing",
+    "en",
+    "ya",
+    "lo",
+    "rde",
+    "le",
+    "ade",
+    "ri",
+    "han",
+    "na",
+    "se",
+    "al",
+    "ne",
+    "na"
+  ]
+}

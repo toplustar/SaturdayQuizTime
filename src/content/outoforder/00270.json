@@ -1,0 +1,45 @@
+{
+  "id": "00270",
+  "axis": {
+    "top": "Larger Maximum Wingspan",
+    "bottom": "Smaller Maximum Wingspan"
+  },
+  "startingOrder": [6, 3, 4, 1, 7, 5, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Snowy Albatross",
+      "value": "3.7m"
+    },
+    {
+      "position": 2,
+      "name": "Wedge-tailed Eagle",
+      "value": "2.84m"
+    },
+    {
+      "position": 6,
+      "name": "Laughing Kookaburra",
+      "value": "66cm"
+    },
+    {
+      "position": 4,
+      "name": "Australian White Ibis",
+      "value": "1.25m"
+    },
+    {
+      "position": 3,
+      "name": "Australian Pelican",
+      "value": "2.6m"
+    },
+    {
+      "position": 5,
+      "name": "Silver Gull (Seagull)",
+      "value": "96cm"
+    },
+    {
+      "position": 7,
+      "name": "Superb Fairy-wren",
+      "value": "16.5cm"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00238",
+  "start_sequence": "b-da-cd-bc-ab-c-a-d-c-d-a-b",
+  "movies": [
+    {
+      "title": "Paris, Texas",
+      "year": 1984
+    },
+    {
+      "title": "Ferris Bueller's Day Off",
+      "year": 1986
+    },
+    {
+      "title": "The Lion King",
+      "year": 1994
+    },
+    {
+      "title": "An American in Paris",
+      "year": 1954
+    }
+  ],
+  "tiles": [
+    "Paris",
+    "Neo Western",
+    "Palme d'Or Winner",
+    "Released in 1980s",
+    "Break the Fourth Wall",
+    "Faking sickness",
+    "Matthew Broderick",
+    "Whoopi Goldberg",
+    "Animated",
+    "Musical",
+    "Expat",
+    "Best Picture Winner"
+  ]
+}

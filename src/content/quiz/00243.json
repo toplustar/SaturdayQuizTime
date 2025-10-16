@@ -1,0 +1,141 @@
+{
+  "id": "00243",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Through the Centuries",
+      "color": "yellow",
+      "description": "To move forward, we have to go backwards.",
+      "questions": [
+        {
+          "question": "Sporting powdered wigs rose to popularity in the 17th century as a practical way to hide scarring and baldness caused by what disease?",
+          "answer": "Syphilis"
+        },
+        {
+          "question": "Which of the following composers were _not_ born in the 1700s - Wolfgang Amadeus Mozart, Ludwig Van Beethoven or Johann Sebastian Bach?",
+          "answer": "Johann Sebastian Bach (Born 1685)"
+        },
+        {
+          "question": "Initially criticised by leading artists and intellectuals, what was constructed as the centrepiece of the 1889 World's Fair?",
+          "answer": "Eiffel Tower"
+        },
+        {
+          "question": "In 1954, doctors performed the first successful human organ transplant. Which organ was transplanted?",
+          "answer": "Kidney"
+        },
+        {
+          "question": "Used to collectively describe people born between the early 2010s and mid-2020s, what name based on a Greek letter has been given to the demographic cohort succeeding Generation Z?",
+          "answer": "Generation Alpha"
+        }
+      ]
+    },
+    {
+      "name": "It’s About Time",
+      "color": "beige",
+      "description": "Tick tock. Tick tock.",
+      "questions": [
+        {
+          "question": "To accommodate the slight discrepancies between Atomic Time and Observed Solar Time, what kind of “second” was added to the year on December 31st 2016?",
+          "answer": "A leap second"
+        },
+        {
+          "question": "What is the time difference between the International Date Line (IDL) and the Prime Meridian (GMT)?",
+          "answer": "12 hours"
+        },
+        {
+          "question": "Resembling a blue British police box, what is the name of the time travelling spacecraft that appears in _Doctor Who_?",
+          "answer": "TARDIS (Time And Relative Dimension In Space machine)"
+        },
+        {
+          "question": "The song _Time_ is the fourth track on what 1973 critically-acclaimed concept album?",
+          "answer": "The Dark Side of the Moon (Pink Floyd)"
+        },
+        {
+          "question": "Commonly mistaken for being the name of the clock on the Palace of Westminster, what is Big Ben?",
+          "answer": "The largest of the five bells that hang within the clock."
+        }
+      ]
+    },
+    {
+      "name": "Hip Hop",
+      "color": "pink",
+      "description": "Mo’ questions, mo’ problems.",
+      "questions": [
+        {
+          "question": "Born in 1965, which American record producer and rapper is often credited with popularising West Coast G-funk rap?",
+          "answer": "Dr. Dre"
+        },
+        {
+          "question": "In 2023, who became the first female rapper to be inducted into the Rock and Roll Hall of Fame - Missy Elliot, Queen Latifah or Lauryn Hill?",
+          "answer": "Missy Elliott"
+        },
+        {
+          "question": "Which hip hop group consists of members Ad-Rock, MCA and Mike D?",
+          "answer": "Beastie Boys"
+        },
+        {
+          "question": "Hip hop trio Kneecap are known for rapping in English and which other language? ",
+          "answer": "Irish (Irish Gaelic/Gaelic)"
+        },
+        {
+          "question": "What did the acronym B.I.G. originally stand for in the moniker The Notorious B.I.G.?",
+          "answer": "Business Instead of Game (Biggie was quoted stating “It used to stand for Business Instead of Game, honestly now it stands for Bullet in The Gut” in an interview on MTV in 1995)"
+        }
+      ]
+    },
+    {
+      "name": "Sporting Firsts",
+      "color": "orange",
+      "description": "These facts will never be replaced.",
+      "questions": [
+        {
+          "question": "The first perfect 10 achieved by gymnast Nadia Comǎneci at the Montreal 1976 Olympics was awarded for her routine on which apparatus?",
+          "answer": "Uneven bars"
+        },
+        {
+          "question": "Who was the first VFL/AFL player to kick 1000 goals?",
+          "answer": "Gordon Coventry (for Collingwood in 1934)"
+        },
+        {
+          "question": "Who was the first woman to have a commemorative statue erected at the Melbourne Cricket Ground? ",
+          "answer": "Betty Cuthbert"
+        },
+        {
+          "question": "In 2013, who was the first soccer player to be transferred for €100 million when he moved from Tottenham Hotspur to Real Madrid?",
+          "answer": "Gareth Bale"
+        },
+        {
+          "question": "In 1926, American Gertrude Ederle was the first woman to achieve what feat, breaking the previous speed records set by men in the process?",
+          "answer": "Swim the English Channel"
+        }
+      ]
+    },
+    {
+      "name": "Alphabetically Next",
+      "color": "olive",
+      "description": "Can you name the person or item that comes next alphabetically?",
+      "questions": [
+        {
+          "question": "US States:\n\nAlabama,\nAlaska,\n…",
+          "answer": "Arizona"
+        },
+        {
+          "question": "Australian Prime Ministers:\n\nAbbott,\nAlbanese,\n…",
+          "answer": "Barton (Edmund)"
+        },
+        {
+          "question": "International Cricket Council full members:\n\nAfghanistan,\nAustralia,\n…",
+          "answer": "Bangladesh"
+        },
+        {
+          "question": "Signs of the Western Zodiac:\n\nAquarius,\nAries,\n…",
+          "answer": "Cancer"
+        },
+        {
+          "question": "James Bond films:\n\n_A View To Kill_,\n_Casino Royale_,\n…",
+          "answer": "Diamonds are Forever"
+        }
+      ]
+    }
+  ]
+}

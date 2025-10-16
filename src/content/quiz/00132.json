@@ -1,0 +1,141 @@
+{
+  "id": "00132",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "What Month?",
+      "description": "Can you name the month in which these events occurred?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "During the 94th Academy Awards actor Will Smith walks onstage and slaps comedian Chris Rock across the face during Rock's presentation for Best Documentary Feature.",
+          "answer": "March"
+        },
+        {
+          "question": "Queen Elizabeth II dies at Balmoral Castle at the age of 96 and is succeeded by her eldest son, Charles III.",
+          "answer": "September"
+        },
+        {
+          "question": "Russia invades Ukraine in a major escalation of the Russo-Ukrainian War, causing Europe's largest refugee crisis since World War II.",
+          "answer": "February"
+        },
+        {
+          "question": "The US Supreme Court overturns Roe v. Wade, the landmark piece of legislation that made access to an abortion a federal right in the United States.",
+          "answer": "June"
+        },
+        {
+          "question": "The New York Times acquires the viral web-based word game Wordle for an undisclosed seven-figure sum.",
+          "answer": "January"
+        }
+      ]
+    },
+    {
+      "name": "Arts & Entertainment ",
+      "description": "Another year, another ten new streaming services.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In October, Just Stop Oil activists threw cans of what flavour soup at the Vincent Van Gogh Sunflowers painting?",
+          "answer": "Tomato soup"
+        },
+        {
+          "question": "What Booker Prize winning novelist was stabbed onstage as he was about to give a public lecture in August? ",
+          "answer": "Sir Salman Rushdie"
+        },
+        {
+          "question": "Kate Bush’s 1985 song Running Up That Hill featured in the TV show Stranger Things as the favourite song of what character?",
+          "answer": "Max Mayfield"
+        },
+        {
+          "question": "Which of the following films does not have a multiverse or alternate universe plotline: Spider-Man: No Way Home, Everything Everywhere All At Once, or Black Panther: Wakanda Forever?",
+          "answer": "Black Panther: Wakanda Forever"
+        },
+        {
+          "question": "The second season of the TV show The White Lotus was set on what island?",
+          "answer": "Sicily"
+        }
+      ]
+    },
+    {
+      "name": "Who Said it?",
+      "description": "Can you name the person who said each of these quotes?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Australians have chosen and they have chosen change. Australians have chosen and they have chosen hope. Australians have chosen and they have looked to the future.",
+          "answer": "Penny Wong"
+        },
+        {
+          "question": "I just popped very quickly to Venice to spit on Chris Pine but fear not, we’re back!",
+          "answer": "Harry Styles"
+        },
+        {
+          "question": "As her meal came wrong to the table the third time, in the heat of the moment, I made a sarcastic, rude comment about cooking it myself. And it is a comment I deeply regret.",
+          "answer": "James Corden"
+        },
+        {
+          "question": "Bitch, I just twerked and played James Madison’s crystal flute from the 1800s.",
+          "answer": "Lizzo"
+        },
+        {
+          "question": "A negroni…sbagliato…with prosecco in it.",
+          "answer": "Emma D'Arcy"
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "description": "The only constant is Australia winning test series at home.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Tennis player Ash Barty announced her retirement in March after winning how many Grand Slam Singles tournaments?",
+          "answer": "3 (French Open 2019, Wimbledon 2021, Australian Open 2022)"
+        },
+        {
+          "question": "How many goals in total did the Socceroos score in the 2022 FIFA World Cup?",
+          "answer": "4 (one goal in each group stage game and one goal in the knockout stage)"
+        },
+        {
+          "question": "In what sport did Donnell Wallam score a goal in the dying seconds to lead Australia to victory against England?",
+          "answer": "Netball"
+        },
+        {
+          "question": "Name at least two of the five teams to win the AFL, AFLW, NRL or NRLW premierships.",
+          "answer": "Geelong Cats (AFL), Adelaide Crows or Melbourne Demons (AFLW), Penrith Panthers (NRL) and Newcastle Knights (NRLW)"
+        },
+        {
+          "question": "Australian golfer Cam Smith won what championship in July?",
+          "answer": "The Open Championship"
+        }
+      ]
+    },
+    {
+      "name": "Awards & Records",
+      "description": "Quickfire time: can you name the recipients or holders of the following awards and records?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Time’s Person of the Year",
+          "answer": "Volodymyr Zelensky and the spirit of Ukraine (Also accept The Iranian women protesting against the Islamic regime, which won the reader’s poll)"
+        },
+        {
+          "question": "Highest grossing film",
+          "answer": "Top Gun: Maverick"
+        },
+        {
+          "question": "Grammy Award for Best New Artist",
+          "answer": "Olivia Rodrigo"
+        },
+        {
+          "question": "The Logie for Most Popular New Talent",
+          "answer": "Tony Armstrong"
+        },
+        {
+          "question": "FIFA World Cup Golden Ball",
+          "answer": "Lionel Messi"
+        }
+      ]
+    }
+  ]
+}

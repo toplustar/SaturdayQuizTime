@@ -1,0 +1,141 @@
+{
+  "id": "00171",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Big Dances",
+      "description": "Get into the groove. ",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What Cuban dance's name comes from the shuffling noise the dancers' feet make?",
+          "answer": "The Cha Cha"
+        },
+        {
+          "question": "The moonwalk was Michael Jackson's signature move for what song?",
+          "answer": "Billie Jean"
+        },
+        {
+          "question": "What Spanish solo dance is characterised by hand clapping, percussive footwork, and highly expressive arm movements?",
+          "answer": "Flamenco"
+        },
+        {
+          "question": "The Alligator, the Pony, the Mashed Potato and the Watusi are all dances mentioned in the lyrics of what 1966 Wilson Pickett song?",
+          "answer": "Land of a Thousand Dances"
+        },
+        {
+          "question": "What Gaelic word beginning with the letter C describes a traditional Scottish or Irish social gathering involving folk dancing and music?",
+          "answer": "Cèilidh or ceili"
+        }
+      ]
+    },
+    {
+      "name": "Magpies vs Lions",
+      "description": "2000s called, they want their rivalries back.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "Prior to the 2023 AFL Grand Final, how many times have Collingwood and Brisbane previously faced each other in an AFL Grand Final?",
+          "answer": "Twice (2002 & 2003)"
+        },
+        {
+          "question": "Australian Magpies are native to Australia and what other island?",
+          "answer": "New Guinea"
+        },
+        {
+          "question": "Aslan is a fictional lion from what mythical land?",
+          "answer": "Narnia"
+        },
+        {
+          "question": "According to a nursery rhyme, if one magpie means sorrow, what do two magpies mean?",
+          "answer": "Joy"
+        },
+        {
+          "question": "What is the only country outside Sub-Saharan Africa that is home to wild lions?",
+          "answer": "India"
+        }
+      ]
+    },
+    {
+      "name": "Women on the Map",
+      "description": "Who run the world? ",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What Australian state capital is named after the Queen Consort of King William IV?",
+          "answer": "Adelaide"
+        },
+        {
+          "question": "Who is the Delhi International Airport named for?",
+          "answer": "Indira Gandhi"
+        },
+        {
+          "question": "What three US states are named for women?",
+          "answer": "Virginia, West Virginia and Maryland"
+        },
+        {
+          "question": "Which of the following countries is the only country in the world named after a real-life woman - Saint Lucia, Georgia or Ireland?",
+          "answer": "Saint Lucia (named after Saint Lucy of Syracuse)"
+        },
+        {
+          "question": "What Blue Mountains landmark is named for 'Meehni, Wimlah and Gunnedoo'?",
+          "answer": "The Three Sisters"
+        }
+      ]
+    },
+    {
+      "name": "Panthers vs Broncos",
+      "description": "Heading to the other side of the Barassi line.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What other sporting event is taking place at Accor Stadium on the same day as the 2023 NRL Grand Final between the Penrith Panthers and the Brisbane Broncos?",
+          "answer": "The 2023 NRLW Grand Final (Featuring the Newcastle Knights and the Gold Coast Titans)"
+        },
+        {
+          "question": "What is the real name of the comic book superhero Black Panther?",
+          "answer": "T'Challa"
+        },
+        {
+          "question": "Infamous for being the subject of a low-speed pursuit during the O.J. Simpson trial, the Bronco is a car model from what manufacturer?",
+          "answer": "Ford"
+        },
+        {
+          "question": "Which of these big cats is not a member of the genus Panthera - Cougar, Leopard or Jaguar?",
+          "answer": "Cougar (Puma genus)"
+        },
+        {
+          "question": "What type of sporting event popular in North America would you associate with \"bucking broncos\"?",
+          "answer": "Rodeo"
+        }
+      ]
+    },
+    {
+      "name": "Best Picture by Initials",
+      "description": "Can you name the Academy Award for Best Picture-winning film from its initials?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "TBOTRK (1957)",
+          "answer": "The Bridge on the River Kwai"
+        },
+        {
+          "question": "KVK (1979)",
+          "answer": "Kramer vs Kramer"
+        },
+        {
+          "question": "TEP (1996)",
+          "answer": "The English Patient "
+        },
+        {
+          "question": "C (2002)",
+          "answer": "Chicago"
+        },
+        {
+          "question": "EEAAO (2022)",
+          "answer": "Everything Everywhere All At Once"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "00234",
+  "theme": "European Capital Cities",
+  "entries": [
+    "London",
+    "Riga",
+    "Reykjavik",
+    "Budapest",
+    "Amsterdam",
+    "Madrid",
+    "Rome",
+    "Berlin",
+    "Stockholm"
+  ],
+  "tiles": [
+    "ber",
+    "kja",
+    "nd",
+    "ri",
+    "lin",
+    "lm",
+    "me",
+    "mad",
+    "on",
+    "vik",
+    "dap",
+    "sto",
+    "ck",
+    "lo",
+    "ho",
+    "rid",
+    "ga",
+    "ro",
+    "est",
+    "bu",
+    "rey",
+    "ams",
+    "te",
+    "rd",
+    "am"
+  ],
+  "start_sequence": [
+    21, 18, 25, 8, 16, 13, 2, 20, 1, 22, 15, 4, 12, 19, 24, 7, 6, 3, 23, 14, 5,
+    9, 11, 10, 17
+  ]
+}

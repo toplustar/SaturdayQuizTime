@@ -1,0 +1,141 @@
+{
+  "id": "00208",
+  "color": "green",
+  "categories": [
+    {
+      "name": "EUROpean Countries",
+      "color": "blue",
+      "description": "Only countries good at football allowed.",
+      "questions": [
+        {
+          "question": "Also the host country of the 2006 FIFA World Cup, which country is hosting the UEFA EURO 2024 championship?",
+          "answer": "Germany"
+        },
+        {
+          "question": "What is the name of the gulf in the Atlantic Ocean that lies along the western coast of France and the northern coast of Spain?",
+          "answer": "Bay of Biscay"
+        },
+        {
+          "question": "Coming from the Uralic region of Asia, the most widely spoken of the Finno-Ugric group, is which language most closely related to Finnish and Estonian?",
+          "answer": "Hungarian"
+        },
+        {
+          "question": "The dumpling dish pierogi is most commonly associated with the cuisine of which European country?",
+          "answer": "Poland"
+        },
+        {
+          "question": "All competing in the EURO 2024 tournament, which three European countries start with the letter S and end in the letter A?",
+          "answer": "Serbia, Slovenia and Slovakia"
+        }
+      ]
+    },
+    {
+      "name": "Fire",
+      "color": "red",
+      "description": "It’s getting hot in ‘ere.",
+      "questions": [
+        {
+          "question": "What is the name for the chemical process during which a substance reacts rapidly with oxygen and gives off heat, aka burning?",
+          "answer": "Combustion"
+        },
+        {
+          "question": "In Greek mythology, who stole fire from the gods and gifted it to humans? ",
+          "answer": "Prometheus"
+        },
+        {
+          "question": "In which country did 2017’s Fyre Festival take place - Bermuda, Barbados or The Bahamas?",
+          "answer": "The Bahamas"
+        },
+        {
+          "question": "What is the psychic ability by which a person can create and control fire with the mind? ",
+          "answer": "Pyrokinesis"
+        },
+        {
+          "question": "What word is paired with fire in an idiomatic expression referring to the threat of hell or damnation?",
+          "answer": "Brimstone (Fire and brimstone)"
+        }
+      ]
+    },
+    {
+      "name": "Names with Names",
+      "color": "beige",
+      "description": "From the clue, can you identify these items that incorporate an English name?",
+      "questions": [
+        {
+          "question": "A revolving tray used for serving and sharing food, usually placed in the centre of a table.",
+          "answer": "Lazy Susan "
+        },
+        {
+          "question": "A flat hairpin with prongs that press close together to hold hair in place. ",
+          "answer": "Bobby Pin"
+        },
+        {
+          "question": "A type of submachine rifle popular with American organised crime members in the 1920s.",
+          "answer": "Tommy Gun"
+        },
+        {
+          "question": "A closed-toe shoe with one or more straps across the instep, usually made of leather or patent leather. ",
+          "answer": "Mary Jane"
+        },
+        {
+          "question": "A flag flown by pirates featuring a skull and crossbones.",
+          "answer": "Jolly Roger"
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "color": "purple",
+      "description": "Just because you can doesn’t mean you should.",
+      "questions": [
+        {
+          "question": "The six simple machines are a lever, wheel and axle, inclined plane, wedge, screw and what else?",
+          "answer": "Pulley"
+        },
+        {
+          "question": "Which vowel is the only one that doesn’t appear on the top row of a computer keyboard? ",
+          "answer": "A"
+        },
+        {
+          "question": "Which actress is threatening legal action against OpenAI for allegedly copying and imitating her voice after she refused to license it to the company? ",
+          "answer": "Scarlett Johansson"
+        },
+        {
+          "question": "In Star Wars, what does a kyber crystal determine?",
+          "answer": "The colour of a lightsaber"
+        },
+        {
+          "question": "The research and development program responsible for producing the first nuclear weapons to be launched operated under which code name?",
+          "answer": "The Manhattan Project"
+        }
+      ]
+    },
+    {
+      "name": "Song Titles (with Brackets)",
+      "color": "pink",
+      "description": "We’ll give you the part of the song title that’s in brackets; can you give us the rest?",
+      "questions": [
+        {
+          "question": "(I Can’t Get No)",
+          "answer": "Satisfaction (The Rolling Stones)"
+        },
+        {
+          "question": "(To The Other Side)",
+          "answer": "Break on Through (The Doors)"
+        },
+        {
+          "question": "(Are Made Of This)",
+          "answer": "Sweet Dreams (Eurythmics)"
+        },
+        {
+          "question": "(That Thing)",
+          "answer": "Doo Woop (Ms. Lauryn Hill)"
+        },
+        {
+          "question": "(A Man After Midnight)",
+          "answer": "Gimme! Gimme! Gimme! (ABBA)"
+        }
+      ]
+    }
+  ]
+}

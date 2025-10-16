@@ -1,0 +1,141 @@
+{
+  "id": "00187",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Tennis Terms",
+      "color": "blue",
+      "description": "Let’s see if we can “break” you with these questions.",
+      "questions": [
+        {
+          "question": "The Romans’ god of love, Cupid, is the equivalent of what Greek god?",
+          "answer": "Eros"
+        },
+        {
+          "question": "What two Beatles songs contain the word \"Let\" in their title?",
+          "answer": "Let It Be and Don’t Let Me Down"
+        },
+        {
+          "question": "The name \"Deuce Coupe\" is shorthand slang for a car model made by what company?",
+          "answer": "Ford (1932 Ford Model 18)"
+        },
+        {
+          "question": "Traditionally the most valued card in a standard deck and also known as the \"Death Card\", is the ace of what suit?",
+          "answer": "Spades"
+        },
+        {
+          "question": "What is the name of the geological fault that runs through the US state of California?",
+          "answer": "The San Andreas Fault"
+        }
+      ]
+    },
+    {
+      "name": "Big Cats",
+      "color": "beige",
+      "description": "No time for ragdolls or tabbys.",
+      "questions": [
+        {
+          "question": "What is the name of the kingdom ruled by the lions in the film The Lion King?",
+          "answer": "The Pride Lands"
+        },
+        {
+          "question": "What is the only big cat to feature in the Chinese zodiac?",
+          "answer": "Tiger"
+        },
+        {
+          "question": "Which of the big cat species is the only one that cannot roar?",
+          "answer": "Snow leopard (due to differences in its larynx) "
+        },
+        {
+          "question": "Name one of the two continents to which jaguars are native. ",
+          "answer": "North or South America"
+        },
+        {
+          "question": "The Asiatic cheetah is a critically endangered subspecies that can now only be found in what country?",
+          "answer": "Iran"
+        }
+      ]
+    },
+    {
+      "name": "Summer of Sport",
+      "color": "orange",
+      "description": "Counting down the days until footy season.",
+      "questions": [
+        {
+          "question": "Name one of the two Big Bash League cricket teams that share a nickname with an NBA basketball team.",
+          "answer": "Sydney Thunder (Oklahoma City Thunder) or Brisbane Heat (Miami Heat)"
+        },
+        {
+          "question": "The Tour Down Under is a cycling race in and around what state capital?",
+          "answer": "Adelaide"
+        },
+        {
+          "question": "Since 2006, who has been the only player other than Novak Djokovic, Roger Federer, and Rafael Nadal to win the men’s singles title at the Australian Open?",
+          "answer": "Stan Wawrinka (2014)"
+        },
+        {
+          "question": "Sharing its name with a Pearl Jam song, what yacht won the 2023 Sydney to Hobart Yacht Race?",
+          "answer": "Alive"
+        },
+        {
+          "question": "What popular summer sport is played on lanes called “rinks”?",
+          "answer": "Bowls"
+        }
+      ]
+    },
+    {
+      "name": "Jam-uary",
+      "color": "purple",
+      "description": "The sweetest month of all. ",
+      "questions": [
+        {
+          "question": "A favourite of Paddington Bear is which jam-like spread made specifically with citrus fruits?",
+          "answer": "Marmalade"
+        },
+        {
+          "question": "What kind of jam is found on top of an Iced Vovo biscuit?",
+          "answer": "Raspberry"
+        },
+        {
+          "question": "Joan of Arc is said to have eaten quince jam to boost her courage before going into battle during which extended conflict?",
+          "answer": "Hundred Years War"
+        },
+        {
+          "question": "What carbohydrate starting with P is used as a thickening agent when making jam?",
+          "answer": "Pectin"
+        },
+        {
+          "question": "What kind of jam is served with meatballs and mashed potatoes at IKEA?",
+          "answer": "Lingonberry"
+        }
+      ]
+    },
+    {
+      "name": "Object by Parts",
+      "color": "olive",
+      "description": "Can you name the object from just three of its parts?",
+      "questions": [
+        {
+          "question": "Temples, lenses, hinges",
+          "answer": "Glasses"
+        },
+        {
+          "question": "Crown, crystal, pusher",
+          "answer": "Watch"
+        },
+        {
+          "question": "Nut, neck, bridge",
+          "answer": "Guitar (and other string instruments)"
+        },
+        {
+          "question": "Tines, slots, root",
+          "answer": "Fork"
+        },
+        {
+          "question": "Nib, barrel, converter",
+          "answer": "Pen (fountain)"
+        }
+      ]
+    }
+  ]
+}

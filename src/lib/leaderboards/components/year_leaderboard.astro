@@ -1,0 +1,34 @@
+---
+import type { LeaderboardScore } from "~/lib/leaderboards/usecases/get_user_leaderboard";
+// TODO: should probably not import things from statistics
+import TopCard from "~/lib/statistics/components/partials/top_card.astro";
+import UserCard from "./user_card.astro";
+import { calculate_positions } from "../utils/calculate_positions";
+
+interface Props {
+  year: number;
+  scores: Array<LeaderboardScore>;
+}
+
+const { year, scores } = Astro.props;
+
+const scores_with_positions = calculate_positions(scores);
+---
+
+<TopCard title={`Season ${year}`}>
+  <ul class="grid grid-cols-1 gap-1">
+    {
+      scores_with_positions.map(
+        ({ position, score, team_name, is_user, user_id }) => (
+          <UserCard
+            position={position}
+            score={score}
+            team_name={team_name}
+            is_user={is_user}
+            user_id={user_id}
+          />
+        )
+      )
+    }
+  </ul>
+</TopCard>

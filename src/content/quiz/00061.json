@@ -1,0 +1,141 @@
+{
+  "id": "00061",
+  "color": "red",
+  "categories": [
+    {
+      "name": "The Five Senses",
+      "description": "Warming you up by testing you on sight, hearing, smell, touch and taste.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Short-sightedness is an eye condition that causes what to appear blurred - distant objects or close objects?",
+          "answer": "Distant objects"
+        },
+        {
+          "question": "What is the name of the spiral cavity in the human ear which produces nerve impulses in response to sound vibrations?",
+          "answer": "Cochlea"
+        },
+        {
+          "question": "Which city in France is known as the world's capital of perfume?",
+          "answer": "Grasse"
+        },
+        {
+          "question": "In the Braille alphabet each letter is placed on a cell containing how many dots - 6, 9 or 12?",
+          "answer": "6"
+        },
+        {
+          "question": "What are the two basic tastes that don't start with the letter S?",
+          "answer": "Bitter and Umami"
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "description": "For all our spreadsheet loving fans.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "The Big Four accounting firms are made up of Deloitte, KPMG, PwC and what other firm?",
+          "answer": "EY (Ernst & Young)"
+        },
+        {
+          "question": "What does the finance acronym GDP stand for?",
+          "answer": "Gross Domestic Product"
+        },
+        {
+          "question": "At what age can Australians access their super if they haven't retired?",
+          "answer": "65"
+        },
+        {
+          "question": "Which finance themed TV show stars Damian Lewis, Maggie Siff and Paul Giamatti?",
+          "answer": "Billions"
+        },
+        {
+          "question": "What is the name of the trading strategy that speculates on the decline in a stock?",
+          "answer": "Short-selling (shorting a stock)"
+        }
+      ]
+    },
+    {
+      "name": "Ography",
+      "description": "Can you name the words that end in *\\-ography* based on the following definitions?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "The science or practice of drawing maps.",
+          "answer": "Cartography"
+        },
+        {
+          "question": "An account of a person’s life written by that person.",
+          "answer": "Autobiography"
+        },
+        {
+          "question": "The study and systematic recording of human cultures.",
+          "answer": "Ethnography"
+        },
+        {
+          "question": "The activity or occupation of editing or making of a dictionary.",
+          "answer": "Lexicography"
+        },
+        {
+          "question": "The art and science of writing and deciphering coded messages.",
+          "answer": "Cryptography"
+        }
+      ]
+    },
+    {
+      "name": "Extreme Adventures",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In what century was the first recorded parachute jump?",
+          "answer": "1700s"
+        },
+        {
+          "question": "What do spelunkers explore?",
+          "answer": "Caves (wild cave systems)"
+        },
+        {
+          "question": "The six-day, 251km ultramarathon Marathon des Sables takes place in what desert?",
+          "answer": "Sahara Desert (Morocco)"
+        },
+        {
+          "question": "What building did Tom Cruise climb in the 2011 film Mission: Impossible - Ghost Protocol?",
+          "answer": "Burj Khalifa"
+        },
+        {
+          "question": "Is a bidoigt a climbing hold, a hunting knife or a knot?",
+          "answer": "A climbing hold"
+        }
+      ],
+      "description": "If you want to do the quiz as an extreme activity, reveal the answer first then guess the question."
+    },
+    {
+      "name": "Formerly Known As",
+      "description": "Quickfire time: can you name these cities from their former name?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Bombay",
+          "answer": "Mumbai"
+        },
+        {
+          "question": "Saigon",
+          "answer": "Ho Chi Minh City"
+        },
+        {
+          "question": "Petrograd",
+          "answer": "St. Petersburg"
+        },
+        {
+          "question": "New Amsterdam",
+          "answer": "New York City"
+        },
+        {
+          "question": "Constantinople",
+          "answer": "Istanbul"
+        }
+      ]
+    }
+  ]
+}

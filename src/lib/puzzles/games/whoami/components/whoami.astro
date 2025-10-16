@@ -1,0 +1,12 @@
+---
+import type { ComponentProps } from "astro/types";
+import WhoamiVue from "./whoami.vue";
+
+type Props = ComponentProps<typeof WhoamiVue>;
+---
+
+<WhoamiVue {...Astro.props} client:only="vue">
+  <slot name="fallback" slot="fallback" />
+  <slot name="help" slot="help" />
+  <slot name="disclaimer" slot="disclaimer" />
+</WhoamiVue>

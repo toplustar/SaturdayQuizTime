@@ -1,0 +1,22 @@
+---
+import type { LeaderboardFriend } from "~/lib/leaderboards/usecases/get_user_leaderboard";
+// TODO: should probably not import things from statistics
+import TopCard from "~/lib/statistics/components/partials/top_card.astro";
+import RemoveFriend from "./remove_friend.vue";
+
+interface Props {
+  friends: Array<LeaderboardFriend>;
+}
+
+const { friends } = Astro.props;
+---
+
+<TopCard title="Manage friends">
+  <p class="mb-3">
+    By removing a friend, you'll no longer see their scores on your
+    leaderboards, and they will no longer see your scores.
+  </p>
+  <ul class="grid grid-cols-1 gap-1">
+    {friends.map((user) => <RemoveFriend {user} client:load />)}
+  </ul>
+</TopCard>

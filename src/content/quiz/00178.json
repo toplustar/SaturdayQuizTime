@@ -1,0 +1,141 @@
+{
+  "id": "00178",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Geography",
+      "description": "Let’s warm up with a quick trip around the world.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Mount Kosciuszko is part of what mountain range?",
+          "answer": "The Snowy Mountains"
+        },
+        {
+          "question": "From a Celtic word for river, what English river is associated with the birthplace of Shakespeare?",
+          "answer": "The Avon"
+        },
+        {
+          "question": "Viti Levu is the largest island of which country - Samoa, Fiji or New Caledonia?",
+          "answer": "Fiji"
+        },
+        {
+          "question": "Every six months, Europe's Pheasant Island alternates its nationality between France and what other country?",
+          "answer": "Spain"
+        },
+        {
+          "question": "Name the three countries in Africa whose name contains only four letters.",
+          "answer": "Chad, Mali and Togo"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "description": "No time like the past.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "One of two Prime Ministers to hold the position three times, who succeeded Edmund Barton as Australia’s second Prime Minister?",
+          "answer": "Alfred Deakin"
+        },
+        {
+          "question": "In the early 1400s, the Medici family dominated what European city?",
+          "answer": "Florence, Italy"
+        },
+        {
+          "question": "Jean-François Champollion is famous for deciphering the hieroglyphs on what ancient object?",
+          "answer": "The Rosetta Stone"
+        },
+        {
+          "question": "In 1865, Mary Surratt was the first woman executed by the US government after being found guilty of conspiring to commit what infamous crime?",
+          "answer": "The assassination of Abraham Lincoln"
+        },
+        {
+          "question": "In what order did the following events occur - GST is introduced in Australia, Bill Clinton is impeached, Nelson Mandela is elected President of South Africa",
+          "answer": "Nelson Mandela (1994), Bill Clinton (1998), GST (2000)"
+        }
+      ]
+    },
+    {
+      "name": "Know Your Scales",
+      "description": "Despite its name, this category holds very little weight.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "With a rating of 10, what mineral is the highest on the Mohs Hardness Scale?",
+          "answer": "Diamond"
+        },
+        {
+          "question": "On a map scale, 1:63360 means 1 inch = 1 what?",
+          "answer": "1 mile"
+        },
+        {
+          "question": "On a piano, what major scale is played using only white keys?",
+          "answer": "C Major (including its modes, such as D Dorian, E Phrygian, etc.)"
+        },
+        {
+          "question": "The Danjon scale is used to measure the brightness of what?",
+          "answer": "The moon (during an eclipse)"
+        },
+        {
+          "question": "Zero means exclusively heterosexual and six means exclusively homosexual on what scale named after a famous sexologist?",
+          "answer": "The Kinsey Scale"
+        }
+      ]
+    },
+    {
+      "name": "Art",
+      "description": "Let us paint a picture for you.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What famous character from a painting has her own mailbox in the Louvre, because of the volume of love letters she receives?",
+          "answer": "Mona Lisa"
+        },
+        {
+          "question": "What artist famously glued their artwork to the wall in the Tate Modern?",
+          "answer": "Banksy (Crimewatch UK Has Ruined the Countryside For All of Us)"
+        },
+        {
+          "question": "What iconic American painting’s actual title is Arrangement in Grey and Black No. 1?",
+          "answer": "Whistler’s Mother (by James McNeill Whistler)"
+        },
+        {
+          "question": "What English-born Australian artist's most famous works include Shearing the Rams, A Sunday Afternoon, and The Golden Fleece?",
+          "answer": "Tom Roberts"
+        },
+        {
+          "question": "Crime novelist Patricia Cornwell has published works insisting that British artist Walter Sickert is the man behind what?",
+          "answer": "The Jack the Ripper killings"
+        }
+      ]
+    },
+    {
+      "name": "Odd One Out",
+      "description": "Can you name the odd one out in the following lists?",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Iron Man, The Flash, Captain America, Hawkeye, Black Widow",
+          "answer": "The Flash (Avengers members - The Flash is a member of Justice League)"
+        },
+        {
+          "question": "Suns, Stars, Heat, Thunder, Hurricanes",
+          "answer": "Suns (Big Bash League teams - Suns is an AFL team)"
+        },
+        {
+          "question": "Sarah Abo, Melissa Doyle, Lisa Wilkinson, Liz Hayes, Tracy Grimshaw",
+          "answer": "Melissa Doyle (Today hosts - Melissa Doyle was a host on Sunrise)"
+        },
+        {
+          "question": "Whitechapel Road, Northumberland Avenue, Fleet Street, Marvin Gardens, Park Lane",
+          "answer": "Marvin Gardens (UK Monopoly properties - Marvin Gardens is on the US edition)"
+        },
+        {
+          "question": "ASOS, HSBC, DKNY, ALDI, IKEA",
+          "answer": "ALDI (Brand names that are acronyms or abbreviations - ALDI is a contraction of Albrecht-Diskont, which translates into English as \"Albrecht Discount”)"
+        }
+      ]
+    }
+  ]
+}

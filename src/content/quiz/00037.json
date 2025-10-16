@@ -1,0 +1,142 @@
+{
+  "id": "00037",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Religion",
+      "description": "Someone tell R.E.M. we've found it.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What medical procedure do Jehovah’s Witnesses believe the Bible prohibits them from accepting?",
+          "answer": "Blood transfusion"
+        },
+        {
+          "answer": "Kevin Bacon",
+          "question": "Who of the following is not a Scientologist? Tom Cruise, Elisabeth Moss, Kevin Bacon or John Travolta"
+        },
+        {
+          "answer": "Shabbat (Shabbos and Sabbath)",
+          "question": "In Judaism, what is the weekly day of rest that begins before sundown on Friday and ends at nightfall on Saturday?"
+        },
+        {
+          "answer": "Mecca, Saudi Arabia",
+          "question": "If you are undertaking the Hajj, where are you traveling to?"
+        },
+        {
+          "answer": "Dalai Lama",
+          "question": "Tenzin Gyatso is better known by what title?"
+        }
+      ]
+    },
+    {
+      "name": "Fashion",
+      "description": "This category is back in a big way.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What do you call women's knee-length trousers that are cut with full legs to look like a skirt?",
+          "answer": "Culottes"
+        },
+        {
+          "answer": "Levi's",
+          "question": "What clothing brand did a young Brad Pitt model for?"
+        },
+        {
+          "question": "In the 2001 film Zoolander, who makes a cameo appearance as the judge for the \"walk off\"?",
+          "answer": "David Bowie"
+        },
+        {
+          "answer": "Cravat",
+          "question": "What item of clothing is strongly associated with the character Austin Powers and food critic Matt Preston?"
+        },
+        {
+          "answer": "Raw beef / meat",
+          "question": "At the 2010 MTV Video Music Awards, Lady Gaga's dress was made out of what unconventional material?"
+        }
+      ]
+    },
+    {
+      "name": "The Cold War",
+      "description": "Chill out with these cool questions - from a not too hot competitor!",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Who, while making a speech in Berlin, said ‘Mr Gorbachev, tear down this wall’?",
+          "answer": "Ronald Reagan"
+        },
+        {
+          "question": "Which rock music group has a name similar but not identical to a Cold War spying\nincident?",
+          "answer": "U2 (U-2 incident)"
+        },
+        {
+          "question": "What food condiment provided the acronym for the arms deals between the USA and the Soviet Union?",
+          "answer": "SALT (Strategic Arms Limitation Talks)"
+        },
+        {
+          "question": "According to the title of a John le Carré novel, the spy came in from where?",
+          "answer": "The cold"
+        },
+        {
+          "question": "Place the following three Cold War events in chronological order: Launch of Sputnik, Construction of the Berlin Wall and Formation of NATO",
+          "answer": "1. Formation of NATO (1949), 2. Launch of Sputnik (1957), 3. Construction of the Berlin Wall (1961)"
+        }
+      ],
+      "guest": "Guest category from Phillip, musician and writer from Launceston, Tasmania"
+    },
+    {
+      "name": "Inanimate Objects",
+      "description": "Just hope that Ralph Fiennes doesn't think you're one.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What inanimate object had a starring role alongside Tom Hanks in the film Cast Away?",
+          "answer": "A volleyball (Wilson)"
+        },
+        {
+          "question": "What is the main object used in a game of Ultimate?",
+          "answer": "Frisbee (flying disc)"
+        },
+        {
+          "question": "In fiction, what word starting with the letter M is given to an object that is necessary to the plot and the motivation of the characters, but is insignificant, unimportant, or irrelevant in itself?",
+          "answer": "MacGuffin"
+        },
+        {
+          "question": "In medicine, what part of the body is an Otoscope used for?",
+          "answer": "Ear"
+        },
+        {
+          "question": "Name all six weapons from the original version of the board game Cluedo",
+          "answer": "Wrench (Spanner), Candlestick, Lead Pipe, Rope, Revolver & Dagger (Knife)"
+        }
+      ]
+    },
+    {
+      "name": "Odd One Out",
+      "description": "Quickfire time: Can you name the person or item that is the odd one out in the following lists?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Manhattan, The Bronx, Long Island, Brooklyn, Queens",
+          "answer": "Long Island (New York City boroughs)"
+        },
+        {
+          "question": "Goal Defence, Wing Attack, Centre, Power Forward, Goal Shooter",
+          "answer": "Power Forward (Netball Positions)"
+        },
+        {
+          "question": "French Horn, Saxophone, Flute, Oboe, Clarinet",
+          "answer": "French Horn (Woodwind instruments)"
+        },
+        {
+          "question": "Mick Jagger, Syd Barrett, Ronnie Wood, Keith Richards, Charlie Watts",
+          "answer": "Syd Barrett (The Rolling Stones members)"
+        },
+        {
+          "question": "Much Ado About Nothing, The Taming of the Shrew, Romeo and Juliet, A Midsummer Night's Dream, As You Like It",
+          "answer": "Romeo and Juliet (Shakespeare comedies)"
+        }
+      ]
+    }
+  ]
+}

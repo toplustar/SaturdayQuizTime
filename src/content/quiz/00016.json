@@ -1,0 +1,141 @@
+{
+  "id": "00016",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Space",
+      "description": "The expanse that exists beyond Earth - not the personal kind.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "How many people in history have walked on the moon - 6, 12 or 18?",
+          "answer": "12"
+        },
+        {
+          "question": "On which planet would you find Olympus Mons, the largest volcano in the solar system?",
+          "answer": "Mars"
+        },
+        {
+          "question": "Which two films since 2010 nominated for a best picture Oscar have been set primarily in space?",
+          "answer": "Gravity (2013) and The Martian (2015)"
+        },
+        {
+          "question": "What British TV series is named after the most common type of star found in the Milky Way?",
+          "answer": "Red Dwarf"
+        },
+        {
+          "question": "What are the opening lyrics to Davie Bowie's song Space Oddity?",
+          "answer": "Ground Control to Major Tom"
+        }
+      ]
+    },
+    {
+      "name": "Fairy Tales",
+      "description": "2020 is actually a fairy tale written by the Brothers Grimm.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What does the first pig from The Three Little Pigs build his house out of?",
+          "answer": "Straw"
+        },
+        {
+          "question": "Which two actors portrayed brothers Jacob and Wilhelm Grimm in the 2005 film The Brothers Grimm?",
+          "answer": "Heath Ledger and Matt Damon"
+        },
+        {
+          "question": "Which of the following is not a name of one of the seven dwarves in the Disney version of Snow White - Dopey, Sneezy, Dippy or Happy?",
+          "answer": "Dippy"
+        },
+        {
+          "question": "Who wrote The Little Mermaid?",
+          "answer": "Hans Christian Andersen"
+        },
+        {
+          "question": "The oldest published version of Beauty and the Beast was written in what century?",
+          "answer": "1700s (1740 by French author Gabrielle-Suzanne Barbot de Villeneuve)"
+        }
+      ]
+    },
+    {
+      "name": "Who said it?",
+      "description": "Can you name the person based on one of their famous quotes?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "'My greatest pain in life is that I will never be able to see myself perform live'",
+          "answer": "Kanye West"
+        },
+        {
+          "question": "'I will not be lectured about sexism & misogyny by this man. I will not.'",
+          "answer": "Julia Gillard"
+        },
+        {
+          "question": "'Miley, what's good?'",
+          "answer": "Nicki Minaj"
+        },
+        {
+          "question": "'There can be a hundred people in the room, and 99 don't believe in you, but one does'",
+          "answer": "Lady Gaga"
+        },
+        {
+          "question": "'I could have stayed home and baked cookies'",
+          "answer": "Hillary Clinton"
+        }
+      ]
+    },
+    {
+      "name": "What's in a name?",
+      "description": "It ain't what they call you, it's what you answer to.",
+      "questions": [
+        {
+          "question": "Which Australian town’s name translates to ‘the place of many crows’ from the local Wiradjuri Aboriginal language?",
+          "answer": "Wagga Wagga"
+        },
+        {
+          "question": "Cooper is an occupational surname that denotes one who makes what items?",
+          "answer": "Barrels (and wooden casks, vats, buckets, tubs, troughs and other similar containers from timber)"
+        },
+        {
+          "question": "Which rock band got their name from the back of their sister’s sewing machine?",
+          "answer": "AC/DC"
+        },
+        {
+          "question": "What are the only two US states that contain the letter B?",
+          "answer": "Alabama and Nebraska"
+        },
+        {
+          "question": "In 2012, Snoop Dogg introduced what new stage name after being rechristened by a Rastafarian priest in Jamaica?",
+          "answer": "Snoop Lion"
+        }
+      ],
+      "color": "olive"
+    },
+    {
+      "name": "Film by Cast",
+      "description": "Quickfire time. Can you name the film based on the cast?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Amber Tamblyn, Blake Lively, America Ferrera, Alexis Bledel",
+          "answer": "The Sisterhood of the Traveling Pants (2005)"
+        },
+        {
+          "question": "Daniel Craig, Ana de Armas, Chris Evans, Jamie Lee Curtis",
+          "answer": "Knives Out (2019)"
+        },
+        {
+          "question": "Emilio Estevez, Anthony Michael Hall, Judd Nelson, Molly Ringwald",
+          "answer": "The Breakfast Club (1985)"
+        },
+        {
+          "question": "Gene Kelly, Debbie Reynolds, Donald O'Connor, Jean Hagen",
+          "answer": "Singin' In The Rain (1952)"
+        },
+        {
+          "question": "Frances McDormand, William H. Macy, Steve Buscemi, Peter Stormare",
+          "answer": "Fargo (1996)"
+        }
+      ]
+    }
+  ]
+}

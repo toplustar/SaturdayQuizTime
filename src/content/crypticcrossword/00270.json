@@ -1,0 +1,730 @@
+{
+  "showenumerations": true,
+  "puzzle": [
+    [1, ":", 2, ":", 3, ":", 4, "#", 5, ":", 6, ":", 7],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [8, ":", ":", ":", ":", "#", 9, ":", ":", ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [10, ":", ":", ":", ":", ":", ":", ":", ":", ":", ":", ":", ":"],
+    ["#", "#", ":", "#", ":", "#", ":", "#", "#", "#", "#", "#", ":"],
+    [11, ":", ":", ":", ":", ":", "#", 12, 13, ":", 14, ":", ":"],
+    [":", "#", "#", "#", "#", "#", 15, "#", ":", "#", ":", "#", "#"],
+    [16, ":", 17, ":", 18, ":", ":", ":", ":", ":", ":", ":", 19],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [20, ":", ":", ":", ":", ":", ":", "#", 21, ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":", "#", ":"],
+    [22, ":", ":", ":", ":", "#", 23, ":", ":", ":", ":", ":", ":"]
+  ],
+  "copyright": "2025 Saturday Quiz Time",
+  "intro": "",
+  "version": "http://ipuz.org/v2",
+  "origin": "Crossword Compiler 9.11",
+  "title": "",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "7",
+        "number": 1,
+        "clue": "Mother's fight with dog"
+      },
+      {
+        "enumeration": "5",
+        "number": 5,
+        "clue": "Tail of small seabird"
+      },
+      {
+        "enumeration": "5",
+        "number": 8,
+        "clue": "Cole Porter retrospective's revealing theme"
+      },
+      {
+        "enumeration": "7",
+        "number": 9,
+        "clue": "Mailer's novel telling it like it is"
+      },
+      {
+        "enumeration": "13",
+        "number": 10,
+        "clue": "Prominent doctor died using this"
+      },
+      {
+        "enumeration": "6",
+        "number": 11,
+        "clue": "Pacers, Bucks and Suns might be split by this?"
+      },
+      {
+        "enumeration": "6",
+        "number": 12,
+        "clue": "Mysterious NGO arranged recording device"
+      },
+      {
+        "enumeration": "5,8",
+        "number": 16,
+        "clue": "Crude oil route among Chinese lands in the past"
+      },
+      {
+        "enumeration": "7",
+        "number": 20,
+        "clue": "Elon initially delayed adoption of electric vehicle for boost"
+      },
+      {
+        "enumeration": "5",
+        "number": 21,
+        "clue": "Billionaire talk show host rejects Marx"
+      },
+      {
+        "enumeration": "5",
+        "number": 22,
+        "clue": "Rugby team turns support into regular podium finishes"
+      },
+      {
+        "enumeration": "7",
+        "number": 23,
+        "clue": "Stood down after leader gave online endorsement"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "5",
+        "number": 1,
+        "clue": "Greek character's online talk silenced?"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Finance reboot of <i>The Sopranos</i> without lead actor"
+      },
+      {
+        "enumeration": "7",
+        "number": 3,
+        "clue": "Dodgy site hosting EMI catalogue"
+      },
+      {
+        "enumeration": "6",
+        "number": 4,
+        "clue": "Attorney-General splits cost with UK politician"
+      },
+      {
+        "enumeration": "5",
+        "number": 5,
+        "clue": "Bathed one religious teacher"
+      },
+      {
+        "enumeration": "5",
+        "number": 6,
+        "clue": "Piaf essentially popularised it historically"
+      },
+      {
+        "enumeration": "7",
+        "number": 7,
+        "clue": "Wandering icon rambles around wild"
+      },
+      {
+        "enumeration": "7",
+        "number": 11,
+        "clue": "Announce OnlyFans in media"
+      },
+      {
+        "enumeration": "7",
+        "number": 13,
+        "clue": "Top off vigneron's mixed drink"
+      },
+      {
+        "enumeration": "7",
+        "number": 14,
+        "clue": "Dudes transfixed by new driver in car for F1 team"
+      },
+      {
+        "enumeration": "6",
+        "number": 15,
+        "clue": "Heartbroken by that man? Stick together"
+      },
+      {
+        "enumeration": "3,2",
+        "number": 17,
+        "clue": "Fitness routine requires extra body part, according to Spooner"
+      },
+      {
+        "enumeration": "5",
+        "number": 18,
+        "clue": "Actual centre of Roman Empire"
+      },
+      {
+        "enumeration": "5",
+        "number": 19,
+        "clue": "Tops of aloe plant concealed bug"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 13,
+    "height": 13
+  },
+  "author": "Chris Black",
+  "solution": [
+    [
+      {
+        "value": "M",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 2
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": 3
+      },
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      {
+        "value": "F",
+        "cell": 4
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 5
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": 6
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": 7
+      }
+    ],
+    [
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "W",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "T",
+        "cell": 8
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": 9
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "D",
+        "cell": 10
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ],
+    [
+      "#",
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "P",
+        "cell": 11
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "G",
+        "cell": 12
+      },
+      {
+        "value": "N",
+        "cell": 13
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": 14
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "C",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      {
+        "value": "C",
+        "cell": 15
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "C",
+        "cell": ":"
+      },
+      "#",
+      "#"
+    ],
+    [
+      {
+        "value": "O",
+        "cell": 16
+      },
+      {
+        "value": "U",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 17
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": 18
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": 19
+      }
+    ],
+    [
+      {
+        "value": "F",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "H",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": 20
+      },
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "V",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": 21
+      },
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "H",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "B",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "I",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "S",
+        "cell": 22
+      },
+      {
+        "value": "T",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      {
+        "value": "M",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": 23
+      },
+      {
+        "value": "S",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00270"
+}

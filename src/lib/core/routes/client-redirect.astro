@@ -1,0 +1,7 @@
+---
+const redirect_url = Astro.url.searchParams.get("redirect_url") ?? "/";
+---
+
+<script is:inline define:vars={{ redirect_url }}>
+  window.location.assign(redirect_url);
+</script>

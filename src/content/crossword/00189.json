@@ -1,0 +1,53 @@
+{
+  "id": "00189",
+  "copyright": "2023",
+  "solution": [
+    ["#", "#", "#", "F", "U", "R", "Y"],
+    ["#", "#", "R", "U", "P", "E", "E"],
+    ["#", "D", "U", "N", "D", "E", "E"],
+    ["F", "E", "B", "F", "A", "S", "T"],
+    ["A", "E", "R", "A", "T", "E", "#"],
+    ["T", "R", "I", "C", "E", "#", "#"],
+    ["S", "E", "C", "T", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4],
+    ["#", "#", 5, 0, 0, 0, 0],
+    ["#", 6, 0, 0, 0, 0, 0],
+    [7, 0, 0, 0, 0, 0, 0],
+    [8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, 0, 0, "#", "#"],
+    [10, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Straight Edge",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Something you might have to tell about yourself (3,4)"],
+      [2, "Latest news"],
+      [3, "*Morning Wars* star Witherspoon"],
+      [4, "Hurl, in Gen Z slang"],
+      [5, "Performance-based assessment tool"],
+      [6, "Big name in tractors"],
+      [7, "Rock and roll pianist Domino"]
+    ],
+    "Across": [
+      [1, "Rage"],
+      [5, "Currency of India"],
+      [6, "Mick ___, role for Paul Hogan"],
+      [7, "Annual alcohol-free event (3,4)"],
+      [8, "Pump, as a SodaStream"],
+      [9, "Jiffy"],
+      [10, "Breakaway religious group"]
+    ]
+  }
+}

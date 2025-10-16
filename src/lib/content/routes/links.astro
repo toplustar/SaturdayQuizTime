@@ -1,0 +1,109 @@
+---
+import BaseLayout from "~/lib/core/layouts/base.astro";
+import Logo from "~icons/sqt/logo";
+import { load_editions } from "~/lib/core/content";
+import { link } from "astro-typed-links/link";
+import { SELECT_DATA } from "~/lib/select/data";
+
+const editions = await load_editions();
+const published_editions = editions.filter(
+  (entry) => new Date() >= new Date(entry.date)
+);
+const latest_edition = published_editions[0];
+const current_year = new Date().getFullYear();
+
+const select_editions = await Promise.all(
+  editions
+    .filter(({ date, select }) => date < new Date() && select)
+    .map(async (edition) => {
+      return {
+        edition,
+        select: await edition.select!(),
+      };
+    })
+);
+
+const latest_select = select_editions[0].select;
+
+const title = "Saturday Quiz Time";
+
+const links = [
+  {
+    href: link("/"),
+    title: "Sign up",
+  },
+  {
+    href: link("/editions/[id]/", { params: { id: latest_edition.id } }),
+    title: `Edition #${latest_edition.id}`,
+  },
+  {
+    href: "/blog/beginners-guide-to-solving-the-saturday-quiz-time-crossword/",
+    title: "Beginner's guide to solving Crosswords",
+  },
+  {
+    href: link("/selects/[handle]-quiz/", {
+      params: { handle: latest_select.id },
+    }),
+    title: `${SELECT_DATA.title}: ${latest_select.title}`,
+  },
+  {
+    href: link("/shop/"),
+    title: "Shop merch",
+  },
+  {
+    href: link("/quizzes/"),
+    title: "Quizzes",
+  },
+  {
+    href: link("/puzzles/"),
+    title: "Puzzles",
+  },
+  {
+    href: link("/gift/"),
+    title: "Gift the Quiz",
+  },
+  {
+    href: link("/premium/"),
+    title: "Get Premium",
+  },
+];
+---
+
+<BaseLayout {title}>
+  <main
+    class="flex flex-1 flex-col items-center justify-start bg-background px-6 py-12 sm:py-32 lg:justify-center lg:px-8"
+  >
+    <div class="text-center font-subheading">
+      <a href={link("/")}><Logo height="auto" class="mx-auto w-32" /></a>
+      <p class="mt-2">@satquiztime</p>
+      <p class="mt-5 font-normal">Quiz & Puzzles. Every Saturday.</p>
+    </div>
+    <!-- Looping through links -->
+    <ul class="mt-8 w-full space-y-2.5 lg:max-w-sm">
+      {
+        links.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class="block w-full rounded-full bg-theme-yellow py-4 text-center text-utility-black dark:bg-theme-purple"
+            >
+              <h2 class="font-subheading text-base uppercase">{link.title}</h2>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <div
+      class="items-top mt-10 flex justify-between text-center text-sm lg:mt-16 lg:w-full lg:max-w-sm"
+    >
+      <div class="w-full text-center">
+        <p>&copy; {current_year} Saturday Quiz Time</p>
+        <p class="mt-2">
+          <a href={link("/[page]/", { params: { page: "privacy-policy" } })}>
+            <span class="border-b border-transparent">Privacy Policy</span>
+          </a>
+        </p>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

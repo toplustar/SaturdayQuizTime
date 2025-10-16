@@ -1,0 +1,46 @@
+{
+  "id": "00253",
+  "start_sequence": [
+    8, 22, 24, 18, 15, 1, 20, 11, 5, 2, 23, 16, 21, 17, 13, 7, 25, 12, 14, 9,
+    19, 3, 10, 4, 6
+  ],
+  "theme": "Common _____",
+  "entries": [
+    "sense",
+    "denominator",
+    "ground",
+    "knowledge",
+    "cold",
+    "noun",
+    "room",
+    "courtesy",
+    "good"
+  ],
+  "tiles": [
+    "se",
+    "nse",
+    "de",
+    "nom",
+    "in",
+    "at",
+    "or",
+    "ou",
+    "nd",
+    "gr",
+    "kn",
+    "owl",
+    "ed",
+    "ge",
+    "co",
+    "ld",
+    "no",
+    "un",
+    "ro",
+    "om",
+    "cou",
+    "rt",
+    "esy",
+    "go",
+    "od"
+  ]
+}

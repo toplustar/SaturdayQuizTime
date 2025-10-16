@@ -1,0 +1,141 @@
+{
+  "id": "00177",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Greats",
+      "description": "No good things here.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "According to myth, what “Great” thing is the only human-made structure that can be seen from space with the naked eye?",
+          "answer": "The Great Wall of China"
+        },
+        {
+          "question": "The Great Migration refers to the annual migration of what animal through the Serengeti?",
+          "answer": "(Blue) wildebeest"
+        },
+        {
+          "question": "The city of Chicago is located on the shore of which of the Great Lakes?",
+          "answer": "Lake Michigan"
+        },
+        {
+          "question": "What marginal sea of the Pacific Ocean is the Great Barrier Reef located in?",
+          "answer": "Coral Sea"
+        },
+        {
+          "question": "Who is known as The Great Deceiver in the Abrahamic religions?",
+          "answer": "Satan / the Devil"
+        }
+      ]
+    },
+    {
+      "name": "Literature",
+      "description": "Extra, extra, read all about it.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which letter of the alphabet is the titular letter in Nathaniel Hawthorne’s The Scarlet Letter?",
+          "answer": "A"
+        },
+        {
+          "question": "Who wrote the thriller and mystery novels Sharp Objects, Dark Places, and Gone Girl?",
+          "answer": "Gillian Flynn"
+        },
+        {
+          "question": "What Emily Brontë novel is the inspiration for a Kate Bush song?",
+          "answer": "Wuthering Heights"
+        },
+        {
+          "question": "What is the pig's name in EB White’s Charlotte’s Web?",
+          "answer": "Wilbur"
+        },
+        {
+          "question": "Which language was Don Quixote written in - Italian, Latin or Spanish?",
+          "answer": "Spanish"
+        }
+      ]
+    },
+    {
+      "name": "Numbers & Symbols",
+      "description": "Balancing the scales after wordplay last week.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "On a standard keyboard, the & symbol is on the same key as what number?",
+          "answer": "7"
+        },
+        {
+          "question": "In what decade were four-digit postcodes introduced to the Australian postal system?",
+          "answer": "1960s (1967)"
+        },
+        {
+          "question": "An ISBN is a ten- or thirteen-digit commercial identifier used for what medium?",
+          "answer": "Books (International Standard Book Number)"
+        },
+        {
+          "question": "What is the only Australian state or territory that allows emoji symbols on custom number plates?",
+          "answer": "Queensland"
+        },
+        {
+          "question": "The yin-yang symbol represents what religion?",
+          "answer": "Taoism/Daoism"
+        }
+      ]
+    },
+    {
+      "name": "The Sixties",
+      "description": "It was a swinging time.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "During the Cuban Missile Crisis, Soviet Premier Nikita Khrushchev offered to remove the missiles in Cuba if the USA removed all their missiles in Italy and what other country?",
+          "answer": "Turkey"
+        },
+        {
+          "question": "What substance is the “lava” inside a lava lamp?",
+          "answer": "Wax"
+        },
+        {
+          "question": "In 1961, Australia became the second country in the world to approve what medication?",
+          "answer": "Combined oral contraceptive pill (the pill)"
+        },
+        {
+          "question": "Name at least two of the three cities that hosted the Summer Olympics during the 1960s.",
+          "answer": "Rome (1960), Tokyo (1964) and Mexico City (1968)"
+        },
+        {
+          "question": "Stevie Wright was the lead singer of what 1960s Australian band?",
+          "answer": "The Easybeats"
+        }
+      ]
+    },
+    {
+      "name": "Demonyms in Song Titles",
+      "description": "Can you name the missing demonym from the following song titles?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Walk Like An ______\n\nThe Bangles",
+          "answer": "Egyptian "
+        },
+        {
+          "question": "When ______ Eyes Are Smiling\n\nBing Crosby",
+          "answer": "Irish"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_ Wood (This Bird Has Flown)\n\nThe Beatles",
+          "answer": "Norwegian"
+        },
+        {
+          "question": "\\_\\_\\_\\_\\_\\_ Kissin’ In The USA\n\nDebbie Harry",
+          "answer": "French"
+        },
+        {
+          "question": "Scenes from an \\_\\_\\_\\_\\_\\_ Restaurant\n\nBilly Joel",
+          "answer": "Italian"
+        }
+      ]
+    }
+  ]
+}

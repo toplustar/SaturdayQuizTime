@@ -1,0 +1,36 @@
+{
+  "id": "00237",
+  "start_sequence": "a-ab-bc-c-d-da-b-d-b-a-cd-c",
+  "movies": [
+    {
+      "title": "Almost Famous",
+      "year": 2000
+    },
+    {
+      "title": "Glass Onion: A Knives Out Mystery",
+      "year": 2022
+    },
+    {
+      "title": "Skyfall",
+      "year": 2012
+    },
+    {
+      "title": "Twister",
+      "year": 1996
+    }
+  ],
+  "tiles": [
+    "Philip Seymour Hoffman",
+    "Music Journalism",
+    "Frances McDormand",
+    "Kate Hudson",
+    "Tech Billionaire",
+    "Janelle Monáe",
+    "Daniel Craig",
+    "Judi Dench",
+    "Scottish Highlands",
+    "One Word Title",
+    "Natural Disaster",
+    "Helen Hunt"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00050",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Power",
+      "description": "The power at Sat Quiz HQ has has been out this week, so we're making up for it here.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What is the Standard International unit of electrical resistance?",
+          "answer": "Ohm (Ω)"
+        },
+        {
+          "question": "Name the three actresses who portrayed the female lead in each film of the Austin Powers trilogy",
+          "answer": "Elizabeth Hurley, Heather Graham and Beyoncé Knowles-Carter"
+        },
+        {
+          "answer": "Mjölnir",
+          "question": "What is the name of Thor's hammer?"
+        },
+        {
+          "question": "Powerlifting competitors attempt to achieve maximal weight on a deadlift, squat and what other lift?",
+          "answer": "Bench press"
+        },
+        {
+          "question": "What were the five colours of the original Mighty Morphin Power Rangers?",
+          "answer": "Black, yellow, red, pink and blue"
+        }
+      ]
+    },
+    {
+      "name": "Rock Music",
+      "color": "pink",
+      "description": "This category goes up to 11.",
+      "questions": [
+        {
+          "question": "True or false: all members of ZZ Top have beards",
+          "answer": "False"
+        },
+        {
+          "question": "Jim Morrison, Janis Joplin and Jimi Hendrix are all members of what club?",
+          "answer": "27 Club"
+        },
+        {
+          "question": "Patti Smith's 1978 hit song \"Because the night\" was co-written with which musician?",
+          "answer": "Bruce Springsteen"
+        },
+        {
+          "question": "In the chorus of the Midnight Oil song Beds Are Burning what line comes after \"How can we dance\"?",
+          "answer": "When our earth is turning"
+        },
+        {
+          "question": "Slash, Angus Young and Jimmy Page are known for playing guitars by which manufacturer?",
+          "answer": "Gibson"
+        }
+      ]
+    },
+    {
+      "name": "Biffs, Bumps & Brawlers",
+      "description": "Yes we're now using Aussie rules VHS titles for category inspiration.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Biff Tannen is the main antagonist from what film series?",
+          "answer": "Back to the Future"
+        },
+        {
+          "question": "What is the shape of the cage used in UFC fights?",
+          "answer": "Octagon"
+        },
+        {
+          "question": "A bump using which body part has been recommended as an alternative to a handshake during the Covid-19 pandemic?",
+          "answer": "Elbow bump"
+        },
+        {
+          "question": "What series of fighting video games published by Nintendo includes instalments called Melee, Brawl and Ultimate?",
+          "answer": "Super Smash Bros."
+        },
+        {
+          "question": "The 1999 film Fight Club was based on the 1996 novel of the same name by which author?",
+          "answer": "Chuck Palahniuk"
+        }
+      ]
+    },
+    {
+      "name": "Art",
+      "color": "purple",
+      "description": "Modern trivia = I was thinking that + but did you say it?",
+      "questions": [
+        {
+          "question": "The most expensive painting ever sold at auction was by which artist - Pablo Picasso, Leonardo Da Vinci or Gustav Klimt?",
+          "answer": "Leonardo Da Vinci ($450.3million USD)"
+        },
+        {
+          "question": "What art movement incorporates imagery from popular and mass culture, such as advertising, comic books and mundane mass-produced objects?",
+          "answer": "Pop Art"
+        },
+        {
+          "question": "What Australian comedic actress was the guest on the first episode of Anh's Brush With Fame in 2016?",
+          "answer": "Magda Szubanski"
+        },
+        {
+          "question": "Vermilion is a shade of what colour?",
+          "answer": "Red"
+        },
+        {
+          "question": "What museum does Ferris visit on his day off in the 1986 film Ferris Bueller's Day Off?",
+          "answer": "Art Institute of Chicago"
+        }
+      ]
+    },
+    {
+      "name": "State of Origin",
+      "description": "Quickfire time: can you name the state these Australians were born in?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Cate Blanchett",
+          "answer": "Victoria"
+        },
+        {
+          "question": "Adam Goodes",
+          "answer": "South Australia"
+        },
+        {
+          "question": "Ash Barty",
+          "answer": "Queensland"
+        },
+        {
+          "question": "Tim Winton",
+          "answer": "Western Australia"
+        },
+        {
+          "question": "Iggy Azalea",
+          "answer": "New South Wales"
+        }
+      ]
+    }
+  ]
+}

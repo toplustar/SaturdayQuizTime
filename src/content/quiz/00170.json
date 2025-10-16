@@ -1,0 +1,141 @@
+{
+  "id": "00170",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Capitals",
+      "description": "Cities, not letters.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What South American capital city is closest to the equator?",
+          "answer": "Quito, Ecuador"
+        },
+        {
+          "question": "How many European capital cities does the Danube River flow through? ",
+          "answer": "4 (Vienna, Austria / Bratislava, Slovakia / Budapest, Hungary / Belgrade, Serbia)"
+        },
+        {
+          "question": "Nusantara will be inaugurated as the new capital city of what Asian country in 2024?",
+          "answer": "Indonesia"
+        },
+        {
+          "question": "The abbreviation CDMX is commonly used to refer to what capital city?",
+          "answer": "Mexico City (Ciudad de México)"
+        },
+        {
+          "question": "Which one of the following African capital cities is the furthest east - Cairo, Nairobi or Accra?",
+          "answer": "Nairobi (Kenya)"
+        }
+      ]
+    },
+    {
+      "name": "Dogs",
+      "description": "How much do you know about human’s best friend?",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "True or false: a greyhound can run faster than Usain Bolt’s top speed.",
+          "answer": "True (greyhounds can run up to about 75kph)"
+        },
+        {
+          "question": "What breed of dog is the Monopoly dog playing piece modelled on?",
+          "answer": "Scottish Terrier"
+        },
+        {
+          "question": "What is the name of the three-headed dog responsible for guarding the gates of the underworld in Greek mythology?",
+          "answer": "Cerberus"
+        },
+        {
+          "question": "Who were Monty, Willow and Holly, who appeared in the 2012 Olympics opening ceremony?",
+          "answer": "The Queen’s Corgis"
+        },
+        {
+          "question": "The Dog on the Tuckerbox monument at Snake Gully is approximately eight kilometres from what Australian town?",
+          "answer": "Gundagai"
+        }
+      ]
+    },
+    {
+      "name": "Celebrity Arrests",
+      "description": "Lock ‘em up!",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "What Australian sports star was arrested in 2015 following a noise complaint about a raging party at his Miami penthouse suite?",
+          "answer": "Bernard Tomic"
+        },
+        {
+          "question": "What actor was arrested in 1996 for driving naked under the influence with a gun in the car?",
+          "answer": "Robert Downey Jnr"
+        },
+        {
+          "question": "Lily Allen and One Direction's Louis Tomlinson have both been arrested for what?",
+          "answer": "Assaulting paparazzi"
+        },
+        {
+          "question": "Who was nicknamed M. Diddy after spending five months in prison in 2004?",
+          "answer": "Martha Stewart"
+        },
+        {
+          "question": "In 1982, what Australian writer was arrested while on the blockade attempting to stop the construction of the Franklin Dam?",
+          "answer": "John Marsden"
+        }
+      ]
+    },
+    {
+      "name": "Lyrics",
+      "description": "Do you pay attention to the words?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "According to a 1999 hit TLC song, what kind of person is “hangin’ out the passenger side of his best friend’s ride”?",
+          "answer": "A scrub"
+        },
+        {
+          "question": "Which of these names is not mentioned in Lou Bega’s Mambo No. 5 - Monica, Bella, Tina or Jessica?",
+          "answer": "Bella"
+        },
+        {
+          "question": "What is the narrator’s name in Paul Kelly’s song How to Make Gravy?",
+          "answer": "Joe"
+        },
+        {
+          "question": "In the song Baby Got Back, what is Sir Mix-a-Lot’s phone number?",
+          "answer": "1-900-MIXALOT"
+        },
+        {
+          "question": "How many examples of ways to leave your lover are provided in Paul Simon’s song 50 Ways to Leave Your Lover?",
+          "answer": "5 (slip out the back Jack; make a new plan Stan; you don’t need to be coy Roy, just set yourself free; hop on the bus Gus; and drop off the key Lee)"
+        }
+      ]
+    },
+    {
+      "name": "The Periodic Table",
+      "description": "Can you name the chemical element when given its symbol?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "He",
+          "answer": "Helium"
+        },
+        {
+          "question": "Mg",
+          "answer": "Magnesium"
+        },
+        {
+          "question": "As",
+          "answer": "Arsenic"
+        },
+        {
+          "question": "Fe",
+          "answer": "Iron"
+        },
+        {
+          "question": "Cl",
+          "answer": "Chlorine"
+        }
+      ]
+    }
+  ]
+}

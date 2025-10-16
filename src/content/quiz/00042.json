@@ -1,0 +1,141 @@
+{
+  "id": "00042",
+  "color": "yellow",
+  "categories": [
+    {
+      "questions": [
+        {
+          "question": "“Not happy, Jan!” was a line in an Australian television advertisement for what company?",
+          "answer": "Yellow Pages"
+        },
+        {
+          "question": "The average billboard size in Australia is how many metres wide - 4, 6 or 8?",
+          "answer": "6 metres"
+        },
+        {
+          "question": "Which New York City street’s name has been synonymous with the American advertising industry since the 1920s?",
+          "answer": "Madison Avenue"
+        },
+        {
+          "question": "Which company has the brand slogan “Because I’m worth it”?",
+          "answer": "L’Oreal"
+        },
+        {
+          "answer": "A can of Pepsi",
+          "question": "In a controversial advertisement released in 2018, Kendall Jenner hands over what object to riot police?"
+        }
+      ],
+      "name": "Advertising",
+      "description": "This is probably the best quiz in the world.",
+      "color": "red"
+    },
+    {
+      "name": "Numbers",
+      "questions": [
+        {
+          "question": "According to The Hitchhiker's Guide to the Galaxy what is the answer to the Ultimate Question of Life, the Universe, and Everything?",
+          "answer": "42"
+        },
+        {
+          "question": "At what age does one become eligible to become US President?",
+          "answer": "35"
+        },
+        {
+          "question": "How many members are there in the K-pop group BTS?",
+          "answer": "7"
+        },
+        {
+          "question": "To the nearest whole number, how many miles are in a marathon?",
+          "answer": "26 (26.2 miles)"
+        },
+        {
+          "question": "If you land on a broken or dead link on the internet you will typically find an error page with which number error message?",
+          "answer": "404"
+        }
+      ],
+      "description": "This quiz is now just a numbers game.",
+      "color": "olive"
+    },
+    {
+      "name": "Africa",
+      "questions": [
+        {
+          "question": "The 2006 film The Last King of Scotland is set in what country?",
+          "answer": "Uganda"
+        },
+        {
+          "question": "Which of the following is not an African capital city - Lusaka, Maputo or Muscat?",
+          "answer": "Muscat (capital of Oman)"
+        },
+        {
+          "question": "The term Nollywood is sometimes used to describe the filmmaking industry of what country?",
+          "answer": "Nigeria"
+        },
+        {
+          "question": "What native African animal is the mascot of the South African national rugby union team?",
+          "answer": "Springbok"
+        },
+        {
+          "question": "The name \"Sahara\" is derived from the word for \"desert\" in which language?",
+          "answer": "Arabic"
+        }
+      ],
+      "description": "Not just a Toto song.",
+      "color": "orange"
+    },
+    {
+      "name": "Engineering",
+      "questions": [
+        {
+          "question": "Which major discipline of engineering relates to the design, construction and maintenance of physical and natural built environments?",
+          "answer": "Civil"
+        },
+        {
+          "question": "In electricity, what unit is current measured in?",
+          "answer": "Amperes (Amps)"
+        },
+        {
+          "question": "Which modern engineering feat is located in the United States on the border of Nevada and Arizona?",
+          "answer": "Hoover Dam"
+        },
+        {
+          "question": "The Channel Tunnel which connects the UK with France is made up of how many tunnels - 1, 2 or 3?",
+          "answer": "3 (2 for trains and 1 as a service tunnel)"
+        },
+        {
+          "question": "In engineering software what does CAD stand for?",
+          "answer": "Computer-Aided Design"
+        }
+      ],
+      "description": "If you build it they will come - as long as it's structurally sound.",
+      "color": "purple"
+    },
+    {
+      "name": "Animal Idioms",
+      "description": "Quickfire time: can you name the idioms that contain animals based on the following literal definitions?",
+      "questions": [
+        {
+          "question": "A major problem or controversial issue which is obviously present but is avoided as a subject for discussion.",
+          "answer": "The elephant in the room"
+        },
+        {
+          "question": "To obtain information direct from the original source.",
+          "answer": "Straight from the horse's mouth"
+        },
+        {
+          "question": "To allow a secret to be known, usually without intending to.",
+          "answer": "Let the cat out of the bag"
+        },
+        {
+          "question": "A person away from their usual environment or activities.",
+          "answer": "A fish out of water"
+        },
+        {
+          "question": "Something seemingly minor or trivial, that when added to a situation full of accumulating difficulties, causes an extreme reaction or failure.",
+          "answer": "The straw that broke the camel's back"
+        }
+      ],
+      "color": "green"
+    }
+  ]
+}

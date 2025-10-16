@@ -1,0 +1,50 @@
+---
+import { link } from "astro-typed-links/link";
+import { getCollection } from "astro:content";
+import Layout from "~/lib/core/layouts/basic.astro";
+
+const posts = (await getCollection("careers"))
+  .slice()
+  .sort((a, b) => a.data.order - b.data.order);
+---
+
+<Layout title="Careers">
+  <main>
+    <div class="mx-auto mt-12 max-w-xl px-4">
+      <div>
+        <h1
+          class="mt-0 text-balance text-center font-heading text-4xl lg:text-7xl"
+        >
+          Careers
+        </h1>
+        <h2 class="mt-4 text-center lg:mt-8">
+          Be a part of one of Australia's favourite weekend pastimes.
+        </h2>
+      </div>
+      <ul class="mt-5 lg:mt-10">
+        {
+          posts.map(({ id, data: { title, type, excerpt } }) => (
+            <li class="group relative flex flex-col items-center py-10 first:border-t-0">
+              <span class="rounded-full bg-theme-yellow px-2 py-1 font-subheading text-sm uppercase text-accent-contrast">
+                {type}
+              </span>
+              <h2 class="mt-2.5 text-balance text-center font-heading text-2xl lg:text-2xl">
+                {title}
+              </h2>
+              <div class="mt-2.5 text-center font-body lg:text-base">
+                {excerpt}
+              </div>
+              <a
+                href={link("/careers/[career]/", { params: { career: id } })}
+                class="button button-primary static mt-5"
+              >
+                See details and apply
+                <span class="absolute inset-0" />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </main>
+</Layout>

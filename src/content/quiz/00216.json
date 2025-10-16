@@ -1,0 +1,141 @@
+{
+  "id": "00216",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "The Good Cold Days",
+      "color": "beige",
+      "description": "Pop a beanie on to keep your brain warm.",
+      "questions": [
+        {
+          "question": "Which 1978 Cold Chisel hit is named in honour of a battle during the Vietnam War?",
+          "answer": "Khe Sanh"
+        },
+        {
+          "question": "“Stone Cold” was the ring name of which former professional wrestler?",
+          "answer": "Steve Austin"
+        },
+        {
+          "question": "What is the freezing point of water in Fahrenheit?",
+          "answer": "32 degrees"
+        },
+        {
+          "question": "One of Australia’s most infamous cold cases, an unidentified man was found dead in 1948 on what Adelaide beach?",
+          "answer": "Somerton"
+        },
+        {
+          "question": "Streets’ “Aussie Classics” mixed pack includes the Golden Gaytime, Rainbow Paddle Pop and which other ice cream?",
+          "answer": "Bubble O’Bill"
+        }
+      ]
+    },
+    {
+      "name": "Rockstars",
+      "color": "pink",
+      "description": "Yesterday’s YouTubers.",
+      "questions": [
+        {
+          "question": "Often considered the first rock musician to be arrested on stage during a live performance, who  was apprehended by police in New Haven, Connecticut in 1967?",
+          "answer": "Jim Morrison"
+        },
+        {
+          "question": "Queen singer Freddie Mercury was born in which island archipelago that is now part of Tanzania?",
+          "answer": "Zanzibar"
+        },
+        {
+          "question": "Which actress with an alliterative name dances with Bruce Springsteen in the music video for “Dancing in the Dark”?",
+          "answer": "Courtney Cox"
+        },
+        {
+          "question": "South Korean-born American Karen O is the lead singer and songwriter of which indie rock band formed in New York City in 2000?",
+          "answer": "The Yeah Yeah Yeahs"
+        },
+        {
+          "question": "In 2013, who was Dave Grohl referring to when he said “It's nice to hear drummers like [them] – one of my favourite drummers of all time. Like, nobody plays the drums like that.”?",
+          "answer": "Meg White (formerly of The White Stripes)"
+        }
+      ]
+    },
+    {
+      "name": "Elemental Equations",
+      "color": "orange",
+      "description": "What word is created by combining these chemical element symbols?\n\ne.g. Hydrogen + Iodine = A greeting\nAnswer: Hi",
+      "questions": [
+        {
+          "question": "Copper + Rhenium =\nA remedy",
+          "answer": "Cure (Cu+Re)"
+        },
+        {
+          "question": "Cobalt + Neon =\nA three-dimensional shape",
+          "answer": "Cone (Co+Ne)"
+        },
+        {
+          "question": "Sodium + Boron =\nTo take something suddenly",
+          "answer": "Nab (Na+B)"
+        },
+        {
+          "question": "Gold + Radium =\nSomeone’s vibe",
+          "answer": "Aura (Au+Ra)"
+        },
+        {
+          "question": "Tin + Silver =\nSomething you might get from Bunnings",
+          "answer": "Snag (Sn+Ag)"
+        }
+      ]
+    },
+    {
+      "name": "Australian Films",
+      "color": "yellow",
+      "description": "That’s not a movie, THIS is a movie.",
+      "questions": [
+        {
+          "question": "The titular character from which 1994 film comes from the fictional town of Porpoise Spit?",
+          "answer": "Muriel’s Wedding"
+        },
+        {
+          "question": "Released in 2000, The Dish is a film that details the contribution New South Wales’ Parkes Observatory made to what major world event?",
+          "answer": "Apollo 11 / Moon landing"
+        },
+        {
+          "question": "Deborah Mailman, Jessica Mauboy, Shari Sebbens and Miranda Tapsell play members of what 1960s singing group in the 2012 film of the same name?",
+          "answer": "The Sapphires"
+        },
+        {
+          "question": "Who is the Australian director behind the films Picnic at Hanging Rock (1975), The Last Wave (1977) and Gallipoli (1981)?",
+          "answer": "Peter Weir"
+        },
+        {
+          "question": "When William Friedkin, director of horror classic The Exorcist, said “I’ve never seen a more terrifying film”, he was talking about which 2014 Australian movie?",
+          "answer": "The Babadook"
+        }
+      ]
+    },
+    {
+      "name": "Next In Sequence",
+      "color": "olive",
+      "description": "Can you name the next item or person in the following sequences?",
+      "questions": [
+        {
+          "question": "Russia, Canada, China, USA, …",
+          "answer": "Brazil (Largest countries in the world in terms of land area from largest to smallest)"
+        },
+        {
+          "question": "Go, Old Kent Road, Community Chest, Whitechapel Road, …",
+          "answer": "Income Tax (Original London Monopoly squares)"
+        },
+        {
+          "question": "Catherine of Aragon, Anne Boleyn, Jane Seymour, Anne of Cleves, …",
+          "answer": "Catherine Howard (Wives of King Henry VIII)"
+        },
+        {
+          "question": "Catalina, Big Sur, Monterey, Ventura, …",
+          "answer": "Sonoma (MacOS releases)"
+        },
+        {
+          "question": "2003: Australia, 2007: France, 2011: New Zealand, 2015: England, …",
+          "answer": "2019: Japan (Rugby World Cup host nations)"
+        }
+      ]
+    }
+  ]
+}

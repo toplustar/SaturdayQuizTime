@@ -1,0 +1,92 @@
+{
+  "id": "00226",
+  "copyright": "2024",
+  "solution": [
+    ["I", "M", "A", "N", "#", "U", "M", "P", "I", "N", "G"],
+    ["M", "O", "C", "S", "#", "N", "O", "O", "N", "E", "R"],
+    ["D", "R", "E", "W", "#", "S", "U", "D", "O", "K", "U"],
+    ["O", "P", "S", "#", "J", "U", "S", "#", "N", "O", "B"],
+    ["W", "H", "I", "T", "E", "S", "E", "A", "#", "#", "#"],
+    ["N", "O", "T", "H", "A", "P", "P", "Y", "J", "A", "N"],
+    ["#", "#", "#", "E", "L", "E", "A", "N", "O", "R", "A"],
+    ["A", "D", "S", "#", "O", "C", "D", "#", "B", "I", "T"],
+    ["C", "R", "O", "N", "U", "T", "#", "N", "O", "A", "H"],
+    ["L", "O", "U", "I", "S", "E", "#", "A", "N", "N", "A"],
+    ["S", "P", "L", "A", "Y", "D", "#", "B", "E", "A", "N"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, 4, "#", 5, 6, 7, 8, 9, 10],
+    [11, 0, 0, 0, "#", 12, 0, 0, 0, 0, 0],
+    [13, 0, 0, 0, "#", 14, 0, 0, 0, 0, 0],
+    [15, 0, 0, "#", 16, 0, 0, "#", 17, 0, 0],
+    [18, 0, 0, 19, 0, 0, 0, 20, "#", "#", "#"],
+    [21, 0, 0, 0, 0, 0, 0, 0, 22, 23, 24],
+    ["#", "#", "#", 25, 0, 0, 0, 0, 0, 0, 0],
+    [26, 27, 28, "#", 29, 0, 0, "#", 30, 0, 0],
+    [31, 0, 0, 32, 0, 0, "#", 33, 0, 0, 0],
+    [34, 0, 0, 0, 0, 0, "#", 35, 0, 0, 0],
+    [36, 0, 0, 0, 0, 0, "#", 37, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "14OCT",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 11,
+    "height": 11
+  },
+  "clues": {
+    "Down": [
+      [1, "\"Let's do it!\" (2,4)"],
+      [2, "Blue ___ (butterfly species)"],
+      [3, "Nails the test (4,2)"],
+      [4, "Australia's most populous state"],
+      [5, "Like many a killer in a whodunnit mystery novel, say"],
+      [6, "Stuart Little's house, for one?"],
+      [7, "Talk Tuah or Call Her Daddy, for short"],
+      [8, "Privy to (2,2)"],
+      [9, "Indie singer ___ Case of The New Pornographers"],
+      [10, "Pub ___"],
+      [16, "First word of the chorus in The Killer's \"Mr. Brightside\""],
+      [19, "Word featuring in over 30 Oscar Best Picture winning film titles"],
+      [20, "\"Atlas Shrugged\" author Rand"],
+      [22, "Most important thing to do (3,3)"],
+      [23, "Singer Grande"],
+      [24, "Aussie spin bowler \"Garry\""],
+      [26, "AFL players often tear them"],
+      [27, "Release, as a new album"],
+      [28, "Heart"],
+      [32, "*The Marvels* director DaCosta"],
+      [33, "Australian org. with a 7 point star as its logo"]
+    ],
+    "Across": [
+      [1, "One-named model previously married to David Bowie"],
+      [5, "Officiating, informally"],
+      [11, "Soft slip-ons, for short"],
+      [12, "Lunchtime escapade"],
+      [13, "Amateur sleuth Nancy"],
+      [14, "Numbers game that doesn't require any maths"],
+      [15, "Word after photo or black"],
+      [16, "Thin sauce"],
+      [17, "Nobles ___, gold mine in the Northern Territory"],
+      [18, "Body of water entirely under Russian sovereignty (5,3)"],
+      [
+        21,
+        "Iconic phrase delivered by actress Deborah Kennedy in an TV ad from 2000 (3,5,3)"
+      ],
+      [25, "Billie Holiday's real first name"],
+      [26, "Feature of YouTube but not YouTube Premium"],
+      [29, "Anxiety condition that can be treated with ERP therapy"],
+      [30, "Part of a byte"],
+      [31, "Pastry fusion invented in New York City"],
+      [33, "Character portrayed by Adam Brody in *Nobody Wants This*"],
+      [34, "Author and investigative reporter Milligan of *Four Corners*"],
+      [35, "Palindromic Disney princess (and later queen)"],
+      [36, "Eating utensil invented in the 1940s in Sydney"],
+      [37, "Lima, for one"]
+    ]
+  }
+}

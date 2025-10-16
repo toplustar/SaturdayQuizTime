@@ -1,0 +1,255 @@
+{
+  "showenumerations": true,
+  "notes": "",
+  "puzzle": [
+    [1, ":", 2, "#", 3, ":", 4],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [5, ":", ":", ":", ":", "#", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [":", "#", 6, ":", ":", ":", ":"],
+    [":", "#", ":", "#", ":", "#", ":"],
+    [7, ":", ":", "#", 8, ":", ":"]
+  ],
+  "copyright": "© 2025",
+  "intro": "",
+  "version": "http://ipuz.org/v1",
+  "origin": "",
+  "title": "7x7 - 1 ",
+  "empty": ":",
+  "kind": ["http://ipuz.org/crossword#1"],
+  "clues": {
+    "Across": [
+      {
+        "enumeration": "3",
+        "number": 1,
+        "clue": "Casanova tempts secretly in tub"
+      },
+      {
+        "enumeration": "1,1,1",
+        "number": 3,
+        "clue": "Distress signal from first Officer aboard ship"
+      },
+      {
+        "enumeration": "2,3",
+        "number": 5,
+        "clue": "Nobody takes pinger after midday"
+      },
+      {
+        "enumeration": "5",
+        "number": 6,
+        "clue": "I laid around with Thorpe"
+      },
+      {
+        "enumeration": "3",
+        "number": 7,
+        "clue": "Beam at Sting, perhaps"
+      },
+      {
+        "enumeration": "3",
+        "number": 8,
+        "clue": "Blue Islands are oddly lacking"
+      }
+    ],
+    "Down": [
+      {
+        "enumeration": "",
+        "number": 1,
+        "clue": "See 4-down"
+      },
+      {
+        "enumeration": "7",
+        "number": 2,
+        "clue": "Internet pest is extremely edgy on tram"
+      },
+      {
+        "enumeration": "7",
+        "number": 3,
+        "clue": "Accidentally deposes Aussie swimmers"
+      },
+      {
+        "enumeration": "4,3,7",
+        "number": 4,
+        "clue": "With 1-Down, Angriest vandal demolishes these chips"
+      }
+    ]
+  },
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "author": "CC",
+  "solution": [
+    [
+      {
+        "value": "V",
+        "cell": 1
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "T",
+        "cell": 2
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 3
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "S",
+        "cell": 4
+      }
+    ],
+    [
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "R",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "P",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "N",
+        "cell": 5
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      {
+        "value": "N",
+        "cell": ":"
+      },
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "T",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "G",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "L",
+        "cell": 6
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      },
+      {
+        "value": "I",
+        "cell": ":"
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "E",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "O",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "N",
+        "cell": ":"
+      }
+    ],
+    [
+      {
+        "value": "R",
+        "cell": 7
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "Y",
+        "cell": ":"
+      },
+      "#",
+      {
+        "value": "S",
+        "cell": 8
+      },
+      {
+        "value": "A",
+        "cell": ":"
+      },
+      {
+        "value": "D",
+        "cell": ":"
+      }
+    ]
+  ],
+  "id": "00259"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00207",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Rivalries ",
+      "color": "orange",
+      "description": "Keep your friends close; keep your enemies closer.",
+      "questions": [
+        {
+          "question": "How many times have New South Wales and Queensland drawn a men's State of Origin series?",
+          "answer": "Twice (1999, 2002)"
+        },
+        {
+          "question": "The Itchy & Scratchy Show from The Simpsons is a spoof of which animated show?",
+          "answer": "Tom & Jerry "
+        },
+        {
+          "question": "Fans of the Twilight series are traditionally divided into either Team Jacob or Team who?",
+          "answer": "Edward"
+        },
+        {
+          "question": "Led by players Steph Curry and LeBron James, which two NBA teams had a rivalry that culminated in four consecutive NBA Finals appearances from 2015 to 2018?",
+          "answer": "Cleveland Cavaliers and Golden State Warriors"
+        },
+        {
+          "question": "“Like That” and “Push Ups” are just two of the many diss tracks released by which two feuding rappers?",
+          "answer": "Drake and Kendrick Lamar"
+        }
+      ]
+    },
+    {
+      "name": "You’re a Saint",
+      "color": "purple",
+      "description": "Time to go marching in.",
+      "questions": [
+        {
+          "question": "Saint Stephen’s Day in December is better known by what name?",
+          "answer": "Boxing Day"
+        },
+        {
+          "question": "The Saint Bernard dog breed is often depicted wearing what item around its neck?",
+          "answer": "A barrel (to hold spirits like brandy)"
+        },
+        {
+          "question": "Catherine, Princess of Wales, actor Jonathan Taylor Thomas and smallpox vaccine creator Edward Jenner all attended what university? ",
+          "answer": "The University of St Andrews"
+        },
+        {
+          "question": "Name two of the three Caribbean island nations whose names contain the word \"Saint\".",
+          "answer": "Saint Lucia, Saint Vincent and the Grenadines, Saint Kitts and Nevis"
+        },
+        {
+          "question": "Last month’s news reports on the expected canonisation of Carlo Acutis, the first millennial Catholic saint, dubbed the tech-savvy teenager God’s what?",
+          "answer": "Influencer"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "color": "beige",
+      "description": "50% of the time you get it right all the time.",
+      "questions": [
+        {
+          "question": "As of 2024, have more actors played Superman or Batman in live action films? ",
+          "answer": "Batman (9 to 8)"
+        },
+        {
+          "question": "Has Adele or Aretha Franklin won more Grammy Awards?",
+          "answer": "Aretha Franklin (18 to 16)"
+        },
+        {
+          "question": "Are there more personnel in the Royal Australian Navy or the Royal Australian Air Force?",
+          "answer": "Royal Australian Air Force (just over 21,000 to just over 19,000)"
+        },
+        {
+          "question": "Do more national flags contain the colour purple or the colour orange? ",
+          "answer": "Orange (8 to 3)"
+        },
+        {
+          "question": "On average, does Australia have a higher sheep or cattle population? ",
+          "answer": "Sheep (estimates around 75 million sheep to around 24 million cattle)"
+        }
+      ]
+    },
+    {
+      "name": "Film Quotes",
+      "color": "red",
+      "description": "Can you name the movie from the following quotes?",
+      "questions": [
+        {
+          "question": "Sigourney Weaver in 1986:\n\n“Get away from her, you bitch!”",
+          "answer": "Aliens"
+        },
+        {
+          "question": "Bill Paxton in 1996:\n\n“Oh yes. It's definitely a sidewinder! It'll move left.”",
+          "answer": "Twister"
+        },
+        {
+          "question": "Ryan Gosling in 2004:\n\n“If you’re a bird, I’m a bird.”",
+          "answer": "The Notebook"
+        },
+        {
+          "question": "Barkhad Abdi in 2013:\n\n“Look at me. I’m the Captain now.”",
+          "answer": "Captain Phillips"
+        },
+        {
+          "question": "Sandra Hüller in 2023:\n\n“Your generosity conceals something dirtier and meaner.”",
+          "answer": "Anatomy of a Fall"
+        }
+      ]
+    },
+    {
+      "name": "A Day at the Museum",
+      "color": "yellow",
+      "description": "If you spent a day at the following museums, what city would you be in?",
+      "questions": [
+        {
+          "question": "MONA",
+          "answer": "Hobart, Australia"
+        },
+        {
+          "question": "The Louvre",
+          "answer": "Paris, France (Will also accept Abu Dhabi, UAE)"
+        },
+        {
+          "question": "Smithsonian National Air and Space Museum",
+          "answer": "Washington D.C., USA"
+        },
+        {
+          "question": "Te Papa",
+          "answer": "Wellington, New Zealand"
+        },
+        {
+          "question": "The Uffizi Gallery",
+          "answer": "Florence, Italy"
+        }
+      ]
+    }
+  ]
+}

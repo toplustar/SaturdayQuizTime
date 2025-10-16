@@ -1,0 +1,142 @@
+{
+  "id": "00071",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "What's in a name",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "If you were using a strimmer in the UK what tool would you be using in Australia?",
+          "answer": "Whipper snipper"
+        },
+        {
+          "question": "What fruit has varieties called black Japanese Trifele, beefsteak and green zebra?",
+          "answer": "Tomato"
+        },
+        {
+          "question": "What name meaning 'thick skin' is given to the group of animals that includes rhinoceros and hippopotamus?",
+          "answer": "Pachyderm"
+        },
+        {
+          "question": "Which singer was born William Bruce Rose Jr?",
+          "answer": "Axl Rose"
+        },
+        {
+          "question": "In Harry Potter what is the birth name of 'he who must not be named'?",
+          "answer": "Tom Marvolo Riddle"
+        }
+      ],
+      "guest": "Guest category from Pete",
+      "description": "Would a rose by any other name smell so sweet?"
+    },
+    {
+      "name": "Sports for the Rich",
+      "description": "To be good at these sports you just need to stop eating smashed avo.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In what Australian state or territory can you play golf at Barnbougle Dunes?",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "How many players per team are there in a game of Polo?",
+          "answer": "4"
+        },
+        {
+          "question": "In what sport could you find yourself needing to \"get out of irons\"?",
+          "answer": "Sailing"
+        },
+        {
+          "question": "Which country has the world's largest ski resort with over 600 kilometres of runs?",
+          "answer": "France (Les 3 Vallees)"
+        },
+        {
+          "question": "Which Formula 1 team has won the last 7 Constructors’ Championships?",
+          "answer": "Mercedes-Benz"
+        }
+      ]
+    },
+    {
+      "name": "Zoomers",
+      "description": "Can you name the famous Gen Z people based on a short bio?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Swedish environmental activist who is known for challenging world leaders to take immediate action for climate change mitigation.",
+          "answer": "Greta Thunberg"
+        },
+        {
+          "question": "Canadian singer-songwriter who rose to fame on the social media platform Vine. His song Señorita with Camila Cabello reached number 1 in the USA and Australia.",
+          "answer": "Shawn Mendes"
+        },
+        {
+          "question": "American internet personality dubbed \"the funniest person on YouTube\" by the New York Times. Host of Anything Goes podcast. Reoccurring model for Louis Vuitton.",
+          "answer": "Emma Chamberlain"
+        },
+        {
+          "question": "American rapper, singer and songwriter who rose to prominence with the release of his country rap single Old Town Road. He is the first openly LGBT Black artist to win a Country Music Association award.",
+          "answer": "Lil Nas X"
+        },
+        {
+          "question": "Pakistani activist for female education and the world's youngest ever winner of the Nobel Peace Prize.",
+          "answer": "Malala (Yousafzai)"
+        }
+      ]
+    },
+    {
+      "name": "Pastries",
+      "description": "Savoury or sweet we've got you covered.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In French, what is the name of a bakery that specializes in pastries and sweets, as well as a term for these types of food?",
+          "answer": "Pâtisserie"
+        },
+        {
+          "question": "What is the name of a steak dish of English origin, made out of fillet steak coated with pâté and duxelles, wrapped in puff pastry, then baked?",
+          "answer": "Beef Wellington"
+        },
+        {
+          "question": "What brand has the tagline \"The Great Australian Taste\"?",
+          "answer": "Four'n Twenty"
+        },
+        {
+          "question": "In the 2009 film Inglourious Basterds Colonel Hans Landa interrogates Shoshanna over a plate of what pastry?",
+          "answer": "Apple strudel"
+        },
+        {
+          "question": "What kind of dough is used to make baklava, börek and spanakopita?",
+          "answer": "Filo"
+        }
+      ]
+    },
+    {
+      "name": "Marketing Initialisms",
+      "description": "Quickfire time. Can you name what these marketing related initialisms stand for?",
+      "color": "green",
+      "questions": [
+        {
+          "question": "SEO",
+          "answer": "Search Engine Optimisation"
+        },
+        {
+          "question": "CRM",
+          "answer": "Customer Relationship Management"
+        },
+        {
+          "question": "ROI",
+          "answer": "Return on Investment"
+        },
+        {
+          "answer": "Business to Consumer",
+          "question": "B2C"
+        },
+        {
+          "question": "SWOT",
+          "answer": "Strengths Weaknesses Opportunities Threats"
+        }
+      ]
+    }
+  ]
+}

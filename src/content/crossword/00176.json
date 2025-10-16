@@ -1,0 +1,64 @@
+{
+  "id": "00176",
+  "copyright": "2023",
+  "solution": [
+    ["#", "B", "T", "S", "#", "#", "#"],
+    ["Q", "U", "I", "Z", "#", "#", "#"],
+    ["U", "N", "E", "A", "S", "Y", "#"],
+    ["E", "N", "T", "#", "P", "U", "P"],
+    ["#", "Y", "O", "U", "A", "M", "I"],
+    ["#", "#", "#", "T", "I", "M", "E"],
+    ["#", "#", "#", "A", "N", "Y", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", 1, 2, 3, "#", "#", "#"],
+    [4, 0, 0, 0, "#", "#", "#"],
+    [5, 0, 0, 0, 6, 7, "#"],
+    [8, 0, 0, "#", 9, 0, 10],
+    ["#", 11, 0, 12, 0, 0, 0],
+    ["#", "#", "#", 13, 0, 0, 0],
+    ["#", "#", "#", 14, 0, 0, "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "CW!",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Common sighting in late March or April"],
+      [2, "Associate with (3,2)"],
+      [
+        3,
+        "R&B artist whose name sounds like a cutting instrument when pronounced correctly"
+      ],
+      [4, "Por ___ no los dos?"],
+      [6, "Country where you might hear 4-Down"],
+      [7, "Delish!"],
+      [10, "Coke's partner in a lunchtime special"],
+      [
+        12,
+        "German name that becomes a US state when you add a letter to the end"
+      ]
+    ],
+    "Across": [
+      [1, "Boy band whose fans call themselves the ARMY"],
+      [
+        4,
+        "With 13-Across, a weekend ritual that usually takes place on Saturday?"
+      ],
+      [5, "Anxious"],
+      [8, "Lord of the Rings tree creature"],
+      [9, "Bluey or Bingo, e.g."],
+      [11, "Tim Rogers' band (3,2,1)"],
+      [13, "See 4-Across"],
+      [14, "Some"]
+    ]
+  }
+}

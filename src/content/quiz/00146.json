@@ -1,0 +1,141 @@
+{
+  "id": "00146",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Eggs                                           ",
+      "description": "Not the chocolate kind.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "According to the World Egg Throwing Federation, what is the world record distance for throwing and catching an egg - 50 metres, 70 metres or 90 metres?",
+          "answer": "90 metres (93.60m set by New Zealanders Riki Paewai and Kris Richards)"
+        },
+        {
+          "question": "In what Australian state or territory would you find Eggs and Bacon Bay?",
+          "answer": "Tasmania"
+        },
+        {
+          "question": "In Charlie & The Chocolate Factory, which character received a bad rating from the “Eggdicator” and was subsequently sent down a chute?",
+          "answer": "Veruca Salt"
+        },
+        {
+          "question": "The West Egg and the East Egg are settings in what classic novel?",
+          "answer": "The Great Gatsby"
+        },
+        {
+          "question": "The name of what egg dish with Middle Eastern and North African origins loosely translates to “all mixed up”?",
+          "answer": "Shakshouka"
+        }
+      ]
+    },
+    {
+      "name": "Rabbits",
+      "description": "Let’s hop to it.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What colour jacket does Peter Rabbit wear?",
+          "answer": "Blue"
+        },
+        {
+          "question": "First introduced in the 1996 film Space Jam, who is Bugs Bunny’s main love interest and girlfriend?",
+          "answer": "Lola Bunny"
+        },
+        {
+          "question": "Does a hare or a rabbit have longer ears?",
+          "answer": "Hare"
+        },
+        {
+          "question": "The NRL team, South Sydney Rabbitohs, are based in what suburb?",
+          "answer": "Redfern"
+        },
+        {
+          "question": "What part of a rabbit is used as a lucky charm or amulet? ",
+          "answer": "Rabbit’s foot"
+        }
+      ]
+    },
+    {
+      "name": "Language",
+      "description": "You can walk the walk, but can you talk the talk?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "According to a popular 1992 book, the five love languages are quality time, receiving gifts, acts of service, physical touch and what else?",
+          "answer": "Words of affirmation (compliments)"
+        },
+        {
+          "question": "What does ‘Fitz’ mean at the beginning of a surname?",
+          "answer": "Son of "
+        },
+        {
+          "question": "What is the only country in South America with Dutch as one of its official languages?",
+          "answer": "Suriname"
+        },
+        {
+          "question": "What biblical parable explains why the world’s people all speak different languages?",
+          "answer": "The Tower of Babel "
+        },
+        {
+          "question": "What programming language shares its name with an Indonesian island?",
+          "answer": "Java"
+        }
+      ]
+    },
+    {
+      "name": "The 80s",
+      "description": "Back to bold fashion, big hair, and vibrant colours.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "1985’s Live Aid concert was organised to raise funds for what?",
+          "answer": "The 1983–1985 famine in Ethiopia"
+        },
+        {
+          "question": "What sunglasses became extremely popular after Tom Cruise wore them in the 1983 film Risky Business?",
+          "answer": "Ray-Ban Wayfarers"
+        },
+        {
+          "question": "What team won the most VFL Premierships between 1980 & 1989? ",
+          "answer": "Hawthorn Hawks"
+        },
+        {
+          "question": "The ACME Detective Agency and the Villains’ International League of Evil are opposing organisations in what video game?",
+          "answer": "Where in the World is Carmen Sandiego? "
+        },
+        {
+          "question": "New Wave music was dominated by what electronic instrument?",
+          "answer": "The Synthesiser"
+        }
+      ]
+    },
+    {
+      "name": "Conglomerates",
+      "description": "Can you name the conglomerate from its subsidiaries?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Bunnings Warehouse, Officeworks, Kmart Australia",
+          "answer": "Wesfarmers"
+        },
+        {
+          "question": "M&Ms, Masterfoods, Pedigree",
+          "answer": "Mars, Inc"
+        },
+        {
+          "question": "Monopoly, Dungeons & Dragons, Play-Doh",
+          "answer": "Hasbro"
+        },
+        {
+          "question": "Lamborghini, Porsche, Bentley",
+          "answer": "Volkswagen Group"
+        },
+        {
+          "question": "LinkedIn, Skype, Github",
+          "answer": "Microsoft"
+        }
+      ]
+    }
+  ]
+}

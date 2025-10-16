@@ -1,0 +1,43 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import SelectCard from "~/lib/select/components/select_card.astro";
+import { SELECT_DATA } from "../../data";
+
+const editions = await Promise.all(
+  (await load_editions())
+    .filter(({ date, select }) => date < new Date() && select)
+    .map(async (edition) => {
+      return {
+        edition,
+        select: await edition.select!(),
+      };
+    })
+);
+---
+
+<Layout title={SELECT_DATA.title}>
+  <main data-select-quiz>
+    <div class="mb-8 lg:mx-auto">
+      <div class="mt-12 px-4 text-center">
+        <h1
+          class="m-0 mt-4 text-center font-heading text-6xl leading-none lg:text-8xl"
+        >
+          {SELECT_DATA.title}
+        </h1>
+        <h2 class="mt-5 font-subheading">
+          {SELECT_DATA.description}<br />Released at the end of the Month.
+        </h2>
+      </div>
+      <div
+        class="mt-12 grid grid-cols-1 gap-10 px-4 md:grid-cols-2 md:gap-10 lg:mx-auto lg:grid-cols-3"
+      >
+        {
+          editions.map(({ edition, select }) => (
+            <SelectCard {select} date={edition.date} />
+          ))
+        }
+      </div>
+    </div>
+  </main>
+</Layout>

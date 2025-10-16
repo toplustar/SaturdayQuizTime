@@ -1,0 +1,143 @@
+{
+  "id": "00138",
+  "color": "purple",
+  "shoutouts": "Happy birthday to Tim from Sylvia!",
+  "categories": [
+    {
+      "name": "Currency",
+      "description": "Another (Satur)day another dolla.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "What will replace Queen Elizabeth II’s portrait on Australia’s new $5 note?",
+          "answer": "New design honouring Indigenous culture and history"
+        },
+        {
+          "question": "Place these US coins in order of increasing value: dime, quarter, nickel and penny.",
+          "answer": "Penny, Nickel, Dime, Quarter (1c, 5c, 10c, 25c)"
+        },
+        {
+          "question": "In 2009 which country’s $100 trillion note became one of the highest denominations of currency in history?",
+          "answer": "Zimbabwe"
+        },
+        {
+          "question": "To the nearest $10,000 AUD, how much is one Bitcoin (BTC) valued as of 11th February 2023?",
+          "answer": "$30,000 AUD ($31,434.84)"
+        },
+        {
+          "question": "Clams were the most frequently used currency in what animated television series?",
+          "answer": "The Flintstones"
+        }
+      ],
+      "guest": "Shout out to Jono Bernard for this category suggestion"
+    },
+    {
+      "name": "Superb Owls",
+      "description": "No Superbowl, just superb owls.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "A group of owls is called a what?",
+          "answer": "Parliament"
+        },
+        {
+          "question": "What was the name of Harry Potter’s pet snowy owl?",
+          "answer": "Hedwig"
+        },
+        {
+          "question": "According to a poem by Edward Lear, who went out to sea with an owl in a pea-green boat?",
+          "answer": "A pussycat"
+        },
+        {
+          "question": "What adjective is given to the name of Australia’s largest owl?",
+          "answer": "Powerful (Powerful Owl)"
+        },
+        {
+          "question": "If you heard an owl hoot in Ancient Rome, would it be a good or bad omen?",
+          "answer": "Bad omen (Romans saw owls as omens of impending disaster; hearing the hoot of an owl indicated an imminent death)"
+        }
+      ]
+    },
+    {
+      "name": "Cars",
+      "description": "Good cars get you from A to B. Great cars get you into trouble.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "In Formula 1, what part of the car physically changes when the driver activates DRS?",
+          "answer": "Rear wing (DRS stands for Drag Reduction System)"
+        },
+        {
+          "question": "What animal appears on the Alfa Romeo logo?",
+          "answer": "Serpent (Snake)"
+        },
+        {
+          "question": "Known for its ties to the auto industry, which US city is nicknamed ‘Motor City’?",
+          "answer": "Detroit"
+        },
+        {
+          "question": "What colour was the very first car to wear the Ferrari badge?",
+          "answer": "Red (Red was the colour the FIA assigned to represent the country of Italy)"
+        },
+        {
+          "question": "What primary function does a catalytic converter inside a car perform?",
+          "answer": "Breaks down emissions / pollution coming out of the exhaust"
+        }
+      ]
+    },
+    {
+      "name": "Love ",
+      "description": "Valentine's Day is just around the corner.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In the Nat King Cole song L-O-V-E, what is O for?",
+          "answer": "O is for the only one I see"
+        },
+        {
+          "question": "Cate Blanchett and Rooney Mara play lovers in what 2015 film?",
+          "answer": "Carol"
+        },
+        {
+          "question": "What planet is named after the Roman goddess of love?",
+          "answer": "Venus"
+        },
+        {
+          "question": "What island was the latest season of Love Island Australia (Season 4) filmed on?",
+          "answer": "Mallorca"
+        },
+        {
+          "question": "What bird is known for its elaborate mating ritual in which the male builds a structure and decorates it with sticks and brightly coloured objects to attract a mate?",
+          "answer": "Bowerbird"
+        }
+      ]
+    },
+    {
+      "name": "Former Capitals",
+      "description": "Can you name the city that was the most recent former capital of the following countries?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Australia",
+          "answer": "Melbourne (Temporary capital city until Canberra was built)"
+        },
+        {
+          "question": "Germany (West Germany)",
+          "answer": "Bonn (Capital reinstated to Berlin after reunification in 1990)"
+        },
+        {
+          "question": "Nigeria",
+          "answer": "Lagos (Replaced by Abuja in 1991)"
+        },
+        {
+          "question": "Japan",
+          "answer": "Kyoto (Capital until 1868, changed to Tokyo after Emperor moved there)"
+        },
+        {
+          "question": "India",
+          "answer": "Kolkata / Calcutta (Replaced by New Delhi in 1911)"
+        }
+      ]
+    }
+  ]
+}

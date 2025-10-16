@@ -1,0 +1,50 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions } from "~/lib/core/content";
+import QuizCard from "~/lib/quiz/components/quiz_card.astro";
+import { get_user_submitted_quizzes_editions } from "~/lib/quiz/usecases/get_user_submitted_quizzes_editions";
+
+const [last_edition, ...older_editions] = await Promise.all(
+  (await load_editions())
+    .filter(({ date }) => date < new Date())
+    .map(async (edition) => {
+      return {
+        edition,
+        quiz: await edition.getQuiz(),
+      };
+    })
+);
+
+const editions = await get_user_submitted_quizzes_editions(Astro.locals);
+---
+
+<Layout title="Quizzes">
+  <main>
+    <div class="mb-8 lg:mx-auto">
+      <div class="mt-12 px-4">
+        <h1
+          class="m-0 mt-4 text-center font-heading text-6xl leading-none lg:text-8xl"
+        >
+          Past Quizzes
+        </h1>
+      </div>
+      <div
+        class="mt-12 grid grid-cols-1 gap-2 px-4 md:grid-cols-2 md:gap-2 lg:mx-auto xl:grid-cols-3"
+      >
+        <QuizCard
+          {...last_edition}
+          is_protected={Astro.locals.auth.user.role !== "premium"}
+          completed={editions.some((id) => id === last_edition.edition.id)}
+        />
+        {
+          older_editions.map((edition) => (
+            <QuizCard
+              {...edition}
+              completed={editions.some((id) => id === edition.edition.id)}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </main>
+</Layout>

@@ -1,0 +1,36 @@
+{
+  "id": "00277",
+  "start_sequence": "ab-cd-d-b-da-c-a-a-b-d-bc-c",
+  "movies": [
+    {
+      "title": "The English Patient",
+      "year": 1996
+    },
+    {
+      "title": "The Fugitive",
+      "year": 1993
+    },
+    {
+      "title": "Heat",
+      "year": 1995
+    },
+    {
+      "title": "Argo",
+      "year": 2012
+    }
+  ],
+  "tiles": [
+    "Best Picture Winner",
+    "Kristin Scott Thomas",
+    "World War II",
+    "\"The\" in title",
+    "U.S. Marshal",
+    "Harrison Ford",
+    "Cat & mouse game",
+    "Ashley Judd",
+    "Al Pacino",
+    "Climactic Airport Scene",
+    "Iran",
+    "Ben Affleck"
+  ]
+}

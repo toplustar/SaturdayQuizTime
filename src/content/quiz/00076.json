@@ -1,0 +1,141 @@
+{
+  "id": "00076",
+  "color": "red",
+  "categories": [
+    {
+      "name": "Ashes",
+      "color": "orange",
+      "description": "We're sure our questions will give you something to cheer about.",
+      "questions": [
+        {
+          "question": "Which Australian clean bowled English batsman Rory Burns on the first ball of the 2021/22 Ashes series?",
+          "answer": "Mitchell Starc"
+        },
+        {
+          "question": "What immortal bird associated with Greek mythology obtains new life by arising from the ashes of its predecessor?",
+          "answer": "Phoenix"
+        },
+        {
+          "question": "What 1996 book by Irish-American author Frank McCourt won the Pulitzer Prize for Biography or Autobiography?",
+          "answer": "Angela's Ashes"
+        },
+        {
+          "question": "Ash Ketchum is a fictional character and protagonist of what anime series?",
+          "answer": "Pokémon"
+        },
+        {
+          "question": "In what year did volcanic ash from an ice cap in Iceland cause enormous disruption to air travel across Europe?",
+          "answer": "2010"
+        }
+      ]
+    },
+    {
+      "name": "Flowers",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "The Waratah is the floral emblem of which state?",
+          "answer": "N.S.W."
+        },
+        {
+          "question": "Brandon Flowers is the lead singer of what rock band?",
+          "answer": "The Killers"
+        },
+        {
+          "question": "What film starring Tom Cruise has the name of a flower as its title?",
+          "answer": "Magnolia (1999)"
+        },
+        {
+          "question": "What flower related term commonly used in Australia and New Zealand refers to a tendency to disparage people who have achieved great success or wealth?",
+          "answer": "Tall poppy syndrome"
+        },
+        {
+          "question": "Which girl's name is derived from Latin for \"blooming, flourishing\"?",
+          "answer": "Florence"
+        }
+      ],
+      "description": "We know it's not spring anymore but we're late bloomers here."
+    },
+    {
+      "name": "Language",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "A person who knows and is able to use several languages is called a what?",
+          "answer": "Polyglot"
+        },
+        {
+          "question": "What do Americans call baby dummies?",
+          "answer": "Pacifiers"
+        },
+        {
+          "question": "Farsi is the official language of what country?",
+          "answer": "Iran"
+        },
+        {
+          "question": "Often used to display typefaces, what is special about a pangram sentence?",
+          "answer": "It contains all of the letters of the English alphabet"
+        },
+        {
+          "question": "Which Latin phrase means 'one thing for another'?",
+          "answer": "Quid pro quo"
+        }
+      ],
+      "description": "Can you ever be just whelmed?"
+    },
+    {
+      "name": "Regions",
+      "color": "blue",
+      "description": "Remember region-locked DVDs? What a time.",
+      "questions": [
+        {
+          "question": "In what Australian region would you find The Three Sisters?",
+          "answer": "The Blue Mountains"
+        },
+        {
+          "question": "What fruit is named after the Moroccan port it was originally exported from?",
+          "answer": "Tangerine (Tangier)"
+        },
+        {
+          "question": "Name the three subregions of Oceania that end in -esia",
+          "answer": "Polynesia, Micronesia and Melanesia"
+        },
+        {
+          "question": "What is the name of the region of the Southern United States where socially conservative Christianity plays a strong role in society and politics?",
+          "answer": "The Bible Belt"
+        },
+        {
+          "question": "Dracula's Castle is located in what region of Romania?",
+          "answer": "Transylvania"
+        }
+      ]
+    },
+    {
+      "name": "Phobias",
+      "description": "Quickfire time. Can you name what each phobia is a fear of?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Arachnophobia",
+          "answer": "Spiders"
+        },
+        {
+          "question": "Claustrophobia",
+          "answer": "Confined spaces"
+        },
+        {
+          "question": "Pyrophobia",
+          "answer": "Fire"
+        },
+        {
+          "question": "Thalassophobia",
+          "answer": "Deep bodies of water"
+        },
+        {
+          "question": "Coulrophobia",
+          "answer": "Clowns"
+        }
+      ]
+    }
+  ]
+}

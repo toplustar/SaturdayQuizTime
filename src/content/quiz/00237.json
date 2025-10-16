@@ -1,0 +1,141 @@
+{
+  "id": "00237",
+  "color": "gold",
+  "categories": [
+    {
+      "name": "Twenty-Five",
+      "color": "orange",
+      "description": "New year, same topical categories.",
+      "questions": [
+        {
+          "question": "Which element, with the atomic number 25 and the symbol Mn, is widely used in steel production?",
+          "answer": "Manganese"
+        },
+        {
+          "question": "Referring to the singer’s age at the time of recording, the title of Adele’s third album was ‘25’. What were the titles of her first and second studio albums?",
+          "answer": "19 and 21"
+        },
+        {
+          "question": "Scoring 25 points, the outer/single bullseye on a standard dartboard is what colour - red, black or green?",
+          "answer": "Green"
+        },
+        {
+          "question": "What two-word term is commonly used to mark a 25th anniversary, such as that of a wedding or of a monarch’s reign?",
+          "answer": "Silver Jubilee"
+        },
+        {
+          "question": "In the USA you need to be at least 25 years old to be elected to the country’s House of Representatives. What is the minimum age to become an equivalent federal MP in Australia?",
+          "answer": "18"
+        }
+      ]
+    },
+    {
+      "name": "25 in 2025",
+      "color": "red",
+      "description": "Keeping up with the 25 theme, let’s take a look at who or what is turning 25 this year.\n\nWe’ll give you a description, you name the birthday-ee.",
+      "questions": [
+        {
+          "question": "A replacement for floppy disks that was first introduced by a Singaporean company called Trek 2000 at a German trade fair.",
+          "answer": "USB flash drive/memory stick"
+        },
+        {
+          "question": "US reality competition adapted from the Swedish television series Expedition Robinson.",
+          "answer": "Survivor"
+        },
+        {
+          "question": "The first instalment of this book series by Julia Quinn later adapted by Netflix into a hit TV show.",
+          "answer": "Bridgerton (The Duke and I)"
+        },
+        {
+          "question": "Album from the band Radiohead that received a perfect ten from the music website Pitchfork.",
+          "answer": "Kid A"
+        },
+        {
+          "question": "American singer-songwriter and actress who portrayed Ariel in the 2024 film The Little Mermaid.",
+          "answer": "Halle Bailey"
+        }
+      ]
+    },
+    {
+      "name": "Getting Technical",
+      "color": "beige",
+      "description": "It’s time to enter the mainframe.",
+      "questions": [
+        {
+          "question": "A coil of wire wrapped around an iron core forms the basis of what component found in many electrical devices?",
+          "answer": "Electromagnet"
+        },
+        {
+          "question": "Relating to equipment designed to reproduce quality sound, the term Hi-Fi is the shortened version of what two words?",
+          "answer": "High Fidelity"
+        },
+        {
+          "question": "What staple food of Italian cuisine lends its name to a term used for difficult-to-maintain and unstructured computer source code?",
+          "answer": "Spaghetti (Spaghetti code)"
+        },
+        {
+          "question": "The acronym CAPTCHA features the surname of which famous scientist and mathematician?",
+          "answer": "Alan Turing (CAPTCHA stands for Completely Automated Public Turing test to tell Computers and Humans Apart)"
+        },
+        {
+          "question": "Jensen Huang is the CEO of which technology company currently valued at over 1 trillion dollars?",
+          "answer": "Nvidia"
+        }
+      ]
+    },
+    {
+      "name": "Kitchen Words & Phrases",
+      "color": "blue",
+      "description": "Each of the answers contain an item usually found in the kitchen.\n\nE.g. A sport with ten pins = BOWLing",
+      "questions": [
+        {
+          "question": "Starchy, waxy and all-purpose are the three basic types of this vegetable.",
+          "answer": "POTato"
+        },
+        {
+          "question": "What you face when you have to choose between two paths.",
+          "answer": "A FORK in the road"
+        },
+        {
+          "question": "Impassive or expressionless, often used to describe a dry sense of humour.",
+          "answer": "DeadPAN"
+        },
+        {
+          "question": "A piece of gym equipment originally used in 18th-century Russia as a counterweight for weighing farm goods.",
+          "answer": "KETTLEbell"
+        },
+        {
+          "question": "“Belly jeans”, “Plaster man”, and “a well-boiled icicle” are all examples of these.",
+          "answer": "SPOONerisms"
+        }
+      ]
+    },
+    {
+      "name": "Country of Occurrence",
+      "color": "purple",
+      "description": "Can you name the country where the following events occurred?",
+      "questions": [
+        {
+          "question": "Chernobyl disaster",
+          "answer": "Ukraine"
+        },
+        {
+          "question": "Bay of Pigs Invasion",
+          "answer": "Cuba"
+        },
+        {
+          "question": "Invention of gunpowder",
+          "answer": "China"
+        },
+        {
+          "question": "2017 Fyre Festival",
+          "answer": "The Bahamas"
+        },
+        {
+          "question": "England's 1966 FIFA World Cup win",
+          "answer": "England (United Kingdom)"
+        }
+      ]
+    }
+  ]
+}

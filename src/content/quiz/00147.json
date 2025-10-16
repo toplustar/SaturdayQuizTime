@@ -1,0 +1,141 @@
+{
+  "id": "00147",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Origins",
+      "description": "Everyone has to start somewhere.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What is the origin of the verb ‘stan’ regarding celebrity worship culture - a book, a song or a film?",
+          "answer": "A song (from Eminem’s Stan) "
+        },
+        {
+          "question": "Exposure to gamma radiation after saving teenager Rick Jones is the origin story of what comic book character?",
+          "answer": "The Hulk"
+        },
+        {
+          "question": "What Australian slang insult originates from the name of a promising racehorse from the 1920s who entered 37 races and didn’t win a single one?",
+          "answer": "Drongo"
+        },
+        {
+          "question": "What Italian city is often cited as the birthplace of pizza?",
+          "answer": "Napoli / Naples"
+        },
+        {
+          "question": "Harry Styles’ musical career began as a solo contestant on what television show?",
+          "answer": "The X Factor"
+        }
+      ]
+    },
+    {
+      "name": "Regional Australia",
+      "description": "An all-Aussie adventure.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Is Alice Springs closer to Darwin or Adelaide?",
+          "answer": "Darwin (1,499 km vs 1,532 km to Adelaide)"
+        },
+        {
+          "question": "What Victorian town’s traditional Yorta Yorta name means “meeting of the waters”?",
+          "answer": "Echuca"
+        },
+        {
+          "question": "Which three states or territories intersect at the remote point known as Surveyor Generals Corner?",
+          "answer": "South Australia, Western Australia and the Northern Territory"
+        },
+        {
+          "question": "Lightning Ridge, New South Wales is famous for its rare opals in what colour?",
+          "answer": "Black"
+        },
+        {
+          "question": "What river runs through Wagga Wagga?",
+          "answer": "The Murrumbidgee River"
+        }
+      ]
+    },
+    {
+      "name": "50:50",
+      "description": "Our easiest category format is back to shake things up.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Which Williams sister first won a Grand Slam singles title - Venus or Serena?",
+          "answer": "Serena (1999 US Open)"
+        },
+        {
+          "question": "Which animal is depicted on the back of the now-defunct Australian two-cent coin - feathertail glider or frill-necked lizard?",
+          "answer": "Frill-necked lizard"
+        },
+        {
+          "question": "Which TV sitcom has a greater number of episodes - Seinfeld or Friends?",
+          "answer": "Friends (236 to Seinfeld’s 180)"
+        },
+        {
+          "question": "Which Shakespeare play features the character Iago - Hamlet or Othello?",
+          "answer": "Othello"
+        },
+        {
+          "question": "In the War of the Currents, which electrical transmission system did Thomas Edison prefer - alternating current (AC) or direct current (DC)?",
+          "answer": "Direct current (DC)"
+        }
+      ]
+    },
+    {
+      "name": "Sausages",
+      "description": "A better kind of sausage fest.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What popular German street snack consists of a sausage sliced into bite-size chunks served with a sauce?",
+          "answer": "Currywurst"
+        },
+        {
+          "question": "What is the name of the toy sausage dog from the Toy Story films?",
+          "answer": "Slinky (or Slink)"
+        },
+        {
+          "question": "Hot dogs were the subject of a 2013 internet trend in which they were compared with what? ",
+          "answer": "Legs"
+        },
+        {
+          "question": "Black pudding is a type of sausage that is typically made by combining various ingredients like fat and oatmeal with what?",
+          "answer": "Animal blood"
+        },
+        {
+          "question": "What Australian politician caused headlines in 2016 when they ate a sausage sandwich from the middle?",
+          "answer": "Bill Shorten"
+        }
+      ]
+    },
+    {
+      "name": "Misheard Lyrics",
+      "description": "Can you correct the misheard lyrics from the following songs?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "See that girl, watch her scream, kicking the dancing queen\n(ABBA)",
+          "answer": "See that girl, *watch that scene, digging the* dancing queen"
+        },
+        {
+          "question": "I miss the rains down in Africa\n(Toto)",
+          "answer": "I *bless* the rains down in Africa"
+        },
+        {
+          "question": "We didn't start the fire. It was always burning, said the worst attorney\n(Billy Joel)",
+          "answer": "We didn't start the fire. It was always burning, *since the world's been turnin’*"
+        },
+        {
+          "question": "Here we are now, in containers\n(Nirvana)",
+          "answer": "Here we are now, *entertain us*"
+        },
+        {
+          "question": "Sweet dreams are made of these\n(Eurythmics)",
+          "answer": "Sweet dreams are made of *this*"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "00130",
+  "color": "yellow",
+  "shoutouts": "Welcome Arthur Peter Murnane to the quizzing family!",
+  "categories": [
+    {
+      "name": "Not Christmas",
+      "description": "We’ve got a bonus Christmas quiz tomorrow; this category is for those that don’t celebrate.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Name two of the three cities that will host this year’s Falls Festival.",
+          "answer": "Melbourne, Byron Bay or Fremantle"
+        },
+        {
+          "question": "How many branches would you find on a Hanukkah menorah?",
+          "answer": "9"
+        },
+        {
+          "question": "In Seinfeld, George Costanza’s father celebrates what secular holiday as an alternative to Christmas?",
+          "answer": "Festivus"
+        },
+        {
+          "question": "Which Australian cricketer scored six centuries in seven Boxing Day Tests between 2001 and 2007?",
+          "answer": "Matthew Hayden"
+        },
+        {
+          "question": "Yule, a festival observed historically by Germanic peoples, coincides with what astronomical moment?",
+          "answer": "Winter solstice"
+        }
+      ]
+    },
+    {
+      "name": "Shortened",
+      "description": "Brevity and then some.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "The nickname Peggy is a diminutive of what name?",
+          "answer": "Margaret (from Meggy)"
+        },
+        {
+          "question": "Which Australian government agency received backlash in October 2022 when they requested to be referred to only by their full name or as “the Bureau”?",
+          "answer": "The Bureau of Meteorology (The BoM)"
+        },
+        {
+          "question": "The ‘knick’ in the NBA team the New York Knicks, is short for what?",
+          "answer": "Knickerbockers"
+        },
+        {
+          "question": "During his youth, Barack Obama went by what nickname?",
+          "answer": "Barry"
+        },
+        {
+          "question": "The media company VICE got its name by removing a letter from what five-letter word?",
+          "answer": "Voice"
+        }
+      ]
+    },
+    {
+      "name": "Summer Pastimes",
+      "description": "Shout out to those working through the Christmas break. ",
+      "color": "green",
+      "questions": [
+        {
+          "question": "Known for its white sandy beaches and aqua coloured waters, in what Australian state or territory would you find the town of Esperance?",
+          "answer": "Western Australia"
+        },
+        {
+          "question": "In the outdoor log throwing game Mölkky (also known as Finska), the winner is the first to reach exactly how many points - 25, 50 or 100?",
+          "answer": "50"
+        },
+        {
+          "question": "What are the three main ingredients in a Piña Colada cocktail?",
+          "answer": "Rum, pineapple juice and coconut cream or coconut milk"
+        },
+        {
+          "question": "The card game Patience is also known by what name?",
+          "answer": "Solitaire"
+        },
+        {
+          "question": "Name one of the two words beginning with the letter S added to the Cancer Council’s “Slip, Slop, Slap” campaign in 2007.",
+          "answer": "Seek (seek out shade) or Slide (slide on sunglasses)"
+        }
+      ]
+    },
+    {
+      "name": "Arts & Crafts",
+      "description": "For those that make gifts instead of buying gifts.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "In knitting, what does the acronym PSSO stand for?",
+          "answer": "Pass Slipped Stitch Over"
+        },
+        {
+          "question": "What is the most widely used wax in candle making - gel, paraffin or palm?",
+          "answer": "Paraffin"
+        },
+        {
+          "question": "Avocados can be used to make a natural dye in what colour?",
+          "answer": "Red / Pink"
+        },
+        {
+          "question": "What is used to turn objects made from clay into pottery?",
+          "answer": "A kiln"
+        },
+        {
+          "question": "What type of sewing machine is powered mechanically with a foot pedal?",
+          "answer": "Treadle"
+        }
+      ]
+    },
+    {
+      "name": "Country of Origin ",
+      "description": "Quickfire time: can you name the country these car brands originated from?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Peugeot",
+          "answer": "France"
+        },
+        {
+          "question": "Saab",
+          "answer": "Sweden"
+        },
+        {
+          "question": "Daihatsu",
+          "answer": "Japan"
+        },
+        {
+          "question": "McLaren",
+          "answer": "United Kingdom"
+        },
+        {
+          "question": "Kia",
+          "answer": "South Korea"
+        }
+      ]
+    }
+  ]
+}

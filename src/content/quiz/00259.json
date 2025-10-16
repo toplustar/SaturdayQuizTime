@@ -1,0 +1,141 @@
+{
+  "id": "00259",
+  "color": "orange",
+  "categories": [
+    {
+      "name": "Birthdays ",
+      "description": "Does “King’s Birthday long weekend” still sound weird to anyone?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "In the southern hemisphere, thoroughbred horses all celebrate their birthday on what date?",
+          "answer": "August 1"
+        },
+        {
+          "question": "In Judaism, a bar mitzvah celebrates the transition to adulthood when a boy turns how old?",
+          "answer": "13"
+        },
+        {
+          "question": "How many people are needed in a group for there to be a 50% chance that at least two of them share a birthday: 23, 53 or 83?",
+          "answer": "23"
+        },
+        {
+          "question": "Which cake design features on the cover of the iconic 1980 edition of *The Australian Women’s Weekly Children’s Birthday Cake Book*?",
+          "answer": "The (choo-choo) train cake"
+        },
+        {
+          "question": "In a 2019 interview, which actress called out Ellen DeGeneres for lying about not being invited to her birthday party?",
+          "answer": "Dakota Johnson"
+        }
+      ]
+    },
+    {
+      "name": "Mixed Bag",
+      "description": "Life’s like a bag of mixed lollies - you hope you get at least 3 bananas.",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "What popular dessert with contested origins was named after a famous Russian ballerina?",
+          "answer": "Pavlova"
+        },
+        {
+          "question": "Referencing the city in which the fight took place, Muhammad Ali and Joe Frazier's 1975 world title bout was promoted with what rhyming name?",
+          "answer": "The Thrilla in Manila"
+        },
+        {
+          "question": "Sound travels fastest through which medium: gas, liquid, or solid?",
+          "answer": "Solid (Solid is faster than liquid, liquid is faster than gas)"
+        },
+        {
+          "question": "What music note do orchestras typically tune to?",
+          "answer": "A (specifically an A at 440 Hz)"
+        },
+        {
+          "question": "Starting with F, what word is commonly used to refer to the \"soft spots\" on a baby's still-developing skull?",
+          "answer": "Fontanel(le)"
+        }
+      ]
+    },
+    {
+      "name": "Cities Starting With S",
+      "description": "Name that city – we’ve already given you the first letter of every answer.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "This major city, famous for its harbour, sits just above the 34th parallel south.",
+          "answer": "Sydney"
+        },
+        {
+          "question": "This city is the capital of a country that's nearly 25 times longer than it is wide.",
+          "answer": "Santiago"
+        },
+        {
+          "question": "This rainy metropolis is the setting for TV shows including *Grey's Anatomy*, *iCarly*, and *Frasier*.",
+          "answer": "Seattle "
+        },
+        {
+          "question": "Renamed in 1924 and again in 1991, it’s the northernmost city in the world with a population of over 1 million.",
+          "answer": "St Petersburg"
+        },
+        {
+          "question": "According to 2018 UN estimates, just two of the 10 most populous cities on Earth start with S. Name both.",
+          "answer": "Shanghai and São Paulo"
+        }
+      ]
+    },
+    {
+      "name": "Video Games",
+      "description": "As Lana Del Rey once said: This is my idea of fun.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What is the name of the language spoken by characters in *The Sims* series?",
+          "answer": "Simlish"
+        },
+        {
+          "question": "With over 160 million units sold worldwide since its release in 2000, what is considered the best-selling gaming console of all time?",
+          "answer": "PlayStation 2"
+        },
+        {
+          "question": "Delayed so long it became a meme, which video game franchise is now set to release its latest instalment on the 26th of May 2026?",
+          "answer": "Grand Theft Auto"
+        },
+        {
+          "question": "Which Japanese video game company purchased Rovio, the Finnish studio behind *Angry Birds*, in 2023?",
+          "answer": "Sega"
+        },
+        {
+          "question": "Name two of the three Generation I starter Pokémon in the franchise's early series of games.",
+          "answer": "Two of: Bulbasaur, Charmander, Squirtle"
+        }
+      ]
+    },
+    {
+      "name": "Two First Names",
+      "description": "Deduce the celeb with “two first names” based on other famous figures’ more distinctive surnames.\n\nFor example, “Jackman Denyer” = Hugh Grant (Hugh Jackman, Grant Denyer).",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Kidman Benaud",
+          "answer": "Nicole Richie"
+        },
+        {
+          "question": "Carell Scorsese",
+          "answer": "Steve Martin"
+        },
+        {
+          "question": "Debicki Swift",
+          "answer": "Elizabeth Taylor"
+        },
+        {
+          "question": "Paquin Lamar",
+          "answer": "Anna Kendrick"
+        },
+        {
+          "question": "Dillon Albarn",
+          "answer": "Matt Damon"
+        }
+      ]
+    }
+  ]
+}

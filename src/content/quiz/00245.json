@@ -1,0 +1,141 @@
+{
+  "id": "00245",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Days of Significance",
+      "color": "beige",
+      "description": "Celebrations and festivals around the world.",
+      "questions": [
+        {
+          "question": "What is the common name given in English-speaking countries to the national day of France?",
+          "answer": "Bastille Day (Officially known as le 14 juillet)"
+        },
+        {
+          "question": "How many national public holidays are observed across all states and territories in Australia?",
+          "answer": "Seven (New Year’s Day, Australia Day, Good Friday, Easter Monday, Anzac Day, Christmas Day, Boxing Day)"
+        },
+        {
+          "question": "What celebration is also referred to as the Hindu Festival of Lights?",
+          "answer": "Diwali"
+        },
+        {
+          "question": "Eid al-Fitr is celebrated by Muslims worldwide as it marks the end of what?",
+          "answer": "Ramadan"
+        },
+        {
+          "question": "Observed annually on April 27, Freedom Day commemorates a pivotal 1994 moment when which country held its first democratic election?",
+          "answer": "South Africa"
+        }
+      ]
+    },
+    {
+      "name": "The Oscars",
+      "color": "red",
+      "description": "We’d like to thank the Academy.",
+      "questions": [
+        {
+          "question": "Which American television personality  will be hosting the 2025 Oscars Ceremony?",
+          "answer": "Conan O’Brien"
+        },
+        {
+          "question": "What is the Oscar statuette holding in its hands?",
+          "answer": "A sword"
+        },
+        {
+          "question": "The only Oscar-winner with parents who had both received Oscars themselves was which 1972 Best Actress winner for her performance in _Cabaret_?",
+          "answer": "Liza Minnelli (Her mother Judy Garland received an Honorary miniature Oscar in 1939; father Vincente Minnelli won Best Director for 1958's Gigi)"
+        },
+        {
+          "question": "Which film is tied for most awards won by a single film (11), but also won every category it was nominated in, making it the record holder for the largest sweep?",
+          "answer": "The Lord of the Rings: The Return of the King (2004)"
+        },
+        {
+          "question": "Since 1990, how many Australians and New Zealanders have won an Oscar in one of the four major acting categories?",
+          "answer": "6 (Geoffrey Rush, Russell Crowe, Anna Paquin, Nicole Kidman, Cate Blanchett and Heath Ledger)"
+        }
+      ]
+    },
+    {
+      "name": "One Letter Different",
+      "color": "olive",
+      "description": "Given two clues, can you name the two words that differ by only one letter?\n\nFor example, an answer could be \"desk/disk”",
+      "questions": [
+        {
+          "question": "Apartment in the upper part of a building / upward-acting force on an aircraft wing\n\n(4 letters)",
+          "answer": "Loft / Lift"
+        },
+        {
+          "question": "Cockney or Southern, for example / to agree to take something\n\n(6 letters)",
+          "answer": "Accent / Accept"
+        },
+        {
+          "question": "Weapon for a vampire hunter / McDonald’s drink offering\n\n(5 letters)",
+          "answer": "Stake / Shake"
+        },
+        {
+          "question": "Having two parts, often with opposite meanings / the standard of something as measured against other things of a similar kind\n\n(7 letters)",
+          "answer": "Duality / Quality"
+        },
+        {
+          "question": "Country where Shakira was born / sportswear company known for jackets and footwear\n\n(8 letters)",
+          "answer": "Colombia / Columbia"
+        }
+      ]
+    },
+    {
+      "name": "Boots",
+      "color": "pink",
+      "description": "Blessed be the boot.",
+      "questions": [
+        {
+          "question": "What kind of animal is Dora the Explorer’s companion Boots?",
+          "answer": "Monkey"
+        },
+        {
+          "question": "Which 80s popstar composed the original score for the stage musical adaptation of *Kinky Boots*?",
+          "answer": "Cyndi Lauper"
+        },
+        {
+          "question": "What brand of boots with a three-letter name enjoyed global popularity in the 2000s after featuring on Oprah's favourite things list?",
+          "answer": "UGG"
+        },
+        {
+          "question": "Nicknamed the boot due to its shape is the mainland peninsula of which Mediterranean country?",
+          "answer": "Italy"
+        },
+        {
+          "question": "While recovering from a broken foot, a German soldier invented an air-cushioned sole and later lent his name to which iconic boot company?",
+          "answer": "Dr. Martens"
+        }
+      ]
+    },
+    {
+      "name": "The Final Word",
+      "color": "purple",
+      "description": "Can you name the author from the final word of three of their book titles?",
+      "questions": [
+        {
+          "question": "Dry, Nature, Man",
+          "answer": "Jane Harper (The Dry, Force of Nature, The Lost Man)"
+        },
+        {
+          "question": "Objects, Places, Girl",
+          "answer": "Gillian Flynn (Sharp Objects, Dark Places, Gone Girl)"
+        },
+        {
+          "question": "Club, Twice, Missed",
+          "answer": "Richard Osman (The Thursday Murder Club, The Man Who Died Twice, The Bullet That Missed)"
+        },
+        {
+          "question": "Wrath, Eden, Men",
+          "answer": "John Steinbeck (The Grapes of Wrath, East of Eden, Of Mice and Men)"
+        },
+        {
+          "question": "None, Vicarage, Ackroyd",
+          "answer": "Agatha Christie (And Then There Were None, The Murder at the Vicarage, The Murder of Roger Ackroyd)"
+        }
+      ]
+    }
+  ]
+}

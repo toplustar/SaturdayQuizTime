@@ -1,0 +1,206 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-size-xs: 0.694rem;
+  --font-size-sm: 0.833rem;
+  --font-size-md: 1rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.2rem;
+  --font-size-xl: 1.44rem;
+  --font-size-2xl: 1.728rem;
+  --font-size-3xl: 2.074rem;
+  --font-size-4xl: 2.488rem;
+  --font-size-5xl: 2.986rem;
+  --font-size-6xl: 3.583rem;
+  --font-size-7xl: 4.3rem;
+  --font-size-8xl: 5.16rem;
+  --font-size-9xl: 6.192rem;
+  --font-size-10xl: 7.43rem;
+
+  --utility-black: 17 17 17;
+  --utility-white: 255 255 255;
+
+  --base-line-height: 1.1;
+  --heading-line-height: 0.8;
+
+  --background-rgba: 255, 255, 255;
+  --notice: #111111;
+  --notice-text: #ebebeb;
+  --wordlock-solved: #111111;
+
+  --color-theme-white: 255 255 255;
+  --color-theme-bone: 229 225 216;
+
+  --color-theme-charcoal: 15 14 14;
+  --color-theme-raisin-black: 37 34 34;
+
+  --color-theme-red: 255 102 107;
+  --color-theme-green: 118 205 127;
+  --color-theme-orange: 255 143 80;
+  --color-theme-yellow: 243 240 38;
+  --color-theme-pink: 252 127 180;
+  --color-theme-beige: 226 210 187;
+  --color-theme-blue: 133 211 255;
+  --color-theme-purple: 177 163 247;
+  --color-theme-gold: 222 178 62;
+  --color-theme-olive: 173 173 61;
+
+  --foreground: 17 17 17;
+  --foreground-alt: #353131;
+  --background: 255 255 255;
+  --background-alt: var(--color-theme-bone);
+
+  --accent-color-contrast: var(--utility-black);
+  --accent-color-contrast-overlay: var(--utility-white);
+}
+
+[data-theme="dark"] {
+  --foreground: 235 235 235;
+  --foreground-alt: #c9c9c9;
+  --background: var(--color-theme-charcoal);
+  --background-alt: var(--color-theme-raisin-black);
+  --background-rgba: 15, 14, 14;
+  --notice: #1d1d1d;
+  --notice-text: #ebebeb;
+  --wordlock-solved: #0f0e0e;
+  color-scheme: dark;
+}
+
+[data-accent-color="white"] {
+  --accent-color: var(--color-theme-white);
+  --accent-color-contrast: var(--utility-black);
+  --accent-color-contrast-overlay: var(--utility-white);
+}
+
+[data-accent-color="bone"] {
+  --accent-color: var(--color-theme-bone);
+  --accent-color-contrast: var(--utility-black);
+  --accent-color-contrast-overlay: var(--utility-white);
+}
+
+[data-select-quiz] {
+  --color-theme-select: 17 17 17;
+  --accent-color-contrast: var(--utility-white);
+  --accent-color-contrast-overlay: var(--utility-black);
+}
+
+[data-theme="dark"] [data-select-quiz] {
+  --color-theme-select: 235 235 235;
+  --accent-color-contrast: var(--utility-black);
+  --accent-color-contrast-overlay: var(--utility-white);
+}
+
+html {
+  @apply bg-background font-body font-normal text-foreground;
+  font-size: 112.5%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  line-height: var(--base-line-height);
+  @apply duration-300 ease-in-out;
+}
+
+body {
+  margin: 0;
+}
+
+.min-safe-h-screen {
+  /* equivalent to 100dvh in major browsers */
+  min-height: calc(
+    100vh - env(safe-area-inset-bottom, 0) - env(safe-area-inset-top, 0)
+  );
+}
+
+@supports (-webkit-touch-callout: none) {
+  .min-safe-h-screen {
+    /* for ios safari 15, safe-area-inset-bottom is 0, so a special fix apply here */
+    min-height: -webkit-fill-available;
+  }
+}
+
+@layer components {
+  /*
+  Add tracking to font heading
+  */
+  .font-heading {
+    letter-spacing: -0.04em;
+  }
+
+  .min-touch-target {
+    @apply relative;
+  }
+
+  .min-touch-target::before {
+    @apply absolute inset-0 left-1/2 top-1/2 h-full w-full -translate-x-1/2 -translate-y-1/2 content-[''];
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* TODO: to be deleted */
+  .input {
+    @apply rounded-full border-2 border-foreground px-2 py-1;
+  }
+
+  .circle-with-text {
+    text-indent: -0.05em;
+  }
+}
+
+@layer components {
+  .button {
+    @apply relative inline-flex select-none items-center justify-center rounded-full border-2 border-transparent px-4 py-1.5 text-center font-body font-bold leading-normal transition-opacity hover:opacity-75 focus:z-10 disabled:cursor-not-allowed disabled:opacity-20;
+  }
+
+  .button-icon {
+    @apply p-0;
+  }
+
+  .button-primary {
+    @apply bg-foreground text-background;
+  }
+
+  .button-primary-inverted {
+    @apply bg-background text-foreground;
+  }
+  .button-primary-outline {
+    @apply border-foreground text-foreground;
+  }
+  .button-primary-outline-inverted {
+    @apply border-background text-background;
+  }
+
+  .button-accent-contrast {
+    @apply bg-accent-contrast text-accent-contrast-overlay;
+  }
+  .button-accent-contrast-inverted {
+    @apply bg-accent-contrast-overlay text-accent-contrast;
+  }
+
+  .button-accent-contrast-outline {
+    @apply border-accent-contrast text-accent-contrast;
+  }
+
+  .button-accent {
+    @apply bg-accent text-accent-contrast;
+  }
+
+  .button-link {
+    @apply underline-offset-2 hover:underline;
+  }
+  .button-link-accent {
+    @apply text-black hover:opacity-100 dark:hover:opacity-100;
+  }
+}
+
+/* Focusable elements */
+a[href],
+button,
+input,
+textarea,
+select,
+details,
+[tabindex]:not([tabindex="-1"]) {
+  @apply focus:outline-none focus-visible:!outline-4 focus-visible:!outline-blue-600 focus-visible:![outline-style:solid];
+}

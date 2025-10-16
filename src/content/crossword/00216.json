@@ -1,0 +1,64 @@
+{
+  "id": "00216",
+  "copyright": "2024",
+  "solution": [
+    ["R", "O", "U", "N", "D", "#", "#"],
+    ["I", "N", "G", "E", "A", "R", "#"],
+    ["D", "I", "G", "E", "S", "T", "#"],
+    ["S", "O", "B", "#", "H", "I", "P"],
+    ["#", "N", "O", "P", "I", "L", "E"],
+    ["#", "S", "O", "A", "K", "E", "R"],
+    ["#", "#", "T", "W", "I", "S", "T"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#"],
+    [6, 0, 0, 0, 0, 7, "#"],
+    [8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, "#", 10, 0, 11],
+    ["#", 12, 0, 13, 0, 0, 0],
+    ["#", 14, 0, 0, 0, 0, 0],
+    ["#", "#", 15, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Have you ever, ever felt like this?",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Clears (of)"],
+      [2, "Veggies that might cause a 9-Across"],
+      [3, "One of a classic Aussie pair? (3,4)"],
+      [4, "Lara Worthington ___ Bingle"],
+      [5, "Colourful African pullover"],
+      [
+        7,
+        "Scrabble pieces needed to play checkers and draughts, but not chess? (1,5)"
+      ],
+      [
+        11,
+        "Gary ___, Melbourne Demons CEO and former AFL player who \"helped\" another Gary take a famous mark"
+      ],
+      [13, "One of four on Bluey?"]
+    ],
+    "Across": [
+      [
+        1,
+        "With 15-Across, \"___ the ___\", 90s kids drama set in Port Naranda"
+      ],
+      [6, "Not neutral? (2,4)"],
+      [8, "Break down, as food"],
+      [9, "Type of story"],
+      [10, "When repeated, start of an encore to \"Happy Birthday To You\""],
+      [12, "\"To be discarded\" (2,4)"],
+      [14, "Super ___, water gun synonymous with summer"],
+      [15, "See 1-Across"]
+    ]
+  }
+}

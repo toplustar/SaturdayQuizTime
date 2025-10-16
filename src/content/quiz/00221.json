@@ -1,0 +1,142 @@
+{
+  "id": "00221",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Social Media",
+      "color": "beige",
+      "description": "There’s no need to touch grass.",
+      "questions": [
+        {
+          "question": "Although the exact age is yet to be determined, what minimum age range has Prime Minister Anthony Albanese proposed for social media use?",
+          "answer": "14-16 years"
+        },
+        {
+          "question": "In TikTok, videos recorded using the app (not uploaded) can be up to how many minutes long - 5, 10 or 15?",
+          "answer": "10 minutes"
+        },
+        {
+          "question": "What is the name of the “Twitter clone” social media platform majority-owned by former U.S. president Donald Trump? ",
+          "answer": "Truth Social"
+        },
+        {
+          "question": "What 6-letter word meaning a sudden movement is also the name of a social media platform acquired by Amazon in 2014?",
+          "answer": "Twitch"
+        },
+        {
+          "question": "With over 57.6 million followers, who is Australia’s most followed person on Instagram?",
+          "answer": "Chris Hemsworth"
+        }
+      ]
+    },
+    {
+      "name": "Bird Power",
+      "color": "purple",
+      "description": "Some of the biggest birds around, by both strength and influence.",
+      "questions": [
+        {
+          "question": "Which strong-sounding bird of prey is the largest of Australia’s nocturnal birds?",
+          "answer": "Powerful Owl"
+        },
+        {
+          "question": "Secretary birds, who use their long, strong legs to stomp on and kill their prey, are native to which continent?",
+          "answer": "Africa"
+        },
+        {
+          "question": "Thanks to their powerful wings, albatrosses can fly 1000s of km without landing and circumnavigate the earth in how many days - 46, 86 or 126?",
+          "answer": "46 days"
+        },
+        {
+          "question": "In the film The Lion King, what is the name of the red-billed hornbill who served as King Mufasa’s majordomo?",
+          "answer": "Zazu"
+        },
+        {
+          "question": "Philippine, Papuan and harpy are all types of what bird?",
+          "answer": "Eagle"
+        }
+      ]
+    },
+    {
+      "name": "Hobby-ists",
+      "color": "orange",
+      "description": "Can you name the “ist” word that is most commonly used for the following hobbies or professions?",
+      "questions": [
+        {
+          "question": "A person who collects or studies stamps and postal history.",
+          "answer": "Philatelist (or Timbrophilist)"
+        },
+        {
+          "question": "A person skilled in preparing and inventing cocktails.",
+          "answer": "Mixologist"
+        },
+        {
+          "question": "A person responsible for not only production in a winery but also the storage, analysis, preservation and bottling of wine.",
+          "answer": "Oenologist (enologist)"
+        },
+        {
+          "question": "A person who studies the history of life on Earth exclusively through fossils.",
+          "answer": "Palaeontologist"
+        },
+        {
+          "question": "A person who studies and collects coins, paper money and sometimes related objects like medals.",
+          "answer": "Numismatist"
+        }
+      ]
+    },
+    {
+      "name": "Children’s Books",
+      "color": "yellow",
+      "description": "Oh, the places we’ll go!",
+      "questions": [
+        {
+          "question": "What colour shirt does Winnie the Pooh wear?",
+          "answer": "Red"
+        },
+        {
+          "question": "In the original draft of Mem Fox’s 1983 book _Possum Magic_, Hush was what kind of animal?",
+          "answer": "Mouse"
+        },
+        {
+          "question": "Dorothy Wall is best known for creating what popular character? ",
+          "answer": "Blinky Bill"
+        },
+        {
+          "question": "What was the first children’s book published by Roald Dahl - _The Twits_, _The Gremlins_ or _The Magic Finger_? ",
+          "answer": "The Gremlins (1943)"
+        },
+        {
+          "question": "Which young girl who lives on the top floor of the Plaza Hotel in New York City is the title character of a series of books published in the 1950s?",
+          "answer": "Eloise"
+        }
+      ]
+    },
+    {
+      "name": "Connect Four",
+      "color": "pink",
+      "description": "Find the connection between the following items.\n\nThere may be more ways than one to connect these clues, but can you give us the answer we’re looking for?",
+      "questions": [
+        {
+          "question": "Politicians: Kevin Rudd, Arthur Sinodinos, Joe Hockey, Kim Beazley ",
+          "answer": "They have all held the position of ambassador of Australia to the United States"
+        },
+        {
+          "question": "Planets: Neptune, Uranus, Saturn, Jupiter",
+          "answer": "Gas giants of the solar system (that have ring systems)"
+        },
+        {
+          "question": "Musicians: Phil Collins, Karen Carpenter, Kram, Anderson Paak",
+          "answer": "Drummers that sing (and are known for doing both at the same time!)"
+        },
+        {
+          "question": "Actresses: Jane Seymour, Diana Rigg, Grace Jones, Sophie Marceau",
+          "answer": "They have all portrayed lead roles in Bond films"
+        },
+        {
+          "question": "Flavours: café latte, dark choc mint, salted caramel brownie, decadent triple choc",
+          "answer": "“Deluxe” Tim Tam flavours"
+        }
+      ]
+    }
+  ],
+  "shoutouts": "Congratulations to two love birds, Milly and Bede ahead of your wedding!"
+}

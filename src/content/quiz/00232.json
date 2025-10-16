@@ -1,0 +1,141 @@
+{
+  "id": "00232",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "The Other Simpsons",
+      "color": "gold",
+      "description": "These questions are for residents of Shelbyville.",
+      "questions": [
+        {
+          "question": "John Simpson Kirkpatrick was an Australian soldier commonly known as the man with the *what*?",
+          "answer": "Donkey"
+        },
+        {
+          "question": "Cody Simpson will star in a 2025 Sydney Harbour production of what musical?",
+          "answer": "Guys & Dolls"
+        },
+        {
+          "question": "During the 1995 murder trial of O.J. Simpson, lawyer Johnnie Cochran says “if it doesn’t fit, you must acquit”, in reference to what clothing accessory? ",
+          "answer": "Gloves"
+        },
+        {
+          "question": "Australia’s Simpson Desert has the world’s longest parallel what?",
+          "answer": "Sand dunes"
+        },
+        {
+          "question": "Later covered by Jessica Simpson, “These Boots Are Made For Walkin’” was originally a 1966 hit for which singer?",
+          "answer": "Nancy Sinatra"
+        }
+      ]
+    },
+    {
+      "name": "Numbers Game",
+      "color": "green",
+      "description": "Want more numbers? Sudoku is now available as one of our weekly puzzles!",
+      "questions": [
+        {
+          "question": "In a classic 9x9 sudoku puzzle, how many groups in total must contain all of the digits from 1-9?",
+          "answer": "27 (9 rows, 9 columns, 9 sub 3x3 regions)"
+        },
+        {
+          "question": "Originating in 16th-century Italy, the traditional European version of Bingo is Australia’s most popular format and is played with how many balls in total?",
+          "answer": "90"
+        },
+        {
+          "question": "What is the distance between the two wickets on a cricket pitch - 15, 20 or 25 metres?",
+          "answer": "20 metres (20.12 metres)"
+        },
+        {
+          "question": "In the Fibonacci Sequence, what comes after the number 5?",
+          "answer": "8 (5+3)"
+        },
+        {
+          "question": "In the Marvel Cinematic Universe, how many Infinity Stones are there in total?",
+          "answer": "6"
+        }
+      ]
+    },
+    {
+      "name": "TV Maths",
+      "color": "red",
+      "description": "These TV ‘adds’ are much more fun.",
+      "questions": [
+        {
+          "question": "American expat\n+ marketing agency\n- learning the local language\n= ?\n\n(2020- )",
+          "answer": "Emily in Paris"
+        },
+        {
+          "question": "Sydney\n+ car accident\n+ injured dog\n= ?\n\n(2022- )",
+          "answer": "Colin from Accounts"
+        },
+        {
+          "question": "Work memories\n+ non-work memories\n÷ 2\n= ?\n\n(2022- )",
+          "answer": "Severence"
+        },
+        {
+          "question": "Justin Theroux\n+ Carrie Coon\n- 2% of the world’s population\n= ?\n\n(2014-2017)",
+          "answer": "The Leftovers"
+        },
+        {
+          "question": "Phoebe Waller-Bridge\n+ hot priest\n+ breaking the fourth wall\n= ?\n\n(2016-2019)",
+          "answer": "Fleabag"
+        }
+      ]
+    },
+    {
+      "name": "Paper Tales",
+      "color": "olive",
+      "description": "Questions about paper, printed on the internet.",
+      "questions": [
+        {
+          "question": "On what year wedding anniversary is it tradition to give a paper gift?",
+          "answer": "1st"
+        },
+        {
+          "question": "The first paper-like writing sheet was papyrus in Egypt, but the first true papermaking process began as a closely guarded secret in which country?",
+          "answer": "China"
+        },
+        {
+          "question": "What type of paper changes colour in response to the acidity of the solution it is dipped in - blotting, carbon or litmus?",
+          "answer": "Litmus"
+        },
+        {
+          "question": "Measuring the thickness of a piece of paper, what does GSM stand for?",
+          "answer": "Grams (per) square metre"
+        },
+        {
+          "question": "Name one of the fictional paper companies that serves as the primary setting for either the UK or US version of *The Office*.",
+          "answer": "Wernham Hogg (The Office UK) or Dunder Mifflin (The Office US)"
+        }
+      ]
+    },
+    {
+      "name": "Last Lyrics",
+      "color": "pink",
+      "description": "Can you name the song title from its last words?\n\nWe'll give you the initials of the song title and the year it was released.",
+      "questions": [
+        {
+          "question": "You can check out any time you like, but you can never leave.\n\n(HC - 1977)",
+          "answer": "Hotel California (Eagles)"
+        },
+        {
+          "question": "Come to think about it, his name was, it was you. Damn.\n\n(S - 2000)",
+          "answer": "Stan (Eminem)"
+        },
+        {
+          "question": "His love was like driving a new Maserati down a dead end street.\n\n(R - 2012)",
+          "answer": "Red (Taylor Swift)"
+        },
+        {
+          "question": "Am I just paranoid, or am I just stoned?\n\n(BC - 1994)",
+          "answer": "Basket Case (Green Day)"
+        },
+        {
+          "question": "I love you, don't act so surprised.\n\n(BOAF - 2024)",
+          "answer": "Birds of a Feather (Billie Eilish)"
+        }
+      ]
+    }
+  ]
+}

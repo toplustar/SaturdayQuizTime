@@ -1,0 +1,141 @@
+{
+  "id": "00027",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "New Things",
+      "questions": [
+        {
+          "question": "How many US states start with new?",
+          "answer": "4 (New Hampshire, New Jersey, New Mexico, New York)"
+        },
+        {
+          "question": "Which of the following books is not in the New Testament of the Bible? Revelation, Romans, Ephesians or Exodus",
+          "answer": "Exodus"
+        },
+        {
+          "question": "Blondie, Elvis Costello and Talking Heads are associated with which genre of music from the 1970s and 1980s?",
+          "answer": "New Wave"
+        },
+        {
+          "question": "What is the fictional language of Oceania, the totalitarian state that is the setting of the dystopian novel *Nineteen Eighty-Four* by George Orwell?",
+          "answer": "Newspeak"
+        },
+        {
+          "question": "In the TV show Glee, what is the name of the glee club?",
+          "answer": "New Directions"
+        }
+      ],
+      "color": "purple",
+      "description": "New year, new questions."
+    },
+    {
+      "name": "Plants",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What country's flag features a maple leaf?",
+          "answer": "Canada"
+        },
+        {
+          "question": "Juniper berries are traditionally used to flavour what alcohol?",
+          "answer": "Gin"
+        },
+        {
+          "question": "What is a deciduous plant?",
+          "answer": "A plant that loses its leaves each year but stays alive"
+        },
+        {
+          "question": "Monstera deliciosa plants are native to which region?",
+          "answer": "Central America"
+        },
+        {
+          "question": "What 1989 film stars Julia Roberts, Sally Field, Dolly Parton and Shirley MacLaine?",
+          "answer": "Steel Magnolias"
+        }
+      ],
+      "description": "These questions will grow on you."
+    },
+    {
+      "name": "Animated films",
+      "questions": [
+        {
+          "question": "*They came. They thawed. They conquered* is the tagline to what 2002 film?",
+          "answer": "Ice Age"
+        },
+        {
+          "question": "Jamie Foxx voices the main character in what recently released Pixar film?",
+          "answer": "Soul"
+        },
+        {
+          "question": "Which of the following is DreamWorks' highest grossing film to date? Madagascar, Shrek 2 or How To Train Your Dragon",
+          "answer": "Shrek 2 (USD$920 million worldwide gross)"
+        },
+        {
+          "question": "*How Far I'll Go* is the main song from which 2016 Disney film?",
+          "answer": "Moana"
+        },
+        {
+          "question": "Hayao Miyazaki, Isao Takahata and Toshio Suzuki are known for founding what animation studio in 1985?",
+          "answer": "Studio Ghibli"
+        }
+      ],
+      "color": "pink",
+      "description": "No two-dimensional characters here."
+    },
+    {
+      "name": "Myths & Legends",
+      "questions": [
+        {
+          "question": "Pegasus, centaurs and unicorns all share characteristics of what animal?",
+          "answer": "Horse"
+        },
+        {
+          "question": "Ranginui and Papatūānuku feature in the creation legend of what culture?",
+          "answer": "Māori"
+        },
+        {
+          "question": "In Norse mythology what is the name of the realm of the gods?",
+          "answer": "Asgard"
+        },
+        {
+          "question": "What is the name of King Arthur's sword?",
+          "answer": "Excalibur"
+        },
+        {
+          "question": "In Greek mythology what was Medusa's hair made of?",
+          "answer": "Snakes"
+        }
+      ],
+      "color": "yellow",
+      "description": "Stories from a long time ago that most likely didn't happen."
+    },
+    {
+      "name": "Tricky Capitals",
+      "questions": [
+        {
+          "question": "Brazil",
+          "answer": "Brasilia"
+        },
+        {
+          "question": "Croatia",
+          "answer": "Zagreb"
+        },
+        {
+          "question": "Pakistan",
+          "answer": "Islamabad"
+        },
+        {
+          "question": "Ghana",
+          "answer": "Accra"
+        },
+        {
+          "question": "Cambodia",
+          "answer": "Phnom Penh"
+        }
+      ],
+      "color": "orange",
+      "description": "Quickfire time. Can you name the capital cities of these countries?"
+    }
+  ]
+}

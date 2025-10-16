@@ -1,0 +1,46 @@
+{
+  "id": "00244",
+  "start_sequence": [
+    22, 21, 15, 19, 7, 24, 2, 17, 14, 8, 20, 5, 12, 3, 11, 6, 4, 25, 13, 18, 9,
+    23, 10, 1, 16
+  ],
+  "theme": "Simply Red",
+  "entries": [
+    "Stop sign",
+    "Apple",
+    "Fire truck",
+    "Mars",
+    "Cardinal",
+    "Clown nose",
+    "Blood",
+    "Ladybug",
+    "Rose"
+  ],
+  "tiles": [
+    "sto",
+    "psi",
+    "gn",
+    "app",
+    "le",
+    "fi",
+    "re",
+    "tru",
+    "ck",
+    "ma",
+    "rs",
+    "ca",
+    "rdi",
+    "nal",
+    "cl",
+    "ow",
+    "nn",
+    "ose",
+    "blo",
+    "od",
+    "lad",
+    "yb",
+    "ug",
+    "ro",
+    "se"
+  ]
+}

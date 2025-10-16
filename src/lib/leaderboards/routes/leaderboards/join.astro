@@ -1,0 +1,54 @@
+---
+import { link } from "astro-typed-links/link";
+import { LEADERBOARD_SECRET_KEY } from "astro:env/server";
+import AddFriend from "~/lib/leaderboards/components/add_friend.vue";
+import Layout from "~/lib/core/layouts/basic.astro";
+import { protected_route } from "~/lib/auth/usecases/protected_route";
+import { decrypt_leaderboard_share_key } from "~/lib/leaderboards/usecases/decrypt_leaderboard_share_key";
+
+protected_route(Astro);
+
+const response = await decrypt_leaderboard_share_key(
+  Astro.locals,
+  LEADERBOARD_SECRET_KEY,
+  Astro.url.searchParams.get("share_key")
+);
+
+const title = response.ok
+  ? `Add ${response.user.team_name} to your leaderboards`
+  : response.reason;
+---
+
+<Layout {title}>
+  <main>
+    <div class="mx-auto max-w-lg px-4 py-8 text-center">
+      <h1 class="font-heading text-4xl">
+        {title}
+      </h1>
+      {
+        !response.ok && (
+          <p class="mt-4 text-lg">
+            Unfortunately this share link is invalid! If you're trying to join a
+            leaderboard, perhaps you can
+            <a class="underline" href={link("/leaderboards/")}>
+              share your invite link
+            </a>
+            .
+          </p>
+        )
+      }
+      <div class="mt-6 grid grid-cols-1 gap-2 text-lg sm:grid-cols-2">
+        {response.ok && <AddFriend user={response.user} client:load />}
+        <a
+          href={link("/leaderboards/")}
+          class:list={[
+            "button button-primary-outline",
+            !response.ok && "col-span-2",
+          ]}
+        >
+          Back to leaderboards
+        </a>
+      </div>
+    </div>
+  </main>
+</Layout>

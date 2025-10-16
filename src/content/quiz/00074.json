@@ -1,0 +1,141 @@
+{
+  "id": "00074",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Podcasts",
+      "description": "No, we aren't affiliated with the podcast of the same name.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "The word \"podcast\" is a portmanteau of what two words?",
+          "answer": "iPod and broadcast"
+        },
+        {
+          "question": "Which Australian musician is the subject of a Spotify Original podcast that features talks with Tom DeLonge, Natalie Imbruglia and Kevin Parker?",
+          "answer": "Daniel Johns (Who is Daniel Johns?)"
+        },
+        {
+          "question": "Which podcast hosted by Sarah Koenig was the first to win a Peabody Award and was referred to as a \"phenomenon\" by media outlets?",
+          "answer": "Serial"
+        },
+        {
+          "question": " The popular segments Power Moves and Special Skills feature on what Australian podcast?",
+          "answer": "Hamish & Andy"
+        },
+        {
+          "question": "Which Australian women’s media company produces over 25 podcasts including No Filter, The Quicky and CANCELLED?",
+          "answer": "Mamamia"
+        }
+      ]
+    },
+    {
+      "name": "1987",
+      "description": "So many great people born in this year.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What singer made history in 1987 when she became the first woman to be inducted into the Rock and Roll Hall of Fame?",
+          "answer": "Aretha Franklin"
+        },
+        {
+          "question": "Which of these athletes was not born in 1987 - Lionel Messi, Novak Djokovic, or Usain Bolt?",
+          "answer": "Usain Bolt"
+        },
+        {
+          "question": "Which pop-rock song by an all-female group has a title that contains a demonym and was the Billboard number 1 song of 1987?",
+          "answer": "Walk Like An Egyptian (The Bangles)"
+        },
+        {
+          "question": "“If it bleeds, we can kill it” is a quote from what 1987 film?",
+          "answer": "Predator"
+        },
+        {
+          "question": "In the 1987 VFL/AFL season, the league introduced two new clubs from which two Australian cities?",
+          "answer": "Perth and Brisbane (West Coast Eagles and Brisbane Bears)"
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "color": "green",
+      "questions": [
+        {
+          "question": "How many hearts does an octopus have?",
+          "answer": "Three"
+        },
+        {
+          "question": "What does a Geiger counter detect and measure?",
+          "answer": "Radiation"
+        },
+        {
+          "question": "Scurvy is a disease resulting from a lack of which vitamin?",
+          "answer": "Vitamin C"
+        },
+        {
+          "answer": "Sea level",
+          "question": "Does water boil at a higher temperature at 2000 meters or at sea level?"
+        },
+        {
+          "question": "What do mycologists study?",
+          "answer": "Fungi"
+        }
+      ],
+      "description": "All about the natural world."
+    },
+    {
+      "name": "Children's Shows",
+      "description": "Are we so out of touch? No, it's the children who are wrong.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In the ABC show Bluey, what are the professions of Bluey's mum and dad?",
+          "answer": "Archaeologist and Airport Security"
+        },
+        {
+          "question": "In what children's TV show is the sun a baby?",
+          "answer": "Teletubbies"
+        },
+        {
+          "question": "Which cartoon character lives in a submerged pineapple?",
+          "answer": "SpongeBob SquarePants"
+        },
+        {
+          "question": "\"Sunny day\" is the opening line to what children's television show theme song?",
+          "answer": "Sesame Street"
+        },
+        {
+          "question": "In what television show do the main characters attempt to take over the world every night?",
+          "answer": "Pinky and the Brain"
+        }
+      ]
+    },
+    {
+      "name": "Native Speakers",
+      "description": "Quickfire time: Can you name the country that has the most native speakers of the following languages?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "English",
+          "answer": "U.S.A."
+        },
+        {
+          "question": "Spanish",
+          "answer": "Mexico"
+        },
+        {
+          "question": "Arabic",
+          "answer": "Egypt"
+        },
+        {
+          "question": "Swahili",
+          "answer": "Tanzania"
+        },
+        {
+          "question": "French",
+          "answer": "France"
+        }
+      ]
+    }
+  ]
+}

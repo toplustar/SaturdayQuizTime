@@ -1,0 +1,141 @@
+{
+  "id": "00160",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Tour de France",
+      "description": "No bikes required.",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "What French overseas territory is only 1500km from Australia?",
+          "answer": "New Caledonia"
+        },
+        {
+          "question": "In 1944 during World War II, Allied forces landed on beaches of what French region?",
+          "answer": "Normandy"
+        },
+        {
+          "question": "What famous Parisian landmark sits on the summit of Montmartre?",
+          "answer": "Sacré-Cœur"
+        },
+        {
+          "question": "What mountain range separates the Iberian Peninsula from France?",
+          "answer": "Pyrenees"
+        },
+        {
+          "question": "What area of France is also known as the Cote d’Azur?",
+          "answer": "The French Riviera"
+        }
+      ]
+    },
+    {
+      "name": "Rain, Hail or Shine",
+      "description": "Everywhere you go, always take the weather.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "In July 2023 the World Meteorological Organisation declared what event will occur for the first time in seven years?",
+          "answer": "El Niño"
+        },
+        {
+          "question": "Now with over 50 million views, a viral YouTube video from 2010 captured a genuine and extreme reaction to what weather phenomenon?",
+          "answer": "Double Rainbow"
+        },
+        {
+          "question": "What happened in Onslow, Western Australia, on 13th January 2022?",
+          "answer": "Matched the record for the highest temperature ever recorded in Australia (along with Oodnadatta in January 1960)"
+        },
+        {
+          "question": "What 1982 song by American duo, The Weather Girls, was a number-one dance hit in the United States?",
+          "answer": "It’s Raining Men"
+        },
+        {
+          "question": "What party game shares its name with a 1996 epic disaster film?",
+          "answer": "Twister"
+        }
+      ]
+    },
+    {
+      "name": "Historical Figures",
+      "description": "Technically isn’t everyone a historical figure?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Gavrilo Princip is infamous for what historical event?",
+          "answer": "The assassination of Franz Ferdinand"
+        },
+        {
+          "question": "Who led the Eureka Stockade rebellion during the Victorian gold rush?",
+          "answer": "Peter Lalor"
+        },
+        {
+          "question": "Who was named Time Magazine’s Person of the Century in its 1999 year-end publication?",
+          "answer": "Albert Einstein"
+        },
+        {
+          "question": "Who was the last person to win an acting Academy Award for portraying a monarch?",
+          "answer": "Olivia Colman (Queen Anne)"
+        },
+        {
+          "question": "French philosopher René Descartes is most commonly known for what philosophical statement?",
+          "answer": "I think, therefore I am (cogito, ergo sum)"
+        }
+      ]
+    },
+    {
+      "name": "Squad Goals",
+      "description": "Fictional gangs and mythical alliances.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "What is the name of the nine-member group tasked with transporting the One Ring to Mt Doom in Lord of the Rings?",
+          "answer": "The Fellowship of the Ring"
+        },
+        {
+          "question": "“No shirt, no shoes” is a rule of what fictional club?",
+          "answer": "Fight Club"
+        },
+        {
+          "question": "What was the 1960s fictional band The Wonders’ (previously known as The Oneders) big hit song?",
+          "answer": "That Thing You Do!"
+        },
+        {
+          "question": "Peter, Janet, Pam, Barbara, Jack, Colin and George make up what literary title group?",
+          "answer": "The Secret Seven"
+        },
+        {
+          "question": "What film features the Rockford Peaches and Racine Belles?",
+          "answer": "A League of Their Own"
+        }
+      ]
+    },
+    {
+      "name": "Name the Group",
+      "description": "Can you name what group each list of items represent?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Charizard, Gengar, Arcanine, Bulbasaur",
+          "answer": "Pokémon"
+        },
+        {
+          "question": "Drax, Jaws, Blofeld, Klebb",
+          "answer": "Bond villains"
+        },
+        {
+          "question": "Axel, Lutz, Salchow, Euler",
+          "answer": "Figure skating jumps"
+        },
+        {
+          "question": "19, 21, 25, 30",
+          "answer": "Studio albums by Adele"
+        },
+        {
+          "question": "k, p, sl st, k2tog",
+          "answer": "Knitting pattern abbreviations"
+        }
+      ]
+    }
+  ]
+}

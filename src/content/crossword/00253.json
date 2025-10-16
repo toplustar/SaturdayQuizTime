@@ -1,0 +1,263 @@
+{
+  "id": "00253",
+  "copyright": "2025",
+  "solution": [
+    ["B", "C", "C", "#", "H", "E", "A", "P", "S", "#", "M", "N", "E", "M", "O"],
+    ["C", "H", "E", "#", "E", "X", "P", "A", "T", "#", "A", "E", "S", "O", "P"],
+    ["H", "I", "R", "E", "D", "H", "A", "N", "D", "#", "G", "W", "E", "N", "S"],
+    ["#", "N", "E", "S", "#", "I", "T", "D", "#", "I", "N", "S", "#", "#", "#"],
+    ["T", "E", "A", "M", "G", "B", "#", "A", "C", "C", "U", "R", "A", "T", "E"],
+    ["C", "S", "L", "E", "W", "I", "S", "#", "H", "U", "M", "E", "R", "A", "L"],
+    ["B", "E", "A", "#", "U", "T", "E", "R", "O", "#", "S", "E", "E", "K", "S"],
+    ["#", "M", "I", "A", "#", "C", "A", "B", "I", "T", "#", "L", "Y", "E", "#"],
+    ["P", "E", "S", "O", "S", "#", "E", "G", "R", "E", "T", "#", "O", "A", "R"],
+    ["M", "A", "L", "T", "E", "S", "E", "#", "S", "L", "I", "P", "U", "P", "S"],
+    ["S", "L", "E", "E", "P", "I", "L", "Y", "#", "E", "N", "U", "R", "E", "S"],
+    ["#", "#", "#", "A", "T", "M", "#", "E", "K", "G", "#", "S", "E", "E", "#"],
+    ["S", "U", "P", "R", "E", "#", "F", "A", "I", "R", "S", "H", "A", "K", "E"],
+    ["A", "F", "O", "O", "T", "#", "I", "S", "W", "A", "R", "#", "D", "A", "N"],
+    ["C", "O", "M", "A", "S", "#", "S", "T", "I", "M", "S", "#", "Y", "T", "D"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, 7, 8, "#", 9, 10, 11, 12, 13],
+    [14, 0, 0, "#", 15, 0, 0, 0, 0, "#", 16, 0, 0, 0, 0],
+    [17, 0, 0, 18, 0, 0, 0, 0, 0, "#", 19, 0, 0, 0, 0],
+    ["#", 20, 0, 0, "#", 21, 0, 0, "#", 22, 0, 0, "#", "#", "#"],
+    [23, 0, 0, 0, 24, 0, "#", 25, 26, 0, 0, 0, 27, 28, 29],
+    [30, 0, 0, 0, 0, 0, 31, "#", 32, 0, 0, 0, 0, 0, 0],
+    [
+      33,
+      0,
+      0,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 34
+      },
+      0,
+      0,
+      35,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      "#",
+      36,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      0
+    ],
+    [
+      "#",
+      37,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 38
+      },
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 39
+      },
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 40
+      },
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 41
+      },
+      0,
+      0,
+      "#"
+    ],
+    [
+      42,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 0
+      },
+      0,
+      43,
+      "#",
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 44
+      },
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 45
+      },
+      "#",
+      46,
+      0,
+      47
+    ],
+    [48, 0, 0, 0, 0, 49, 0, "#", 50, 0, 0, 51, 0, 0, 0],
+    [52, 0, 0, 0, 0, 0, 0, 53, "#", 54, 0, 0, 0, 0, 0],
+    ["#", "#", "#", 55, 0, 0, "#", 56, 57, 0, "#", 58, 0, 0, "#"],
+    [
+      59,
+      60,
+      61,
+      0,
+      0,
+      "#",
+      62,
+      0,
+      0,
+      0,
+      {
+        "style": {
+          "shapebg": "circle"
+        },
+        "cell": 63
+      },
+      0,
+      0,
+      0,
+      64
+    ],
+    [65, 0, 0, 0, 0, "#", 66, 0, 0, 0, 0, "#", 67, 0, 0],
+    [68, 0, 0, 0, 0, "#", 69, 0, 0, 0, 0, "#", 70, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Kevin07",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 15,
+    "height": 15
+  },
+  "clues": {
+    "Down": [
+      [1, "Crypto initials"],
+      [2, "\"Democracy Manifest\", aka \"Succulent ___\" (7,4)"],
+      [3, "Where to find Nutrigrain or Weetbix (6,5)"],
+      [4, "\"___ give you the shirt off his back\" (what a good bloke)"],
+      [5, "Third item of evidence, mayb (7,1)e"],
+      [6, "Give ___ on the back (1,3)"],
+      [7, "Animal that shares its colouring with a crossword"],
+      [8, "Pre-wedding invite, for short"],
+      [9, "Choc Wedge upgrades, say"],
+      [10, "Old-time current events film shown before movies"],
+      [11, "WNW's opposite"],
+      [12, "Sun follower?"],
+      [13, "Brief missions"],
+      [18, "___ Watson, *A Country Practice* role for Joyce Jacobs"],
+      [22, "R.N.'s workplace"],
+      [23, "Initials on Elvis' plane"],
+      [
+        24,
+        "Higher education institute named for America's first President, initially"
+      ],
+      [26, "Singing groups at a school or church, perhaps"],
+      [27, "\"Can we leave now?\" (3,3,5)"],
+      [28, "Cast an eye over (4,1,4,2)"],
+      [29, "The middle of a pillow?"],
+      [31, "Flotsam or Jetsam, in *The Little Mermaid* (3,3)"],
+      [35, "\"Notorious\" justice, initially"],
+      [38, "New Zealand, to New Zealanders"],
+      [40, "Electronic message of old"],
+      [42, "Kevin Rudd and Julia Gillard, initially"],
+      [43, "The deadly sins and Snow White's dwarves, e.g."],
+      [45, "Element mentioned repeatedly in *The Wizard of Oz*"],
+      [47, "Blog feed abbr"],
+      [49, "Phone card?"],
+      [51, "Instruction on a door"],
+      [53, "Dough-rising agent"],
+      [57, "38-Down resident"],
+      [59, "Anatomical pouch"],
+      [60, "Flying saucer, for short"],
+      [61, "Brit, to an Aussie"],
+      [62, "Hi-___ (some stereos)"],
+      [63, "\"Not a joke\", at the end of a tweet"],
+      [64, "Word after front and back"]
+    ],
+    "Across": [
+      [1, "Discreet email letters"],
+      [4, "A lot"],
+      [9, "Greek prefix, meaning memory"],
+      [14, "___ Guevara"],
+      [15, "An American in Paris, perhaps"],
+      [16, "Hand soap brand beloved by trendy eateries"],
+      [17, "Farmworker (5,4)"],
+      [19, "Stefani, et al"],
+      [20, "Original console for Super Mario Bros."],
+      [21, "\"___ be a shame if...\""],
+      [22, "Outs partner"],
+      [23, "Squad for Mo Farah and Keely Hodgkinson, briefly (4,2)"],
+      [25, "On target"],
+      [30, "Author with a fan site called \"Into the Wardrobe\" (2,5)"],
+      [32, "Pertaining to the funny bone"],
+      [33, "Emmy winner Arthur of *The Golden Girls*"],
+      [34, "\"In ___,\" Nirvana album"],
+      [36, "Looks for an online job, say"],
+      [37, "Freedman or Wasikowska, e.g."],
+      [39, "Take a taxi, informally"],
+      [41, "Corrosive cleaning solution"],
+      [42, "Mexican capital?"],
+      [44, "White-plumed wader"],
+      [46, "Murder weapon in *The Talented Mr Ripley*"],
+      [48, "Like Joe Camilleri or Shaun Micallef, ancestrally speaking"],
+      [50, "Oopsies (4-3)"],
+      [52, "How a tired person talks"],
+      [54, "Gets used (to)"],
+      [55, "You can bank on it"],
+      [56, "It's not flat when you're alive"],
+      [58, "Use sense?"],
+      [59, "Brand acquired by the Cotton On Group in 2013"],
+      [
+        62,
+        "The start of a classic line by our 26th Prime Minister... or what's been done to the circled letters in this puzzle (4,5)"
+      ],
+      [65, "Happening (suspiciously)"],
+      [66, "\"This ___\" (fightin' words) (2,3)"],
+      [67, "North Face afficionado Andrews"],
+      [68, "Soap opera regulars, perhaps"],
+      [69, "Hair twirling and nail biting, for two"],
+      [70, "So far this annum, initially"]
+    ]
+  }
+}

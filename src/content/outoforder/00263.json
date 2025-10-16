@@ -1,0 +1,46 @@
+{
+  "id": "00263",
+  "axis": {
+    "top": "Established earlier",
+    "bottom": "Established later"
+  },
+  "items": [
+    {
+      "position": 1,
+      "name": "University of Bologna",
+      "value": "1088"
+    },
+    {
+      "position": 2,
+      "name": "University of Cambridge",
+      "value": "1209"
+    },
+    {
+      "position": 3,
+      "name": "Harvard University",
+      "value": "1636"
+    },
+    {
+      "position": 4,
+      "name": "University of Sydney",
+      "value": "1850"
+    },
+    {
+      "position": 5,
+      "name": "MIT (Massachusetts Institute of Technology) ",
+      "value": "1861"
+    },
+    {
+      "position": 6,
+      "name": "Peking University",
+      "value": "1898"
+    },
+    {
+      "position": 7,
+      "name": "Australian National University",
+      "value": "1946"
+    }
+  ],
+  "disclaimer": "Based on when first established as an institution.",
+  "startingOrder": [3, 4, 6, 1, 2, 5, 8, 7]
+}

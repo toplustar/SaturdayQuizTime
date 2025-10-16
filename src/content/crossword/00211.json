@@ -1,0 +1,55 @@
+{
+  "id": "00211",
+  "copyright": "2024",
+  "solution": [
+    ["T", "E", "A", "R", "S", "#", "#"],
+    ["I", "N", "N", "A", "T", "E", "#"],
+    ["M", "A", "D", "M", "A", "X", "#"],
+    ["E", "C", "O", "#", "S", "P", "A"],
+    ["#", "T", "V", "S", "H", "O", "W"],
+    ["#", "S", "E", "V", "E", "R", "E"],
+    ["#", "#", "R", "U", "S", "T", "S"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "LR",
+  "puzzle": [
+    [1, 2, 3, 4, 5, "#", "#"],
+    [6, 0, 0, 0, 0, 7, "#"],
+    [8, 0, 0, 0, 0, 0, "#"],
+    [9, 0, 0, "#", 10, 0, 11],
+    ["#", 12, 0, 13, 0, 0, 0],
+    ["#", 14, 0, 0, 0, 0, 0],
+    ["#", "#", 15, 0, 0, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Furiosa",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "\"It's ___\", Whitlam's winning 1972 campaign slogan"],
+      [2, "Makes (a law)"],
+      [3, "Town in England or New England"],
+      [4, "Ute with the slogan \"Eats everything else for breakfast\""],
+      [5, "Secret supplies"],
+      [7, "Sell internationally"],
+      [11, "Fills with wonder"],
+      [13, "Law &amp; Order spin-off"]
+    ],
+    "Across": [
+      [1, "Tantrum by-product"],
+      [6, "Untaught"],
+      [8, "*Furiosa* film franchise (3,3)"],
+      [9, "Greenwashing prefix"],
+      [10, "Something in a fancy Airbnb"],
+      [12, "Small screen series (2,4)"],
+      [14, "Harsh"],
+      [15, "Corrodes"]
+    ]
+  }
+}

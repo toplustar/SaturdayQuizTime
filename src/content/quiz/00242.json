@@ -1,0 +1,141 @@
+{
+  "id": "00242",
+  "color": "yellow",
+  "categories": [
+    {
+      "name": "Selling Like Hotcakes",
+      "color": "red",
+      "description": "These products had the secret sauce.",
+      "questions": [
+        {
+          "question": "_Secret of Secrets_ is an upcoming 2025 novel from which author whose previous books have sold over 200 million copies?",
+          "answer": "Dan Brown"
+        },
+        {
+          "question": "American manufacturer Singer is best known for bringing what product to mass market in the 1850s?",
+          "answer": "Sewing machine"
+        },
+        {
+          "question": "Hitting a 50 million global sales milestone in 2021, what is the best-selling car model of all time?",
+          "answer": "Toyota Corolla"
+        },
+        {
+          "question": "Selling over 100 million units during its initial launch in the 1970s, which toy has now sold over 450 million units worldwide thanks to a 21st-century revival?",
+          "answer": "Rubik’s Cube"
+        },
+        {
+          "question": "Which Pixar film is currently the best-selling DVD of all time?",
+          "answer": "Finding Nemo"
+        }
+      ]
+    },
+    {
+      "name": "Thunder & Lightning ",
+      "color": "gold",
+      "description": "Very, very frightening.",
+      "questions": [
+        {
+          "question": "The dreaming site of Mamaragan (Lightning Man) is a billabong found in what region of the Northern Territory? ",
+          "answer": "Arnhem Land"
+        },
+        {
+          "question": "Although any conductive metal can be used to make a lightning rod, which metal is widely considered the most effective?",
+          "answer": "Copper "
+        },
+        {
+          "question": "In the song *Greased Lightnin’* from the 1971 musical *Grease*, what are the three “-matic” words mentioned in the opening lyrics?",
+          "answer": "Automatic, systematic & hydromatic"
+        },
+        {
+          "question": "Portrayed on screen by the likes of Russell Crowe, Sean Bean and Jeff Goldblum, who is the ancient Greek god of the sky and thunder?",
+          "answer": "Zeus"
+        },
+        {
+          "question": "Which New Zealand-born chestnut gelding and later racehorse champion had a name derived from the common Thai word for lightning?",
+          "answer": "Phar Lap"
+        }
+      ]
+    },
+    {
+      "name": "One Out Of Three Ain’t It",
+      "color": "orange",
+      "description": "Can you name the item that is _not_ a member of the following groups?",
+      "questions": [
+        {
+          "question": "Noble gases:\n- Hydrogen\n- Helium\n- Neon",
+          "answer": "Hydrogen (alkali metal)"
+        },
+        {
+          "question": "Arnott’s Shapes fully loaded flavours:\n- Epic Garlic Bread\n- Bueno Beef Taco\n- Sizzling Szechuan",
+          "answer": "Sizzling Szechuan (there is a Sizzling Meatlovers!)"
+        },
+        {
+          "question": "Two-time Best Actress Oscar winners:\n- Cate Blanchett\n- Emma Stone\n- Hilary Swank",
+          "answer": "Cate Blanchett (She has won one each of Best Actress & Best Supporting Actress)"
+        },
+        {
+          "question": "Brands owned by a member of the Kardashians:\n- Skims\n- Good American\n- Teremana Tequila",
+          "answer": "Teremana Tequila (Owned by The Rock)"
+        },
+        {
+          "question": "Australia’s top three exports in 2024:\n- Iron ore\n- Gold\n- Coal",
+          "answer": "Gold (Natural gas is in the top three, gold is fourth)"
+        }
+      ]
+    },
+    {
+      "name": "Geographical Names",
+      "color": "blue",
+      "description": "These people have put their names on the map.",
+      "questions": [
+        {
+          "question": "Which actor, the child of an Oscar winning director, was featured in a fan-made viral video where she explains she is not Jessica Chastain?",
+          "answer": "Bryce Dallas Howard"
+        },
+        {
+          "question": "Thomas Lanier Williams III, the playwright behind the classic works _A Streetcar Named Desire_ and _Cat on a Hot Tin Roof_, is better known by what name?",
+          "answer": "Tennessee Williams"
+        },
+        {
+          "question": "Which actor won the Best Supporting Actor Oscar for their performance as wide receiver Rod Tidwell in _Jerry Maguire_?",
+          "answer": "Cuba Gooding Jr."
+        },
+        {
+          "question": "Named after the city of her birth, which English historical figure is known as the founder of modern nursing?",
+          "answer": "Florence Nightingale"
+        },
+        {
+          "question": "Which American socialite has maintained her family’s tradition by naming her two children Phoenix and London?",
+          "answer": "Paris Hilton"
+        }
+      ]
+    },
+    {
+      "name": "A Letter & A Number",
+      "color": "beige",
+      "description": "All answers are just a single letter followed by a number. It’s as easy as A1, B2, C3!",
+      "questions": [
+        {
+          "question": "World’s second tallest mountain.",
+          "answer": "K2"
+        },
+        {
+          "question": "Independent studio behind the films _Lady Bird_ and _Moonlight_.",
+          "answer": "A24"
+        },
+        {
+          "question": "The Edge’s band.",
+          "answer": "U2"
+        },
+        {
+          "question": "Intergovernmental forum established in 1999.",
+          "answer": "G20"
+        },
+        {
+          "question": "Main antagonist in _Terminator 2: Judgement Day_.",
+          "answer": "T-1000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "00092",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Darkness",
+      "description": "Don't forget to turn your clocks back an hour.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "In the expression 'pitch black' what does the word pitch refer to?",
+          "answer": "Tar / resin substance"
+        },
+        {
+          "question": "\"Oh, you think darkness is your ally. But you merely adopted the dark; I was born in it, moulded by it.\" is a film quote from what villain?",
+          "answer": "Bane (The Dark Knight Rises)"
+        },
+        {
+          "question": "What object is depicted on the album cover of Pink Floyd's The Dark Side of the Moon?",
+          "answer": "A prism"
+        },
+        {
+          "question": "The Dark Ages is a term for a period in western European history that began after the fall of what empire?",
+          "answer": "Roman Empire"
+        },
+        {
+          "question": "How many times more massive than the Sun is the Messier 87 black hole - 6.5 million, 6.5 billion or 6.5 trillion?",
+          "answer": "6.5 billion"
+        }
+      ]
+    },
+    {
+      "name": "The Oscars",
+      "description": "Did something happen this year?",
+      "color": "red",
+      "questions": [
+        {
+          "question": "At the 2022 Academy Awards Jane Campion became the third woman in film history to win the best director Oscar. Name the other two women to receive this award.",
+          "answer": "Chloé Zhao (Nomadland) and Kathryn Bigelow (The Hurt Locker)"
+        },
+        {
+          "question": "Who enlisted Native American actress and activist Sacheen Littlefeather to reject his 1973 Oscar for Best Actor?",
+          "answer": "Marlon Brando"
+        },
+        {
+          "question": "With his best supporting actor win, Troy Kotsur joins CODA costar Marlee Matlin in what distinct category?",
+          "answer": "Deaf people to win an Academy Award"
+        },
+        {
+          "question": "What is the only Best Picture winning film with a title beginning with a number?",
+          "answer": "12 Years a Slave"
+        },
+        {
+          "question": "Which of the following actresses has not won an Oscar for portraying a British royal - Helen Mirren, Cate Blanchett, Judi Dench or Olivia Colman?",
+          "answer": "Cate Blanchett"
+        }
+      ]
+    },
+    {
+      "name": "Adventurers",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Man vs. Wild is a survival television series hosted by what British adventurer?",
+          "answer": "Bear Grylls"
+        },
+        {
+          "question": "The Explorer's Grand Slam is an adventurer goal to climb the Seven Summits and also reach what two destinations?",
+          "answer": "The North Pole and South Pole"
+        },
+        {
+          "question": "Indiana Jones suffers from ophidiophobia, which is a fear of what?",
+          "answer": "Snakes"
+        },
+        {
+          "question": "On 5 June 1988 Australian Kay Cottee became the first woman to do what?",
+          "answer": "Sail round the world alone non-stop and unassisted"
+        },
+        {
+          "question": "What is bathyscaphe used for?",
+          "answer": "Deep-sea dives"
+        }
+      ],
+      "description": "The journey matters more than the destination."
+    },
+    {
+      "name": "Poetry",
+      "description": "You are the master of your fate.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "*Peter Piper picked a peck of pickled peppers* is a tongue-twister that is an example of what kind of literary device?",
+          "answer": "Alliteration"
+        },
+        {
+          "question": "How many syllables are in the first and third lines of a haiku?",
+          "answer": "Five"
+        },
+        {
+          "question": "The Epic of Gilgamesh is an epic poem from what ancient civilisation?",
+          "answer": "Mesopotamia"
+        },
+        {
+          "question": "An excerpt from which poem by Banjo Paterson features in microprint on the Australian $10 note?",
+          "answer": "The Man from Snowy River"
+        },
+        {
+          "question": "The name of what kind of poem is derived from the Italian word meaning 'little song'?",
+          "answer": "Sonnet (from sonetto)"
+        }
+      ]
+    },
+    {
+      "name": "Next in Sequence",
+      "description": "Quickfire time! Can you name the item or person that is next in the following sequences?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "January, March, May, July",
+          "answer": "August (Months with 31 days)"
+        },
+        {
+          "question": "Deca, Hecto, Kilo, Mega",
+          "answer": "Giga (Metric prefixes)"
+        },
+        {
+          "question": "Duke, Marquess, Earl, Viscount",
+          "answer": "Baron (Ranks of British nobility)"
+        },
+        {
+          "question": "Lenin, Stalin, Malenkov, Khrushchev",
+          "answer": "Brezhnev (Leaders of the Soviet Union)"
+        },
+        {
+          "question": "Uno, dos, tres, cuatro",
+          "answer": "Cinco (Numbers in Spanish)"
+        }
+      ]
+    }
+  ]
+}

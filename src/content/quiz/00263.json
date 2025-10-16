@@ -1,0 +1,142 @@
+{
+  "id": "00263",
+  "color": "pink",
+  "shoutouts": "Shout out to Nat and Milo who have finally been reunited for Saturday Quiz Time!",
+  "categories": [
+    {
+      "name": "Born On The Fourth Of July",
+      "description": "These questions relate to someone born – or something that kicked off – on July 4.",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Which chart-topping artist has the words “Always Tired” and “Stay Away” tattooed on his face?",
+          "answer": "Post Malone"
+        },
+        {
+          "question": "Ray Meagher holds the record for longest continuous performance on Australian television playing which *Home & Away* character?",
+          "answer": "Alf Stewart"
+        },
+        {
+          "question": "Which political party took government following the UK’s general election on July 4 last year?",
+          "answer": "Labour"
+        },
+        {
+          "question": "Nathaniel Hawthorne wrote the classic novel *The Scarlet Letter* which is frequently referenced in which 2010 teen comedy?",
+          "answer": "Easy A"
+        },
+        {
+          "question": "Featuring its first two singles \"This Is A Call\" and \"I'll Stick Around\", which alliterative alt-rock act's self-titled album was released on July 4, 1995?",
+          "answer": "Foo Fighters"
+        }
+      ]
+    },
+    {
+      "name": "Crabracadabra",
+      "description": "Siri, play “Crab Rave” by Noisestorm.",
+      "color": "green",
+      "questions": [
+        {
+          "question": "In the Western zodiac, which star sign is represented by the crab? ",
+          "answer": "Cancer"
+        },
+        {
+          "question": "Which animated title character works as a fry cook at the Krusty Krab fast food restaurant?",
+          "answer": "SpongeBob SquarePants"
+        },
+        {
+          "question": "Including their front pincers, how many limbs do crabs have?",
+          "answer": "10 (one pair of pincers and 4 pairs of walking legs)"
+        },
+        {
+          "question": "Which Kiwi comedian voices a giant coconut crab in Disney’s *Moana*?",
+          "answer": "Jemaine Clement"
+        },
+        {
+          "question": "With a leg span ranging up to almost 4m, the world's largest crab is endemic to the waters surrounding which island nation?",
+          "answer": "Japan (Japanese spider crab)"
+        }
+      ]
+    },
+    {
+      "name": "Name That Year!",
+      "description": "We’re now closer to 2050 than we are to 2000.\n\nCan you name the year these 21st-century events took place?",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "The Matildas reach the semi-finals of the FIFA World Cup. \nPrince Harry’s memoir *Spare* goes on sale. \nJacinda Ardern resigns as New Zealand prime minister.",
+          "answer": "2023"
+        },
+        {
+          "question": "Barack Obama is elected president of the U.S.\nBeijing hosts the Summer Olympics. \n*Breaking Bad* premieres.",
+          "answer": "2008"
+        },
+        {
+          "question": "Julia Gillard becomes the first female Prime Minister of Australia. \nNRL’s Melbourne Storm confess to cooking the books. \n*Offspring* premieres on Network Ten.",
+          "answer": "2010"
+        },
+        {
+          "question": "Physical Euro banknotes and coins enter into circulation. \nSarah Michelle Gellar marries Freddie Prinze Jr. \nQueen Elizabeth celebrates her Golden Jubilee.",
+          "answer": "2002"
+        },
+        {
+          "question": "The Harlem Shake dance meme goes viral. \nHawthorn win the first of three consecutive AFL premierships. \nThe *Game of Thrones* episode \"The Rains Of Castamere\", aka the Red Wedding, airs.",
+          "answer": "2013"
+        }
+      ]
+    },
+    {
+      "name": "Wordplay",
+      "description": "Linguistics and logic – what’s not to like?",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Donkra is the portmanteau name given to the offspring of a male donkey and a female what? ",
+          "answer": "Zebra"
+        },
+        {
+          "question": "The name of what conference and festival held in Austin, Texas is a play on the title of a 1959 Alfred Hitchcock film?",
+          "answer": "South by Southwest / SXSW (playing on North by Northwest)"
+        },
+        {
+          "question": "Which chemical element is an anagram of a French word meaning black or dark?",
+          "answer": "Iron (anagram of noir)"
+        },
+        {
+          "question": "The medical prefixes \"bucc-\" and \"bucco-\" refer to which specific part of the human body?",
+          "answer": "Cheek (and parts of the mouth formed by the cheek)"
+        },
+        {
+          "question": "Which Eastern European city is the only world capital with just four consonants and one vowel in its five-letter English name?",
+          "answer": "Minsk"
+        }
+      ]
+    },
+    {
+      "name": "Failure To Launch",
+      "description": "Which major company missed the mark with these notorious commercial flops? (We’ll give you the launch years as a clue.)",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Cybertruck (electric vehicle, 2019)",
+          "answer": "Tesla"
+        },
+        {
+          "question": "Zune (mp3 player, 2006)",
+          "answer": "Microsoft"
+        },
+        {
+          "question": "Betamax (videotape format, 1975)",
+          "answer": "Sony"
+        },
+        {
+          "question": "Newton (personal digital assistant, 1993)",
+          "answer": "Apple"
+        },
+        {
+          "question": "Virtual Boy, (“portable VR” gaming rig, 1995)",
+          "answer": "Nintendo"
+        }
+      ]
+    }
+  ]
+}

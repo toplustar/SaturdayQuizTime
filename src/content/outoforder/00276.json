@@ -1,0 +1,41 @@
+{
+  "id": "00276",
+  "axis": {
+    "top": "Contains more lakes",
+    "bottom": "Contains fewer lakes"
+  },
+  "startingOrder": [5, 1, 6, 2, 4, 3],
+  "disclaimer": "Based on study by McGill University. Only lakes larger than 10 hectares taken into account.",
+  "items": [
+    {
+      "position": 1,
+      "name": "Canada",
+      "value": "879,800"
+    },
+    {
+      "position": 2,
+      "name": "Russia",
+      "value": "201,200"
+    },
+    {
+      "position": 3,
+      "name": "United States",
+      "value": "102,500"
+    },
+    {
+      "position": 4,
+      "name": "China",
+      "value": "23,800"
+    },
+    {
+      "position": 5,
+      "name": "Sweden",
+      "value": "22,600"
+    },
+    {
+      "position": 6,
+      "name": "Australia",
+      "value": "11,400"
+    }
+  ]
+}

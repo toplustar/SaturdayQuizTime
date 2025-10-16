@@ -1,0 +1,47 @@
+{
+  "id": "00268",
+  "start_sequence": [
+    21, 10, 19, 8, 15, 4, 2, 25, 5, 22, 17, 20, 16, 13, 24, 6, 12, 9, 7, 3, 18,
+    14, 1, 11, 23
+  ],
+  "theme": "Did you know it's a Portmanteau?",
+  "entries": [
+    "blog",
+    "podcast",
+    "brunch",
+    "sitcom",
+    "motel",
+    "frenemy",
+    "botox",
+    "cyborg",
+    "hazmat",
+    "velcro"
+  ],
+  "tiles": [
+    "bl",
+    "og",
+    "po",
+    "dc",
+    "ast",
+    "bru",
+    "nch",
+    "si",
+    "tc",
+    "om",
+    "mot",
+    "el",
+    "fr",
+    "ene",
+    "my",
+    "bot",
+    "ox",
+    "cy",
+    "bo",
+    "rg",
+    "ha",
+    "zm",
+    "at",
+    "vel",
+    "cro"
+  ]
+}

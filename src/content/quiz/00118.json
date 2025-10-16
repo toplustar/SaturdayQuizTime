@@ -1,0 +1,142 @@
+{
+  "id": "00118",
+  "color": "beige",
+  "shoutouts": "Happy 40th Birthday Dave from Nicci!\n\nHappy wedding day for Tennessee!",
+  "categories": [
+    {
+      "name": "Barbeque",
+      "description": "It’s time to powerwash the deck and fire up the bbq.",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "\"Shrimp on the barbie\" is a phrase that originated in a series of television advertisements starring which Australian actor?",
+          "answer": "Paul Hogan"
+        },
+        {
+          "question": "The English word “barbeque” derives from what language?",
+          "answer": "Spanish (comes from the Caribbean word “barbacoa”)"
+        },
+        {
+          "question": "What part of the cow does brisket come from - shoulder, breast or butt?  ",
+          "answer": "Breast"
+        },
+        {
+          "question": "What region lends its name to a style of barbeque where dishes are often prepared on gas or charcoal grills built directly into the dining table?",
+          "answer": "Korean"
+        },
+        {
+          "question": "Seekh, shish and sekuwa are all types of what?",
+          "answer": "Kebab"
+        }
+      ]
+    },
+    {
+      "name": "Oktoberfest",
+      "description": "Eins, Zwei, Drei, G’suffa!",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Germany’s official Oktoberfest is held in what city?",
+          "answer": "Munich"
+        },
+        {
+          "question": "Based on official rules regulating the beers allowed to be served, how many breweries are allowed at Oktoberfest - 6, 12 or 24?",
+          "answer": "6"
+        },
+        {
+          "question": "Oktoberfest typically starts in what month?",
+          "answer": "September"
+        },
+        {
+          "question": "What famous physicist worked as an electrician setting up the festival in 1896?",
+          "answer": "Albert Einstein"
+        },
+        {
+          "question": "What name is given to leather shorts with suspenders worn by men at Oktoberfest?",
+          "answer": "Lederhosen"
+        }
+      ]
+    },
+    {
+      "name": "Where Did It Happen?",
+      "description": "Historical events, but do you know where they took place?",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Google began in 1996 as a research project by Larry Page and Sergey Brin when they were both students at what university?",
+          "answer": "Stanford University"
+        },
+        {
+          "question": "Where did Napoleon suffer his final military defeat in 1815?",
+          "answer": "Waterloo"
+        },
+        {
+          "question": "The 2022 UCI Road World Championships were held in what city?",
+          "answer": "Wollongong"
+        },
+        {
+          "question": "Where was John Lennon assassinated in 1980?",
+          "answer": "New York City (The Dakota)"
+        },
+        {
+          "question": "Where was the first atomic bomb dropped during WWII in 1945? ",
+          "answer": "Hiroshima"
+        }
+      ]
+    },
+    {
+      "name": "Numbers Game",
+      "description": "2 + 2 = 5",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "How many baby teeth does a child usually have?",
+          "answer": "20"
+        },
+        {
+          "question": "How many AFL premierships have the Geelong Cats won since the year 2000?",
+          "answer": "4 (2007, 2009, 2011, 2022)"
+        },
+        {
+          "question": "How many countries share a border with Germany?",
+          "answer": "9 (Denmark, Poland, Czech Republic, Switzerland, Austria, France, Belgium, Luxembourg and The Netherlands)"
+        },
+        {
+          "question": "What number is on the opposite side of number 6 on a standard die?",
+          "answer": "1"
+        },
+        {
+          "question": "What year is represented by the roman numerals MCMXCIX?",
+          "answer": "1999"
+        }
+      ]
+    },
+    {
+      "name": "Literal album covers",
+      "description": "Quickfire time: can you name the album based on a literal description of the cover?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "Four men walking across a zebra crossing.",
+          "answer": "Abbey Road (The Beatles)"
+        },
+        {
+          "question": "A naked baby swimming underwater looking at a U.S. one dollar bill. ",
+          "answer": "Nevermind (Nirvana)"
+        },
+        {
+          "question": "A man wearing blue jeans and a white shirt standing with a red baseball cap tucked into his back pocket.",
+          "answer": "Born In The U.S.A. (Bruce Springsteen)"
+        },
+        {
+          "question": "A small Australian farmhouse sitting alone amongst torn up dirt fields.",
+          "answer": "Diesel and Dust (Midnight Oil)"
+        },
+        {
+          "question": "A polaroid portrait of a woman’s face cut off at the eyes with initials and the year written underneath in black marker.",
+          "answer": "1989 (Taylor Swift)"
+        }
+      ]
+    }
+  ]
+}

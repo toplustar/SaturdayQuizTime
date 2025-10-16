@@ -1,0 +1,142 @@
+{
+  "id": "00123",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Escapes",
+      "description": "Inspired by the events in Sydney this week.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What animals escaped from their enclosure at Taronga Zoo on 2 November?",
+          "answer": "Lions"
+        },
+        {
+          "question": "What famous escape artist was born Erik Weisz in the Kingdom of Hungary in 1874?",
+          "answer": "Harry Houdini "
+        },
+        {
+          "question": "On a standard US keyboard, name one of the two characters on the key directly below escape and to the left of the numbers.",
+          "answer": "Tilde ~ (Twiddle/Squiggle) or Grave accent ` (backtick)"
+        },
+        {
+          "question": "In the 1963 film The Great Escape, Hilts, portrayed by Steve McQueen, used what mode of transport to escape his pursuers?",
+          "answer": "Motorcycle"
+        },
+        {
+          "question": "Escape is a compact crossover SUV manufactured by what car brand?",
+          "answer": "Ford"
+        }
+      ]
+    },
+    {
+      "name": "Robots",
+      "description": "The distant future. The year 2000.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "Roomba is a popular consumer robot that does what? ",
+          "answer": "Vacuums the floor "
+        },
+        {
+          "question": "In the 2008 Pixar film of the same name, WALL-E is a trash compacting robot that lives on what planet?",
+          "answer": "Earth"
+        },
+        {
+          "question": "The Three Laws of Robotics are a set of rules devised by what science fiction author?",
+          "answer": "Isaac Asimov"
+        },
+        {
+          "question": "Name one of the six successful robotically operated Mars rovers.",
+          "answer": "Sojourner, Spirit, Opportunity, Curiosity, Perseverance or Zhurong"
+        },
+        {
+          "question": "The word cyborg is a portmanteau of what words?",
+          "answer": "Cybernetic and Organism"
+        }
+      ]
+    },
+    {
+      "name": "Who Am I?",
+      "description": "Can you name the following notable people based on the following clues?",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "I was born on 20 March 1957 in Atlanta, Georgia, USA. I refer to my films as “joints”. I won my first Academy Award for BlacKkKlansman in 2018.",
+          "answer": "Spike Lee"
+        },
+        {
+          "question": "I was born on 22 August 1995 in London, England. I gained popularity after posting myself covering songs on YouTube. My song “Don’t Start Now” was the most commercially successful song by a female artist in the US in 2020.",
+          "answer": "Dua Lipa"
+        },
+        {
+          "question": "I was born on 11 January 1997 in Gold Coast, Queensland. My breakout album, Surfer’s Paradise, debuted at number 10 on the Billboard Top 200. In 2022 I joined the Australian Swim Team after qualifying for the Commonwealth Games.",
+          "answer": "Cody Simpson"
+        },
+        {
+          "question": "I was born in the year 1412 in the Kingdom of France. I led the French against the English in the Hundred Years' War. After my capture, I was tried as a heretic and burned at the stake.",
+          "answer": "Joan of Arc"
+        },
+        {
+          "question": "I was born on 28 June 1971 in Pretoria, South Africa. In 1995 I founded the company Zip2 with my brother Kimbal which I later sold for over $300 million. In 2022 I purchased Twitter for $44 billion.",
+          "answer": "Elon Musk"
+        }
+      ],
+      "guest": "Try our new Who Am I? game in today's puzzles. "
+    },
+    {
+      "name": "50/50",
+      "description": "It’s been a while. 50/50 is back.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What is faster - the record time for a winning horse in the Melbourne Cup or the world record for the Men’s 1500 metres in athletics?",
+          "answer": "Winning horse in the Melbourne Cup (3:16:30 by Kingston Rule in 1990. 1500 metres world record is 3:26.00 by Hicham El Guerrouj in 1998)"
+        },
+        {
+          "question": "Which is larger - a gigabyte or a gigabit?",
+          "answer": "A gigabyte (1 gigabyte is the same as 8 gigabits)"
+        },
+        {
+          "question": "Which Australian singer-songwriter plays guitar left-handed - Courtney Barnett or Tash Sultana?",
+          "answer": "Courtney Barnett"
+        },
+        {
+          "question": "If you are born on the 1st of January, what star sign would you have - Capricorn or Aquarius?",
+          "answer": "Capricorn"
+        },
+        {
+          "question": "Is the word *won’t* a contraction of the words will not or would not?",
+          "answer": "Will not (the “o” in won't to a sixteenth-century form of the word: wonnot)"
+        }
+      ]
+    },
+    {
+      "name": "Weapon of Choice",
+      "description": "Quickfire time: can you name the weapon of choice of the following characters?",
+      "color": "orange",
+      "questions": [
+        {
+          "question": "Michelangelo (Teenage Mutant Ninja Turtles)",
+          "answer": "Nunchaku (nunchucks)"
+        },
+        {
+          "question": "Katniss Everdeen (The Hunger Games)",
+          "answer": "Bow & arrow"
+        },
+        {
+          "question": "Shaun (Shaun of the Dead)",
+          "answer": "Cricket bat"
+        },
+        {
+          "question": "Beatrix Kiddo (Kill Bill)",
+          "answer": "Sword"
+        },
+        {
+          "question": "Gimli (The Lord of the Rings)",
+          "answer": "Axe"
+        }
+      ]
+    }
+  ]
+}

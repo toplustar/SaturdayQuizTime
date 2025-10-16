@@ -1,0 +1,141 @@
+{
+  "id": "00201",
+  "color": "blue",
+  "categories": [
+    {
+      "name": "Let’s Get Musical",
+      "color": "pink",
+      "description": "Life without music would B flat.",
+      "questions": [
+        {
+          "question": "Which hit Australian song was involved in a copyright lawsuit for infringing on the children’s song “Kookaburra Sits in the Old Gum Tree”?",
+          "answer": "Down Under (Men At Work)"
+        },
+        {
+          "question": "Using Paul McCartney’s acoustic guitar and foot tapping from the original master recording, Beyoncé’s new album Cowboy Carter features a cover of what Beatles song?",
+          "answer": "Blackbird"
+        },
+        {
+          "question": "Which title word is mentioned the most in the following songs’ lyrics: “Fame” by David Bowie, “Blue” by Eiffel 65, or “Work” by Rihanna?",
+          "answer": "Work (79 times, “Fame” is mentioned 54 times and “Blue” is mentioned 30 times)"
+        },
+        {
+          "question": "Invented in 1928, what electronic musical instrument is controlled without physical contact from the performer?",
+          "answer": "Theramin"
+        },
+        {
+          "question": "What does the acronym C.R.E.A.M stand for in the Wu-Tang Clan song C.R.E.A.M?",
+          "answer": "Cash Rules Everything Around Me"
+        }
+      ]
+    },
+    {
+      "name": "Marketing",
+      "color": "red",
+      "description": "It’s just marketing!",
+      "questions": [
+        {
+          "question": "Since the first Super Bowl in 1967, which beer company has spent the most money on ads?  ",
+          "answer": "Budweiser ($470.5 million USD)"
+        },
+        {
+          "question": "In digital advertising, what does PPC stand for?",
+          "answer": "Pay-per-click"
+        },
+        {
+          "question": "Director Rian Johnson revealed in an interview that Apple allows product placement in films under what main condition?",
+          "answer": "Villains can’t use them"
+        },
+        {
+          "question": "According to marketing professor Edmund Jerome McCarthy in 1960, the 4 P’s of marketing are Product, Place, Promotion and what?",
+          "answer": "Price"
+        },
+        {
+          "question": "In a 2024 TV commercial, 20 Australian sports stars meet in a pub and argue over the name of the new Kia ute. What name did Kia end up choosing?",
+          "answer": "Tasman"
+        }
+      ]
+    },
+    {
+      "name": "What Happened First?",
+      "color": "yellow",
+      "description": "Can you name which one of the following two events took place first?",
+      "questions": [
+        {
+          "question": "The American Revolution begins or the French Revolution begins.",
+          "answer": "The American Revolution begins (1765; the French Revolution began in 1789)"
+        },
+        {
+          "question": "Australian Lance Hill invents the Hills Hoist clothesline or Australian winemaker Thomas Angove invents casked wine, aka “goon”.",
+          "answer": "Australian Lance Hill invents the Hills Hoist clothesline (1945; casked wine was invented in 1965)"
+        },
+        {
+          "question": "Vietnam’s Saigon is renamed Ho Chi Minh City or India’s Bombay is renamed Mumbai.",
+          "answer": "Vietnam’s Saigon is renamed Ho Chi Minh City (1975; Bombay was renamed Mumbai in 1995)"
+        },
+        {
+          "question": "Construction of the Notre Dame Cathedral in Paris begins, or construction of the Forbidden City in Beijing begins.",
+          "answer": "Construction of the Notre-Dame Cathedral in Paris begins (1163; construction of the Forbidden City in Beijing begins in 1406)"
+        },
+        {
+          "question": "NASA launches the first crewed spacecraft to orbit the moon or Frank Sinatra records his version of the song “Fly Me To The Moon”.",
+          "answer": "Frank Sinatra records his version of the song “Fly Me To The Moon” (1964; the first crewed mission to orbit the moon was in 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Rules of the Game",
+      "color": "orange",
+      "description": "The first rule of quizzing is you do not talk about quizzing.",
+      "questions": [
+        {
+          "question": "In 2019, the official Uno Twitter account caused controversy by stating that what popular move is not legal?",
+          "answer": "Stacking draw cards (Draw 2 and Draw 4)"
+        },
+        {
+          "question": "Only allowed to play in the back row, the libero is a defensive specialist position in what ball sport?",
+          "answer": "Volleyball"
+        },
+        {
+          "question": "In what game is it illegal to play holding the stick/mallet in your left hand - polo, hurling or croquet?",
+          "answer": "Polo"
+        },
+        {
+          "question": "What is the highest possible score with three darts in darts?",
+          "answer": "180"
+        },
+        {
+          "question": "How many periods are there in an ice hockey match?",
+          "answer": "3"
+        }
+      ]
+    },
+    {
+      "name": "Hybrid Dog Breeds",
+      "color": "green",
+      "description": "Which two dog breeds make these puppy portmanteaus? ",
+      "questions": [
+        {
+          "question": "Labradoodle",
+          "answer": "Labrador + Poodle"
+        },
+        {
+          "question": "Pugalier",
+          "answer": "Pug + King Charles Cavalier Spaniel"
+        },
+        {
+          "question": "Pomsky",
+          "answer": "Pomeranian + Siberian Husky"
+        },
+        {
+          "question": "Dorgi",
+          "answer": "Dachsund + Corgi (Pembroke Welsh Corgie)"
+        },
+        {
+          "question": "Morkie",
+          "answer": "Maltese + Yorkshire Terrier"
+        }
+      ]
+    }
+  ]
+}

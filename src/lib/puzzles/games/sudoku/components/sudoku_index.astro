@@ -1,0 +1,40 @@
+---
+import { DIFFICULTIES } from "../constants";
+import type { PuzzleModuleMetadata } from "~/lib/puzzles/modules/helpers";
+import { link } from "astro-typed-links/link";
+import { resolve_icon } from "~/lib/core/ui";
+
+interface Props {
+  edition: string;
+  metadata: PuzzleModuleMetadata;
+}
+
+const { edition, metadata } = Astro.props;
+---
+
+<div class="flex flex-1 items-center justify-center">
+  <div class="text-center">
+    <div
+      class="mx-auto size-24 rounded-full dark:bg-background-alt dark:p-2"
+      set:html={resolve_icon(metadata.icon)}
+    />
+    <h1 class="mt-4 font-heading text-2xl">Sudoku #{edition}</h1>
+    <h2 class="mt-5 font-subheading text-base">Select difficulty:</h2>
+    <ul class="mt-5 space-y-2">
+      {
+        DIFFICULTIES.map((difficulty) => (
+          <li>
+            <a
+              href={link("/editions/[id]/[...slug]/", {
+                params: { id: edition, slug: `sudoku/${difficulty}` },
+              })}
+              class="button button-primary block w-full capitalize"
+            >
+              <span class="translate-y-0.5">{difficulty}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,55 @@
+{
+  "solution": [
+    ["#", "#", "#", "M", "S", "G", "#"],
+    ["#", "C", "L", "A", "I", "R", "E"],
+    ["#", "S", "Y", "D", "N", "E", "Y"],
+    ["A", "C", "C", "#", "B", "A", "E"],
+    ["T", "A", "R", "D", "I", "S", "#"],
+    ["E", "L", "A", "I", "N", "E", "#"],
+    ["#", "E", "S", "P", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, "#"],
+    ["#", 4, 5, 0, 0, 0, 6],
+    ["#", 7, 0, 0, 0, 0, 0],
+    [8, 0, 0, "#", 9, 0, 0],
+    [10, 0, 0, 11, 0, 0, "#"],
+    [12, 0, 0, 0, 0, 0, "#"],
+    ["#", 13, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "copyright": "2025",
+  "author": "Kiera Hart",
+  "title": "",
+  "block": "#",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 7,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "Magazine with Alfred E. Neuman on the cover"],
+      [2, "Place for a 10-minute penalty in rugby league (3,3)"],
+      [3, "Musical featuring Pink Ladies and T-Birds"],
+      [4, "Piano sequence with no black keys (1,5)"],
+      [5, "Gym or cycling attire, casually"],
+      [6, "An ___ for an ___, biblical idiom"],
+      [8, "Took in, in a way"],
+      [11, "Filling for a cob loaf"]
+    ],
+    "Across": [
+      [1, "Umami flavour enhancer: Abbr."],
+      [4, "___ Danes, actress who was Juliet to Leonardo's Romeo"],
+      [7, "Home of AFL's Swans or NRL's Roosters"],
+      [8, "The \"A\" in CPA, for short"],
+      [9, "Term of endearment that sounds like a body of water"],
+      [10, "Doctor Who's time machine"],
+      [12, "*Seinfeld* character known for daggy dancing"],
+      [13, "Psychic ability: Abbr."]
+    ]
+  },
+  "id": "00263"
+}

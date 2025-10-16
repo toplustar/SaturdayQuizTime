@@ -1,0 +1,141 @@
+{
+  "id": "00161",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "Matildas",
+      "description": "Here we go! Ale, ale, ale!",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "What does it mean ‘to waltz Matilda’?",
+          "answer": "To travel with a swag / with all one's belongings on one's back"
+        },
+        {
+          "question": "Name at least one of the countries The Matildas will compete against in the FIFA Women’s World Cup 2023 group stage.",
+          "answer": "Ireland, Canada or Nigeria"
+        },
+        {
+          "question": "What Australian wrote the music and lyrics for Matilda the Musical?",
+          "answer": "Tim Minchin"
+        },
+        {
+          "question": "Natalie Portman made her film debut as Mathilda Lando in what 1994 film? ",
+          "answer": "Léon: The Professional"
+        },
+        {
+          "question": "In science, what does the Matilda Effect refer to?",
+          "answer": "Bias against acknowledging the achievements of women scientists whose work is attributed to their male colleagues"
+        }
+      ]
+    },
+    {
+      "name": "Pink",
+      "description": "Getting into the Barbie spirit.",
+      "color": "pink",
+      "questions": [
+        {
+          "question": "In the film Mean Girls, on what day of the week do The Plastics wear pink?",
+          "answer": "Wednesday"
+        },
+        {
+          "question": "What is the name of the inept French police detective in The Pink Panther series?",
+          "answer": "Inspector Clouseau"
+        },
+        {
+          "question": "In the colour model abbreviation CMYK, which letter represents a pink hue?",
+          "answer": "M (Magenta)"
+        },
+        {
+          "question": "Who mimicked Marilyn Monroe’s iconic pink dress in a 1985 music video?",
+          "answer": "Madonna"
+        },
+        {
+          "question": "What infection is also known as “pink eye”?",
+          "answer": "Conjunctivitis"
+        }
+      ]
+    },
+    {
+      "name": "50/50",
+      "description": "You’re half a chance.",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which is larger - an acre or a hectare?",
+          "answer": "Hectare"
+        },
+        {
+          "question": "Coins featuring the effigy of King Charles III will show his head facing in which direction - left or right?",
+          "answer": "Left"
+        },
+        {
+          "question": "Which Gallagher brother was the lead singer of Oasis - Liam or Noel?",
+          "answer": "Liam"
+        },
+        {
+          "question": "In Shakespeare’s Romeo & Juliet, who dies first - Romeo or Juliet?",
+          "answer": "Romeo"
+        },
+        {
+          "question": "Which film has a higher on-screen death count - Saving Private Ryan or Titanic?",
+          "answer": "Titanic"
+        }
+      ]
+    },
+    {
+      "name": "Spill the Tea",
+      "description": "Celebrity drama and controversy.",
+      "color": "olive",
+      "questions": [
+        {
+          "question": "What UNESCO World Heritage Site has emerged as a potential venue for an MMA fight between Twitter owner Elon Musk and Facebook founder Mark Zuckerberg?",
+          "answer": "The Roman Colosseum"
+        },
+        {
+          "question": "Who announced their pregnancy earlier this year by holding up a sign at a Blink-182 concert?",
+          "answer": "Kourtney Kardashian Barker"
+        },
+        {
+          "question": "Sinead O’Connor angered millions during her 1992 Saturday Night Live performance when she tore up a photo of who on live TV?",
+          "answer": "The Pope"
+        },
+        {
+          "question": "What Aussie journo brothers were the subject of the 2018 Ubergate scandal?",
+          "answer": "Karl & Peter Stefanovic"
+        },
+        {
+          "question": "Why did R&B duo Milli Vanilli have their 1990 Grammy Award for Best New Artist revoked?",
+          "answer": "It was discovered that they did not sing any of the vocals on the album"
+        }
+      ]
+    },
+    {
+      "name": "Gatherings",
+      "description": "What city would you be in if you were at the following events?",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Wimbledon",
+          "answer": "London"
+        },
+        {
+          "question": "Oktoberfest",
+          "answer": "Munich"
+        },
+        {
+          "question": "The Running of the Bulls",
+          "answer": "Pamplona"
+        },
+        {
+          "question": "Dark Mofo",
+          "answer": "Hobart"
+        },
+        {
+          "question": "Bloomsday",
+          "answer": "Dublin"
+        }
+      ]
+    }
+  ]
+}

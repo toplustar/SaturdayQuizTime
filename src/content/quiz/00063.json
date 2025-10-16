@@ -1,0 +1,141 @@
+{
+  "id": "00063",
+  "color": "green",
+  "categories": [
+    {
+      "name": "Cutting Shapes",
+      "color": "beige",
+      "questions": [
+        {
+          "question": "Round Brilliant, Asscher and Cushion are all types of what?",
+          "answer": "Diamond cuts"
+        },
+        {
+          "question": "Which original Arnott's Shapes flavour comes in the form of a 28 sided polygon?",
+          "answer": "Nacho Cheese"
+        },
+        {
+          "question": "The sound holes on a violin are shaped as what lowercase letter?",
+          "answer": "F (f-holes)"
+        },
+        {
+          "question": "Which car company logo is shaped as a wide, slanted cross and is sometimes described as a bowtie?",
+          "answer": "Chevrolet"
+        },
+        {
+          "question": "What religious symbol is comprised of just two equilateral triangles superimposed on each other?",
+          "answer": "Star of David"
+        }
+      ],
+      "description": "Not the dance floor kind."
+    },
+    {
+      "description": "We hope this doesn't leave you at a loss for words.",
+      "name": "Wordplay",
+      "color": "blue",
+      "questions": [
+        {
+          "question": "Madam, kayak and civic are all examples of what?",
+          "answer": "Palindromes"
+        },
+        {
+          "question": "Based on an analysis of the Oxford English Corpus, what is the most common four letter word in the English language?",
+          "answer": "That"
+        },
+        {
+          "question": "Which two ABBA song titles begin with one word repeated three times?",
+          "answer": "Money, Money, Money and Gimme! Gimme! Gimme! (A Man After Midnight)"
+        },
+        {
+          "question": "Commonly used in internet memes, what does the acronym HIFW stand for?",
+          "answer": "How I feel when"
+        },
+        {
+          "question": "Which one word European capital city has the highest points value when using the letter scoring system in Scrabble?",
+          "answer": "Reykjavik (30 points)"
+        }
+      ]
+    },
+    {
+      "name": "Centuries",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Galileo Galilei makes a series of startling astronomical discoveries, using a telescope that he has devised.",
+          "answer": "1600s"
+        },
+        {
+          "question": "Genghis Khan becomes the founder and first Great Khan of the Mongol Empire.",
+          "answer": "1200s"
+        },
+        {
+          "question": "Constantinople falls to the Ottoman Turks, ending the Byzantine Empire and beginning the Ottoman Empire.",
+          "answer": "1400s"
+        },
+        {
+          "question": "The French Revolution begins, ending with Napoleon as ruler of France.",
+          "answer": "1700s"
+        },
+        {
+          "question": "Leonardo da Vinci begins painting the Mona Lisa in Florence, Italy.",
+          "answer": "1500s"
+        }
+      ],
+      "description": "Given the historical event, can you name what century it occurred in? e.g. 1900s"
+    },
+    {
+      "description": "With lockdown continuing we revisit everyone's literal pastime.",
+      "name": "Film & TV",
+      "color": "red",
+      "questions": [
+        {
+          "question": "Resurrections is the title of the upcoming fourth instalment of what film series?",
+          "answer": "The Matrix"
+        },
+        {
+          "question": "Which father and son duo are the creators and stars of the television sitcom Schitt's Creek?",
+          "answer": "Eugene and Dan Levy"
+        },
+        {
+          "question": "Which American actor was best known for portraying Omar Little in The Wire and Chalky White in Boardwalk Empire?",
+          "answer": "Michael K. Williams"
+        },
+        {
+          "question": "Reese Witherspoon has executively produced and starred in which three television drama series?",
+          "answer": "Big Little Lies, The Morning Show and Little Fires Everywhere"
+        },
+        {
+          "question": "What is the last sentence in the famous quote from the 2000 film Gladiator that begins with the line *My name is Maximus Decimus Meridius...*?",
+          "answer": "And I will have my vengeance, in this life or the next."
+        }
+      ]
+    },
+    {
+      "name": "Famous Fives",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Boroughs of New York City",
+          "answer": "The Bronx, Brooklyn, Manhattan, Queens and Staten Island"
+        },
+        {
+          "question": "Earth's oceans",
+          "answer": "Atlantic, Pacific, Indian, Arctic and Southern (Antarctic)"
+        },
+        {
+          "question": "Daughters of Kris Jenner",
+          "answer": "Kourtney, Kim, Khloé, Kendall and Kylie"
+        },
+        {
+          "question": "Main vertebrate groups",
+          "answer": "Birds, fish, mammals, reptiles and amphibians"
+        },
+        {
+          "question": "Most common methods of dismissals in cricket",
+          "answer": "Caught, bowled, LBW, run out and stumped"
+        }
+      ],
+      "description": "Quickfire time: can you name all five items from the following categories?"
+    }
+  ]
+}

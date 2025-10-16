@@ -1,0 +1,141 @@
+{
+  "id": "00220",
+  "color": "purple",
+  "categories": [
+    {
+      "name": "Spring Time",
+      "color": "green",
+      "description": "Let a thousand blossoms bloom.",
+      "questions": [
+        {
+          "question": "In which calendar month does spring in the northern hemisphere begin?",
+          "answer": "March"
+        },
+        {
+          "question": "Spring onions are the mature form of green onions, also known by what name deriving from Old French?",
+          "answer": "Scallions"
+        },
+        {
+          "question": "Led by Mark Hollis, which English band achieved widespread critical success with their 1986 album “The Colour of Spring” - Duran Duran, Talk Talk or Wet Wet Wet?",
+          "answer": "Talk Talk"
+        },
+        {
+          "question": "The late TV host, journalist and politician Jerry Springer was born in an underground train station during the bombing of which city?",
+          "answer": "London (in 1944 during WWII)"
+        },
+        {
+          "question": "In Greek mythology, spring occurs when which mother and daughter pair of goddesses are reunited each year?",
+          "answer": "Demeter (goddess of the harvest and agriculture) & Persephone (Queen of the Underworld)"
+        }
+      ]
+    },
+    {
+      "name": "Flower Power",
+      "color": "yellow",
+      "description": "Floral? In Spring? Groundbreaking.",
+      "questions": [
+        {
+          "question": "Poppies became associated with remembrance after which conflict?",
+          "answer": "WWI"
+        },
+        {
+          "question": "Often thought to be a lily, a fleur-de-lis symbol is a stylised version of what flower?",
+          "answer": "Iris"
+        },
+        {
+          "question": "What European alpine flower is used as the symbol for the Bulgarian Tourist Union, on a Romanian bank note and in the logo of a Swiss airline? ",
+          "answer": "Edelweiss"
+        },
+        {
+          "question": "Margarita is the Spanish version of what flower name? ",
+          "answer": "Daisy"
+        },
+        {
+          "question": "Name the three Australian states where species of waratah plants are endemic. ",
+          "answer": "New South Wales, Victoria, Tasmania "
+        }
+      ]
+    },
+    {
+      "name": "All Aussie Directions",
+      "color": "blue",
+      "description": "We’ll give you directions, can you name the place we’re telling you to go to?",
+      "questions": [
+        {
+          "question": "From Hobart, drive over the Tasman Bridge and head south-east once you hit the town of Sorrell. After passing through Eaglehawk Neck, you’re only 20 minutes away from this historical site.",
+          "answer": "Port Arthur, Tasmania"
+        },
+        {
+          "question": "Travel south from Adelaide on Main South Road until you reach the terminus at Cape Jervis. From there, hop on a ferry and 45 minutes later you’ll be at this popular tourist spot.",
+          "answer": "Penneshaw (Kangaroo Island), South Australia"
+        },
+        {
+          "question": "From Melbourne, travel 110km along the Western Freeway to reach this city known for sparking the Victorian gold rush in the 1850s.",
+          "answer": "Ballarat, Victoria"
+        },
+        {
+          "question": "You’ll need a 4WD to take this 517km dirt road track that starts in South Australia’s Marree and ends in this Queensland town known for their annual September races.",
+          "answer": "Birdsville, Queensland"
+        },
+        {
+          "question": "From Byron Bay, head inland on the B62. Once you reach Lismore, head north for 30 mins to reach this town known as the 'marijuana capital of Australia’.",
+          "answer": "Nimbin, New South Wales"
+        }
+      ]
+    },
+    {
+      "name": "Paranormal Activities",
+      "color": "beige",
+      "description": "Getting these questions right could be paramount to getting a good score.",
+      "questions": [
+        {
+          "question": "Deriving from the Greek preposition, what does the word “para” mean in the word “Paralympic”?",
+          "answer": "Beside or alongside (refers to the competition held in parallel with the Olympic Games)"
+        },
+        {
+          "question": "Who directed the 2019 thriller film Parasite?",
+          "answer": "Bong Joon-ho"
+        },
+        {
+          "question": "Coined by author Joseph Heller, what term is a paradoxical situation from which an individual cannot escape because of contradictory rules or limitations?",
+          "answer": "Catch-22"
+        },
+        {
+          "question": "What principle used by astronomers refers to the apparent shift in position of an object as seen from two different points - parallelism, parabola or parallax?",
+          "answer": "Parallax"
+        },
+        {
+          "question": "Name the three countries that border Paraguay.",
+          "answer": "Bolivia, Brazil and Argentina"
+        }
+      ]
+    },
+    {
+      "name": "Food for Thought",
+      "color": "red",
+      "description": "Can you complete these food-related phrases?",
+      "questions": [
+        {
+          "question": "As cool as a…",
+          "answer": "Cucumber"
+        },
+        {
+          "question": "Take with a grain of…",
+          "answer": "Salt"
+        },
+        {
+          "question": "Fine words butter no…",
+          "answer": "Parsnips"
+        },
+        {
+          "question": "Take the gilt off the…",
+          "answer": "Gingerbread"
+        },
+        {
+          "question": "Don’t teach your grandmother how to suck…",
+          "answer": "Eggs"
+        }
+      ]
+    }
+  ]
+}

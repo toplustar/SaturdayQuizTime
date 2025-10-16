@@ -1,0 +1,143 @@
+---
+import Layout from "~/lib/core/layouts/basic.astro";
+import { load_editions, type Edition } from "~/lib/core/content";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import PuzzleGrid from "../components/collapsible/puzzle_grid.astro";
+import type { PuzzleModuleMetadata } from "../modules/helpers";
+import type { AnyPuzzleModuleName } from "../modules/client";
+
+const editions = (await load_editions()).filter(
+  ({ date }) => date < new Date()
+);
+
+interface PuzzleCard {
+  name: AnyPuzzleModuleName;
+  meta: PuzzleModuleMetadata;
+  editions: Array<Edition>;
+  is_beta: boolean;
+  is_archived: boolean;
+}
+
+export interface PuzzleGroup {
+  puzzles: Array<PuzzleCard>;
+}
+
+export class Lane {
+  #groups: Record<string, PuzzleGroup> = {};
+
+  get length() {
+    return Object.values(this.#groups).reduce(
+      (total, group) => total + group.puzzles.length,
+      0
+    );
+  }
+
+  to_array() {
+    return Object.entries(this.#groups);
+  }
+
+  add_to_group(key: string, value: PuzzleCard) {
+    const group = this.#groups[key] || {
+      puzzles: [],
+    };
+    group.puzzles.push(value);
+
+    this.#groups[key] = group;
+  }
+}
+
+const puzzle_displays = puzzles_server_modules
+  .map((module) => ({
+    name: module.client.name,
+    meta: module.metadata,
+    editions: editions.filter((edition) => edition[module.client.name]),
+    is_beta: module.metadata.section === "beta",
+    is_archived: module.metadata.archived === true,
+  }))
+  .filter((p) => p.editions.length !== 0);
+
+// split the content into chunks so when the collapsible is expanded,
+// the heights are all independent
+function chunk_puzzle_displays(
+  puzzle_displays: Array<PuzzleCard>
+): Array<Lane> {
+  let lanes: Array<Lane> = [new Lane(), new Lane(), new Lane()];
+
+  while (puzzle_displays.length > 0) {
+    const puzzle = puzzle_displays.pop()!;
+
+    let emptiest_lane = lanes.reduce((emptiest, lane) => {
+      if (lane.length < emptiest.length) {
+        return lane;
+      }
+
+      return emptiest;
+    });
+
+    emptiest_lane.add_to_group("", puzzle);
+  }
+
+  return lanes.filter((lane) => lane.length > 0);
+}
+
+const normal_puzzle_chunks = chunk_puzzle_displays(
+  puzzle_displays.filter(({ is_beta, is_archived }) => !is_beta && !is_archived)
+);
+const beta_puzzle_chunks = chunk_puzzle_displays(
+  puzzle_displays.filter(({ is_beta }) => is_beta)
+);
+const archived_puzzle_chunks = chunk_puzzle_displays(
+  puzzle_displays.filter(({ is_archived }) => is_archived)
+);
+---
+
+<Layout title="Past Puzzles">
+  <main>
+    <div class="mb-8 lg:mx-auto">
+      <div class="mt-12 px-4 pb-12">
+        <h1 class="m-0 mt-4 text-center font-heading text-6xl lg:text-8xl">
+          Past Puzzles
+        </h1>
+      </div>
+
+      <PuzzleGrid puzzle_lanes={normal_puzzle_chunks} />
+
+      <div class="my-12">
+        <h3
+          class="titlecase mb-2.5 text-center font-heading text-lg capitalize"
+        >
+          Beta
+        </h3>
+        <div
+          class="mx-auto mb-5 max-w-screen-sm text-balance text-center text-sm"
+        >
+          Congratulations! You've found our beta puzzles section. Here you can
+          try out new games we're developing. To give feedback or report bugs,
+          <a class="underline" href="/contact">
+            {" "}
+            get in touch{" "}
+          </a>
+          .
+        </div>
+      </div>
+
+      <PuzzleGrid puzzle_lanes={beta_puzzle_chunks} />
+
+      <div class="my-12">
+        <h3
+          class="titlecase mb-2.5 text-center font-heading text-lg capitalize"
+        >
+          Archived
+        </h3>
+        <div
+          class="mx-auto mb-5 max-w-screen-sm text-balance text-center text-sm"
+        >
+          We're not updating these puzzles any more, but the archives are still
+          available to play!
+        </div>
+      </div>
+
+      <PuzzleGrid puzzle_lanes={archived_puzzle_chunks} />
+    </div>
+  </main>
+</Layout>

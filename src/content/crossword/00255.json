@@ -1,0 +1,72 @@
+{
+  "id": "00255",
+  "copyright": "2025",
+  "solution": [
+    ["L", "S", "D", "#", "#", "#", "R", "A", "W"],
+    ["A", "I", "R", "S", "#", "W", "O", "R", "E"],
+    ["P", "R", "O", "C", "R", "E", "A", "T", "E"],
+    ["#", "S", "P", "R", "E", "A", "D", "S", "#"],
+    ["#", "#", "B", "E", "A", "S", "T", "#", "#"],
+    ["#", "F", "E", "E", "L", "E", "R", "S", "#"],
+    ["T", "R", "A", "N", "S", "L", "A", "T", "E"],
+    ["O", "A", "R", "S", "#", "S", "I", "A", "N"],
+    ["M", "P", "S", "#", "#", "#", "N", "Y", "D"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Eliesha Rae",
+  "puzzle": [
+    [1, 2, 3, "#", "#", "#", 4, 5, 6],
+    [7, 0, 0, 8, "#", 9, 0, 0, 0],
+    [10, 0, 0, 0, 11, 0, 0, 0, 0],
+    ["#", 12, 0, 0, 0, 0, 0, 0, "#"],
+    ["#", "#", 13, 0, 0, 0, 0, "#", "#"],
+    ["#", 14, 0, 0, 0, 0, 0, 15, "#"],
+    [16, 0, 0, 0, 0, 0, 0, 0, 17],
+    [18, 0, 0, 0, "#", 19, 0, 0, 0],
+    [20, 0, 0, "#", "#", "#", 21, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "Nine News",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 9,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "You can't stand having it?"],
+      [2, "John Kerr and Robert Menzies, for two"],
+      [3, "Subject of many an Australian tall tale (4,5)"],
+      [4, "Awe-inspiring sight on the Stuart Highway (4,5)"],
+      [5, "Crafts' partner"],
+      [6, "Mini"],
+      [8, "Identifies, as an incoming call"],
+      [9, "\"Pop\" goers"],
+      [11, "Old Spanish coins"],
+      [14, "Frothy Starbucks offering, familiarly"],
+      [15, "The Kid Laroi and Justin Bieber collab"],
+      [16, "Australian *Taskmaster* Gleeson"],
+      [17, "Fitting answer to the last clue in this puzzle"]
+    ],
+    "Across": [
+      [
+        1,
+        "What the spa guests are secretly dosed with in *Nine Perfect Strangers*"
+      ],
+      [4, "Uncooked"],
+      [7, "Broadcasts"],
+      [9, "Sported"],
+      [10, "Multiply, in a way"],
+      [12, "Vegemite et al."],
+      [13, "Disney musical role currently being played by Brendan Xavier"],
+      [14, "They're put out at times"],
+      [16, "Explain to an American what \"Yeah, nah\" means, perhaps"],
+      [18, "Essential equipment for a \"Rowsella\""],
+      [19, "Welsh actress Phillips"],
+      [20, "Michelle Rowland and Bob Katter, e.g."],
+      [21, "The first public holiday of the year, for short"]
+    ]
+  }
+}

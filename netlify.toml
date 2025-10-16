@@ -1,0 +1,14 @@
+[build.environment]
+TZ = "Australia/Melbourne"
+
+[functions]
+external_node_modules = ["esbuild"]
+
+[dev]
+command = "pnpm run dev"
+
+[images]
+    remote_images = ["https://cdn.shopify.com/.*"]
+
+[build]
+command = "pnpm exec astro build"

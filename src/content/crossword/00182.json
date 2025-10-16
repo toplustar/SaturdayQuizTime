@@ -1,0 +1,71 @@
+{
+  "id": "00182",
+  "copyright": "2023",
+  "solution": [
+    ["B", "T", "W", "#", "S", "A", "G", "O", "#", "#"],
+    ["A", "H", "H", "#", "T", "R", "A", "M", "S", "#"],
+    ["T", "R", "I", "#", "A", "R", "E", "N", "O", "T"],
+    ["C", "O", "Z", "Z", "I", "E", "L", "I", "V", "S"],
+    ["H", "A", "K", "U", "N", "A", "#", "B", "I", "Z"],
+    ["#", "T", "I", "L", "E", "R", "#", "U", "E", "Y"],
+    ["#", "#", "D", "U", "D", "S", "#", "S", "T", "U"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    [1, 2, 3, "#", 4, 5, 6, 7, "#", "#"],
+    [8, 0, 0, "#", 9, 0, 0, 0, 10, "#"],
+    [11, 0, 0, "#", 12, 0, 0, 0, 0, 13],
+    [14, 0, 0, 15, 0, 0, 0, 0, 0, 0],
+    [16, 0, 0, 0, 0, 0, "#", 17, 0, 0],
+    ["#", 18, 0, 0, 0, 0, "#", 19, 0, 0],
+    ["#", "#", 20, 0, 0, 0, "#", 21, 0, 0]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "The Price is Too Damn High!",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 10,
+    "height": 7
+  },
+  "clues": {
+    "Down": [
+      [1, "___ cooking recipes (Sunday meal prep staples)"],
+      [2, "Where you'll find the esophagus or larynx"],
+      [3, "Young prodigy (4-3)"],
+      [4, "Like some glass"],
+      [5, "Money owed"],
+      [6, "Scottish Highlander"],
+      [
+        7,
+        "French word for long, horse-drawn vehicles that English speakers later shortened"
+      ],
+      [10, "Part of the USSR"],
+      [13, "Boxer Kosta or Tim"],
+      [15, "End of the NATO phonetic alphabet"]
+    ],
+    "Across": [
+      [1, "\"Also\", in an SMS"],
+      [4, "Starch extracted from the centre of a palm trunk"],
+      [8, "Sigh of realisation"],
+      [9, "Melbourne's A-Class or E-Class, for two"],
+      [11, "Multisport race that begins with a swim, for short"],
+      [12, "Playground retort (3,3)"],
+      [
+        14,
+        "Playful term born from the rise of inflation, named Macquarie Dictionary's 2023 word of the year (6,4)"
+      ],
+      [16, "___ Matata"],
+      [17, "___ Stone, Twitter founder whose name is also a top-level domain"],
+      [18, "Tradie most likely found working in a bathroom"],
+      [19, "\"Chuck a ___!\" (road maneuver)"],
+      [
+        20,
+        "Battle of the ___, format for returning contestants on Tom Gleeson's *Hard Quiz*"
+      ],
+      [21, "Man's name that is also three consecutive letters of the alphabet"]
+    ]
+  }
+}

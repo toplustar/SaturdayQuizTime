@@ -1,0 +1,141 @@
+{
+  "id": "00075",
+  "color": "olive",
+  "categories": [
+    {
+      "name": "Summer",
+      "description": "La Niña won't stop us.",
+      "color": "yellow",
+      "questions": [
+        {
+          "question": "Summer Bay is the fictional town of what Australian television show?",
+          "answer": "Home & Away"
+        },
+        {
+          "question": "What 1975 film is considered to be the first summer blockbuster?",
+          "answer": "Jaws"
+        },
+        {
+          "question": "Alphabetically, which city comes first in the list of Summer Olympic host cities?",
+          "answer": "Amsterdam (Netherlands)"
+        },
+        {
+          "answer": "Six string guitar",
+          "question": "In the song Summer of '69 by Bryan Adams, Bryan gets his first real what?"
+        },
+        {
+          "answer": "Midsommar",
+          "question": "Which holiday celebrated by Sweden on the longest day of the year involves wearing flower crowns and dancing around a maypole?"
+        }
+      ]
+    },
+    {
+      "name": "Castles",
+      "color": "purple",
+      "questions": [
+        {
+          "question": "Which pieces are involved when you \"castle\" in a game of chess?",
+          "answer": "King and rook"
+        },
+        {
+          "question": "What is the name of the main character played by Michael Caton in the 1997 film The Castle?",
+          "answer": "Darryl Kerrigan"
+        },
+        {
+          "question": "Highclere Castle in England is known for being the main filming location for what historical drama series?",
+          "answer": "Downton Abbey"
+        },
+        {
+          "question": "\"But our princess is in another castle!\" is a quote from what video game series?",
+          "answer": "Super Mario Brothers"
+        },
+        {
+          "question": "The Neuschwanstein Castle in Bavaria was used as inspiration for what castle?",
+          "answer": "Disney's Sleeping Beauty Castle"
+        }
+      ],
+      "description": "Will these questions be breached?"
+    },
+    {
+      "name": "Unique Sports",
+      "description": "Your friend is only good at these sports because no one else plays them.",
+      "questions": [
+        {
+          "question": "What sport involves rolling downhill inside an orb, typically made of transparent plastic?",
+          "answer": "Zorbing"
+        },
+        {
+          "question": "Rodeo is the national sport of which South American country?",
+          "answer": "Chile"
+        },
+        {
+          "question": "The fictional Globo Gym Purple Cobras and Average Joes compete in what sport in a 2004 film?",
+          "answer": "Dodgeball"
+        },
+        {
+          "question": "What unique sport will premiere at the 2024 Paris Olympics?",
+          "answer": "Breaking/Breakdancing"
+        },
+        {
+          "question": "\"Chess on ice\" is a nickname given to what sport?",
+          "answer": "Curling"
+        }
+      ],
+      "color": "pink"
+    },
+    {
+      "name": "Can you fix it?",
+      "description": "For all the tradies in the house.",
+      "color": "gold",
+      "questions": [
+        {
+          "question": "The letters G and F are also types of what tool?",
+          "answer": "Clamps"
+        },
+        {
+          "question": "When shopping for sandpaper, different grades are represented by a number that refers to what?",
+          "answer": "Grit"
+        },
+        {
+          "question": "What is the name given to a mesh of steel wires used as a tension device in reinforced concrete or masonry structures?",
+          "answer": "Rebar"
+        },
+        {
+          "answer": "Lead (Plumbum)",
+          "question": "The name \"plumber\" is derived from the latin word for what chemical element?"
+        },
+        {
+          "answer": "Between the top of a wall and the ceiling",
+          "question": "Where in a house would you find crown moulding?"
+        }
+      ]
+    },
+    {
+      "name": "Multiple Actors, One Character",
+      "description": "Quickfire time. Can you name the character based on actors who have portrayed them?",
+      "color": "pink",
+      "questions": [
+        {
+          "answer": "Robin Hood",
+          "question": "Sean Connery, Kevin Costner, Russell Crowe"
+        },
+        {
+          "answer": "Sarah Connor",
+          "question": "Linda Hamilton, Lena Headey, Emilia Clarke"
+        },
+        {
+          "answer": "Sherlock Holmes",
+          "question": "Robert Downey Jr., Benedict Cumberbatch, Henry Cavill"
+        },
+        {
+          "answer": "Anna Karenina",
+          "question": "Greta Garbo, Sophie Marceau, Keira Knightley"
+        },
+        {
+          "answer": "Jesus Christ",
+          "question": "Robert Powell, Willem Dafoe, Jim Caviezel"
+        }
+      ]
+    }
+  ]
+}

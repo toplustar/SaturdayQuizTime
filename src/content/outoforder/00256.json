@@ -1,0 +1,51 @@
+{
+  "id": "00256",
+  "axis": {
+    "top": "First appeared earlier",
+    "bottom": "First appeared later"
+  },
+  "startingOrder": [2, 7, 8, 1, 4, 5, 6, 3],
+  "items": [
+    {
+      "position": 1,
+      "name": "Donkey Kong",
+      "value": "1981"
+    },
+    {
+      "position": 2,
+      "name": "Luigi",
+      "value": "1983"
+    },
+    {
+      "position": 3,
+      "name": "Princess Daisy",
+      "value": "1989"
+    },
+    {
+      "position": 4,
+      "name": "Yoshi",
+      "value": "1990"
+    },
+    {
+      "position": 5,
+      "name": "Wario",
+      "value": "1992"
+    },
+    {
+      "position": 6,
+      "name": "King Boo",
+      "value": "2001"
+    },
+    {
+      "position": 7,
+      "name": "Toadette",
+      "value": "2003"
+    },
+    {
+      "position": 8,
+      "name": "Rosalina",
+      "value": "2007"
+    }
+  ],
+  "disclaimer": "Based on first appearance in the Mario franchise."
+}

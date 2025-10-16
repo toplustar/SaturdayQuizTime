@@ -1,0 +1,19 @@
+---
+import { type CollectionEntry, getEntry, render } from "astro:content";
+import PageRoute from "./PageRoute.astro";
+
+const page: CollectionEntry<"pages"> | undefined = await getEntry(
+  "pages",
+  Astro.params.page!
+);
+
+if (!page) {
+  return new Response(null, { status: 404 });
+}
+
+const { Content } = await render(page);
+---
+
+<PageRoute title={page.data.title}>
+  <Content />
+</PageRoute>

@@ -1,0 +1,50 @@
+{
+  "id": "00277",
+  "axis": {
+    "top": "Longer average gestation period",
+    "bottom": "Shorter average gestation period"
+  },
+  "startingOrder": [2, 4, 8, 5, 7, 3, 1, 6],
+  "items": [
+    {
+      "position": 1,
+      "name": "Alpine Salamander",
+      "value": "37-38 months"
+    },
+    {
+      "position": 2,
+      "name": "African Elephant",
+      "value": "22 months"
+    },
+    {
+      "position": 3,
+      "name": "Blue Whale",
+      "value": "10-12 months"
+    },
+    {
+      "position": 4,
+      "name": "Human",
+      "value": "280 days"
+    },
+    {
+      "position": 5,
+      "name": "Pig",
+      "value": "111-120 days"
+    },
+    {
+      "position": 6,
+      "name": "Dog",
+      "value": "58-68 days"
+    },
+    {
+      "position": 7,
+      "name": "Rabbit",
+      "value": "31-33 days"
+    },
+    {
+      "position": 8,
+      "name": "Opossum",
+      "value": "11-13 days"
+    }
+  ]
+}

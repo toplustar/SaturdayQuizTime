@@ -1,0 +1,43 @@
+{
+  "id": "00258",
+  "theme": "Fictional Spacecraft",
+  "entries": [
+    "nostromo",
+    "millennium falcon",
+    "serenity",
+    "galactica",
+    "tardis",
+    "uss enterprise"
+  ],
+  "tiles": [
+    "no",
+    "st",
+    "ro",
+    "mo",
+    "mil",
+    "len",
+    "ni",
+    "umf",
+    "al",
+    "con",
+    "ser",
+    "eni",
+    "ty",
+    "uss",
+    "en",
+    "ter",
+    "pri",
+    "se",
+    "gal",
+    "ac",
+    "ti",
+    "ca",
+    "ta",
+    "rd",
+    "is"
+  ],
+  "start_sequence": [
+    6, 3, 20, 17, 23, 9, 21, 12, 10, 11, 5, 14, 4, 16, 18, 13, 2, 25, 1, 7, 19,
+    8, 22, 15, 24
+  ]
+}

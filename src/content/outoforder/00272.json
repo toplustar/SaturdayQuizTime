@@ -1,0 +1,46 @@
+{
+  "id": "00272",
+  "axis": {
+    "top": "Higher magnitude",
+    "bottom": "Lower magnitude"
+  },
+  "startingOrder": [2, 5, 4, 7, 3, 1, 6],
+  "items": [
+    {
+      "position": 1,
+      "name": "Tera",
+      "value": "Trillion"
+    },
+    {
+      "position": 2,
+      "name": "Giga",
+      "value": "Billion"
+    },
+    {
+      "position": 3,
+      "name": "Mega",
+      "value": "Million"
+    },
+    {
+      "position": 4,
+      "name": "Kilo",
+      "value": "Thousand"
+    },
+    {
+      "position": 5,
+      "name": "Micro",
+      "value": "Millionth"
+    },
+    {
+      "position": 6,
+      "name": "Nano",
+      "value": "Billionth"
+    },
+    {
+      "position": 7,
+      "name": "Pico",
+      "value": "Trillionth"
+    }
+  ],
+  "disclaimer": "Matric (SI) prefixes"
+}

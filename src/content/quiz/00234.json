@@ -1,0 +1,141 @@
+{
+  "id": "00234",
+  "color": "beige",
+  "categories": [
+    {
+      "name": "A Tale of Five Cities",
+      "color": "blue",
+      "description": "Why stop at two?",
+      "questions": [
+        {
+          "question": "Which Australian state capital stands on the traditional lands of the Nyoongar people, who refer to the area as Boorloo?",
+          "answer": "Perth"
+        },
+        {
+          "question": "Which city in the United Kingdom produced the bands Simple Minds, Primal Scream, and The Jesus And Mary Chain?",
+          "answer": "Glasgow"
+        },
+        {
+          "question": "Inspiring the fictional restaurants depicted on screen in _The Bear_ and _The Menu_, the three-Michelin-star restaurant Noma is located in what city?",
+          "answer": "Copenhagen"
+        },
+        {
+          "question": "First held in 2023, what US city hosts a Formula 1 Grand Prix as a night race on a temporary street circuit?",
+          "answer": "Las Vegas"
+        },
+        {
+          "question": "In 1945, Winston Churchill, Franklin D. Roosevelt, and Joseph Stalin all met in what resort city surrounded by the Black Sea?",
+          "answer": "Yalta"
+        }
+      ]
+    },
+    {
+      "name": "Asian History ",
+      "color": "yellow",
+      "description": "A look back at the world’s largest continent.",
+      "questions": [
+        {
+          "question": "Who was the founder and first leader of North Korea?",
+          "answer": "Kim Il Sung "
+        },
+        {
+          "question": "In what century was the Taj Mahal built?",
+          "answer": "17th (1600s)"
+        },
+        {
+          "question": "Prominent in the 13th and 14th centuries, which empire is the world’s largest contiguous empire in history - the Byzantine Empire, the Ottoman Empire or the Mongol Empire?",
+          "answer": "Mongol Empire"
+        },
+        {
+          "question": "Murasaki Shikibu, also known as Lady Murasaki, was a Japanese writer widely credited with writing the world’s first what?",
+          "answer": "Novel (The Tale of Genji)"
+        },
+        {
+          "question": "Due to the colour of the robes worn by Buddhist monks participating in a series of protests, what 2007 Revolution in Myanmar shares its name with a spice?",
+          "answer": "Saffron Revolution"
+        }
+      ]
+    },
+    {
+      "name": "Shared Word",
+      "color": "olive",
+      "description": "We’ll give you two clues. Can you name the shared word between the answers to both clues?\n\nE.g. Most populous Australian state and most populous US city = New (New South Wales and New York City).",
+      "questions": [
+        {
+          "question": "A fortune-telling device and a 90s British game show hosted by Rocky Horror creator Richard O’Brien.",
+          "answer": "Crystal (Crystal Ball & The Crystal Maze)"
+        },
+        {
+          "question": "A British synth-pop duo with the hit song “West End Girls” & a 1966 critically-acclaimed album by The Beach Boys.",
+          "answer": "Pet (Pet Shop Boys & Pet Sounds)"
+        },
+        {
+          "question": "A 1957 legal drama film & an avian-themed game first released in 2009 on iOS.",
+          "answer": "Angry (12 Angry Men & Angry Birds)"
+        },
+        {
+          "question": "A water gun invented in 1989 by a former NASA engineer & a motion picture film format released in 1965 by Kodak that revolutionised amateur filmmaking.",
+          "answer": "Super (Super Soaker & Super 8)"
+        },
+        {
+          "question": "The narrow passageway surrounded by bones and ligaments on the palm side of the hand & an idiom referring to the end of a difficult or unpleasant situation. ",
+          "answer": "Tunnel (Carpal tunnel & Light at the end of the tunnel)"
+        }
+      ]
+    },
+    {
+      "name": "Winners are Grinners",
+      "color": "orange",
+      "description": "They're here to play a game.",
+      "questions": [
+        {
+          "question": "In December 2024, Australian teenager Gout Gout shattered the 56-year-old Australian record in what running event?",
+          "answer": "200m (20.04s, breaking the 20.06s record set by Peter Norman at the 1968 Mexico Olympics)"
+        },
+        {
+          "question": "Which two former cricket players lend their names to the trophy contested by International Test cricket teams India and Australia?",
+          "answer": "(Allan) Border and (Sunil) Gavaskar"
+        },
+        {
+          "question": "The 2006 documentary _Wordplay_ is set at the American Championships of what?",
+          "answer": "Crossword puzzles"
+        },
+        {
+          "question": "Which one of these sporting events took place first - FIFA World Cup, Tour de France, or The Masters Golf Tournament?",
+          "answer": "Tour de France (1903, Fifa World Cup – 1930, The Masters Golf – 1934)"
+        },
+        {
+          "question": "Which Adelaide player won the AFLW’s Best and Fairest award for 2024?",
+          "answer": "Ebony Marinoff"
+        }
+      ]
+    },
+    {
+      "name": "The Phonetic Alphabet",
+      "color": "purple",
+      "description": "From Alpha to Zulu, name the word found in the NATO phonetic alphabet based on the clue.",
+      "questions": [
+        {
+          "question": "Capital of Peru.",
+          "answer": "Lima"
+        },
+        {
+          "question": "Amazon speaker brand.",
+          "answer": "Echo"
+        },
+        {
+          "question": "A range of mountains with jagged peaks.",
+          "answer": "Sierra"
+        },
+        {
+          "question": "Volkswagen car model.",
+          "answer": "Golf"
+        },
+        {
+          "question": "The leader of all Smurfs who is also the oldest.",
+          "answer": "Papa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "00264",
+  "movies": [
+    {
+      "title": "Furiosa: A Mad Max Saga",
+      "year": 2024
+    },
+    {
+      "title": "Babe: Pig In The City",
+      "year": 1998
+    },
+    {
+      "title": "Fantastic Mr. Fox",
+      "year": 2009
+    },
+    {
+      "title": "The Super Mario Bros. Movie",
+      "year": 2023
+    }
+  ],
+  "tiles": [
+    "Anya Taylor-Joy",
+    "Prequel",
+    "Post-Apocalyptic",
+    "George Miller",
+    "Fish Out Of Water",
+    "Sequel",
+    "Animal Protagonist",
+    "Wes Anderson",
+    "Roald Dahl Story",
+    "Animation",
+    "Lost Brother",
+    "Based On A Video Game"
+  ],
+  "start_sequence": "c-a-cd-da-b-bc-d-a-d-ab-c-b"
+}

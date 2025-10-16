@@ -1,0 +1,45 @@
+{
+  "id": "00243",
+  "axis": {
+    "top": "Occurred earlier",
+    "bottom": "Occurred later"
+  },
+  "startingOrder": [5, 6, 8, 1, 7, 3, 4, 2],
+  "items": [
+    {
+      "position": 1,
+      "name": "Abbasid Revolution",
+      "value": "747CE"
+    },
+    {
+      "position": 2,
+      "name": "American Revolution",
+      "value": "1775"
+    },
+    {
+      "position": 4,
+      "name": "Haitian Revolution",
+      "value": "1791"
+    },
+    {
+      "position": 7,
+      "name": "Iranian Revolution",
+      "value": "1979"
+    },
+    {
+      "position": 6,
+      "name": "Cuban Revolution",
+      "value": "1953"
+    },
+    {
+      "position": 5,
+      "name": "Russian Revolution",
+      "value": "1917"
+    },
+    {
+      "position": 3,
+      "name": "French Revolution",
+      "value": "1789"
+    }
+  ]
+}

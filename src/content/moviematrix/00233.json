@@ -1,0 +1,36 @@
+{
+  "id": "00233",
+  "start_sequence": "da-b-d-a-d-c-a-cd-ab-b-c-bc",
+  "movies": [
+    {
+      "title": "The Princess Diaries",
+      "year": 2001
+    },
+    {
+      "title": "Ocean's 8",
+      "year": 2018
+    },
+    {
+      "title": "Lord of the Rings: The Return of the King",
+      "year": 2003
+    },
+    {
+      "title": "Black Panther",
+      "year": 2018
+    }
+  ],
+  "tiles": [
+    "Fictional country",
+    "Social outcast",
+    "Julie Andrews",
+    "Anne Hathaway",
+    "Heist",
+    "Rihanna",
+    "Cate Blanchett",
+    "Best Picture Winner",
+    "High Fantasy",
+    "Over $1 Billion Box Office",
+    "Africa",
+    "Chadwick Boseman"
+  ]
+}

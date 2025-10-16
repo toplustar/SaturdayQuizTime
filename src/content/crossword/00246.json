@@ -1,0 +1,79 @@
+{
+  "id": "00246",
+  "copyright": "2025",
+  "solution": [
+    ["#", "#", "#", "D", "I", "N", "G", "O", "E", "S", "#", "#", "#"],
+    ["#", "#", "L", "I", "V", "E", "R", "A", "D", "A", "R", "#", "#"],
+    ["#", "A", "U", "S", "S", "I", "E", "R", "U", "L", "E", "S", "#"],
+    ["R", "S", "V", "P", "#", "L", "#", "S", "#", "V", "A", "I", "N"],
+    ["#", "#", "#", "R", "#", "#", "#", "#", "#", "A", "#", "#", "#"],
+    ["M", "A", "B", "O", "#", "A", "#", "D", "#", "T", "G", "I", "F"],
+    ["#", "N", "O", "V", "A", "S", "C", "O", "T", "I", "A", "N", "#"],
+    ["#", "#", "T", "E", "C", "H", "D", "E", "M", "O", "S", "#", "#"],
+    ["#", "#", "#", "S", "H", "E", "R", "R", "I", "N", "#", "#", "#"]
+  ],
+  "kind": ["http://ipuz.org/crossword#1"],
+  "author": "Sunfish",
+  "puzzle": [
+    ["#", "#", "#", 1, 2, 3, 4, 5, 6, 7, "#", "#", "#"],
+    ["#", "#", 8, 0, 0, 0, 0, 0, 0, 0, 9, "#", "#"],
+    ["#", 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, "#"],
+    [12, 0, 0, 0, "#", 0, "#", 0, "#", 13, 0, 0, 0],
+    ["#", "#", "#", 0, "#", "#", "#", "#", "#", 0, "#", "#", "#"],
+    [14, 15, 16, 0, "#", 17, "#", 18, "#", 19, 20, 21, 0],
+    ["#", 22, 0, 0, 23, 0, 24, 0, 25, 0, 0, 0, "#"],
+    ["#", "#", 26, 0, 0, 0, 0, 0, 0, 0, 0, "#", "#"],
+    ["#", "#", "#", 27, 0, 0, 0, 0, 0, 0, "#", "#", "#"]
+  ],
+  "origin": "CrossFire encoder v1",
+  "block": "#",
+  "title": "6FEB2025",
+  "version": "http://ipuz.org/v2",
+  "empty": "0",
+  "dimensions": {
+    "width": 13,
+    "height": 9
+  },
+  "clues": {
+    "Down": [
+      [1, "Refutes"],
+      [2, "Hookups for hangovers"],
+      [3, "Finn of Crowded House"],
+      [4, "___ test (admissions process for scools in the USA &amp; Canada)"],
+      [5, "Galley pairs"],
+      [6, "School email address component"],
+      [7, "Army with a red shield"],
+      [8, "Adore (informally)"],
+      [9, "___ Group, Australian company that operates property websites"],
+      [10, "\"___ you wish\", line from *Princess Bride*"],
+      [11, "Yes, in Medellín"],
+      [15, "Article used before vowel sounds"],
+      [16, "Instagram follower, perhaps"],
+      [17, "Arthur who has a tennis stadium in New York City"],
+      [18, "Go-getter"],
+      [20, "What Yanks call petrol"],
+      [21, "Word before law and after plug"],
+      [23, "\"Bah!\", in Berlin"],
+      [24, "Burnable medium"],
+      [25, "\"That's enough!\""]
+    ],
+    "Across": [
+      [1, "Outback dogs"],
+      [8, "BOM website feature (4,5)"],
+      [10, "Brand of footy played down under (6,5)"],
+      [12, "Invite inits"],
+      [13, "Self-absorbed"],
+      [
+        14,
+        "___ vs Queensland (landmark decision of the High Court of Australia)"
+      ],
+      [19, "End of the working week acronym"],
+      [22, "Halifax resident (4,7)"],
+      [26, "Silicon Valley events (4,5)"],
+      [
+        27,
+        "Iconic brand that produces the official ball used in 10-Across, as represented visually in this puzzle's grid"
+      ]
+    ]
+  }
+}

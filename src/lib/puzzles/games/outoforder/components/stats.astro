@@ -1,0 +1,18 @@
+---
+import PuzzleStatCard from "~/lib/statistics/components/partials/puzzle_stat_card.astro";
+import Stat from "~/lib/statistics/components/partials/stat.astro";
+import type { PuzzleModuleMetadata } from "~/lib/puzzles/modules/helpers";
+
+interface Props {
+  metadata: PuzzleModuleMetadata;
+  current_streak: number;
+  highest_streak: number;
+}
+
+const { metadata, current_streak, highest_streak } = Astro.props;
+---
+
+<PuzzleStatCard {metadata}>
+  <Stat value={Math.floor(current_streak).toString()} label="Current streak" />
+  <Stat value={Math.floor(highest_streak).toString()} label="Highest streak" />
+</PuzzleStatCard>

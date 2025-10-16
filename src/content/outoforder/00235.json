@@ -1,0 +1,50 @@
+{
+  "id": "00235",
+  "axis": {
+    "top": "Closer to the North Pole",
+    "bottom": "Closer to the South Pole"
+  },
+  "startingOrder": [7, 3, 5, 1, 4, 8, 6, 2],
+  "items": [
+    {
+      "position": 8,
+      "name": "Canberra, Australia",
+      "value": "35.2802° S"
+    },
+    {
+      "position": 7,
+      "name": "Buenos Aires, Argentina",
+      "value": "34.6037° S"
+    },
+    {
+      "position": 2,
+      "name": "Athens, Greece",
+      "value": "37.9838° N"
+    },
+    {
+      "position": 1,
+      "name": "Washington DC, USA",
+      "value": "38.9072° N"
+    },
+    {
+      "position": 3,
+      "name": "Bangkok, Thailand",
+      "value": "13.7563° N"
+    },
+    {
+      "position": 4,
+      "name": "Bogotá, Colombia",
+      "value": "4.7110° N"
+    },
+    {
+      "position": 5,
+      "name": "Nairobi, Kenya",
+      "value": "1.2921° S"
+    },
+    {
+      "position": 6,
+      "name": "Jakarta, Indonesia",
+      "value": "6.1944° S"
+    }
+  ]
+}

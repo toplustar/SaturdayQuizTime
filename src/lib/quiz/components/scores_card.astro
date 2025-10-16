@@ -1,0 +1,42 @@
+---
+export interface Score {
+  score: number;
+  team_name: string;
+}
+
+interface Props {
+  scores: Array<Score>;
+  title: string;
+  class: string;
+}
+
+const { scores, title, class: class_list } = Astro.props;
+---
+
+<div
+  class:list={[
+    "w-3/4 shrink-0 snap-start snap-always rounded-2xl bg-foreground text-utility-black md:w-full",
+    class_list,
+  ]}
+>
+  <div class="mx-auto px-2 pb-2 pt-4 text-center">
+    <h2 class="font-heading text-xl text-background">{title}</h2>
+    <div class="mt-4">
+      <ul class="space-y-1">
+        {
+          scores.map(({ score, team_name }) => (
+            <li class="flex w-full items-center justify-start gap-2 rounded-full bg-background p-1 text-foreground">
+              <span class="circle-with-text question-number flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-foreground font-heading text-base leading-none text-background">
+                <span class="-translate-y-px">{score}</span>
+              </span>
+
+              <span class="block w-full text-left font-subheading text-sm uppercase">
+                {team_name}
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</div>

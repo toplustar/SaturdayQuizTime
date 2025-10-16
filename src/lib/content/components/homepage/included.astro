@@ -1,0 +1,86 @@
+---
+import { load_editions } from "~/lib/core/content";
+import { puzzles_server_modules } from "~/lib/puzzles/modules/server";
+import { link } from "astro-typed-links/link";
+import { QUIZ_DATA } from "~/lib/quiz/data";
+import { SELECT_DATA } from "~/lib/select/data";
+import { resolve_icon, type Icon } from "~/lib/core/ui";
+
+const editions = (await load_editions())
+  .filter(({ date }) => date < new Date())
+  .slice(Astro.locals.auth.user.role === "premium" ? 0 : 1);
+
+interface Link {
+  href: string;
+  highlight?: string;
+  icon: Icon;
+  title: string;
+  description: string;
+}
+
+const tiles: Array<Link> = [
+  {
+    href: link("/editions/[id]/quiz/", { params: { id: editions[0].id } }),
+    icon: QUIZ_DATA.icon,
+    title: QUIZ_DATA.title,
+    description: QUIZ_DATA.description,
+  },
+  {
+    href: link("/selects/"),
+    icon: SELECT_DATA.icon,
+    title: SELECT_DATA.title,
+    description: SELECT_DATA.description,
+  },
+  ...puzzles_server_modules
+    .map((module) => ({
+      ...module,
+      edition: editions.find((e) => e[module.client.name])?.id,
+    }))
+    .filter((module) => module.edition)
+    .map(({ metadata: data, edition }) => ({
+      href: link("/editions/[id]/[...slug]/", {
+        params: { id: edition!, slug: data.handle },
+      }),
+      highlight: data.highlight,
+      icon: data.icon,
+      title: data.title,
+      description: data.description,
+    })),
+];
+---
+
+<div
+  class="relative z-10 -mt-6 overflow-x-hidden rounded-t-3xl bg-background-alt px-4 py-12 text-utility-black lg:-mt-12 lg:rounded-t-[3rem] lg:pb-24"
+>
+  <h2
+    class="text-center font-heading text-4xl dark:text-foreground lg:text-6xl"
+  >
+    What's included
+  </h2>
+  <ul
+    class="-mx-4 mt-10 flex snap-x snap-mandatory scroll-pl-4 gap-4 overflow-x-auto px-4 lg:grid lg:grid-cols-4 xl:grid-cols-5"
+  >
+    {
+      tiles.map((tile) => (
+        <li class="relative flex w-[60vw] shrink-0 snap-start snap-always flex-col rounded-3xl bg-background p-4 text-foreground sm:w-[40vw] md:w-[33vw] lg:w-auto">
+          <div
+            class="mx-auto size-20 rounded-full dark:bg-background-alt dark:p-2.5"
+            set:html={resolve_icon(tile.icon)}
+          />
+          <div class="mt-4 flex grow flex-col px-4 text-center">
+            <h3 class="text:balance font-heading text-2xl">{tile.title}</h3>
+            <p class="lg:leading-1 mt-4 text-balance text-base leading-[0.9]">
+              {tile.description}
+            </p>
+            <div class="mt-auto flex justify-center pt-4">
+              <a href={tile.href} class="button button-primary static text-lg">
+                <span>Play now</span>
+                <span class="absolute inset-0" />
+              </a>
+            </div>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</div>

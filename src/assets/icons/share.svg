@@ -1,0 +1,11 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="currentColor"
+  viewBox="0 0 24 24"
+>
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M14.145 7.524a3.953 3.953 0 1 1 .726 1.714l-5.016 2.121c.069.425.069.857 0 1.282l5.015 2.121a3.953 3.953 0 1 1-.726 1.713l-5.014-2.12a3.954 3.954 0 1 1 0-4.709l5.015-2.122Z"
+  />
+</svg>
